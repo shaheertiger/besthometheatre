@@ -2,7 +2,7 @@
   "slug": "best-budget-home-theater-receiver",
   "kind": "roundup",
   "title": "6 Best Budget AV Receivers in 2026: Cheap AVRs Worth Buying",
-  "metaDescription": "6 budget receivers, and the cheapest is rarely the best value: the 7.2 Denon AVR-S770H adds Atmos and 4K/120; the Sony STR-DH590 is cheaper but has no Atmos.",
+  "metaDescription": "6 budget AV receivers, and the cheapest is rarely the best value: the 7.2 Denon AVR-S770H adds Atmos and 4K/120; the Sony STR-DH590 is cheaper, no Atmos.",
   "h1": "The 6 Best Budget AV Receivers in 2026",
   "listName": "Budget Home Theater Receivers",
   "keyword": "best budget home theater receiver",
@@ -19,8 +19,8 @@
   ],
   "hub": "receiver",
   "published": "2026-11-17",
-  "updated": "2026-11-18",
-  "intro": "The biggest watts number on a budget receiver box is the one to ignore: it is rarely measured with all channels driven. Channel count, 4K/120 HDMI and room correction decide the value. Here are the 6 worth buying.\n\nThe best budget home theater receiver for most people is the **[Denon AVR-S770H](/gear/denon-avr-s770h/)**: it is the least expensive receiver here that ticks all four boxes that matter in 2026, namely seven channels for 5.1.2 Dolby Atmos, 4K/120-capable HDMI, automatic room calibration and Wi-Fi streaming. This page is for buyers who want a real surround system without paying for features they won't use.\n\nCheap receivers cut corners in predictable places: fewer channels, simpler room EQ, older HDMI, inflated power ratings. We rank each pick by what you give up, not just what it costs. If you only need 5.1, the **[Yamaha RX-V4A](/gear/yamaha-rx-v4a/)** is the smarter buy, and the **[Sony STR-DH590](/gear/sony-str-dh590/)** is the cheapest sensible receiver for a basic setup.",
+  "updated": "2026-11-29",
+  "intro": "The biggest watts number on a budget receiver box is the one to ignore: it is rarely measured with all channels driven. Channel count, 4K/120 HDMI and room correction decide the value. Here are the 6 budget AV receivers worth buying.\n\nThe best budget home theater receiver for most people is the **[Denon AVR-S770H](/gear/denon-avr-s770h/)**: it is the least expensive receiver here that ticks all four boxes that matter in 2026, namely seven channels for 5.1.2 Dolby Atmos, 4K/120-capable HDMI, automatic room calibration and Wi-Fi streaming. This page is for buyers who want a real surround system without paying for features they won't use.\n\nCheap receivers cut corners in predictable places: fewer channels, simpler room EQ, older HDMI, inflated power ratings. We rank each pick by what you give up, not just what it costs. If you only need 5.1, the **[Yamaha RX-V4A](/gear/yamaha-rx-v4a/)** is the smarter buy, and the **[Sony STR-DH590](/gear/sony-str-dh590/)** is the cheapest sensible receiver for a basic setup.",
   "quickAnswer": "The Denon AVR-S770H is the best budget home theater receiver: 7.2 channels for 5.1.2 Atmos, HDMI 2.1 with 4K/120, Audyssey calibration and HEOS streaming. For a 5.1 system, the Yamaha RX-V4A adds 4K/120 gaming support for less. The Sony STR-DH590 is the cheapest worthwhile option, but it has no Atmos or Wi-Fi.",
   "picksHeading": "The best budget AV receivers",
   "picks": [
@@ -58,12 +58,12 @@
   "sections": [
     {
       "position": "before",
-      "heading": "What a Budget Receiver Should Still Have",
+      "heading": "What Should a Budget Receiver Still Have?",
       "body": "A cheap receiver is a good receiver if it keeps the four features that age worst when they're missing:\n\n- **HDMI 2.1 with eARC.** eARC lets your TV send lossless Atmos from built-in apps to the receiver. HDMI 2.1 inputs let a PS5 or Xbox Series X run 4K/120 through it. See [HDMI 2.1](/glossary/hdmi-2-1/) and [eARC](/glossary/earc/).\n- **Automatic room calibration.** Audyssey, YPAO, AccuEQ or Dirac. Even basic [room correction](/glossary/room-correction/) fixes speaker levels, distances and the worst bass peaks.\n- **Two subwoofer outputs.** Even if you start with one sub, two outputs let you add a second later, the most effective bass upgrade there is.\n- **Seven channels if you want Atmos.** Five channels can't drive height speakers. Seven gets you 5.1.2 [Dolby Atmos](/glossary/dolby-atmos/).\n\nWhat you can safely give up on a budget: 11-channel processing, pre-outs for every channel, phono inputs, premium DACs and second-zone video. Those matter in a dedicated theater, not a first system."
     },
     {
       "position": "before",
-      "heading": "Budget Power Ratings: Spotting the Inflated Number",
+      "heading": "How Do You Spot an Inflated Receiver Power Rating?",
       "body": "Budget receivers are where power ratings get creative. Compare two ways of rating the same amp:\n\n| Rating style | Load | Bandwidth | Distortion | Channels driven |\n|---|---|---|---|---|\n| Full-bandwidth (FTC) | 8 ohms | 20 Hz–20 kHz | 0.05–0.1% | 2 |\n| Headline / \"max\" | 6 ohms | 1 kHz | Up to 10% | 1 |\n\nThe [Onkyo TX-NR6100](/gear/onkyo-tx-nr6100/) is rated at 100 W the first way and 210 W the second. Neither number is a lie, but only the first is comparable across brands.\n\n**Does a cheap receiver have enough power?** Usually, yes. A speaker with 87 dB [sensitivity](/glossary/speaker-sensitivity/) at a 3-meter seat gives about 77.5 dB from 1 W. At 75 W (the [Denon AVR-S770H](/gear/denon-avr-s770h/)), add 18.8 dB for roughly **96 dB per speaker**. Five speakers plus a subwoofer at that level is louder than most people ever listen. The gap from 75 W to 100 W is only 1.25 dB.\n\nWhere budget receivers struggle is with **4-ohm or very low-sensitivity speakers** in big rooms. Check your speakers' [impedance](/glossary/impedance/) before you buy."
     },
     {
@@ -71,7 +71,7 @@
       "body": "These rankings come from spec-sheet research, room maths and owner-reported reliability, not lab measurements. For budget models we weighted the criteria differently from our [main receiver guide](/best-home-theater-receiver/), because the question is what you lose by spending less:\n\n1. **Must-have coverage.** Does it have HDMI 2.1, eARC, room calibration and streaming? The [Denon AVR-S770H](/gear/denon-avr-s770h/) won because it's the cheapest with all four plus Atmos heights.\n2. **Channel count for the money.** Seven channels at a small premium over five ranks higher than five channels with extras you won't use.\n3. **Room correction tier.** Dirac Live and MultEQ XT beat YPAO and basic MultEQ, which beat simpler auto-setup systems.\n4. **Honest power.** Only full-bandwidth, two-channel ratings were compared.\n5. **Support and reliability.** Firmware history, HDMI handshake complaints and how long the model has been supported.\n\nA receiver that lacks Atmos and Wi-Fi (the [Sony STR-DH590](/gear/sony-str-dh590/)) can still earn a place if it's significantly cheaper and does the basics well."
     },
     {
-      "heading": "What Each Price Tier Gets You",
+      "heading": "What Does Each Receiver Price Tier Get You?",
       "body": "Street prices move constantly, so think in tiers rather than exact numbers:\n\n**The cheapest tier (well under $500).** Expect 5.1 or 5.2, 4K/60 passthrough, Bluetooth and basic auto-setup. The [Sony STR-DH590](/gear/sony-str-dh590/) lives here. Fine for a TV and a speaker package; no Atmos heights.\n\n**Around the $500 line.** This is where HDMI 2.1 and Wi-Fi appear. The [Yamaha RX-V4A](/gear/yamaha-rx-v4a/) (5.2) and, on sale, the [Denon AVR-S770H](/gear/denon-avr-s770h/) (7.2) are the models to watch. If you see one discounted, it's usually the best budget buy that week.\n\n**Up to $1,000.** You get better room correction (MultEQ XT, Dirac Live), more power and more inputs. The [Denon AVR-X1800H](/gear/denon-avr-x1800h/), [Onkyo TX-NR6100](/gear/onkyo-tx-nr6100/) and [Yamaha RX-V6A](/gear/yamaha-rx-v6a/) are the best home theater receivers under $1,000.\n\n**Up to $1,500–$2,000.** Nine amp channels and 11-channel processing arrive, which is where our [main guide's](/best-home-theater-receiver/) top pick, the [Denon AVR-X3800H](/gear/denon-avr-x3800h/), sits. It's only worth stretching if you plan on 5.1.4.\n\n**Under $200–$300.** New receivers at this level usually lack HDMI entirely or are old stock. A discounted current model or a manufacturer-refurbished unit is a better bet than an unknown brand."
     },
     {
@@ -79,11 +79,11 @@
       "body": "The practical question is whether height speakers will happen in your room.\n\n**Choose a 5.2 receiver if:** your seating is against the back wall, your ceiling is vaulted or very low, or you're spending most of the budget on [speakers](/best-budget-home-theater-speakers/) and a [subwoofer](/best-budget-subwoofer-for-home-theater/). A good 5.1 system beats a mediocre 5.1.2 system every time.\n\n**Choose a 7.2 receiver if:** you want Atmos now or later, or you have a deep room where rear surrounds make sense. The price gap between the RX-V4A and the S770H is small next to the cost of the speakers, and two up-firing modules on your front speakers are the cheapest way to add height effects.\n\nOne more option: if you're buying a TV at the same time, a 7.2 receiver running 5.1.2 typically outperforms a soundbar at the same total budget once you include a proper sub. Our [budget home theater system guide](/best-budget-home-theater-system/) covers full packages."
     },
     {
-      "heading": "Setting Up a Cheap Receiver to Sound Expensive",
+      "heading": "How Do You Make a Cheap Receiver Sound Expensive?",
       "body": "Most of the difference between a cheap and an expensive system comes from setup, not hardware. Five steps that cost nothing:\n\n1. **Set speakers to \"Small\" and the [crossover](/glossary/crossover/) to 80 Hz.** Let the subwoofer handle deep bass. It's the THX default and suits almost every bookshelf and many tower speakers.\n2. **Calibrate properly.** Mic on a tripod at ear height, every position within the seating area, room quiet, sub gain at roughly the midpoint.\n3. **Place the sub with the \"crawl.\"** Put the sub at your seat, play bass-heavy content and crawl around the room; the spot with the smoothest bass is where the sub goes.\n4. **Connect the TV via the eARC port** and turn on HDMI-CEC so one remote controls volume.\n5. **Update firmware** before calibrating; HDMI and streaming fixes arrive this way.\n\nOur [home theater setup guide](/home-theater-setup-guide/) walks through speaker placement for 5.1 and 5.1.2 in detail."
     },
     {
-      "heading": "Who Should Buy a Budget Receiver, and Who Should Spend More",
+      "heading": "Who Should Buy a Budget Receiver, and Who Should Spend More?",
       "body": "**A budget receiver is right if:** you're building your first surround system, your room is small to medium, your speakers are 6–8 ohms with average or better sensitivity, and 5.1 or 5.1.2 is your ceiling.\n\n**Spend more if:** you have a dedicated room, want 5.1.4 or 7.1.4, plan to run two or more subwoofers with serious EQ, or have power-hungry 4-ohm speakers. The [Denon AVR-X3800H](/gear/denon-avr-x3800h/) or adding a [power amplifier](/best-home-theater-amplifier/) is the better route.\n\n**Skip receivers altogether if** you can't run speaker wire to the back of the room. A [soundbar](/best-soundbar-for-home-theater/) with wireless surrounds is the simpler alternative."
     }
   ],

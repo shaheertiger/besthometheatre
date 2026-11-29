@@ -2,7 +2,7 @@
   "slug": "best-tv-for-home-theater",
   "kind": "roundup",
   "title": "8 Best TVs for Home Theater in 2026: OLED vs Mini LED Picks",
-  "metaDescription": "8 TVs for movie rooms, where room light decides OLED vs Mini LED: the LG C5 OLED is best for most, the Samsung S95F for bright rooms, Hisense U7SG on budgets.",
+  "metaDescription": "8 TVs for home theater, where room light decides OLED vs Mini LED: the LG C5 OLED is best for most, Samsung S95F for bright rooms, Hisense U7SG on budgets.",
   "h1": "The 8 Best TVs for Home Theater in 2026",
   "listName": "TVs for Home Theater",
   "keyword": "best tv for home theater",
@@ -20,8 +20,8 @@
   ],
   "hub": "tv",
   "published": "2026-11-17",
-  "updated": "2026-11-18",
-  "intro": "Most people buy a TV that is too small for their seating distance. Size first, then OLED or Mini LED for your room's light. Here are the 8 TVs that suit a home theater.\n\nThe best TV for home theater combines deep blacks, enough brightness for HDR, a size that fills your field of view, and the connections to run a real sound system. For most people in 2026 that is the [LG C5 OLED](/gear/lg-c5-oled/): per-pixel contrast, four full HDMI 2.1 ports, Dolby Vision, a 144Hz panel and sizes from 42 to 83 inches.\n\nThis guide is for anyone deciding between OLED and Mini LED, or between a TV and a projector, for a movie room or living room. We picked eight TVs from budget to flagship using manufacturer specs, widely published independent measurements, seat-distance maths and owner-reported reliability, and we include a full projector vs TV comparison.",
+  "updated": "2026-11-29",
+  "intro": "Most people buy a TV that is too small for their seating distance. Size first, then OLED or Mini LED for your room's light. Here are the 8 TVs for home theater that suit a movie room.\n\nThe best TV for home theater combines deep blacks, enough brightness for HDR, a size that fills your field of view, and the connections to run a real sound system. For most people in 2026 that is the [LG C5 OLED](/gear/lg-c5-oled/): per-pixel contrast, four full HDMI 2.1 ports, Dolby Vision, a 144Hz panel and sizes from 42 to 83 inches.\n\nThis guide is for anyone deciding between OLED and Mini LED, or between a TV and a projector, for a movie room or living room. We picked eight TVs from budget to flagship using manufacturer specs, widely published independent measurements, seat-distance maths and owner-reported reliability, and we include a full projector vs TV comparison.",
   "quickAnswer": "The **LG C5 OLED** is the best TV for home theater for most rooms: perfect blacks, four HDMI 2.1 ports and Dolby Vision at a sensible price. Film purists should get the **Sony Bravia 8 II**, and bright rooms call for the **Samsung S95F**. The newer **LG C6** is the value OLED, the **TCL QM8L** claims the most brightness for the money, and the **Hisense U8QG** goes up to 100 inches. On a budget, the **Hisense U7SG** is the pick.",
   "picks": [
     {
@@ -67,25 +67,20 @@
   ],
   "sections": [
     {
-      "heading": "What Makes a Great Home Theater TV",
+      "heading": "What Makes a Great Home Theater TV?",
       "position": "before",
       "body": "A home theater TV has different priorities from a bedroom or kitchen TV:\n\n- **Contrast and black level.** Movies are full of dark scenes. OLED TVs switch individual pixels off for perfect black; Mini LED TVs use local dimming zones to get close, with some blooming.\n- **HDR brightness and tone mapping.** [HDR](/glossary/hdr/) content is mastered for 1,000 nits or more. Mini LED TVs get closest; OLEDs trade some brightness for perfect black. Good tone mapping matters as much as peak brightness.\n- **HDR formats.** Dolby Vision is widely used on streaming and 4K Blu-ray. LG, Sony, TCL and Hisense support it; Samsung uses HDR10+ instead.\n- **Connections.** An **eARC** port lets the TV send lossless Dolby TrueHD and [Dolby Atmos](/glossary/dolby-atmos/) to a receiver or soundbar. Enough [HDMI 2.1](/glossary/hdmi-2-1/) ports matter if you have multiple consoles.\n- **Size.** In a home theater, size matters more than in any other room. The goal is a screen that fills 30 to 40 degrees of your field of view.\n- **Processing.** Upscaling, motion handling and accurate picture modes (such as Filmmaker Mode) determine how good everyday content looks.\n\nBuilt-in speakers barely matter: in a home theater, sound comes from a [receiver and speakers](/best-home-theater-receiver/) or a [soundbar](/best-soundbar-for-home-theater/)."
-    },
-    {
-      "heading": "How to Choose the Best TV for Home Theater",
-      "position": "before",
-      "body": "Four decisions narrow the field:\n\n1. **How bright is the room?** Dark or dim: OLED (LG C5 or C6, Sony Bravia 8 II) gives the best picture. Bright with windows: a bright OLED with an anti-glare finish (Samsung S95F) or a Mini LED (Sony Bravia 9, TCL QM8L, Hisense U8QG).\n2. **How far do you sit?** For a 16:9 TV, an immersive 40-degree view means sitting about 1.2 times the diagonal away; a relaxed 30-degree view means about 1.6 times. At 10 feet, that points to 75 to 100 inches. See the size table below or the [viewing distance calculator](/tools/viewing-distance-calculator/).\n3. **What audio will you use?** For a receiver or soundbar with Dolby Atmos, you need **eARC**. Every pick here has it.\n4. **How many HDMI 2.1 devices?** If you have two consoles plus a receiver, a TV with four HDMI 2.1 ports (LG C5, Samsung) is easier than one with two (Sony).\n\nIf the size you want is beyond 100 inches, or you can fully darken the room, read the projector vs TV section below before you buy."
     },
     {
       "heading": "How We Ranked These TVs",
       "body": "We compared every TV in our catalog on:\n\n- **Picture fundamentals:** contrast, HDR brightness, color volume and processing, based on manufacturer specs and widely published independent measurements.\n- **Home theater connectivity:** eARC, number of HDMI 2.1 ports, HDR format support.\n- **Size range:** how big each model goes, and the price per inch at large sizes.\n- **Room fit:** dark-room vs bright-room strengths.\n- **Owner-reported reliability**, including panel issues and software support.Rankings come from spec research, published measurements, seat-distance maths and owner reports, and we leave out figures we could not confirm. We deliberately included options for dark rooms, bright rooms, very large screens and tight budgets."
     },
     {
-      "heading": "Projector vs TV for a Home Theater",
+      "heading": "Is a Projector or a TV Better for a Home Theater?",
       "body": "This is the most important decision in a home theater, so here is the comparison in one place.\n\n| Factor | TV (OLED / Mini LED) | Projector |\n|---|---|---|\n| Size | Mainstream sizes top out around 98 to 100 inches | 100 to 150 inches is routine |\n| HDR highlights | 1,000+ nits possible | Typically 100 to 170 nits on screen |\n| Black level | OLED: perfect; Mini LED: very good | Depends on projector and room |\n| Daytime viewing | Excellent | Needs ALR screen or dark room |\n| Setup | Plug in, wall-mount | Screen, mount, throw distance, cabling |\n| Cost per square inch at 100 inches and up | High | Low |\n\n**The size maths:** a 120-inch projected image has about **2.4 times the area of a 77-inch TV** and about twice the area of an 85-inch TV. A 100-inch projected image has 2.4 times the area of a 65-inch TV.\n\n**The brightness maths:** a good projector on a 120-inch screen produces around 30 to 50 foot-lamberts, roughly 100 to 170 nits. A Mini LED TV can exceed 1,000 nits in HDR highlights. That is why TVs win on HDR impact and in bright rooms.\n\n**Choose a TV if** you watch in daylight, want the best HDR, or the size you want is 100 inches or less. **Choose a projector if** you want more than 100 inches, can control light in the evening, and want a cinema-like experience. Our [best projector for home theater](/best-projector-for-home-theater/) guide covers the options, and an ultra short throw like the [Hisense PX3-Pro](/gear/hisense-px3-pro/) is the closest projector to a TV experience."
     },
     {
-      "heading": "OLED vs Mini LED for Movies",
+      "heading": "Is OLED or Mini LED Better for Movies?",
       "body": "**[OLED](/glossary/oled/)** (LG C5 and C6, Sony Bravia 8 II, Samsung S95F and S90F) makes light at each pixel. Black is truly black, there is no blooming, and viewing angles are wide, so every seat in the room sees the same picture. The trade-off is brightness: OLEDs are dimmer than Mini LED, especially on full-screen bright scenes, and there is a small long-term risk of burn-in with static content, though modern panels manage this well.\n\n**Mini LED** (Sony Bravia 9, TCL QM8L and QM7K, Hisense U8QG and U7SG) lights an LCD panel from behind with thousands of small LEDs in dimming zones. It gets far brighter, which helps HDR and daytime viewing, and it comes in larger sizes for less money. The trade-off is blooming around bright objects on dark backgrounds and weaker off-angle performance.\n\n**For a dedicated, dark home theater, OLED is the better choice.** For a bright living-room theater, or if you want 85 to 100 inches on a budget, Mini LED makes more sense.\n\nFor the full background on each technology, see our glossary entries on [Mini LED](/glossary/mini-led/) and [OLED](/glossary/oled/).\n\nOn a budget, the cheapest way into Mini LED here is the Hisense U7SG; see our page on [Hisense U7SG local dimming zones and brightness](/gear/hisense-u7sg/) for what its \"up to\" figures mean."
     },
     {
@@ -93,12 +88,8 @@
       "body": "Size from your seats. For a 16:9 TV, a 40-degree field of view (THX immersive) means sitting about 1.2 times the diagonal away, and a 30-degree view (SMPTE minimum) about 1.6 times.\n\n| Seating distance | Immersive (40°) | Minimum (30°) |\n|---|---|---|\n| 6 ft | about 60 in | about 45 in |\n| 8 ft | about 80 in | about 60 in |\n| 10 ft | about 100 in | about 75 in |\n| 12 ft | about 120 in | about 90 in |\n\nMost living rooms put the sofa 8 to 10 feet from the screen, which means **75 inches is the practical minimum** for a home theater feel and **85 to 100 inches** is ideal. With 4K, you can sit at 1.0 to 1.5 times the diagonal without seeing pixels, so \"too big\" is rarely a problem. At 12 feet or more, only a 100-inch TV or a projector reaches the immersive range. Run your numbers in the [viewing distance calculator](/tools/viewing-distance-calculator/)."
     },
     {
-      "heading": "Connecting a TV to a Home Theater System",
+      "heading": "How Do You Connect a TV to a Home Theater System?",
       "body": "There are two main ways to build sound around a TV:\n\n**TV-centric (eARC):** connect your sources (streaming box, console, Blu-ray player) to the TV, then connect the TV's eARC port to a receiver or soundbar. [eARC](/glossary/earc/) carries lossless Dolby TrueHD, DTS-HD and [Dolby Atmos](/glossary/dolby-atmos/). This is the simplest setup and keeps HDMI 2.1 features on the TV.\n\n**Receiver-centric:** connect sources to the receiver, which passes video to the TV. This gives the receiver full control of audio but requires a receiver with [HDMI 2.1](/glossary/hdmi-2-1/) passthrough for 4K/120 gaming. See our [home theater receiver guide](/best-home-theater-receiver/).\n\nA few compatibility notes:\n\n- **Sony Bravia 8 II and Bravia 9** have two HDMI 2.1 ports, one shared with eARC. With two consoles, route one through a receiver.\n- **Samsung** TVs do not support Dolby Vision; they use HDR10+.\n- **Format passthrough** varies by brand and firmware, so check that your TV passes the audio formats your receiver supports.\n\nFor a complete package, see the [best home theater systems](/best-home-theater-systems/) or the [best soundbar for home theater](/best-soundbar-for-home-theater/).\n\nIf a full speaker system is more than you need, pick a bar from our [best sound bars for TV](/best-sound-bars-for-tv/) guide, which matches bars to Samsung, LG, Sony, Roku and TCL TVs."
-    },
-    {
-      "heading": "Who Should Buy a TV Instead of a Projector",
-      "body": "**Buy a TV if:** your room gets daylight, you want the best possible HDR, you want a simple setup with no screen or mount, or you sit close enough that 75 to 100 inches fills your view. A TV is also the better choice for households where the screen is on all day.\n\n**Buy a projector if:** you want 110 inches or more, you have a basement or dedicated room you can darken, and you are comfortable with a little more setup.\n\n**Consider both:** many home theaters pair a TV for daily viewing with a drop-down screen and projector for movie nights. Our [projector screen guide](/best-projector-screen-for-home-theater/) includes motorized screens that drop in front of a TV.\n\nNot sure what size fits your room? Read the [TV size to viewing distance chart](/tv-size-viewing-distance-chart/)."
     }
   ],
   "comparisonSpecs": [
@@ -154,14 +145,6 @@
     {
       "q": "Do I need eARC for a home theater?",
       "a": "You need eARC if you send audio from the TV to a receiver or soundbar and want lossless Dolby TrueHD or Dolby Atmos from streaming apps and discs played through the TV. Regular ARC is limited to compressed formats. Every TV in this guide has an eARC port."
-    },
-    {
-      "q": "Does a TV need Dolby Vision for a home theater?",
-      "a": "It is helpful but not essential. Dolby Vision adds scene-by-scene HDR metadata used widely by streaming services and many 4K Blu-rays. LG, Sony, TCL and Hisense support it; Samsung uses HDR10+ instead. Without Dolby Vision, content falls back to standard HDR10."
-    },
-    {
-      "q": "Is a 100-inch TV worth it over a projector?",
-      "a": "A 100-inch TV is worth it if your room is bright or you want simple setup: it stays punchy with lights on and needs no screen or mount. A projector is better value if you can darken the room, because a 120-inch image has about 44% more area than a 100-inch TV."
     }
   ],
   "related": [
@@ -171,6 +154,10 @@
   ],
   "bottomLine": "The best TV for home theater for most rooms is the **LG C5 OLED**: perfect blacks, four HDMI 2.1 ports and sizes up to 83 inches. Film purists should pick the **Sony Bravia 8 II**, the newer **LG C6** is the value OLED with a 165 Hz panel, and the **Samsung S95F** is the bright-room OLED with an anti-glare finish. The **Sony Bravia 9** is the most refined Mini LED, the **TCL QM8L** claims the most brightness for the money, the **Hisense U8QG** delivers bright-room punch at sizes up to 100 inches, and the **Hisense U7SG** is the budget pick. If you want more than 100 inches and can darken the room, a projector is the better buy.\n\nThen put it through its paces with these [home theater demo movies](/best-movies-for-home-theater/).",
   "updates": [
+    {
+      "date": "2026-11-29",
+      "note": "Tightened the page: removed sections that repeat our dedicated guides and trimmed the FAQ; headings now answer the questions people search."
+    },
     {
       "date": "2026-11-18",
       "note": "Reorganized the page so the comparison table and how we chose come before the picks. Added a \"skip it if\" line on each pick, a sources section, notable mentions and a ranked table of every model we track in the category."

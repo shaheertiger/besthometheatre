@@ -56,11 +56,7 @@ Source: the owner's "Bing Playbook (Nov 28, 2026)". The rules that change how th
 - **Weekly routine:** save Bing query/page stats to `research/bing/YYYY-MM-DD/`; report top-3 entries/exits, the
   #4-10 list, top-5 queries under 10% CTR, new 4+ word queries; fix at most 3 pages; IndexNow those URLs only.
 
-**Queue for the weekly fixes (literal match, from the 29 Nov audit):** roundups whose title head term is missing from
-the meta or first 100 words, e.g. best-projector-for-home-theater, best-tv-for-home-theater,
-best-high-end-home-theater-speakers, best-budget-home-theater-receiver, best-wireless-speakers-for-home-theater,
-best-surge-protector-for-home-theater, best-speaker-wire-for-home-theater and the Bose/Samsung/Sonos/Yamaha reviews;
-and question H2s (13% of headings site-wide). Take them 3 a week, pages with Bing impressions first.
+**29 Nov queue (literal match, question H2s, over-length roundups): done in one batch at the owner's request.** Next weekly fixes come from the #4-10 list in `npm run search:report`.
 
 ## Proven portfolio method: Honest Reviewers roundup formula (added 28 Nov 2026)
 

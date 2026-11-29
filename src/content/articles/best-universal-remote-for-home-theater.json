@@ -2,7 +2,7 @@
   "slug": "best-universal-remote-for-home-theater",
   "kind": "roundup",
   "title": "5 Best Universal Remotes in 2026: Control Gear in Cabinets",
-  "metaDescription": "The SofaBaton X1S is the best universal remote for home theater: a Wi-Fi hub that sends IR and Bluetooth to gear in cabinets. 5 picks by device count.",
+  "metaDescription": "5 universal remotes for home theater: the SofaBaton X1S is best, a Wi-Fi hub that sends IR and Bluetooth to gear in closed cabinets. Picks by device count.",
   "h1": "The 5 Best Universal Remotes in 2026",
   "listName": "Universal Remotes for Home Theater",
   "keyword": "best universal remote for home theater",
@@ -20,8 +20,8 @@
   ],
   "hub": "remote",
   "published": "2026-11-17",
-  "updated": "2026-11-18",
-  "intro": "An infrared-only remote cannot control a Bluetooth streamer, and a hubless remote cannot reach gear in a closed cabinet. Match the remote to your gear first. Here are the 5 that run a whole theater from one button.\n\nThe **best universal remote for home theater** turns a TV, AV receiver, streamer and disc player into one button press: \"Watch Movie\" powers everything on, picks the right inputs and hands volume to the receiver. This guide is for anyone juggling three or more remotes, or anyone who lost their Logitech Harmony and wants a replacement.\n\nOur top pick is the [SofaBaton X1S](/gear/sofabaton-x1s/), a hub-based remote that controls infrared and Bluetooth gear, works through closed cabinet doors and supports Alexa and Google Assistant. If you want SofaBaton's newer flagship, the [SofaBaton X2](/gear/sofabaton-x2/) is the upgrade; for simple setups, the [GE 4-Device remote](/gear/ge-universal-remote/) costs very little.",
+  "updated": "2026-11-29",
+  "intro": "An infrared-only remote cannot control a Bluetooth streamer, and a hubless remote cannot reach gear in a closed cabinet. Match the remote to your gear first. Here are the 5 universal remotes that run a whole theater from one button.\n\nThe **best universal remote for home theater** turns a TV, AV receiver, streamer and disc player into one button press: \"Watch Movie\" powers everything on, picks the right inputs and hands volume to the receiver. This guide is for anyone juggling three or more remotes, or anyone who lost their Logitech Harmony and wants a replacement.\n\nOur top pick is the [SofaBaton X1S](/gear/sofabaton-x1s/), a hub-based remote that controls infrared and Bluetooth gear, works through closed cabinet doors and supports Alexa and Google Assistant. If you want SofaBaton's newer flagship, the [SofaBaton X2](/gear/sofabaton-x2/) is the upgrade; for simple setups, the [GE 4-Device remote](/gear/ge-universal-remote/) costs very little.",
   "quickAnswer": "The best universal remote for home theater is the **SofaBaton X1S** for most people: its Wi-Fi hub blasts infrared and pairs with Bluetooth devices, so it controls gear in cabinets and Bluetooth-only streamers, with one-touch activities. The **SofaBaton U2** is the best hubless option for line-of-sight setups, and the **GE 4-Device remote** is the budget pick for a TV, receiver and two sources.",
   "picksHeading": "The Best Universal Remotes for Home Theater",
   "picks": [
@@ -53,7 +53,7 @@
   ],
   "sections": [
     {
-      "heading": "How to Choose the Best Universal Remote for Home Theater",
+      "heading": "How Do You Choose the Best Universal Remote for Home Theater?",
       "position": "before",
       "body": "Start by listing every device you control and how each one listens. That list decides the remote.\n\n- **Count devices.** A typical system has a TV or projector, an AV receiver, one or two streamers, a disc player and maybe a console. That is five or six devices, which rules out remotes with only three or four device slots if you want everything on one remote.\n- **Check control methods.** Most TVs, receivers and disc players use **infrared (IR)**. Many streaming sticks and consoles use **Bluetooth** or Wi-Fi only. A remote without Bluetooth cannot control those directly.\n- **Check where gear lives.** IR needs line of sight. Equipment behind solid cabinet doors needs a **hub** (which sits by the gear) or an IR repeater.\n- **Decide if you want activities.** Activity remotes turn on multiple devices and set inputs with one button. Device-by-device remotes are cheaper but slower to use.\n\nIf a remote ticks all four boxes for your system, everything else (screen, backlight, voice) is a bonus."
     },
@@ -62,19 +62,19 @@
       "body": "Picks were chosen on the spec sheet and owner reports: supported device count, control methods (IR, Bluetooth, Wi-Fi), whether a hub is included, activity and macro support, app quality, voice assistant integration and long-term reliability. We also weighed availability, which is why the Logitech Harmony 665 appears as a legacy pick rather than a main recommendation after Logitech ended Harmony production."
     },
     {
-      "heading": "IR vs RF vs Bluetooth vs Wi-Fi",
+      "heading": "Is an IR, RF, Bluetooth or Wi-Fi Remote Best?",
       "body": "The phrase \"RF remote\" causes confusion, so here is what each method means for a home theater:\n\n| Method | Range and line of sight | Typical devices | Notes |\n|---|---|---|---|\n| Infrared (IR) | Line of sight, within the room | TVs, AV receivers, projectors, disc players | Universal, cheap, blocked by cabinet doors |\n| RF (radio) | Through doors and walls | Older Harmony hubs, pro control systems | Needs a receiver or hub that converts to IR |\n| Bluetooth | Through doors, short range | Many streaming boxes, some consoles | Remote or hub must pair with each device |\n| Wi-Fi / IP | Anywhere on your network | Smart TVs, streamers, smart lights | Usually via a hub or app |\n\nFor most people, an **RF remote** today in practice means a hub remote: the handset talks to the hub by radio, and the hub sends IR and Bluetooth to the gear. That is how the SofaBaton X1S and X2 work."
     },
     {
-      "heading": "Hub vs Hubless Remotes",
+      "heading": "Do You Need a Universal Remote With a Hub?",
       "body": "A **hub remote** (SofaBaton X1S, X2) puts the \"brain\" in a small box near your equipment. Pros: works through closed cabinet doors, controls Bluetooth and IR devices, and adds voice assistant and app control. Cons: one more box to place and power, and app features rely on Wi-Fi.\n\nA **hubless remote** (SofaBaton U2, Harmony 665, GE) sends commands from the handset itself. Pros: simpler, nothing to plug in. Cons: needs line of sight for IR, and controlling Bluetooth devices depends on the remote's own pairing capacity.\n\nA quick rule: if any equipment sits behind solid doors or in another room, buy a hub remote. If everything sits on an open stand facing the couch, a hubless remote is enough."
     },
     {
-      "heading": "Activities, Macros and HDMI-CEC",
+      "heading": "How Do Remote Activities, Macros and HDMI-CEC Work?",
       "body": "**Activities** are why people buy universal remotes. A good \"Watch Movie\" activity powers on the projector, AV receiver and streamer, sets the receiver to the right input, and maps volume buttons to the receiver and navigation to the streamer. Pressing \"Off\" shuts everything down.\n\n**HDMI-CEC** can do some of this for free. With CEC enabled, turning on a streamer can wake the TV and receiver and switch inputs, and the TV remote can control receiver volume over [eARC](/glossary/earc/). The catch is that CEC behaves differently across brands and sometimes turns things on when you do not want them. Many people use CEC for volume over eARC and a universal remote for everything else.\n\nTips for reliable activities:\n- Use discrete power and input codes where available, not toggles, so devices cannot get out of sync.\n- Add short delays for projectors and receivers that take a few seconds to boot.\n- Keep the remote pointed at the hub or gear until an activity finishes."
     },
     {
-      "heading": "Remote Apps and Voice Control",
+      "heading": "Can You Use a Phone App or Voice Instead of a Remote?",
       "body": "If you searched for the best home theater remote app, you have options before you buy hardware:\n\n- **Streamer apps** (Roku, Google TV, Apple TV remote in iOS Control Center) control their own box and sometimes TV volume via CEC.\n- **AV receiver apps** from Denon, Marantz, Yamaha and Sony control inputs, volume and sound modes over your network. See our [home theater receiver guide](/best-home-theater-receiver/) for models with strong apps.\n- **SofaBaton's app** controls hub-based activities from your phone, which is handy when the physical remote is lost in the couch.\n\nVoice control through Alexa or Google Assistant works with hub remotes like the X1S, so \"Alexa, turn on movie\" can run an activity. It is convenient, but most people still reach for buttons during a film, so treat voice as a bonus."
     },
     {
@@ -82,7 +82,7 @@
       "body": "Only in narrow cases. Logitech ended Harmony production in 2021 and stated it would continue supporting existing remotes, but no new hardware is coming and setup depends on Logitech's servers and software. A used or new-old-stock Harmony at a fair price can still be a great IR activity remote. For a new purchase, SofaBaton's hub models are the closest modern replacement for the Harmony Hub family, and the U2 covers the hubless role. High-end alternatives exist through professional installers (Control4, Crestron, URC, Savant), but those systems are installed and programmed by a dealer and priced accordingly."
     },
     {
-      "heading": "Who Should Buy a Universal Remote and Who Can Skip It",
+      "heading": "Who Should Buy a Universal Remote, and Who Can Skip It?",
       "body": "**Buy one** if you run three or more devices, use a separate AV receiver, keep gear in a cabinet, or share the system with family who get lost switching inputs.\n\n**Skip it** if your system is a TV plus a soundbar on eARC and one streamer. In that case CEC and the streamer's own remote already give you one-remote control, and a universal remote adds cost and setup time for little gain. A [soundbar setup](/best-soundbar-for-home-theater/) is the simplest home theater to control."
     }
   ],

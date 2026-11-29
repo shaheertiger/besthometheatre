@@ -43,3 +43,17 @@ added ("best budget soundbar", "best Dolby Atmos soundbar").
 **Technical:** IndexNow now submits only new or changed URLs (lastmod diff against the live sitemap) instead of the
 whole sitemap; `bing:submit` refuses bulk/quota submission (named paths, max 20). (A "Not tested hands-on." disclosure line was
 added, then removed the same day at the owner's request.)
+
+### 2026-11-29 (third pass): playbook queue done at once, at the owner's request
+
+The owner asked for the whole queue now instead of 3 pages a week, so changes can't be attributed page by page;
+judge the batch on **13 Dec 2026** against the 29 Nov baseline (104 Bing impressions, 2 clicks in 30 days).
+`/best-tower-speakers-for-home-theater/` (the only earning roundup) was left untouched.
+
+- **Literal match:** 28 roundups and brand reviews now carry the title's search phrase in the meta description and
+  in the opening's "Here are the N ..." sentence (titles and slugs unchanged).
+- **Question H2s:** 230 article section headings reworded as the questions people search; compare-page difference
+  headings are now questions ("Which is cheaper, the A or the B?") with the answer moved to the first sentence.
+  Audit: 13% -> 98% of topic headings (navigation headings such as "Before You Buy" no longer counted).
+- **Length:** 7 roundups over 4,200 words cut back into 2,500-4,200 by removing sections that repeat a dedicated
+  guide and trimming FAQs to 6-7. Every page kept 3+ contextual links in.

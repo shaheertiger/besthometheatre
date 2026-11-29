@@ -19,7 +19,7 @@
   ],
   "hub": "soundbar",
   "published": "2026-11-17",
-  "updated": "2026-11-18",
+  "updated": "2026-11-29",
   "intro": "Channel numbers on a soundbar box can hide virtual processing, so a 5.1 bar may have no real surround speakers. Count the real drivers, then add a subwoofer. Here are the 8 soundbars that deliver real home theater sound.\n\nThe best soundbar for home theater has to do more than fix muffled TV dialogue: it should decode Dolby Atmos, produce real bass and, ideally, grow into a full surround system. Our top pick is the [Sonos Arc Ultra](/gear/sonos-arc-ultra/), the most capable single bar available, which expands wirelessly with a Sonos sub and rear speakers whenever you are ready.\n\nThis guide is for anyone who wants home theater sound from a soundbar rather than a receiver and separate speakers. We ranked eight bars and soundbar systems on what they do out of the box, how far they expand, what formats they decode and how they connect to your TV, using spec sheets, room maths and owner-reported reliability. If you want everything in one box from day one, the [Samsung HW-Q990F](/gear/samsung-hw-q990f/) is the complete-system pick.",
   "quickAnswer": "The best soundbar for home theater is the **Sonos Arc Ultra**: a 9.1.4-rated Dolby Atmos bar with Trueplay room tuning that expands with a Sonos Sub 4 and rear speakers. If you want a complete soundbar home theater system in one box, buy the **Samsung HW-Q990F** (11.1.4, wireless sub and rears included). On a budget, the **VIZIO 5.1.2 Elevate SE** adds a wireless sub and rotating Atmos height speakers.",
   "picksHeading": "The Best Soundbars for Home Theater",
@@ -67,12 +67,12 @@
   ],
   "sections": [
     {
-      "heading": "What Makes a Soundbar Good Enough for a Home Theater",
+      "heading": "Is a Soundbar Good Enough for a Home Theater?",
       "position": "before",
       "body": "Any soundbar improves TV speakers. A home theater soundbar has to do more. These are the specs that separate the two:\n\n- **A dedicated center channel.** Dialogue lives in the center. Bars with three or more front channels keep voices anchored to the screen.\n- **Real bass.** Bars without a subwoofer roll off well above the frequencies that give films their weight. A separate sub, or a clear path to adding one, is essential.\n- **Atmos with real height drivers.** Up-firing drivers bounce sound off the ceiling for a genuine overhead layer. Bars that only decode [Dolby Atmos](/glossary/dolby-atmos/) virtually sound wider but rarely taller.\n- **DTS:X support** if you play 4K Blu-ray. See [DTS:X](/glossary/dts-x/).\n- **HDMI eARC.** Required for lossless Atmos from your TV's apps or a disc player connected to the TV.\n- **Room calibration.** Microphone-based tuning (Trueplay, SpaceFit, ADAPTiQ, Sound Field Optimization) corrects for your room automatically.\n- **A path to real surrounds.** Rear speakers are what turn a soundbar into a surround system.\n\nEvery pick on this list ticks most of these boxes. Where one misses, we say so."
     },
     {
-      "heading": "Soundbar Channel Counts and What They Hide",
+      "heading": "What Do Soundbar Channel Counts Really Mean?",
       "position": "before",
       "body": "Soundbar channel counts are marketing numbers. They tell you how many channels the bar renders, not how many physical speakers are in the right place.\n\nA **9.1.4-rated single bar** has no speakers behind you. Its \"surround\" channels are side-firing drivers that bounce sound off your walls, and its heights bounce off the ceiling. In a narrow, symmetrical room with hard walls, that can work surprisingly well. In an open-plan room with a wall missing on one side, side reflections have nothing to bounce off.\n\nAn **11.1.4 system** like the Samsung Q990F includes rear speakers, so surround effects come from actual drivers behind you.\n\nRead channel counts like this:\n\n| Rating | What is usually physical | What is usually reflected or virtual |\n|---|---|---|\n| 3.0 or 3.1 | Left, center, right (plus sub) | Everything else |\n| 5.1.2 single bar | Front three, ceiling bounce | Side surrounds |\n| 5.1.2 with rears | Front three, rears, ceiling bounce | Nothing |\n| 9.1.4 single bar | Front stage, side and up-firing drivers | Surrounds and heights via reflections |\n| 11.1.4 with rears | Bar and rears with up-firing drivers | Some side effects |\n\nThe rule: **physical rear speakers beat any channel number on a single bar.** If surround matters most, prioritize a system with rears or one you can expand."
     },
@@ -85,20 +85,12 @@
       "body": "Yes, and \"wireless\" is the less important word. What matters is having a subwoofer at all.\n\nMovie soundtracks carry a dedicated [LFE](/glossary/lfe/) channel for effects down to 20 Hz, plus deep bass in the main channels. The small drivers inside a soundbar cannot move enough air to reproduce much below roughly 60–80 Hz at film volumes. A subwoofer takes over below that point, freeing the bar to play voices and effects cleanly.\n\n\"Wireless\" means the sub receives audio by radio from the bar, so you can put it anywhere with a power outlet. That is useful, because sub placement changes bass dramatically. Try the **subwoofer crawl**: place the sub at your seat, play a bass-heavy scene, and crawl around the front of the room. The spot where bass sounds smoothest is where the sub belongs.\n\nBars with built-in woofers, like the Arc Ultra's Sound Motion design, extend lower than most single bars, but a dedicated sub still adds the bottom octave. Our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide explains sizing, though soundbar systems require the matching brand's sub."
     },
     {
-      "heading": "All-in-One Kit or Expandable Bar?",
-      "body": "There are two ways to buy a soundbar home theater system.\n\n**All-in-one kits** (Samsung Q990F, JBL Bar 1000) include the bar, sub and rears in one box, and budget kits like the VIZIO Elevate SE bundle at least the bar and a wireless sub. They cost less than buying the same pieces separately and work perfectly together from day one. The catch: you cannot upgrade one part.\n\n**Expandable bars** (Sonos Arc Ultra, Sony Bar 9, Bose Smart Ultra, Klipsch Flexus Core 300, Sonos Beam) start as a single bar. You add a sub and rears from the same brand when you choose. Total cost is higher, but you spread spending over time and can stop when it sounds good enough.\n\n**A simple test:** if you know you want full surround now, buy a kit. If you are not sure you need rears, or you want to spread the cost, buy an expandable bar and add the sub first; that addition changes the sound more than rears do."
-    },
-    {
-      "heading": "HDMI eARC, Passthrough and Your TV",
+      "heading": "Do You Need HDMI eARC and Passthrough on a Soundbar?",
       "body": "How the bar connects to your TV affects what you hear.\n\n- **HDMI eARC** carries every format, including lossless Dolby TrueHD Atmos from disc players plugged into the TV. Every bar on this list supports it. Check that your TV does too: look for \"eARC\" on the HDMI port label. See [eARC](/glossary/earc/).\n- **HDMI ARC** (older TVs) carries compressed Dolby Digital Plus Atmos from streaming apps, but not lossless TrueHD.\n- **HDMI inputs on the bar** let you plug sources straight into the bar, bypassing the TV's audio limits. The JBL Bar 1000 has three. Check that the bar passes the video formats you need, especially for gaming at 4K/120.\n- **Optical** carries only basic 5.1 and is a last resort.\n\n**Gamers:** if your TV's 4K/120 [HDMI 2.1](/glossary/hdmi-2-1/) ports are limited, connect the console to the TV and use eARC to the bar, rather than routing video through a bar that may not pass 4K/120.\n\nFinally, set the TV's audio output to bitstream or passthrough, not PCM, so the bar receives the original Atmos stream."
     },
     {
-      "heading": "Matching Soundbar Size to Your TV and Room",
+      "heading": "What Size Soundbar Fits Your TV and Room?",
       "body": "A soundbar looks best at roughly the width of the TV or a little narrower. A 16:9 TV is about 0.87 times its diagonal in width:\n\n| TV size | Approximate screen width | Bar size that suits it |\n|---|---|---|\n| 50 inches | 44 inches | Compact to mid-size |\n| 55 inches | 48 inches | Mid-size |\n| 65 inches | 57 inches | Full-size flagship |\n| 77 inches and up | 67 inches and up | Full-size flagship, or Sony Theater Quad |\n\nRoom size matters more than TV size for sound. In a room under about 1,500 cubic feet, a compact bar like the Sonos Beam with a sub is plenty. From 1,500 to 3,000 cubic feet, a flagship bar or a kit with rears. Above that, consider a separates system, which scales better. Our [viewing distance calculator](/tools/viewing-distance-calculator/) helps match screen size to seating.\n\nIf you only want better TV sound rather than a full home theater, our [best sound bars for TV](/best-sound-bars-for-tv/) guide matches a bar to each TV brand and size, from the Bose TV Speaker to the Sonos Arc Ultra."
-    },
-    {
-      "heading": "When a Soundbar Is Not Enough",
-      "body": "Soundbars have closed much of the gap with separate speakers, but not all of it. Consider a receiver and speakers instead if:\n\n- Your room is large or open-plan, beyond about 3,000 cubic feet.\n- You want in-ceiling Atmos speakers or a 7.1.4 layout with the flexibility to place each speaker.\n- Music matters as much as movies, and you want a real stereo pair spread six to eight feet apart.\n- You want to upgrade one component at a time over many years.\n\nOur [soundbar vs home theater](/soundbar-vs-home-theater/) guide compares the two paths in detail, and the [best home theater systems](/best-home-theater-systems/) roundup includes speaker packages alongside soundbar kits.\n\nShopping the holiday sales? See our [Cyber Monday soundbar price targets](/cyber-monday-soundbar-deals/). Soundbar silent after setup? Try the [HDMI ARC and eARC no-sound fixes](/soundbar-no-sound-hdmi-arc-earc/)."
     }
   ],
   "comparisonSpecs": [
@@ -171,6 +163,10 @@
   ],
   "bottomLine": "The best soundbar for home theater is the [Sonos Arc Ultra](/gear/sonos-arc-ultra/): the strongest single bar and the easiest to grow into a full system. For everything in one box, the [Samsung HW-Q990F](/gear/samsung-hw-q990f/) is the best complete soundbar system. Sony TV owners should look at the [Bravia Theater Bar 9](/gear/sony-bravia-theater-bar-9/), surround on a mid-range budget comes from the [JBL Bar 1000](/gear/jbl-bar-1000/), dialogue is clearest on the [Bose Smart Ultra](/gear/bose-smart-ultra-soundbar/), the [Klipsch Flexus Core 300](/gear/klipsch-flexus-core-300/) is the expandable mid-range bar, the [Sonos Beam (Gen 2)](/gear/sonos-beam-gen-2/) suits small rooms, and the [VIZIO 5.1.2 Elevate SE](/gear/vizio-elevate-se-sl512x/) is the budget system with a wireless sub and rotating height speakers.",
   "updates": [
+    {
+      "date": "2026-11-29",
+      "note": "Tightened the page: removed sections that repeat our dedicated guides and trimmed the FAQ; headings now answer the questions people search."
+    },
     {
       "date": "2026-11-18",
       "note": "Reorganized the page so the comparison table and how we chose come before the picks. Added a \"skip it if\" line on each pick, a sources section, notable mentions and a ranked table of every model we track in the category."
