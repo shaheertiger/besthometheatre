@@ -161,4 +161,5 @@ Write the date and the numbers next to every change.
 | Date | Change |
 |---|---|
 | 2026-11-27 | Created from the portfolio playbook, the site's first Vercel/Bing numbers and the Bing keyword research. |
+| 2026-11-29 | First clicks on this site (Bing page report): `/best-tower-speakers-for-home-theater/` 1 click from 3 impressions (pos 3.7) and `/gear/polk-monitor-xt60/` 1 of 3. The tower roundup is the reference layout for every roundup; `/best-sound-bars-for-tv/` built on it. Too little data to call proven (rule: 14 days, 5+ pages). |
 | 2026-11-28 | Added the Honest Reviewers formula (Bing head-term titles, count + year H1, truth-first openings, list-first order, award in pick H3s) and its link structure (pillar, Before You Buy, Everything Else, 3+ in-body links, sitemap priority); applied site-wide. |

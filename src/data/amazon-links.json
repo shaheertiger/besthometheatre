@@ -1,1 +1,14 @@
-{}
+{
+  "bose-tv-speaker": {
+    "asin": "B088KRPCQJ",
+    "image": "https://m.media-amazon.com/images/I/21fIMvG+eQL._SL500_.jpg"
+  },
+  "roku-streambar-se": {
+    "asin": "B0CTBF4MKS",
+    "image": "https://m.media-amazon.com/images/I/41Ey1DKMiGL._SL500_.jpg"
+  },
+  "tcl-q85h": {
+    "asin": "B0D1JB9KRZ",
+    "image": "https://m.media-amazon.com/images/I/31PH8b4S9RL._SL500_.jpg"
+  }
+}

@@ -58,5 +58,25 @@
       "pack",
       "set"
     ]
+  },
+  "bose-tv-speaker": {
+    "query": "Bose TV Speaker soundbar Bluetooth HDMI-ARC",
+    "must": [
+      "tv speaker"
+    ],
+    "exclude": [
+      "2nd gen",
+      "renewed",
+      "smart"
+    ]
+  },
+  "roku-streambar-se": {
+    "query": "Roku Streambar SE 4K soundbar built-in streaming",
+    "must": [
+      "streambar se"
+    ],
+    "exclude": [
+      "renewed"
+    ]
   }
 }

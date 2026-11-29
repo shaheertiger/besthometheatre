@@ -38,7 +38,7 @@
     },
     {
       "heading": "HDMI ARC vs eARC: what is the difference?",
-      "body": "| | ARC | eARC |\n|---|---|---|\n| HDMI version | HDMI 1.4 and later | HDMI 2.1 |\n| Bandwidth | Compressed audio only | Up to 37 Mbps |\n| Formats | Stereo PCM, Dolby Digital, DTS, Dolby Digital Plus (including streaming Atmos) | Adds uncompressed 5.1/7.1 PCM, Dolby TrueHD (Atmos), DTS-HD Master Audio, DTS:X |\n| Lip sync correction | Optional | Required |\n| Needs CEC to work | Yes | Uses its own discovery, though CEC still handles remote control |\n\nIf you stream, ARC carries Atmos from apps like Netflix inside Dolby Digital Plus. If you play 4K Blu-rays through the TV, only [eARC](/glossary/earc/) passes lossless Atmos. See [HDMI 2.1](/glossary/hdmi-2-1/)."
+      "body": "| | ARC | eARC |\n|---|---|---|\n| HDMI version | HDMI 1.4 and later | HDMI 2.1 |\n| Bandwidth | Compressed audio only | Up to 37 Mbps |\n| Formats | Stereo PCM, Dolby Digital, DTS, Dolby Digital Plus (including streaming Atmos) | Adds uncompressed 5.1/7.1 PCM, Dolby TrueHD (Atmos), DTS-HD Master Audio, DTS:X |\n| Lip sync correction | Optional | Required |\n| Needs CEC to work | Yes | Uses its own discovery, though CEC still handles remote control |\n\nIf you stream, ARC carries Atmos from apps like Netflix inside Dolby Digital Plus. If you play 4K Blu-rays through the TV, only [eARC](/glossary/earc/) passes lossless Atmos. See [HDMI 2.1](/glossary/hdmi-2-1/).\n\nStill shopping? Our [best sound bars for TV](/best-sound-bars-for-tv/) guide lists which bars use HDMI eARC, ARC or optical, and which suit older TVs."
     }
   ],
   "mistakes": [

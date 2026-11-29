@@ -19,7 +19,7 @@
   ],
   "hub": "brands",
   "published": "2026-11-17",
-  "updated": "2026-11-18",
+  "updated": "2026-11-29",
   "intro": "Not every Epson has lens shift, and the laser models are not the ones with the best blacks. Here are the 6 Epson projectors ranked, and which one fits your room.\n\nThe best Epson projector for home theater for most people is the [Epson Home Cinema 3800](/gear/epson-home-cinema-3800/): 3,000 lumens, a 1.62x zoom with wide lens shift, and 4K pixel shifting at a price well below Epson's lasers. It is the model that best shows what the brand does well: bright, flexible, rainbow-free 3LCD projectors that are easy to fit into real rooms.\n\nThis review is for anyone shopping the Epson lineup, from the budget 880 to the Pro Cinema LS9000 laser, or weighing Epson against BenQ, Optoma and Sony. We cover who Epson is, where it beats rivals, where it falls short, and which of its six key home theater models suits which room, based on spec sheets, room maths and owner-reported reliability.",
   "quickAnswer": "The **Epson Home Cinema 3800** is the best Epson projector for home theater for most rooms. For a dedicated dark room, the **Home Cinema 5050UB** has the deepest blacks Epson offers below its lasers. The **Pro Cinema LS9000** is the lamp-free laser for dedicated rooms (the LS11000 if you want published lumens and 4K/120 gaming), the **EpiqVision Ultra LS800** is the ultra short throw for bright living rooms, the **Home Cinema 2350** adds built-in streaming, and the **Home Cinema 880** is the budget pick.",
   "picks": [
@@ -64,6 +64,10 @@
       "heading": "Who Epson Is",
       "position": "before",
       "body": "Epson (Seiko Epson Corporation) is a Japanese electronics company best known for printers and projectors. It is the leading developer of **3LCD** projection technology and, by its own market-share claims, has been the world's top-selling projector brand by units for many years. That scale shows: Epson sells everything from classroom and office projectors to high-end home cinema models.\n\nIts home theater range falls into three families:\n\n- **Home Cinema:** consumer models such as the 880, 2350, 3800 and 5050UB, sold through mainstream retailers.\n- **Pro Cinema:** higher-end models such as the LS11000 and LS9000 laser projectors, aimed at enthusiasts and custom installers.\n- **EpiqVision:** lifestyle projectors, including the LS800 ultra short throw, designed to replace a TV in a living room.\n\n**How 3LCD works:** light is split into red, green and blue, each passing through its own LCD panel, then recombined in a prism. All three colors are on screen at the same time, unlike single-chip DLP, which shows colors in rapid sequence. That is why Epson projectors do not produce the \"rainbow effect\" some viewers see on DLP, and why Epson quotes color brightness equal to white brightness. See the full [Epson](/brands/epson/) brand page for every model we track."
+    },
+    {
+      "heading": "How We Ranked the Epson Lineup",
+      "body": "We ranked the six Epson projectors by how well each fits a real room, using Epson's published specs, throw and screen-size maths and owner-reported reliability. The method is spec research, room maths and owner reports, not lab measurements.\n\nThree questions decided the order:\n\n1. **Does it fit the room?** Brightness against ambient light, and whether zoom and lens shift let it sit where your mount or shelf already is. The [Home Cinema 3800](/gear/epson-home-cinema-3800/) ranks first because its 3,000 lumens, 1.6x zoom and lens shift suit the most rooms.\n2. **What does it do best?** Contrast for dark rooms (the [5050UB](/gear/epson-home-cinema-5050ub/)), laser life and convenience (the [LS9000](/gear/epson-ls9000/)), or ultra short throw placement (the [LS800](/gear/epson-ls800/)).\n3. **Is the price defensible?** We compared each model against what the same money buys from BenQ, Optoma and Sony in our [best projector for home theater](/best-projector-for-home-theater/) guide.\n\nCheck your throw distance with the [projector throw distance chart](/projector-throw-distance-chart/) before you buy."
     },
     {
       "heading": "What Epson Does Well",
@@ -156,6 +160,10 @@
   ],
   "bottomLine": "The best Epson projector for home theater for most people is the **Home Cinema 3800**: bright, flexible and convincingly 4K for the money. Dedicated dark rooms should get the **Home Cinema 5050UB** for its blacks, and buyers who want Epson's best should go for the **Pro Cinema LS9000** (or the LS11000 for published specs and 4K/120). The **EpiqVision Ultra LS800** is the bright living-room UST, the **Home Cinema 2350** is the streaming and gaming all-rounder, and the **Home Cinema 880** is the budget pick under $500. Epson's 3LCD brightness and lens flexibility make it the safest projector brand for real rooms; just know you are buying pixel-shift 4K without Dolby Vision.",
   "updates": [
+    {
+      "date": "2026-11-29",
+      "note": "Added a how-we-ranked section explaining the method behind the order of picks."
+    },
     {
       "date": "2026-11-18",
       "note": "Reorganized the page so the comparison table and how we chose come before the picks. Added a \"skip it if\" line on each pick and a sources section."

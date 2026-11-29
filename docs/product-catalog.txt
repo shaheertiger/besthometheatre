@@ -113,6 +113,11 @@ samsung-hw-q800f|Samsung HW-Q800F|Samsung|soundbar|q800|Samsung HW-Q800F soundba
 vizio-soundbar-se-sv210y|VIZIO All-in-One Soundbar SE (SV210Y-08)|Vizio|soundbar|sv210y|VIZIO All-in-One Soundbar SE SV210Y-08
 polk-magnifi-max-ax-sr|Polk MagniFi Max AX SR|Polk Audio|soundbar|magnifi max|Polk MagniFi Max AX SR soundbar
 hisense-ax5120g|Hisense AX5120G 5.1.2 Soundbar|Hisense|soundbar|ax5120g|Hisense AX5120G 5.1.2 soundbar
+lg-s70ty|LG S70TY 3.1.1 Soundbar|LG|soundbar|s70ty|LG S70TY 3.1.1 soundbar wireless subwoofer
+bose-tv-speaker|Bose TV Speaker|Bose|soundbar|tv speaker|Bose TV Speaker soundbar Bluetooth HDMI-ARC
+sonos-ray|Sonos Ray|Sonos|soundbar|ray|Sonos Ray compact soundbar
+roku-streambar-se|Roku Streambar SE|Roku|soundbar|streambar se|Roku Streambar SE 4K soundbar built-in streaming
+tcl-q85h|TCL Q85H 7.1.4 Soundbar|TCL|soundbar|q85h|TCL Q85H 7.1.4 sound bar wireless subwoofer
 # --- speakers: bookshelf / tower / center / atmos
 klipsch-r-50m|Klipsch R-50M Bookshelf Speakers|Klipsch|bookshelf|r-50m|Klipsch R-50M bookshelf speakers
 klipsch-rp-600m-ii|Klipsch RP-600M II Bookshelf Speakers|Klipsch|bookshelf|rp-600m|Klipsch RP-600M II bookshelf speakers

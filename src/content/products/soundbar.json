@@ -850,5 +850,351 @@
         "a": "Yes. It has an HDMI input with 4K pass-through, so a console or streamer can run through the bar to your TV, while HDMI eARC carries audio back from your TV's apps."
       }
     ]
+  },
+  {
+    "slug": "lg-s70ty",
+    "name": "LG S70TY 3.1.1 Soundbar",
+    "brand": "LG",
+    "category": "soundbar",
+    "amazonQuery": "LG S70TY 3.1.1 soundbar wireless subwoofer",
+    "released": "2024",
+    "priceBand": "$300–$450",
+    "priceTier": 1,
+    "score": 76,
+    "scores": [
+      {
+        "label": "Sound quality",
+        "value": 75
+      },
+      {
+        "label": "Atmos & surround",
+        "value": 68
+      },
+      {
+        "label": "Features & streaming",
+        "value": 74
+      },
+      {
+        "label": "Ease of use",
+        "value": 86
+      }
+    ],
+    "summary": "A slim LG 3.1.1 bar with a wireless subwoofer, Dolby Atmos and an up-firing center channel for dialogue; WOW Orchestra and WOW Interface make it work as one system with an LG TV.",
+    "verdict": "The LG S70TY is the soundbar to buy if you own a recent LG TV and want more than the TV speakers without a big bill. It is a **3.1.1-channel** bar with a **wireless subwoofer**, decodes **[Dolby Atmos](/glossary/dolby-atmos/)**, and its one height channel is an **up-firing center** that LG aims at dialogue rather than ceiling effects.\n\n**The LG TV tricks are the point.** **WOW Orchestra** plays the TV's own speakers and the bar together, and **WOW Interface** puts the bar's sound modes and settings in the LG TV menu, all on one remote. With a non-LG TV it is still a tidy 3.1 bar, but you lose those two features. LG also sells optional wireless rear speakers if you want real surround later.\n\n**Passthrough is generous for the money:** LG lists **4K, Dolby Vision and HDR10 passthrough** and up to **120 Hz** for consoles, so you can run a game console through the bar. Connect it to the TV's [eARC](/glossary/earc/) port. It is slim enough to sit under a QNED or OLED on a stand.\n\nCompare it with the [Samsung HW-Q800F](/gear/samsung-hw-q800f/) for Samsung TVs and the [Hisense AX5120G](/gear/hisense-ax5120g/) for budget Atmos with DTS:X in our [best sound bars for TV](/best-sound-bars-for-tv/) guide.",
+    "bestFor": "LG TV owners who want clearer dialogue and real bass on a mid budget",
+    "skipIf": "You do not own an LG TV and want DTS:X or overhead Atmos effects",
+    "pros": [
+      "Wireless subwoofer included",
+      "Up-firing center channel aimed at dialogue",
+      "WOW Orchestra and WOW Interface with LG TVs",
+      "4K, Dolby Vision and HDR10 passthrough up to 120 Hz",
+      "Optional wireless rear speakers"
+    ],
+    "cons": [
+      "One center height channel, not left and right height effects",
+      "Best features need an LG TV",
+      "Rear speakers cost extra"
+    ],
+    "specs": {
+      "Channels": "3.1.1 (up-firing center)",
+      "Atmos/DTS:X": "Dolby Atmos",
+      "Subwoofer": "Wireless subwoofer included",
+      "Surrounds": "Optional LG wireless rear speakers",
+      "Inputs": "HDMI eARC, HDMI in (4K/Dolby Vision/HDR10 passthrough), Bluetooth",
+      "Room correction": "AI Sound Pro",
+      "Streaming": "Bluetooth",
+      "Wireless": "Wireless sub and rear expansion"
+    },
+    "keySpecs": [
+      "Channels",
+      "Atmos/DTS:X",
+      "Subwoofer",
+      "Inputs"
+    ],
+    "faqs": [
+      {
+        "q": "Does the LG S70TY work with non-LG TVs?",
+        "a": "Yes. Any TV with HDMI ARC or eARC works. You lose WOW Orchestra and WOW Interface, which need an LG TV, but the 3.1.1 sound, wireless sub and Atmos decoding work with any brand."
+      },
+      {
+        "q": "Does the LG S70TY come with rear speakers?",
+        "a": "No. It ships as a bar plus wireless subwoofer. LG sells optional wireless rear speakers that connect without a receiver."
+      }
+    ]
+  },
+  {
+    "slug": "bose-tv-speaker",
+    "name": "Bose TV Speaker",
+    "brand": "Bose",
+    "category": "soundbar",
+    "amazonQuery": "Bose TV Speaker soundbar Bluetooth HDMI-ARC",
+    "released": "2020",
+    "priceBand": "$200–$280",
+    "priceTier": 1,
+    "score": 72,
+    "scores": [
+      {
+        "label": "Sound quality",
+        "value": 70
+      },
+      {
+        "label": "Atmos & surround",
+        "value": 45
+      },
+      {
+        "label": "Features & streaming",
+        "value": 62
+      },
+      {
+        "label": "Ease of use",
+        "value": 92
+      }
+    ],
+    "summary": "A small, simple Bose bar with two angled full-range drivers and a center tweeter, Dialogue Mode, HDMI ARC, optical and Bluetooth; it fixes muffled TV speech but has no Atmos and no Wi-Fi.",
+    "verdict": "The Bose TV Speaker is the bar for people whose only complaint is that they cannot hear what people on TV are saying. It uses **two angled full-range drivers** and a **center tweeter** that Bose aims at speech, plus a **Dialogue Mode** on the remote that lifts voices over music and effects.\n\n**It is small on purpose.** At **2.21 x 23.38 x 4.02 inches**, it sits under a 32- to 55-inch TV without blocking the screen. Connections are **HDMI ARC**, **optical**, **AUX** and **Bluetooth**, so it works with almost any TV, including older sets without HDMI ARC. A **bass boost** button helps a little, and the bar accepts a [Bose Bass Module 700](/gear/bose-bass-module-700/) if you want real low end later.\n\n**What it skips:** no [Dolby Atmos](/glossary/dolby-atmos/), no Wi-Fi streaming and no surround expansion. For those, step up to the [Bose Smart Soundbar](/gear/bose-smart-soundbar/). See all our picks in [best sound bars for TV](/best-sound-bars-for-tv/) and the [Bose home theater review](/bose-home-theater-review/).",
+    "bestFor": "Clearer TV dialogue in bedrooms and small living rooms",
+    "skipIf": "You want Dolby Atmos, Wi-Fi streaming or surround expansion",
+    "pros": [
+      "Dialogue Mode and center tweeter focus on speech",
+      "HDMI ARC, optical, AUX and Bluetooth",
+      "Just over 2 inches tall",
+      "Accepts a Bose Bass Module"
+    ],
+    "cons": [
+      "No Dolby Atmos",
+      "No Wi-Fi streaming",
+      "No surround speaker option"
+    ],
+    "specs": {
+      "Channels": "2 angled full-range drivers + center tweeter",
+      "Atmos/DTS:X": "No",
+      "Subwoofer": "Optional Bose Bass Module (wired)",
+      "Surrounds": "None",
+      "Inputs": "HDMI ARC, optical, AUX, Bluetooth",
+      "Streaming": "Bluetooth",
+      "Wireless": "Bluetooth",
+      "Dimensions": "2.21 x 23.38 x 4.02 in"
+    },
+    "keySpecs": [
+      "Channels",
+      "Atmos/DTS:X",
+      "Inputs",
+      "Dimensions"
+    ],
+    "faqs": [
+      {
+        "q": "Is the Bose TV Speaker good for dialogue?",
+        "a": "Yes. Dialogue is what it is built for: a center tweeter aimed at speech plus a Dialogue Mode button that raises voices over background sound."
+      },
+      {
+        "q": "Can I add a subwoofer to the Bose TV Speaker?",
+        "a": "Yes. It works with a Bose Bass Module through a Bose Bass Module connection cable or a standard 3.5 mm cable, both sold separately."
+      }
+    ]
+  },
+  {
+    "slug": "sonos-ray",
+    "name": "Sonos Ray",
+    "brand": "Sonos",
+    "category": "soundbar",
+    "amazonQuery": "Sonos Ray compact soundbar",
+    "released": "2022",
+    "priceBand": "$200–$280",
+    "priceTier": 1,
+    "score": 71,
+    "scores": [
+      {
+        "label": "Sound quality",
+        "value": 72
+      },
+      {
+        "label": "Atmos & surround",
+        "value": 45
+      },
+      {
+        "label": "Features & streaming",
+        "value": 82
+      },
+      {
+        "label": "Ease of use",
+        "value": 84
+      }
+    ],
+    "summary": "Sonos's smallest bar: Wi-Fi streaming, AirPlay 2, Speech Enhancement and the Sonos app in a compact cabinet, but it connects by optical only and has no Atmos.",
+    "verdict": "The Sonos Ray is the cheapest way into a Sonos system. It is a compact bar that streams over **Wi-Fi**, supports **AirPlay 2** and **Spotify Connect**, and gets **Speech Enhancement** and **Trueplay** tuning through the Sonos app. Later you can add a Sonos sub and a pair of rears.\n\n**Check your TV first.** The Ray connects by **optical only**, with no HDMI. Volume control through the TV remote works over IR, and Dolby Atmos is not supported. If your TV has HDMI eARC and you want Atmos, the [Sonos Beam (Gen 2)](/gear/sonos-beam-gen-2/) is the better buy.\n\nCompare it with the [Bose TV Speaker](/gear/bose-tv-speaker/) in [best sound bars for TV](/best-sound-bars-for-tv/) and with the rest of the range in the [Sonos home theater review](/sonos-home-theater-review/).",
+    "bestFor": "Small TVs and Sonos households on a budget",
+    "skipIf": "Your TV has eARC and you want Dolby Atmos",
+    "pros": [
+      "Wi-Fi streaming with AirPlay 2 and Spotify Connect",
+      "Speech Enhancement and Trueplay",
+      "Expands with a Sonos sub and rears",
+      "Compact cabinet"
+    ],
+    "cons": [
+      "Optical input only, no HDMI",
+      "No Dolby Atmos",
+      "Bass is limited without a sub"
+    ],
+    "specs": {
+      "Channels": "Compact stereo bar (no virtual height)",
+      "Atmos/DTS:X": "No",
+      "Subwoofer": "Optional Sonos Sub Mini or Sub 4",
+      "Surrounds": "Optional Sonos rears",
+      "Inputs": "Optical, Ethernet",
+      "Room correction": "Trueplay",
+      "Streaming": "Wi-Fi, AirPlay 2, Spotify Connect",
+      "Wireless": "Wireless sub and rear expansion"
+    },
+    "keySpecs": [
+      "Channels",
+      "Atmos/DTS:X",
+      "Inputs",
+      "Streaming"
+    ],
+    "faqs": [
+      {
+        "q": "Does the Sonos Ray have HDMI?",
+        "a": "No. The Sonos Ray connects to your TV with an optical cable only. That is why it does not play Dolby Atmos; for HDMI eARC and Atmos, choose the Sonos Beam (Gen 2) or Arc Ultra."
+      },
+      {
+        "q": "Can I add a subwoofer to the Sonos Ray?",
+        "a": "Yes. It pairs wirelessly with a Sonos Sub Mini or Sub 4, and with a pair of Sonos speakers as rears, through the Sonos app."
+      }
+    ]
+  },
+  {
+    "slug": "roku-streambar-se",
+    "name": "Roku Streambar SE",
+    "brand": "Roku",
+    "category": "soundbar",
+    "amazonQuery": "Roku Streambar SE 4K soundbar built-in streaming",
+    "priceBand": "$80–$100",
+    "priceTier": 1,
+    "score": 64,
+    "scores": [
+      {
+        "label": "Sound quality",
+        "value": 60
+      },
+      {
+        "label": "Atmos & surround",
+        "value": 35
+      },
+      {
+        "label": "Features & streaming",
+        "value": 84
+      },
+      {
+        "label": "Ease of use",
+        "value": 90
+      }
+    ],
+    "summary": "A 2-in-1 compact soundbar and 4K HDR Roku streaming player with two speakers, a bass port, speech clarity and automatic volume leveling; ideal for smaller TVs and older sets.",
+    "verdict": "The Roku Streambar SE is two upgrades in one box: a small soundbar and a **4K HDR Roku streaming player**. It suits smaller and older TVs whose smart apps are slow or no longer updated. One Roku remote powers the TV, sets the volume and runs your apps.\n\nSound comes from **two speakers and a dedicated bass port**. Roku's **speech clarity** setting and **automatic volume leveling**, which lowers loud commercials, matter more here than raw output. You can also pair Bluetooth headphones for quiet late-night viewing.\n\n**The limits are size and scale.** It is built for bedrooms and small rooms, has no subwoofer and no [Dolby Atmos](/glossary/dolby-atmos/). If you already have a Roku TV, a bar with a sub like the [Hisense AX5120G](/gear/hisense-ax5120g/) (Roku TV Ready) will sound far bigger. See [best sound bars for TV](/best-sound-bars-for-tv/).",
+    "bestFor": "Older or smaller TVs that need new apps and clearer speech in one box",
+    "skipIf": "You want bass, Atmos or sound for a large room",
+    "pros": [
+      "Built-in 4K HDR Roku streaming",
+      "Speech clarity and automatic volume leveling",
+      "One remote for TV, volume and apps",
+      "Bluetooth headphone pairing"
+    ],
+    "cons": [
+      "Two speakers and a bass port: limited scale",
+      "No subwoofer or Atmos",
+      "Best in small rooms"
+    ],
+    "specs": {
+      "Channels": "2 speakers + bass port",
+      "Atmos/DTS:X": "No",
+      "Subwoofer": "None",
+      "Surrounds": "None",
+      "Inputs": "HDMI ARC, Bluetooth",
+      "Streaming": "Built-in Roku 4K HDR streaming, Bluetooth",
+      "Wireless": "Wi-Fi, Bluetooth"
+    },
+    "keySpecs": [
+      "Channels",
+      "Atmos/DTS:X",
+      "Inputs",
+      "Streaming"
+    ],
+    "faqs": [
+      {
+        "q": "Does the Roku Streambar SE replace a Roku streaming stick?",
+        "a": "Yes. It has a full 4K HDR Roku streaming player built in, so you do not need a separate stick or box."
+      },
+      {
+        "q": "Is the Roku Streambar SE good for a big living room?",
+        "a": "No. With two speakers and a bass port, it is built for bedrooms and small rooms. For a living room, choose a bar with a subwoofer."
+      }
+    ]
+  },
+  {
+    "slug": "tcl-q85h",
+    "name": "TCL Q85H 7.1.4 Soundbar",
+    "brand": "TCL",
+    "category": "soundbar",
+    "amazonQuery": "TCL Q85H 7.1.4 sound bar wireless subwoofer",
+    "released": "2024",
+    "priceBand": "$500–$800",
+    "priceTier": 2,
+    "score": 80,
+    "scores": [
+      {
+        "label": "Sound quality",
+        "value": 79
+      },
+      {
+        "label": "Atmos & surround",
+        "value": 86
+      },
+      {
+        "label": "Features & streaming",
+        "value": 72
+      },
+      {
+        "label": "Ease of use",
+        "value": 80
+      }
+    ],
+    "summary": "A TCL 7.1.4 system with a wireless sub and rear speakers that fire forward and up, Dolby Atmos and DTS:X, 860 W total and AI Sonic room tuning.",
+    "verdict": "The TCL Q85H is a full **7.1.4-channel** system: a bar, a **wireless subwoofer** and **rear speakers with both front- and up-firing drivers**, so height effects come from behind you as well as in front. It decodes **[Dolby Atmos](/glossary/dolby-atmos/)** and **[DTS:X](/glossary/dts-x/)**, and **AI Sonic** tuning adapts the sound to your room and seat through the TCL app.\n\n**Read the watts.** TCL rates it at **860 W** total; split across 12 channels and a sub, that averages about **66 W**, and the sub takes the largest share. It is a total, not a receiver-style per-channel figure.\n\nIt pairs naturally with a TCL TV but works with any TV with [eARC](/glossary/earc/). Compare it with the [Samsung HW-Q800F](/gear/samsung-hw-q800f/) in [best sound bars for TV](/best-sound-bars-for-tv/).",
+    "bestFor": "TCL TV owners and anyone who wants real rears with height in one box",
+    "skipIf": "You want Wi-Fi multiroom streaming like Sonos",
+    "pros": [
+      "7.1.4 with wireless sub and up-firing rears",
+      "Dolby Atmos and DTS:X",
+      "AI Sonic room and seat tuning",
+      "App and remote control"
+    ],
+    "cons": [
+      "860 W is a total, not per channel",
+      "Rears need power outlets",
+      "Streaming is not its strength"
+    ],
+    "specs": {
+      "Channels": "7.1.4",
+      "Atmos/DTS:X": "Dolby Atmos and DTS:X",
+      "Subwoofer": "Wireless subwoofer included",
+      "Surrounds": "Included rear speakers (front- and up-firing)",
+      "Inputs": "HDMI eARC, Bluetooth",
+      "Room correction": "AI Sonic",
+      "Streaming": "Bluetooth",
+      "Wireless": "Wireless sub and rears",
+      "Power (total)": "860 W"
+    },
+    "keySpecs": [
+      "Channels",
+      "Atmos/DTS:X",
+      "Subwoofer",
+      "Surrounds"
+    ],
+    "faqs": [
+      {
+        "q": "Does the TCL Q85H come with rear speakers?",
+        "a": "Yes. It includes a wireless subwoofer and two rear speakers, each with front- and up-firing drivers, for 7.1.4 channels."
+      }
+    ]
   }
 ]
