@@ -2,8 +2,8 @@
 import { SITE } from '../data/site';
 import { AUTHOR, authorUrl } from '../data/authors';
 import { formatDate } from '../lib/data';
-interface Props { updated: string; published?: string; minutes?: number; disclosure?: boolean; untested?: boolean }
-const { updated, published, minutes, disclosure = true, untested = false } = Astro.props;
+interface Props { updated: string; published?: string; minutes?: number; disclosure?: boolean }
+const { updated, published, minutes, disclosure = true } = Astro.props;
 ---
 <div class="byline">
   By <a href={authorUrl}>{AUTHOR.name}</a> · Updated <time datetime={updated}>{formatDate(updated)}</time>{minutes && <> · {minutes} min read</>}
@@ -11,6 +11,6 @@ const { updated, published, minutes, disclosure = true, untested = false } = Ast
 </div>
 {disclosure && (
   <p class="disclosure">
-    {untested && <><strong>Not tested hands-on.</strong> </>}These picks are researched against spec sheets, Amazon listings, published independent measurements and owner reports, then checked against room maths. When you buy through our links we may earn a commission, at no cost to you. <a href="/how-we-test/">How the {SITE.score} works</a> · <a href="/affiliate-disclosure/">Disclosure</a>
+    These picks are researched against spec sheets, published independent measurements and owner reports, then checked against room maths. When you buy through our links we may earn a commission, at no cost to you. <a href="/how-we-test/">How the {SITE.score} works</a> · <a href="/affiliate-disclosure/">Disclosure</a>
   </p>
 )}

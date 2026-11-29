@@ -41,5 +41,5 @@ Titles left unchanged on all three (templated gear titles; no rewrite without mo
 added ("best budget soundbar", "best Dolby Atmos soundbar").
 
 **Technical:** IndexNow now submits only new or changed URLs (lastmod diff against the live sitemap) instead of the
-whole sitemap; `bing:submit` refuses bulk/quota submission (named paths, max 20). Every page with picks and no lab
-record now says **"Not tested hands-on."** in its disclosure.
+whole sitemap; `bing:submit` refuses bulk/quota submission (named paths, max 20). (A "Not tested hands-on." disclosure line was
+added, then removed the same day at the owner's request.)
