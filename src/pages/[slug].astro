@@ -126,7 +126,7 @@ const sources = [
       <div class="kicker">{kicker}</div>
       <h1 class="a-title">{a.h1}</h1>
       <p class="dek">{a.metaDescription}</p>
-      <Byline updated={a.updated} published={a.published} minutes={readMinutes(a)} disclosure={hasPicks} />
+      <Byline updated={a.updated} published={a.published} minutes={readMinutes(a)} disclosure={hasPicks} untested={hasPicks && testedPicks.length === 0} />
     </header>
 
     <div class="col body lede" set:html={md(a.intro)} />

@@ -60,6 +60,10 @@
     ],
     "faqs": [
       {
+        "q": "Is the Polk RC80i 8 ohm or 70V?",
+        "a": "The Polk RC80i is an 8-ohm speaker, not a 70-volt model. Wire it to a home theater receiver or amplifier like any passive speaker. Commercial 70V distributed systems need speakers with a built-in transformer, which the RC80i does not list. Its rated sensitivity is 90 dB, so it is easy to drive."
+      },
+      {
         "q": "Where should I install Polk RC80i speakers for Atmos?",
         "a": "For a 5.1.2 layout, mount them slightly in front of or directly above the main seat, roughly in line with your front left and right speakers. With an 8 ft ceiling, about 2 ft in front of your head is a good starting point. For 5.1.4, put the front pair about 4.7 ft ahead and the rear pair about 4.7 ft behind."
       },

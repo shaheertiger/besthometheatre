@@ -93,7 +93,7 @@ const kind = /^how to/i.test(a.h1) ? 'How-To' : 'Guide';
       <div class="kicker">{FORMAT.topic} · {kind}</div>
       <h1 class="a-title">{a.h1}</h1>
       <p class="dek">{a.metaDescription}</p>
-      <Byline updated={a.updated} published={a.published} minutes={readMinutes(a)} disclosure={picks.length > 0} />
+      <Byline updated={a.updated} published={a.published} minutes={readMinutes(a)} disclosure={picks.length > 0} untested={picks.length > 0 && !picks.some((pk) => getProduct(pk.product)?.tested)} />
     </header>
 
     <div class="col body numbered">

@@ -80,11 +80,12 @@ Guides without picks use the article skeleton: Short Answer → lede → On this
 4. `scripts/check-build.mjs` → broken internal links, JSON-LD validity.
 5. `scripts/build-markdown.mjs` → a Markdown twin of every page (`/best-x/` → `/best-x.md`, `/` → `/index.md`),
    `llms.txt`, `llms-full.txt`, `ai.txt`, `sitemap.md` and `md-catalog.json`, converted from the built HTML.
-6. `scripts/indexnow-submit.mjs --postbuild` → on a Vercel production build, submits every URL in
-   `dist/sitemap.xml` to IndexNow (Bing, Yandex, Seznam, Naver). The key file is `public/02e52e4ff57642149b896959813aefcc.txt`.
-   Run `npm run indexnow` to resubmit the live sitemap by hand.
-7. `npm run bing:submit` (by hand, with `BING_WEBMASTER_API_KEY` set) → the Bing Webmaster API `SubmitUrlBatch`,
-   up to the site's daily quota, best lists and comparisons first. `-- --quota` shows the quota.
+6. `scripts/indexnow-submit.mjs --postbuild` → on a Vercel production build, submits only the URLs in
+   `dist/sitemap.xml` that are new or whose `lastmod` differs from the live sitemap (Bing Playbook: "IndexNow on every
+   deploy with only the changed URLs"). The key file is `public/02e52e4ff57642149b896959813aefcc.txt`.
+   `npm run indexnow -- /path/` submits named paths by hand; `--dry-run` lists what would go.
+7. `npm run bing:submit -- /path/` (by hand, with `BING_WEBMASTER_API_KEY` set) → the Bing Webmaster API `SubmitUrlBatch`
+   for named paths only, max 20. No daily-quota bulk submission. `-- --quota` shows the quota.
 
 `middleware.js` (Vercel Routing Middleware, `@dualmark/core`) serves the Markdown twins: `/x.md`, any page with
 `Accept: text/markdown`, known AI bots (unless they prefer HTML), `/api/md/<path>` and `/api/md/_catalog`. HTML

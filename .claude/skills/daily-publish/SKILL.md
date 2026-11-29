@@ -9,6 +9,12 @@ Bing's index serves Bing, DuckDuckGo, Yahoo and Ecosia, the search engines that 
 Every run starts from **today's** Bing and Vercel numbers. If a data pull fails, say so in the log and the PR and
 fall back to the double-down list in `docs/what-works.md`; never invent demand.
 
+**Follow the Bing Playbook section of `docs/what-works.md`.** In short: work the #4-10 list before writing new pages;
+fix at most 3 existing pages a week (title, meta, first sentence, one question H2 or FAQ worded like the query, one
+internal link with the query as anchor) and never rewrite earning pages or everything at once; give every new page
+numbered question H2s from the long queries; save each week's Bing stats to `research/bing/YYYY-MM-DD/`; IndexNow
+only the changed URLs (the build does this) and never bulk-submit; log old/new and judge changes 14 days later.
+
 ## 1. Branch from main
 
 The live site deploys from `main` (not the repository's default branch).

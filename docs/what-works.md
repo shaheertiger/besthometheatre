@@ -30,6 +30,38 @@ keywords, Bing impressions over 90 days, US). Refreshed weekly by the daily-publ
 Replace a rule with the site's own data once a format has **14+ days and 5+ live pages** of evidence here
 (see "Updating this file").
 
+## Bing Playbook (28 Nov 2026, owner's portfolio rules; overrides older rules where they conflict)
+
+Source: the owner's "Bing Playbook (Nov 28, 2026)". The rules that change how this site works:
+
+- **Position first.** Top 3 gets the clicks; #6-10 gets ~2-3% CTR. Before writing anything new, work the #4-10 list
+  from `npm run search:report`: answer-first opening, missing question H2s/FAQs worded like the query, more links from
+  other pages **with the query as anchor**, real updates.
+- **Weekly fix: at most 3 pages** (title, meta, first sentence, one H2 or FAQ, one internal link), page-one pages with
+  no clicks first. **Never rewrite everything at once**, and leave earning pages alone. Log old/new and judge 14 days
+  later (1-3 weeks for Bing to recrawl).
+- **Literal match:** the exact search in title, H1, URL, meta and first 100 words. Slugs stay (no redirects on a
+  ranking site); fix the other four in the weekly batches.
+- **Titles:** `{N} Best {exact search} in 2026: {true hook}` or `{A} vs {B}: Which Is Better in 2026?`. Cost pages
+  put the range in the title and meta. Never "Tested" without a lab record.
+- **One page per topic, never per variant**; variants go in a table or H2. **No bare brand pages**: brand + intent
+  (vs, cost, is it worth it, not working).
+- **Numbered question H2s** from the long (4-7 word) queries; new pages get them from the start.
+- **Publish in season**, 2-4 weeks before the peak, into a niche the site already wins.
+- **Lookup tables** (charts) are Bing's best page type; give Copilot full, copyable tables.
+- **Technical:** IndexNow only changed URLs on every deploy (done 29 Nov); no daily-quota bulk submission (done);
+  content in server HTML; real lastmod; monthly Bing Site Scan; cache keyword lookups in the repo.
+- **Measure honestly:** count Bing + DuckDuckGo + Yahoo + Ecosia referrers; single-digit days are noise; compare
+  7-day totals and changed vs untouched pages.
+- **Weekly routine:** save Bing query/page stats to `research/bing/YYYY-MM-DD/`; report top-3 entries/exits, the
+  #4-10 list, top-5 queries under 10% CTR, new 4+ word queries; fix at most 3 pages; IndexNow those URLs only.
+
+**Queue for the weekly fixes (literal match, from the 29 Nov audit):** roundups whose title head term is missing from
+the meta or first 100 words, e.g. best-projector-for-home-theater, best-tv-for-home-theater,
+best-high-end-home-theater-speakers, best-budget-home-theater-receiver, best-wireless-speakers-for-home-theater,
+best-surge-protector-for-home-theater, best-speaker-wire-for-home-theater and the Bose/Samsung/Sonos/Yamaha reviews;
+and question H2s (13% of headings site-wide). Take them 3 a week, pages with Bing impressions first.
+
 ## Proven portfolio method: Honest Reviewers roundup formula (added 28 Nov 2026)
 
 The owner's biggest site, thehonestreviewers.com, gets **about 20,000 search visitors in 30 days** (Vercel, search
@@ -161,5 +193,6 @@ Write the date and the numbers next to every change.
 | Date | Change |
 |---|---|
 | 2026-11-27 | Created from the portfolio playbook, the site's first Vercel/Bing numbers and the Bing keyword research. |
+| 2026-11-29 | Added the Bing Playbook rules (weekly 3-page fixes, literal match, question H2s, changed-URL IndexNow, no bulk submission, "Not tested hands-on" line, research/bing/ snapshots). |
 | 2026-11-29 | First clicks on this site (Bing page report): `/best-tower-speakers-for-home-theater/` 1 click from 3 impressions (pos 3.7) and `/gear/polk-monitor-xt60/` 1 of 3. The tower roundup is the reference layout for every roundup; `/best-sound-bars-for-tv/` built on it. Too little data to call proven (rule: 14 days, 5+ pages). |
 | 2026-11-28 | Added the Honest Reviewers formula (Bing head-term titles, count + year H1, truth-first openings, list-first order, award in pick H3s) and its link structure (pillar, Before You Buy, Everything Else, 3+ in-body links, sitemap priority); applied site-wide. |

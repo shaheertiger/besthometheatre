@@ -1,9 +1,12 @@
 // Submits URLs to Bing through the Bing Webmaster API (SubmitUrlBatch), the counterpart of the IndexNow ping.
 // Bing's index also feeds DuckDuckGo, Yahoo, Ecosia and Copilot.
 //
-//   BING_WEBMASTER_API_KEY=... npm run bing:submit                 every URL in the live /sitemap.xml, up to today's quota
-//   BING_WEBMASTER_API_KEY=... npm run bing:submit -- --dist       the URLs in the freshly built dist/sitemap.xml
-//   BING_WEBMASTER_API_KEY=... npm run bing:submit -- /gear/ /compare/   only URLs containing these paths
+//   BING_WEBMASTER_API_KEY=... npm run bing:submit -- /best-sound-bars-for-tv/ /gear/hisense-u7sg/
+//                                                                  only the live-sitemap URLs matching these paths
+//
+// Bing Playbook (28 Nov 2026): "No daily-quota bulk URL submission." Run it with explicit paths only (new or
+// changed pages); it refuses to submit the whole sitemap or more than 20 URLs at once. IndexNow on every build
+// already covers changed URLs.
 //   BING_WEBMASTER_API_KEY=... npm run bing:submit -- --quota      show the daily and monthly quota and exit
 //
 // The key comes from Bing Webmaster Tools → Settings → API access (it is tied to your Bing account and works for
@@ -44,7 +47,15 @@ const locs = (xml) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
 const xml = args.includes('--dist')
   ? fs.readFileSync(path.resolve(import.meta.dirname, '..', 'dist', 'sitemap.xml'), 'utf8')
   : await (await fetch(`${SITE_URL}/sitemap.xml`)).text();
-let urls = [...new Set(locs(xml))].filter((u) => !filters.length || filters.some((f) => u.includes(f)));
+if (!filters.length) {
+  console.error('Bing submit: pass the changed paths (no bulk sitemap submission, per the Bing Playbook).');
+  process.exit(1);
+}
+let urls = [...new Set(locs(xml))].filter((u) => filters.some((f) => u.includes(f)));
+if (urls.length > 20) {
+  console.error(`Bing submit: ${urls.length} URLs match; narrow the paths (max 20 per run, no bulk submission).`);
+  process.exit(1);
+}
 
 // Priority: home, root-level best lists, brand reviews and guides, then comparisons, brand hubs, products, the rest.
 const rank = (u) => {

@@ -695,6 +695,10 @@
     ],
     "faqs": [
       {
+        "q": "What are the pros and cons of the Vizio SV210Y-08?",
+        "a": "Pros: it is one of the cheapest bars with HDMI eARC, it decodes Dolby Atmos and DTS:X, doubles as a Bluetooth speaker and is rated at 95 dB. Cons: there is no separate subwoofer, no up-firing drivers (so no real height effects), no surround option, and the remote is sold separately. It suits bedrooms and small rooms."
+      },
+      {
         "q": "Does the Vizio SV210Y-08 have a subwoofer?",
         "a": "Not a separate one. It uses two integrated bass drivers inside the bar alongside two full-range drivers, which keeps setup simple but limits deep bass compared with a bar and sub."
       },

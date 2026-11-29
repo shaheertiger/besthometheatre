@@ -692,6 +692,14 @@
     ],
     "faqs": [
       {
+        "q": "How many local dimming zones does the Hisense U7SG have?",
+        "a": "Hisense quotes up to 3,000 local dimming zones for the U7SG, using a full-array Mini-LED backlight. That is an \"up to\" figure, so check the exact zone count for your screen size on Hisense's spec page before you buy."
+      },
+      {
+        "q": "How many nits does the Hisense U7SG have?",
+        "a": "Hisense claims up to 3,000 nits of peak brightness for the U7SG. That is a peak HDR highlight figure, not sustained full-screen brightness, which will be lower in practice; independent reviews are the place to check measured numbers."
+      },
+      {
         "q": "Is the Hisense U7SG worth it over the U8?",
         "a": "If budget matters, yes. The U7SG brings Mini LED, Dolby Vision IQ, HDR10+ and a native 165 Hz panel for less. The U8 series is the step up for brightness and blooming control in very bright rooms."
       },

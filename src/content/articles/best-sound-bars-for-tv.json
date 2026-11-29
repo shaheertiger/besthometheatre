@@ -68,7 +68,7 @@
   ],
   "sections": [
     {
-      "heading": "What a Sound Bar Fixes That TV Speakers Cannot",
+      "heading": "What Does a Sound Bar for TV Fix That TV Speakers Cannot?",
       "position": "before",
       "body": "Thin TVs have tiny, downward- or rear-firing speakers with almost no cabinet behind them. That causes three problems a sound bar fixes:\n\n- **Muffled dialogue.** TV speakers fire away from you, so voices bounce off the stand and wall. A bar fires forward, and most have a **center channel** or **dialogue mode** that keeps voices in front of the music and effects.\n- **No bass.** A TV speaker cannot move enough air below about 150 Hz. A bar with a **subwoofer** adds the low end that makes films feel full.\n- **Narrow sound.** A wider cabinet, or up-firing and side drivers, spreads effects past the TV edges.\n\nKey specs to check:\n\n- **Real channels:** a center channel and physical drivers matter more than the number on the box. Virtual channels are processing, not speakers.\n- **Connection:** [HDMI eARC](/glossary/earc/) carries Dolby Atmos from your TV's apps; optical carries only compressed 5.1.\n- **Subwoofer:** included, optional or none.\n- **TV ecosystem:** Samsung, LG, Sony and Roku bars add one-remote control and TV-plus-bar modes with their own TVs.\n\nFor a full surround system instead, see [soundbar vs home theater](/soundbar-vs-home-theater/)."
     },
@@ -77,27 +77,27 @@
       "body": "These rankings come from manufacturer specs, Amazon listings, TV-pairing features and owner feedback, not lab measurements. We weighted:\n\n- **Dialogue clarity:** a center channel, dialogue modes and speech processing score highest.\n- **Real channels** and whether a subwoofer is included.\n- **Connection:** HDMI eARC first, then ARC and optical for older TVs.\n- **TV fit:** width against common TV sizes, and one-remote features with Samsung, LG, Sony and Roku TVs.\n- **Upgrade path:** optional subs and rears.\n- **Owner-reported reliability** and ease of setup.\n\nThe Sonos Arc Ultra wins because it combines the clearest dialogue, real scale and the easiest path to a full system."
     },
     {
-      "heading": "Matching a Sound Bar to Your TV Brand",
+      "heading": "Which Sound Bar Is Best for a Samsung, LG, Sony, Roku or TCL TV?",
       "body": "Any sound bar with HDMI ARC works with any TV. But a bar from your TV's maker adds features other brands cannot: one remote, sound settings in the TV menu and the TV's speakers playing along with the bar.\n\n| Your TV | Best bar to pair | What you gain |\n|---|---|---|\n| Samsung | [Samsung HW-Q800F](/gear/samsung-hw-q800f/) | Q-Symphony, wireless Atmos from the TV |\n| LG | [LG S70TY](/gear/lg-s70ty/) | WOW Orchestra, WOW Interface |\n| Sony Bravia | [Sony Bravia Theater Bar 8](/gear/sony-bravia-theater-bar-8/) | Bar settings in the Bravia menu |\n| Roku TV (TCL, Hisense, Roku) | [Hisense AX5120G](/gear/hisense-ax5120g/) | Roku TV Ready: TV remote and on-screen settings |\n| TCL Google TV | [TCL Q85H](/gear/tcl-q85h/) | Same-brand app and pairing |\n| Vizio | [VIZIO Soundbar SE](/gear/vizio-soundbar-se-sv210y/) | Cheapest same-brand upgrade |\n| Any brand | [Sonos Arc Ultra](/gear/sonos-arc-ultra/) | Best dialogue and multiroom |\n\nIf you are choosing a TV too, our [best TV for home theater](/best-tv-for-home-theater/) guide lists which sets have HDMI eARC."
     },
     {
-      "heading": "What Size Sound Bar for Your TV",
+      "heading": "What Size Sound Bar Do I Need for My TV?",
       "body": "A sound bar looks right when it is about **as wide as the TV or a little narrower**, and it must not block the screen or the TV's IR receiver. For a 16:9 TV, screen width is about **0.87 times the diagonal**:\n\n| TV size | TV width | Bars that fit |\n|---|---|---|\n| 32 to 43 in | 28 to 37.5 in | Bose TV Speaker (23.4 in), Roku Streambar SE |\n| 50 in | 43.6 in | Sonos Beam (Gen 2) (25.6 in), Bose Smart Soundbar |\n| 55 in | 47.9 in | Sonos Arc Ultra, LG S70TY, Samsung HW-Q800F |\n| 65 in | 56.7 in | Sonos Arc Ultra, Samsung HW-Q800F, TCL Q85H |\n| 75 to 85 in | 65.4 to 74.1 in | Sonos Arc Ultra with a sub, Samsung HW-Q990F |\n\nRoom size matters more than TV size. A small bar under a big TV in a small room is fine; a small bar in a large, open room will sound thin however wide the TV is. Check the height too: a bar over about 2.5 inches tall can block the bottom of a TV on low feet. For seating distance, use our [TV size and viewing distance chart](/tv-size-viewing-distance-chart/)."
     },
     {
-      "heading": "Do You Need a Sound Bar With a Subwoofer",
+      "heading": "Do I Need a Soundbar With a Subwoofer?",
       "body": "For movies, yes. Even a large bar cannot reproduce the deep bass of the [LFE](/glossary/lfe/) channel. A subwoofer handles everything below about 80 Hz and frees the bar's drivers for voices.\n\n- **Included sub:** the Samsung HW-Q800F, LG S70TY, Hisense AX5120G and TCL Q85H come with a wireless sub, so you get full sound on day one.\n- **Optional sub:** the Sonos and Bose bars sell their subs separately. You pay more in total but can buy in stages.\n- **No sub:** the Bose TV Speaker, Roku Streambar SE and VIZIO SE are dialogue upgrades, fine for news and sitcoms in small rooms.\n\nIn apartments, a sub also annoys neighbors more than the bar does. Every bar here with a sub has a bass or night setting; use it. For a stronger sub, see our [subwoofer guide](/best-subwoofer-for-home-theater/)."
     },
     {
-      "heading": "HDMI eARC, ARC or Optical: Connecting a Sound Bar to Your TV",
+      "heading": "How Do I Connect a Sound Bar to My TV: HDMI eARC, ARC or Optical?",
       "body": "How the bar connects decides what it can play:\n\n| Connection | Dolby Atmos | Lossless audio | TV remote control |\n|---|---|---|---|\n| HDMI eARC | Yes | Yes | Yes (HDMI-CEC) |\n| HDMI ARC | Compressed Atmos only | No | Yes (HDMI-CEC) |\n| Optical | No | No | Usually via IR learning |\n\nUse the TV's HDMI port marked **eARC** or **ARC**, turn on **HDMI-CEC** (Anynet+ on Samsung, SIMPLINK on LG, Bravia Sync on Sony) and set the TV's audio output to the external speaker. If you get no sound, follow our [soundbar no sound fix for HDMI ARC and eARC](/soundbar-no-sound-hdmi-arc-earc/). An older TV with no HDMI ARC needs an optical bar such as the Bose TV Speaker or Sonos Ray. More on HDMI versions in [HDMI 2.1](/glossary/hdmi-2-1/)."
     },
     {
-      "heading": "Bose, Sonos or Samsung: Which Sound Bar Brand",
+      "heading": "Which Is the Best Soundbar Brand: Bose, Sonos or Samsung?",
       "body": "These three are the most searched sound bar brands, and each suits a different buyer:\n\n- **Bose** is best for dialogue and simplicity. The Bose TV Speaker and Smart Soundbar have the most effective dialogue modes here, and Bose bars are compact. Bass needs a separate Bass Module. See the [Bose home theater review](/bose-home-theater-review/).\n- **Sonos** is best for music and expansion. Every Sonos bar streams over Wi-Fi, joins a multiroom system and adds a sub and rears wirelessly. There is no DTS:X and no Bluetooth on the Beam or Ray. See the [Sonos home theater review](/sonos-home-theater-review/).\n- **Samsung** is best value for a complete system with a Samsung TV: subs are included, DTS:X is supported and TV pairing is wireless. See the [Samsung home theater review](/samsung-home-theater-review/).\n\nShopping during the sales? Our [Black Friday and Cyber Monday soundbar deals](/cyber-monday-soundbar-deals/) page lists the price targets for each of these bars."
     },
     {
-      "heading": "Who Should Buy a Sound Bar and Who Should Skip One",
+      "heading": "Who Should Buy a Sound Bar for TV, and Who Should Skip One?",
       "body": "**Buy a sound bar if:**\n\n- You struggle to hear dialogue on your TV.\n- You want better sound with one cable and one remote.\n- You have no room for five speakers and a receiver.\n\n**Skip it, or go further, if:**\n\n- You want true surround with speakers behind you and room to place them. A [home theater system](/best-home-theater-systems/) with a receiver will sound bigger.\n- You mainly want a full Atmos setup for a dedicated room. See our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide, which ranks complete bar systems such as the Samsung HW-Q990F and JBL Bar 1000.\n- Your TV already has a good built-in system and you watch mostly news; a bar adds little.\n\nNot sure which route fits? Read [soundbar vs home theater](/soundbar-vs-home-theater/) and [how much a home theater costs](/how-much-does-a-home-theater-cost/)."
     }
   ],
@@ -147,16 +147,20 @@
       "a": "Yes. Any sound bar with HDMI ARC or eARC works with any TV that has the same port, and most bars also have an optical input for older TVs. Same-brand bars add extras, such as one-remote control and TV-plus-bar sound modes."
     },
     {
+      "q": "What is the best budget soundbar for a TV?",
+      "a": "The best budget soundbar for a TV is the Hisense AX5120G: it is the cheapest bar here with a wireless subwoofer and both Dolby Atmos and DTS:X decoding. For voices only, the Bose TV Speaker is simpler, and the VIZIO Soundbar SE is the cheapest bar with HDMI eARC."
+    },
+    {
+      "q": "What is the best Dolby Atmos soundbar for a TV?",
+      "a": "The best Dolby Atmos soundbar for a TV is the Sonos Arc Ultra, rated 9.1.4 with 14 drivers. For Atmos with a subwoofer in the box, choose the Samsung HW-Q800F (5.1.2), and for Atmos height speakers behind you, the TCL Q85H (7.1.4)."
+    },
+    {
       "q": "What size sound bar do I need for a 65-inch TV?",
       "a": "A 65-inch TV is about 56.7 inches wide, so a bar between about 40 and 57 inches looks right. The Sonos Arc Ultra, Samsung HW-Q800F and TCL Q85H all suit a 65-inch TV. Room size matters more than TV size, so add a subwoofer in larger rooms."
     },
     {
       "q": "Do I need a sound bar with a subwoofer?",
       "a": "For movies, yes. A subwoofer reproduces the deep LFE bass no bar can, and frees the bar for voices. For news, sitcoms or a small bedroom, a bar without a sub such as the Bose TV Speaker is enough."
-    },
-    {
-      "q": "Is a cheap sound bar better than TV speakers?",
-      "a": "Yes, almost always for dialogue. Even a budget bar like the VIZIO Soundbar SE or Roku Streambar SE fires sound toward you instead of down or back, which makes voices clearer. Cheap bars still lack real bass, so choose one with a subwoofer, like the Hisense AX5120G, for movies."
     }
   ],
   "related": [
@@ -168,7 +172,7 @@
   "updates": [
     {
       "date": "2026-11-29",
-      "note": "Published: 8 sound bars for TV ranked by dialogue, real channels and TV-brand fit, with a TV brand pairing table, a size chart and notable mentions."
+      "note": "Published: 8 sound bars for TV ranked by dialogue, real channels and TV-brand fit, with a TV brand pairing table, a size chart and notable mentions. Section headings worded as the questions people search."
     }
   ],
   "mentions": [

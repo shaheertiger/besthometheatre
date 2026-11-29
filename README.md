@@ -30,8 +30,9 @@ method and checklist are in [`docs/ranking-method.md`](docs/ranking-method.md).
 - **Real dates:** `scripts/page-dates.mjs` reads each content file's last commit date into `src/data/git-dates.json`.
 - **Markdown twins + Dualmark:** `scripts/build-markdown.mjs` writes `/<path>.md` for every page plus `llms.txt`,
   `llms-full.txt` and `ai.txt`; `middleware.js` (`@dualmark/core`) serves them to AI agents and `Accept: text/markdown`.
-- **IndexNow:** every Vercel production build submits `dist/sitemap.xml` (`scripts/indexnow-submit.mjs`);
-  `npm run indexnow` resubmits the live sitemap.
+- **IndexNow:** every Vercel production build submits only the URLs that are new or whose `lastmod` changed versus
+  the live sitemap (`scripts/indexnow-submit.mjs`); `npm run indexnow -- /path/` submits named paths. No bulk or
+  daily-quota submission (Bing Playbook, 28 Nov 2026).
 
 ## Commands
 

@@ -1,12 +1,12 @@
-// Submits every URL in the built sitemap.xml to IndexNow (Bing, Yandex, Seznam, Naver…) so new and updated pages
-// are crawled within hours. Bing's index also feeds DuckDuckGo, Yahoo, Ecosia and Copilot. Same script as
-// enthusiastreview.com.
+// Submits new and changed URLs to IndexNow (Bing, Yandex, Seznam, Naver…) so they are crawled within hours. Bing's
+// index also feeds DuckDuckGo, Yahoo, Ecosia and Copilot.
 //
-//   npm run indexnow                          submit the URLs in the LIVE /sitemap.xml (run after a deploy)
+//   npm run indexnow -- /path/ /other-path/   submit only these paths (after a weekly snippet fix, for example)
 //   node scripts/indexnow-submit.mjs --postbuild
 //                                             last step of `npm run build`: on a Vercel production build, submit
-//                                             the URLs in the freshly built dist/sitemap.xml; anywhere else do
-//                                             nothing. Never fails the build.
+//                                             only the URLs in dist/sitemap.xml that are new or whose lastmod
+//                                             differs from the live sitemap; anywhere else do nothing. Never fails
+//                                             the build.
 //
 // IndexNow verifies ownership by fetching https://<host>/<key>.txt, which lives in /public.
 import fs from 'node:fs';
@@ -18,7 +18,7 @@ const host = new URL(SITE_URL).host;
 const postbuild = process.argv.includes('--postbuild');
 const DIST = path.resolve(import.meta.dirname, '..', 'dist');
 
-if (postbuild && process.env.VERCEL_ENV !== 'production') {
+if (postbuild && process.env.VERCEL_ENV !== 'production' && !process.argv.includes('--dry-run')) {
   console.log(`IndexNow: skipped (not a Vercel production build; VERCEL_ENV=${process.env.VERCEL_ENV ?? 'unset'})`);
   process.exit(0);
 }
@@ -28,21 +28,39 @@ const fail = (msg) => {
   process.exit(postbuild ? 0 : 1);
 };
 
-const locs = (xml) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+// Bing Playbook (28 Nov 2026): "IndexNow on every deploy with only the changed URLs. No daily-quota bulk URL
+// submission." So a build submits only the URLs that are new, or whose <lastmod> changed, compared with the sitemap
+// that is live right now (the previous deploy). Manual runs take explicit paths.
+const entries = (xml) => new Map([...xml.matchAll(/<url>[\s\S]*?<loc>([^<]+)<\/loc>(?:[\s\S]*?<lastmod>([^<]+)<\/lastmod>)?[\s\S]*?<\/url>/g)].map((m) => [m[1], m[2] ?? '']));
+const paths = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 let urlList = [];
 try {
   if (postbuild) {
-    urlList = locs(fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8'));
+    const built = entries(fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8'));
+    let live = null;
+    try {
+      const res = await fetch(`${SITE_URL}/sitemap.xml`);
+      if (res.ok) live = entries(await res.text());
+    } catch {}
+    if (live && live.size) {
+      urlList = [...built].filter(([u, lm]) => live.get(u) !== lm).map(([u]) => u);
+      console.log(`IndexNow: ${urlList.length} of ${built.size} URLs are new or changed since the live sitemap`);
+    } else {
+      // Live sitemap unreachable: fall back to pages whose lastmod is today or yesterday (UTC).
+      const since = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+      urlList = [...built].filter(([, lm]) => lm && lm.slice(0, 10) >= since).map(([u]) => u);
+      console.log(`IndexNow: live sitemap unreachable; ${urlList.length} URLs with lastmod since ${since}`);
+    }
   } else {
-    const xml = await (await fetch(`${SITE_URL}/sitemap.xml`)).text();
-    // Before this deploy the live site still served a sitemap index: follow it if that's what comes back.
-    urlList = xml.includes('<sitemapindex') ? (await Promise.all(locs(xml).map(async (u) => locs(await (await fetch(u)).text())))).flat() : locs(xml);
+    if (!paths.length) fail('IndexNow: pass the changed paths, e.g. npm run indexnow -- /best-sound-bars-for-tv/ /gear/hisense-u7sg/ (no bulk submission).');
+    urlList = paths.map((p) => (p.startsWith('http') ? p : `${SITE_URL}${p.startsWith('/') ? '' : '/'}${p}`));
   }
 } catch (e) {
   fail(`IndexNow: could not read the sitemaps (${e.message})`);
 }
 urlList = [...new Set(urlList)];
-if (!urlList.length) fail('IndexNow: no URLs found in the sitemaps — is the site built/deployed?');
+if (!urlList.length) { console.log('IndexNow: nothing changed, nothing to submit'); process.exit(0); }
+if (process.argv.includes('--dry-run')) { console.log(urlList.join('\n')); process.exit(0); }
 
 try {
   const res = await fetch('https://api.indexnow.org/indexnow', {

@@ -13,9 +13,33 @@ Sonos surround cost page (cost/store formats kept on the double-down list).
 
 ## 2026-11-29
 
-- **Data:** Bing keyword stats export for the "sound bar" cluster (`docs/keywords/bing-soundbar-keywords-2026-11-29.csv`, 21,077 impressions across 65 soundbar terms) and the Bing page traffic report (`docs/keywords/bing-page-traffic-2026-11-29.csv`). Only two pages earned clicks: `/best-tower-speakers-for-home-theater/` (3 impr, 1 click, pos 3.7) and `/gear/polk-monitor-xt60/` (3 impr, 1 click).
+- **Data:** Bing keyword stats export for the "sound bar" cluster (`research/bing/2026-11-29/keyword-stats-soundbar.csv`, 21,077 impressions across 65 soundbar terms) and the Bing page traffic report (`research/bing/2026-11-29/page-traffic.csv`). Only two pages earned clicks: `/best-tower-speakers-for-home-theater/` (3 impr, 1 click, pos 3.7) and `/gear/polk-monitor-xt60/` (3 impr, 1 click).
 - **New page:** `/best-sound-bars-for-tv/` ("sound bars for tv" 1,679, "soundbar for tv" 702, "tv sound bars" 441, plus brand terms as H2s and table rows), built in the tower roundup format: count + year title and H1, truth-first opening, 8 award picks, How We Chose, Notable Mentions, buying sections, mistakes, FAQ, updates.
 - **New products:** LG S70TY, Bose TV Speaker, Sonos Ray, Roku Streambar SE, TCL Q85H, with ASINs and images from the Creators API (3 pinned in `amazon-links.json` because "Remote Control" in their titles trips the accessory filter).
 - **Links:** 8 in-body links into the new page (soundbar roundup, Bose/Sonos/Samsung reviews, TV roundup, ARC fix, Cyber Monday deals, viewing distance chart); link plan updated. 14 never-featured products (6 projectors incl. BenQ V5010i and JMGO N1S Ultimate, which have Bing impressions) now get contextual links from their roundups.
 - **Format:** lifestyle roundup retitled to the count + year formula; Epson, Samsung and Yamaha reviews gained their "How We Ranked" section.
 - **Gates:** build, link check, qa-content, audit:seo all clean.
+
+### 2026-11-29 (second pass): Bing Playbook (28 Nov 2026) applied
+
+Data saved to `research/bing/2026-11-29/` (keyword stats, page traffic, `search-report.txt`). Bing 30 days: 104
+impressions, 2 clicks.
+
+**Weekly fix (max 3 pages, page-one-ish pages with impressions and no clicks).** Check position and CTR on **13 Dec
+2026**; keep or revert.
+
+| Page | Bing (30 d) | Query | Change |
+|---|---|---|---|
+| `/gear/hisense-u7sg/` | 8 impr, 0 clk, #7.25 | "how many dimming zones on a u7sg", "how many nits does the u7sg have" | 2 FAQs worded as the queries (first in the list); query-anchor link from `/best-tv-for-home-theater/` |
+| `/gear/polk-rc80i/` | 4 impr, 0 clk, #2.5 | "polk rc80i 8 ohm or 70v", "polk rc80i impedance" | FAQ "Is the Polk RC80i 8 ohm or 70V?"; query-anchor link from `/best-speaker-wire-for-home-theater/` |
+| `/gear/vizio-soundbar-se-sv210y/` | 3 impr, 0 clk, #3 | "vizio sv210y pros and cons" | FAQ "What are the pros and cons of the Vizio SV210Y-08?"; query-anchor link from `/soundbar-vs-home-theater/` |
+
+Titles left unchanged on all three (templated gear titles; no rewrite without more data). Earning pages
+(`/best-tower-speakers-for-home-theater/`, `/gear/polk-monitor-xt60/`) left alone.
+
+**New page:** `/best-sound-bars-for-tv/` H2s reworded as numbered questions from the long queries (rule 8); two FAQs
+added ("best budget soundbar", "best Dolby Atmos soundbar").
+
+**Technical:** IndexNow now submits only new or changed URLs (lastmod diff against the live sitemap) instead of the
+whole sitemap; `bing:submit` refuses bulk/quota submission (named paths, max 20). Every page with picks and no lab
+record now says **"Not tested hands-on."** in its disclosure.
