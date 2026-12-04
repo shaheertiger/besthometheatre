@@ -20,6 +20,11 @@ export const PILLAR: Record<string, string> = {
   'how-much-does-a-home-theater-cost': 'best-home-theater-systems',
   'how-to-connect-projector-to-laptop': 'best-projector-for-home-theater',
   'is-polk-audio-good': 'best-home-theater-speakers',
+  'is-klipsch-good': 'best-home-theater-speakers',
+  'is-denon-good': 'best-home-theater-receiver',
+  'is-vizio-soundbar-good': 'best-soundbar-for-home-theater',
+  'soundbar-size-chart': 'best-soundbar-for-home-theater',
+  'how-much-does-a-soundbar-cost': 'best-soundbar-for-home-theater',
   'projector-screen-size-chart': 'best-projector-screen-for-home-theater',
   'projector-throw-distance-chart': 'best-projector-for-home-theater',
   'soundbar-no-sound-hdmi-arc-earc': 'best-soundbar-for-home-theater',
@@ -37,8 +42,8 @@ export const PILLAR: Record<string, string> = {
 };
 
 const PROJECTOR_Q = ['projector-throw-distance-chart', 'projector-screen-size-chart', 'how-to-connect-projector-to-laptop', 'tv-size-viewing-distance-chart'];
-const SPEAKER_Q = ['dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'is-polk-audio-good', 'home-theater-room-design'];
-const RECEIVER_Q = ['dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost'];
+const SPEAKER_Q = ['dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'is-polk-audio-good', 'is-klipsch-good', 'home-theater-room-design'];
+const RECEIVER_Q = ['dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost', 'is-denon-good'];
 const SYSTEM_Q = ['how-much-does-a-home-theater-cost', 'soundbar-vs-home-theater', 'home-theater-setup-guide', 'dolby-atmos-speaker-layout-chart'];
 
 export const QUESTIONS: Record<string, string[]> = {
@@ -47,8 +52,8 @@ export const QUESTIONS: Record<string, string[]> = {
   'best-home-theater-system-by-lifestyle': SYSTEM_Q,
   'best-wireless-home-theater-system': ['soundbar-vs-home-theater', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost'],
   'best-dolby-atmos-home-theater-system': ['dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'home-theater-room-design', 'how-much-does-a-home-theater-cost'],
-  'best-soundbar-for-home-theater': ['soundbar-vs-home-theater', 'soundbar-no-sound-hdmi-arc-earc', 'dolby-atmos-speaker-layout-chart', 'cyber-monday-soundbar-deals', 'tv-size-viewing-distance-chart'],
-  'best-sound-bars-for-tv': ['soundbar-no-sound-hdmi-arc-earc', 'tv-size-viewing-distance-chart', 'soundbar-vs-home-theater', 'cyber-monday-soundbar-deals'],
+  'best-soundbar-for-home-theater': ['soundbar-vs-home-theater', 'how-much-does-a-soundbar-cost', 'soundbar-size-chart', 'soundbar-no-sound-hdmi-arc-earc', 'dolby-atmos-speaker-layout-chart', 'cyber-monday-soundbar-deals', 'tv-size-viewing-distance-chart'],
+  'best-sound-bars-for-tv': ['soundbar-size-chart', 'how-much-does-a-soundbar-cost', 'soundbar-no-sound-hdmi-arc-earc', 'tv-size-viewing-distance-chart', 'soundbar-vs-home-theater', 'cyber-monday-soundbar-deals'],
   'best-projector-for-home-theater': PROJECTOR_Q,
   'best-4k-projector-for-home-theater': PROJECTOR_Q,
   'best-laser-projector-for-home-theater': PROJECTOR_Q,

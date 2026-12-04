@@ -127,6 +127,8 @@ New roundups follow the same formula, and only on a head term with Bing demand (
 Written 27 Nov 2026 (do not repeat): projector throw distance chart, TV size viewing distance chart, Dolby Atmos
 explained + layout chart, how to connect a projector to a laptop, projector screen size chart, is Polk Audio good,
 soundbar no sound (ARC/eARC), Cyber Monday soundbar deals. Already live: how much does a home theater cost.
+Written 4 Dec 2026 (do not repeat): is Klipsch good, is Denon a good brand, is a Vizio soundbar good, soundbar size
+chart, how much does a soundbar cost.
 
 Next, biggest measured demand first:
 
@@ -192,4 +194,5 @@ Write the date and the numbers next to every change.
 | 2026-11-29 | Added the Bing Playbook rules (weekly 3-page fixes, literal match, question H2s, changed-URL IndexNow, no bulk submission, research/bing/ snapshots). |
 | 2026-11-29 | Removed the "Not tested hands-on." disclosure line at the owner's request; the existing disclosure text stays. |
 | 2026-11-29 | First clicks on this site (Bing page report): `/best-tower-speakers-for-home-theater/` 1 click from 3 impressions (pos 3.7) and `/gear/polk-monitor-xt60/` 1 of 3. The tower roundup is the reference layout for every roundup; `/best-sound-bars-for-tv/` built on it. Too little data to call proven (rule: 14 days, 5+ pages). |
+| 2026-12-04 | No format has 14 days and 5+ live pages yet (the 27 Nov guides are 7 days old), so no rule changed. Observed: Bing 229 impr / 6 clicks (30 d); search landings are spread thin (top page 3-4 visitors), led by `/best-tower-speakers-for-home-theater/` and `/gear/vizio-soundbar-se-sv210y/`. Wrote the next 5 double-down pages next to those earners (brand trust x3, chart, cost). Re-check the 27 Nov formats on 11 Dec. |
 | 2026-11-28 | Added the Honest Reviewers formula (Bing head-term titles, count + year H1, truth-first openings, list-first order, award in pick H3s) and its link structure (pillar, Before You Buy, Everything Else, 3+ in-body links, sitemap priority); applied site-wide. |

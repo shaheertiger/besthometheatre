@@ -6834,5 +6834,155 @@
         0
       ]
     ]
+  },
+  "is-klipsch-good": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 + GetKeyword 2026-12-04 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 4902,
+    "keywords": [
+      [
+        "is klipsch good",
+        null,
+        null
+      ],
+      [
+        "klipsch speakers",
+        4902,
+        null
+      ],
+      [
+        "are klipsch speakers good",
+        null,
+        null
+      ],
+      [
+        "is klipsch a good brand",
+        null,
+        null
+      ],
+      [
+        "klipsch vs polk",
+        null,
+        null
+      ]
+    ]
+  },
+  "is-denon-good": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 + GetKeyword 2026-12-04 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 5076,
+    "keywords": [
+      [
+        "is denon a good brand",
+        null,
+        null
+      ],
+      [
+        "denon",
+        3576,
+        null
+      ],
+      [
+        "denon receivers",
+        1500,
+        null
+      ],
+      [
+        "are denon receivers good",
+        null,
+        null
+      ],
+      [
+        "denon vs yamaha",
+        null,
+        null
+      ]
+    ]
+  },
+  "is-vizio-soundbar-good": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 + GetKeyword 2026-12-04 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 1622,
+    "keywords": [
+      [
+        "is vizio soundbar good",
+        null,
+        null
+      ],
+      [
+        "vizio sound bar",
+        1622,
+        null
+      ],
+      [
+        "are vizio soundbars good",
+        null,
+        null
+      ],
+      [
+        "vizio sv210y",
+        null,
+        null
+      ]
+    ]
+  },
+  "soundbar-size-chart": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 + GetKeyword 2026-12-04 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 2523,
+    "keywords": [
+      [
+        "soundbar size chart",
+        null,
+        null
+      ],
+      [
+        "soundbar",
+        2523,
+        null
+      ],
+      [
+        "what size soundbar for 65 inch tv",
+        null,
+        null
+      ],
+      [
+        "what size soundbar for 55 inch tv",
+        null,
+        null
+      ]
+    ]
+  },
+  "how-much-does-a-soundbar-cost": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 + GetKeyword 2026-12-04 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 5960,
+    "keywords": [
+      [
+        "how much does a soundbar cost",
+        null,
+        null
+      ],
+      [
+        "soundbar",
+        2523,
+        null
+      ],
+      [
+        "sound bar",
+        3437,
+        null
+      ],
+      [
+        "soundbar cost",
+        null,
+        null
+      ],
+      [
+        "sonos surround system cost",
+        null,
+        null
+      ]
+    ]
   }
 }
