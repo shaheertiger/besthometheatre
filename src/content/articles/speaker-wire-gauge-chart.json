@@ -1,0 +1,119 @@
+{
+  "slug": "speaker-wire-gauge-chart",
+  "kind": "guide",
+  "title": "Speaker Wire Gauge Chart: 12, 14, 16 or 18 AWG by Distance",
+  "metaDescription": "16 AWG speaker wire is enough up to 50 ft for 8-ohm speakers; use 14 AWG to 79 ft and 12 AWG to 126 ft. Full gauge chart for 4, 6 and 8 ohm, with the maths.",
+  "h1": "Speaker Wire Gauge Chart",
+  "keyword": "speaker wire gauge chart",
+  "keywords": [
+    "speaker wire gauge chart",
+    "speaker wire gauge",
+    "what gauge speaker wire do i need",
+    "14 vs 16 gauge speaker wire",
+    "12 vs 14 gauge speaker wire",
+    "speaker wire size chart",
+    "speaker wire distance chart",
+    "speaker wire gauge for 4 ohm speakers",
+    "in wall speaker wire rating"
+  ],
+  "hub": "guides",
+  "intro": "**16-gauge speaker wire is enough for 8-ohm speakers up to about 50 feet; go to 14-gauge up to about 79 feet and 12-gauge up to about 126 feet.** Those limits halve for 4-ohm speakers. The thing most people get wrong is direction: a *lower* gauge number means a *thicker* wire, and the distance that matters is the length of each run from the receiver to the speaker, not the total wire you buy.\n\nThe chart below uses the standard copper resistance for each AWG size and the common rule of thumb that wire resistance should stay under **5% of the speaker's impedance** (about **0.4 dB** of loss). It agrees with Crutchfield's published guidance: 16-gauge for runs of 50 feet or less to 8-ohm speakers, thicker wire for longer runs or 4- and 6-ohm speakers. Formula, loss tables and in-wall ratings follow. For the wire we rank, see our [best speaker wire for home theater](/best-speaker-wire-for-home-theater/) guide.",
+  "quickAnswer": "**Maximum one-way run (copper, 5% rule):** 8 ohm: 18 AWG **31 ft**, 16 AWG **50 ft**, 14 AWG **79 ft**, 12 AWG **126 ft**, 10 AWG **200 ft**. 6 ohm: 23, 37, 59, 94, 150 ft. 4 ohm: 16, 25, 40, 63, 100 ft. Most living-room home theaters need **16 AWG** for the front speakers and **14 AWG** for rear and Atmos speakers on longer runs. In walls, use wire rated **CL2 or CL3**.",
+  "sections": [
+    {
+      "heading": "Speaker wire gauge chart by distance and impedance",
+      "body": "| Gauge (AWG) | 8 ohm max run | 6 ohm max run | 4 ohm max run |\n|---|---|---|---|\n| 18 AWG | 31 ft | 23 ft | 16 ft |\n| 16 AWG | **50 ft** | 37 ft | 25 ft |\n| 14 AWG | **79 ft** | 59 ft | 40 ft |\n| 12 AWG | **126 ft** | 94 ft | 63 ft |\n| 10 AWG | 200 ft | 150 ft | 100 ft |\n\nDistances are one-way, from the amplifier terminal to the speaker, for solid copper. They keep total wire resistance (both conductors) under 5% of the speaker's nominal impedance. Use the **lowest impedance** your speaker's spec sheet lists; if it says \"compatible with 6 ohm\", use the 6 ohm column. Shorter than the limit costs you nothing; longer than the limit means a small, measurable loss, not silence."
+    },
+    {
+      "heading": "What gauge speaker wire do I need for my room?",
+      "body": "| Setup | Typical run | Gauge |\n|---|---|---|\n| Front left/right and centre, speakers near the receiver | 5-20 ft | 16 AWG |\n| Surround speakers beside or behind the sofa | 15-40 ft | 16 AWG (8 ohm) or 14 AWG (4-6 ohm) |\n| Rear surrounds across a large room | 30-60 ft | 14 AWG |\n| In-ceiling Atmos speakers routed through the attic or walls | 30-80 ft | 14 AWG, CL2/CL3 rated |\n| Speakers in another room or outdoors | 80-120 ft | 12 AWG |\n| 4-ohm speakers on a powerful amplifier | Any run over 25 ft | 14 or 12 AWG |\n\nMeasure each run along the path the wire will actually take (along skirting boards, up walls, through the ceiling), then add a few feet for slack at each end. The [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/) shows where each speaker sits in 5.1, 7.1 and 5.1.2 layouts so you can estimate the runs, and our [home theater setup guide](/home-theater-setup-guide/) covers connecting them."
+    },
+    {
+      "heading": "How much resistance and volume does each gauge lose?",
+      "body": "Copper resistance per 1,000 ft (standard AWG table, 20 °C): 18 AWG **6.39 ohm**, 16 AWG **4.02**, 14 AWG **2.53**, 12 AWG **1.59**, 10 AWG **1.00**. A speaker run has two conductors, so a 50 ft run is 100 ft of wire.\n\n**Round-trip resistance by run length:**\n\n| Gauge | 25 ft run | 50 ft run | 100 ft run |\n|---|---|---|---|\n| 18 AWG | 0.32 ohm | 0.64 ohm | 1.28 ohm |\n| 16 AWG | 0.20 ohm | 0.40 ohm | 0.80 ohm |\n| 14 AWG | 0.13 ohm | 0.25 ohm | 0.51 ohm |\n| 12 AWG | 0.08 ohm | 0.16 ohm | 0.32 ohm |\n| 10 AWG | 0.05 ohm | 0.10 ohm | 0.20 ohm |\n\n**Level lost at 50 ft and 100 ft** (treating the speaker as a plain resistor):\n\n| Gauge | 50 ft, 8 ohm | 50 ft, 4 ohm | 100 ft, 8 ohm | 100 ft, 4 ohm |\n|---|---|---|---|---|\n| 18 AWG | 0.67 dB | 1.29 dB | 1.29 dB | 2.41 dB |\n| 16 AWG | 0.43 dB | 0.83 dB | 0.83 dB | 1.59 dB |\n| 14 AWG | 0.27 dB | 0.53 dB | 0.53 dB | 1.03 dB |\n| 12 AWG | 0.17 dB | 0.34 dB | 0.34 dB | 0.66 dB |\n\nAbout 1 dB is the smallest level change most people notice. Your receiver's room calibration also measures each speaker's level and evens out small differences between runs, so the bigger risk on long thin runs is tonal: a real speaker's impedance swings with frequency, so wire resistance cuts some frequencies more than others."
+    },
+    {
+      "heading": "How do you work out the gauge yourself? The formula",
+      "body": "**Maximum one-way run (ft) = (0.05 × speaker impedance in ohms × 1,000) ÷ (2 × wire resistance per 1,000 ft)**\n\nExample, 14 AWG to a 6-ohm speaker: 0.05 × 6 × 1,000 = 300; 2 × 2.53 = 5.06; 300 ÷ 5.06 = **59 ft**.\n\nTo check a run you already have: **loss (dB) = 20 × log10(Z ÷ (Z + R))**, where Z is the speaker impedance and R is the round-trip wire resistance. The 5% limit equals about 0.4 dB. Use 3% if you want a stricter limit, or 10% (about 0.8 dB) for surround and height speakers that play quieter effects. See [impedance](/glossary/impedance/) for what the ohm rating on your speaker means."
+    },
+    {
+      "heading": "Is 14 or 16 gauge speaker wire better?",
+      "body": "Neither is better in general; it depends on the run and the speaker. For an 8-ohm speaker, 16 AWG stays inside the 5% rule to **50 ft** and 14 AWG to **79 ft**, so in a normal living room with 10-30 ft runs they perform the same. For 4- or 6-ohm speakers, 14 AWG is the safer default because 16 AWG reaches only **25 ft** at 4 ohm. 14 AWG costs a little more and is stiffer to bend into small spring clips; 16 AWG is easier to hide. Crutchfield's guidance matches this: 16-gauge for 50 ft or less to standard 8-ohm speakers, 14-gauge beyond 50 ft or for lower-impedance speakers."
+    },
+    {
+      "heading": "Is 12 gauge speaker wire overkill?",
+      "body": "For most rooms, yes. 12 AWG keeps an 8-ohm speaker inside the 5% rule to **126 ft** and a 4-ohm speaker to **63 ft**, far longer than a typical home theater run. It earns its place on long runs to another room or outdoors, with 4-ohm speakers driven hard, or when you want one spool for everything. The downsides are size (it may not fit small spring terminals; use banana plugs or spades) and cost. Our top-scoring wire, the [Monoprice 12AWG](/gear/monoprice-12awg-speaker-wire/) (85/100, $35-$60), is 12 gauge; the [Amazon Basics 14-Gauge](/gear/amazon-basics-14-gauge-speaker-wire/) (81/100, $30-$40) covers most rooms."
+    },
+    {
+      "heading": "Does copper-clad aluminum (CCA) change the chart?",
+      "body": "Yes. Copper-clad aluminum wire has higher resistance than solid copper of the same gauge, so it reaches a shorter distance. Our product data for the [KnuKonceptz Kord 12 AWG](/gear/knukonceptz-kord-12awg/) puts the 5%-rule limit at about **125 ft at 8 ohm for copper but about 80 ft for CCA**, roughly what copper one size thinner reaches. Rule of thumb: **if the listing says CCA, pick one gauge thicker** than the chart says. Look for \"OFC\" or \"100% copper\" on the box or listing if you want the chart values as written."
+    },
+    {
+      "heading": "What speaker wire can go inside walls and ceilings?",
+      "body": "Use wire rated **CL2 or CL3** (UL Class 2 or Class 3 power-limited cable) for runs inside walls or ceilings; the rating is printed on the jacket. Crutchfield's speaker wire guide says the same: pick UL-rated wire labeled CL2 or CL3 for in-wall runs. CL3 is rated for higher-power circuits than CL2; either is fine for home speaker runs. Plain zip cord without a rating is for exposed runs only. For in-ceiling Atmos speakers, combine the rating with the chart: a 40-60 ft attic run to a 6- or 8-ohm ceiling speaker usually needs **14 AWG CL2/CL3**. See our [best in-wall speakers for home theater](/best-in-wall-speakers-for-home-theater/) for speakers built for that install."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Reading the gauge number backwards",
+      "body": "Lower AWG = thicker wire. 12 AWG is thicker than 16 AWG."
+    },
+    {
+      "title": "Using the 8 ohm column for a 4 ohm speaker",
+      "body": "The safe distance halves at 4 ohm. Use the lowest impedance on the speaker's spec sheet."
+    },
+    {
+      "title": "Putting unrated wire inside a wall",
+      "body": "In-wall and in-ceiling runs need CL2 or CL3 rated wire, printed on the jacket."
+    },
+    {
+      "title": "Assuming all wire is copper",
+      "body": "Copper-clad aluminum reaches a shorter distance at the same gauge. Go one size thicker if the listing says CCA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What gauge speaker wire do I need?",
+      "a": "For 8-ohm speakers: 16 AWG up to 50 ft, 14 AWG up to 79 ft, 12 AWG up to 126 ft. For 4-ohm speakers the limits are 25, 40 and 63 ft."
+    },
+    {
+      "q": "Is 16 gauge speaker wire good enough for home theater?",
+      "a": "Yes for 8-ohm speakers on runs under 50 ft, which covers most living rooms. Use 14 AWG for 4- or 6-ohm speakers or longer runs."
+    },
+    {
+      "q": "Is thicker speaker wire better?",
+      "a": "Only up to the point where its resistance is a small fraction of the speaker's impedance. Beyond the chart's limit, thicker wire makes no audible difference."
+    },
+    {
+      "q": "What gauge wire for in-ceiling Atmos speakers?",
+      "a": "Usually 14 AWG rated CL2 or CL3, because attic and wall runs are often 30-80 ft."
+    },
+    {
+      "q": "How far can you run 18 gauge speaker wire?",
+      "a": "About 31 ft to an 8-ohm speaker and 16 ft to a 4-ohm speaker under the 5% rule."
+    },
+    {
+      "q": "Does speaker wire length need to be equal on each side?",
+      "a": "No. Small length differences change level by a fraction of a dB, and receiver calibration corrects level and distance for each speaker."
+    },
+    {
+      "q": "What does CL2 or CL3 mean on speaker wire?",
+      "a": "They are UL ratings for power-limited cable approved for use inside walls. CL3 is rated for higher power than CL2."
+    }
+  ],
+  "related": [
+    "best-speaker-wire-for-home-theater",
+    "home-theater-setup-guide",
+    "dolby-atmos-speaker-layout-chart",
+    "best-in-wall-speakers-for-home-theater"
+  ],
+  "bottomLine": "Use **16 AWG** for 8-ohm speakers up to 50 ft, **14 AWG** up to 79 ft or for 4-6 ohm speakers, and **12 AWG** only for long runs or hard-driven 4-ohm speakers. Go one size thicker for copper-clad aluminum, and use **CL2/CL3** wire inside walls. Our [best speaker wire for home theater](/best-speaker-wire-for-home-theater/) guide ranks the spools that meet the chart.",
+  "published": "2026-12-05",
+  "updated": "2026-12-05",
+  "updates": [
+    {
+      "date": "2026-12-05",
+      "note": "Published. Distances calculated from standard AWG copper resistance and the 5% rule; in-wall and distance guidance cross-checked with Crutchfield's speaker wire guide."
+    }
+  ]
+}

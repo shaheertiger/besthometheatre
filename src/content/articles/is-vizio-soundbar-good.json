@@ -46,7 +46,7 @@
     },
     {
       "heading": "Is a Vizio soundbar good with a non-Vizio TV?",
-      "body": "Yes. Both bars connect over **HDMI eARC**, the standard every current TV brand supports, and the TV remote controls volume through HDMI-CEC (called Anynet+ on Samsung, SIMPLINK on LG, BRAVIA Sync on Sony). The only Vizio-specific extra is **QuickFit**: thumbscrews that attach the bar to select Vizio TVs. If your TV has only optical, Vizio says to contact its support, because the SV210Y's inputs are HDMI eARC and Bluetooth. If the bar is silent after connecting, our [soundbar no sound over HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/) guide walks through the fix."
+      "body": "Yes. Both bars connect over **HDMI eARC**, the standard every current TV brand supports, and the TV remote controls volume through HDMI-CEC (called Anynet+ on Samsung, SIMPLINK on LG, BRAVIA Sync on Sony). The only Vizio-specific extra is **QuickFit**: thumbscrews that attach the bar to select Vizio TVs. If your TV has only optical, Vizio says to contact its support, because the SV210Y's inputs are HDMI eARC and Bluetooth. If the bar is silent after connecting, our [soundbar no sound over HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/) guide walks through the fix. If your Vizio bar is silent or will not wake, our [Vizio soundbar not working](/vizio-soundbar-not-working/) guide lists the 9 fixes from Vizio's own manual, including the factory reset."
     },
     {
       "heading": "Where do Vizio soundbars fall short?",
@@ -54,7 +54,7 @@
     },
     {
       "heading": "Vizio vs Samsung, Bose and Sonos: which soundbar should you buy?",
-      "body": "| If you want | Buy | Score | Price band |\n|---|---|---|---|\n| Real Atmos for the least money | [Vizio Elevate SE](/gear/vizio-elevate-se-sl512x/) | 76 | $350-$450 |\n| Cheapest upgrade over TV speakers | [Vizio SV210Y](/gear/vizio-soundbar-se-sv210y/) | 65 | $90-$120 |\n| Better dialogue in one small box | [Bose TV Speaker](/gear/bose-tv-speaker/) | 72 | $200-$280 |\n| A bar you can grow wirelessly | [Sonos Beam (Gen 2)](/gear/sonos-beam-gen-2/) | 79 | $400-$500 |\n| Atmos with DTS:X and room tuning | [Samsung HW-Q800F](/gear/samsung-hw-q800f/) | 80 | $700-$1,000 |\n\nVizio wins on price per channel; Samsung, Bose and Sonos win on room correction, streaming and app support. See our [Samsung home theater review](/samsung-home-theater-review/) and [Bose home theater review](/bose-home-theater-review/), and check the [soundbar size chart](/soundbar-size-chart/) so the bar fits your TV."
+      "body": "| If you want | Buy | Score | Price band |\n|---|---|---|---|\n| Real Atmos for the least money | [Vizio Elevate SE](/gear/vizio-elevate-se-sl512x/) | 76 | $350-$450 |\n| Cheapest upgrade over TV speakers | [Vizio SV210Y](/gear/vizio-soundbar-se-sv210y/) | 65 | $90-$120 |\n| Better dialogue in one small box | [Bose TV Speaker](/gear/bose-tv-speaker/) | 72 | $200-$280 |\n| A bar you can grow wirelessly | [Sonos Beam (Gen 2)](/gear/sonos-beam-gen-2/) | 79 | $400-$500 |\n| Atmos with DTS:X and room tuning | [Samsung HW-Q800F](/gear/samsung-hw-q800f/) | 80 | $700-$1,000 |\n\nVizio wins on price per channel; Samsung, Bose and Sonos win on room correction, streaming and app support. See our [Samsung home theater review](/samsung-home-theater-review/) and [Bose home theater review](/bose-home-theater-review/), and check the [soundbar size chart](/soundbar-size-chart/) so the bar fits your TV. Before paying Bose prices, read [is Bose worth it](/is-bose-worth-it/): the bar scores well, the sub and rears do not."
     },
     {
       "heading": "How much should you pay for a Vizio soundbar?",
@@ -109,7 +109,8 @@
     "best-soundbar-for-home-theater",
     "best-sound-bars-for-tv",
     "soundbar-no-sound-hdmi-arc-earc",
-    "how-much-does-a-soundbar-cost"
+    "how-much-does-a-soundbar-cost",
+    "vizio-soundbar-not-working"
   ],
   "bottomLine": "A Vizio soundbar is a good **value** buy: the [Elevate SE](/gear/vizio-elevate-se-sl512x/) is one of the cheapest ways to real Atmos height and a sub (76/100), and the [SV210Y](/gear/vizio-soundbar-se-sv210y/) is a fair first step up from TV speakers (65). Spend more for room correction, Wi-Fi streaming and stronger output; our [best sound bars for TV](/best-sound-bars-for-tv/) and [best soundbar for home theater](/best-soundbar-for-home-theater/) guides show where the extra money goes.",
   "published": "2026-12-04",
