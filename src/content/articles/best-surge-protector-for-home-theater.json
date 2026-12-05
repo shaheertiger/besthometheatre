@@ -65,7 +65,7 @@
     },
     {
       "heading": "Do You Need a Power Conditioner or a Surge Protector?",
-      "body": "A **surge protector** clamps spikes. A **power conditioner** usually adds:\n\n- **EMI/RFI noise filtering**, which can reduce buzz or interference from other appliances on the circuit.\n- **Automatic voltage monitoring** that disconnects equipment during sustained over- or under-voltage (the Panamax M5300-PM does this).\n- **Outlet banks and sequencing** for larger systems, plus a component-style chassis that fits a rack or shelf.\n\nWhat a power conditioner usually does not do: regulate voltage (that needs a dedicated voltage regulator), or cure hum. Most home theater hum is a **ground loop**, often introduced by cable TV coax connected to a grounded AV receiver; a coax ground loop isolator or correct grounding fixes it, not a filter.\n\n**Do you need one?** If you have stable power and a mid-range system, a quality surge protector is enough. A power conditioner makes sense for expensive systems, areas with frequent brownouts or voltage swings, and anyone who wants a shelf component with clean cable management. Claims that conditioners dramatically improve picture or sound quality on normal household power are not well supported."
+      "body": "A **surge protector** clamps spikes. A **power conditioner** usually adds:\n\n- **EMI/RFI noise filtering**, which can reduce buzz or interference from other appliances on the circuit.\n- **Automatic voltage monitoring** that disconnects equipment during sustained over- or under-voltage (the Panamax M5300-PM does this).\n- **Outlet banks and sequencing** for larger systems, plus a component-style chassis that fits a rack or shelf.\n\nWhat a power conditioner usually does not do: regulate voltage (that needs a dedicated voltage regulator), or cure hum. Most home theater hum is a **ground loop**, often introduced by cable TV coax connected to a grounded AV receiver; a coax ground loop isolator or correct grounding fixes it, not a filter.\n\n**Do you need one?** If you have stable power and a mid-range system, a quality surge protector is enough. A power conditioner makes sense for expensive systems, areas with frequent brownouts or voltage swings, and anyone who wants a shelf component with clean cable management. Claims that conditioners dramatically improve picture or sound quality on normal household power are not well supported. Our [is Panamax a good brand](/is-panamax-good/) verdict explains what Panamax's Protect or Disconnect circuit and its equipment policy cover."
     },
     {
       "heading": "Do You Need a UPS or Battery Backup?",
@@ -145,7 +145,8 @@
   "related": [
     "home-theater-setup-guide",
     "best-home-theater-receiver",
-    "best-projector-for-home-theater"
+    "best-projector-for-home-theater",
+    "is-panamax-good"
   ],
   "bottomLine": "The [Panamax M5300-PM](/gear/panamax-m5300-pm/) is the best surge protector for home theater if you want voltage monitoring, filtering and line protection in one component. The [Tripp Lite TLP118DBNET](/gear/tripp-lite-tlp118dbnet/) is the best value for most systems, the [Tripp Lite Isobar 8](/gear/tripp-lite-isobar-8/) is the toughest build, the [Furman PST-8D](/gear/furman-pst-8d/) suits smaller systems, and the [Austere VII 6-outlet](/gear/austere-vii-6-outlet/) is the one to buy when looks matter. Whichever you pick, check for UL 1449, a 330 to 400 V rating and protection for coax and Ethernet.",
   "updates": [

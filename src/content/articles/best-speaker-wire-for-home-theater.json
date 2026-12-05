@@ -64,7 +64,7 @@
     {
       "heading": "What Gauge Speaker Wire Do You Need for Your Run Length?",
       "position": "before",
-      "body": "The goal is to keep the wire's resistance small compared with the speaker's impedance. A widely used rule of thumb keeps wire resistance under **5% of the speaker's nominal impedance**. Using copper resistance per 1,000 feet (16 AWG about 4.02 ohms, 14 AWG about 2.53, 12 AWG about 1.59, 10 AWG about 1.00) and remembering that current travels out and back, here are the maximum one-way run lengths:\n\n| Gauge (copper) | 4-ohm speakers | 6-ohm speakers | 8-ohm speakers |\n|---|---|---|---|\n| 16 AWG | about 24 ft | about 36 ft | about 48 ft |\n| 14 AWG | about 39 ft | about 58 ft | about 77 ft |\n| 12 AWG | about 61 ft | about 92 ft | about 122 ft |\n| 10 AWG | about 97 ft | about 146 ft | about 194 ft |\n\n**Worked example:** a 35-foot run to an 8-ohm surround speaker with 16 AWG is 70 feet of conductor, or 0.28 ohms. That is 3.5% of 8 ohms, a level loss of about 0.3 dB. It is inside the limit. The same run to a 4-ohm speaker is 7% of the load, over the limit, so step up to 14 AWG.\n\nWhen in doubt, go one size thicker. The cost difference on a spool is small, and thicker wire never hurts."
+      "body": "The goal is to keep the wire's resistance small compared with the speaker's impedance. A widely used rule of thumb keeps wire resistance under **5% of the speaker's nominal impedance**. Using copper resistance per 1,000 feet (16 AWG about 4.02 ohms, 14 AWG about 2.53, 12 AWG about 1.59, 10 AWG about 1.00) and remembering that current travels out and back, here are the maximum one-way run lengths:\n\n| Gauge (copper) | 4-ohm speakers | 6-ohm speakers | 8-ohm speakers |\n|---|---|---|---|\n| 16 AWG | about 24 ft | about 36 ft | about 48 ft |\n| 14 AWG | about 39 ft | about 58 ft | about 77 ft |\n| 12 AWG | about 61 ft | about 92 ft | about 122 ft |\n| 10 AWG | about 97 ft | about 146 ft | about 194 ft |\n\n**Worked example:** a 35-foot run to an 8-ohm surround speaker with 16 AWG is 70 feet of conductor, or 0.28 ohms. That is 3.5% of 8 ohms, a level loss of about 0.3 dB. It is inside the limit. The same run to a 4-ohm speaker is 7% of the load, over the limit, so step up to 14 AWG.\n\nWhen in doubt, go one size thicker. The cost difference on a spool is small, and thicker wire never hurts. The full [speaker wire gauge chart](/speaker-wire-gauge-chart/) gives the maximum run for 12, 14, 16 and 18 AWG at 4, 6 and 8 ohms, with the formula."
     },
     {
       "heading": "How We Chose These Cables",
@@ -156,7 +156,8 @@
   "related": [
     "best-home-theater-speakers",
     "best-in-wall-speakers-for-home-theater",
-    "home-theater-setup-guide"
+    "home-theater-setup-guide",
+    "speaker-wire-gauge-chart"
   ],
   "bottomLine": "The [Monoprice 12AWG](/gear/monoprice-12awg-speaker-wire/) is the best speaker wire for home theater if you want one spool that covers every run. [Amazon Basics 14-gauge](/gear/amazon-basics-14-gauge-speaker-wire/) is the value choice for typical living rooms, the [KnuKonceptz Kord](/gear/knukonceptz-kord-12awg/) is the flexible 12-gauge option, the CL2 version of the [GearIT 14AWG](/gear/gearit-14awg-speaker-wire/) is for in-wall runs, and [Amazon Basics 16-gauge](/gear/amazon-basics-16-gauge-speaker-wire/) covers short runs cheaply. Finish the job with [FosPower banana plugs](/gear/fospower-banana-plugs/), and size gauge to run length and impedance using the chart above.",
   "updates": [
