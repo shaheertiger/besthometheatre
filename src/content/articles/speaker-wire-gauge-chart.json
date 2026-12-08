@@ -22,7 +22,7 @@
   "sections": [
     {
       "heading": "Speaker wire gauge chart by distance and impedance",
-      "body": "| Gauge (AWG) | 8 ohm max run | 6 ohm max run | 4 ohm max run |\n|---|---|---|---|\n| 18 AWG | 31 ft | 23 ft | 16 ft |\n| 16 AWG | **50 ft** | 37 ft | 25 ft |\n| 14 AWG | **79 ft** | 59 ft | 40 ft |\n| 12 AWG | **126 ft** | 94 ft | 63 ft |\n| 10 AWG | 200 ft | 150 ft | 100 ft |\n\nDistances are one-way, from the amplifier terminal to the speaker, for solid copper. They keep total wire resistance (both conductors) under 5% of the speaker's nominal impedance. Use the **lowest impedance** your speaker's spec sheet lists; if it says \"compatible with 6 ohm\", use the 6 ohm column. Shorter than the limit costs you nothing; longer than the limit means a small, measurable loss, not silence."
+      "body": "| Gauge (AWG) | 8 ohm max run | 6 ohm max run | 4 ohm max run |\n|---|---|---|---|\n| 18 AWG | 31 ft | 23 ft | 16 ft |\n| 16 AWG | **50 ft** | 37 ft | 25 ft |\n| 14 AWG | **79 ft** | 59 ft | 40 ft |\n| 12 AWG | **126 ft** | 94 ft | 63 ft |\n| 10 AWG | 200 ft | 150 ft | 100 ft |\n\nDistances are one-way, from the amplifier terminal to the speaker, for solid copper. They keep total wire resistance (both conductors) under 5% of the speaker's nominal impedance. Use the **lowest impedance** your speaker's spec sheet lists; if it says \"compatible with 6 ohm\", use the 6 ohm column. Shorter than the limit costs you nothing; longer than the limit means a small, measurable loss, not silence. How impedance changes the power your receiver sends is covered in the [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/)."
     },
     {
       "heading": "What gauge speaker wire do I need for my room?",
@@ -38,7 +38,7 @@
     },
     {
       "heading": "Is 14 or 16 gauge speaker wire better?",
-      "body": "Neither is better in general; it depends on the run and the speaker. For an 8-ohm speaker, 16 AWG stays inside the 5% rule to **50 ft** and 14 AWG to **79 ft**, so in a normal living room with 10-30 ft runs they perform the same. For 4- or 6-ohm speakers, 14 AWG is the safer default because 16 AWG reaches only **25 ft** at 4 ohm. 14 AWG costs a little more and is stiffer to bend into small spring clips; 16 AWG is easier to hide. Crutchfield's guidance matches this: 16-gauge for 50 ft or less to standard 8-ohm speakers, 14-gauge beyond 50 ft or for lower-impedance speakers."
+      "body": "Neither is better in general; it depends on the run and the speaker. For an 8-ohm speaker, 16 AWG stays inside the 5% rule to **50 ft** and 14 AWG to **79 ft**, so in a normal living room with 10-30 ft runs they perform the same. For 4- or 6-ohm speakers, 14 AWG is the safer default because 16 AWG reaches only **25 ft** at 4 ohm. 14 AWG costs a little more and is stiffer to bend into small spring clips; 16 AWG is easier to hide. Crutchfield's guidance matches this: 16-gauge for 50 ft or less to standard 8-ohm speakers, 14-gauge beyond 50 ft or for lower-impedance speakers. Most picks in our [best tower speakers for home theater](/best-tower-speakers-for-home-theater/) list are 6- or 8-ohm designs, so 16 AWG covers typical runs."
     },
     {
       "heading": "Is 12 gauge speaker wire overkill?",

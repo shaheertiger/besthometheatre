@@ -7289,5 +7289,81 @@
         null
       ]
     ]
+  },
+  "receiver-power-speaker-impedance-chart": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 + Bing query report 2026-12-08 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 6154,
+    "keywords": [
+      [
+        "receiver",
+        6154,
+        75057
+      ],
+      [
+        "receiver power vs speaker impedance",
+        null,
+        null
+      ],
+      [
+        "can i use 4 ohm speakers with an 8 ohm receiver",
+        null,
+        null
+      ],
+      [
+        "how many watts do i need for home theater",
+        null,
+        null
+      ]
+    ]
+  },
+  "subwoofer-placement-guide": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 + Bing query report 2026-12-08 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 1173,
+    "keywords": [
+      [
+        "subwoofers",
+        1173,
+        1674
+      ],
+      [
+        "subwoofer placement",
+        null,
+        null
+      ],
+      [
+        "subwoofer crawl",
+        null,
+        null
+      ],
+      [
+        "dual subwoofer placement",
+        null,
+        null
+      ]
+    ]
+  },
+  "hdmi-port-not-working": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 + Bing query report 2026-12-08 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 1192,
+    "keywords": [
+      [
+        "hdmi port not working",
+        1192,
+        1372
+      ],
+      [
+        "hdmi no signal",
+        null,
+        null
+      ],
+      [
+        "hdmi port not working on receiver",
+        null,
+        null
+      ]
+    ]
   }
 }

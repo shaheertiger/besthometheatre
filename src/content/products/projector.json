@@ -352,6 +352,10 @@
     ],
     "faqs": [
       {
+        "q": "Should Epson LS11000 Dynamic Contrast be on or off?",
+        "a": "On for most movie watching in a dark room. Epson's LS11000 user's guide says Dynamic Contrast adjusts the image luminance automatically to the brightness of what is on screen, improving contrast, with two speeds: Normal (standard speed) and High Speed (adjusts as soon as the scene changes). Use Normal for films; try High Speed if you notice brightness catching up after scene cuts; turn it Off if the shifts distract you or when calibrating. Note that Epson's 1,200,000:1 contrast rating is a dynamic figure."
+      },
+      {
         "q": "What is the difference between the Epson LS11000 and LS9000?",
         "a": "The LS9000 is the newer Epson Pro Cinema laser model and takes the LS12000's place on our list, with 4K, a laser light source and a powered lens. Its Amazon listing does not quote brightness or contrast, while the LS11000 lists 2,500 ISO lumens, a motorized 2.1x lens and 4K/120 input. Compare Epson's spec sheets before paying more."
       },

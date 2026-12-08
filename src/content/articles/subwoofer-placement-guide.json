@@ -1,0 +1,123 @@
+{
+  "slug": "subwoofer-placement-guide",
+  "kind": "guide",
+  "title": "Subwoofer Placement: Where to Put 1 or 2 Subs in Any Room",
+  "metaDescription": "Start a subwoofer in a front corner, then do the 4-step sub crawl; set the crossover to 80 Hz and phase to 0. Placement chart for 1 and 2 subwoofers.",
+  "h1": "Subwoofer Placement Guide",
+  "keyword": "subwoofer placement",
+  "keywords": [
+    "subwoofer placement",
+    "where to put a subwoofer",
+    "subwoofer crawl",
+    "best place for subwoofer in living room",
+    "subwoofer in corner",
+    "dual subwoofer placement",
+    "subwoofer crossover setting",
+    "subwoofer phase 0 or 180"
+  ],
+  "hub": "guides",
+  "intro": "**Put the subwoofer in a front corner first, then move it only if the bass sounds boomy or thin at your seat.** That is SVS's advice, and Dolby's speaker guide agrees that low bass is hard to locate, so the sub can sit almost anywhere. What most people get wrong is judging the bass standing next to the subwoofer: the room, not the sub, decides how bass sounds at the sofa, and moving the sub **a few feet** can turn boomy bass into even bass.\n\nBelow: a placement chart for one and two subs, the 4-step **subwoofer crawl**, the receiver settings that matter as much as position (crossover, phase, level) and fixes for boomy or weak bass. Sources are SVS's placement and calibration guides, Dolby's home theater speaker guides and THX's receiver requirements. For the subs we rank, see the [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide.",
+  "quickAnswer": "**One sub:** start in a **front corner**, then use the **subwoofer crawl** (sub on your seat, play a repeating bass line, crawl the room at knee height, put the sub where the bass sounds most even). **Two subs:** opposite **diagonal corners** (front and rear) or the **mid-points of the side walls**; in a living room, the two front corners or either side of the centre speaker. **Settings:** speakers to **Small**, crossover **80 Hz** (THX's receiver standard), sub phase **0**, the sub's own low-pass knob **off or fully up** (LFE), then run room correction.",
+  "sections": [
+    {
+      "heading": "1. Subwoofer placement chart",
+      "body": "| Position | What it does | Use when |\n|---|---|---|\n| Front corner | Excites every room mode, so the bass is denser with fewer dead spots and gets louder | First position to try (SVS) |\n| Front wall, beside a main speaker | Blends easily with the front speakers; less boom than a corner | Corner is boomy or not free |\n| Front wall, centred | Even left-right response in many rooms | Symmetrical rooms with a centred seat |\n| Side wall, near the seat | Can fill a bass null at the seat | The crawl finds it best |\n| Behind or beside the sofa (near-field) | Bass is louder at the seat relative to the room | Small rooms, late-night listening |\n| Rear corner | Same corner effect as the front, but further from the screen | Front corners are taken |\n\nSVS says most dedicated rooms have only **3-4 realistic spots** for a subwoofer, so the chart is a short list, not a search of the whole room. Front placement is the most common because it blends best with the front speakers."
+    },
+    {
+      "heading": "2. How do you do the subwoofer crawl?",
+      "body": "SVS's crawl, step by step:\n\n1. **Put the subwoofer on or near your main seat.**\n2. **Loop a track with a repeating bass line** you know well.\n3. **Move around the room at knee height** (your head roughly where the sub's driver would be) and listen at each place the sub could actually go.\n4. **Put the sub where the bass sounded most even**, not just loudest, then run your receiver's room correction.\n\nThe trick works because sound travels the same path in both directions: what you hear at a spot on the floor is roughly what the sub would produce at your seat from that spot. Heavy subs like the [SVS PB-2000 Pro](/gear/svs-pb-2000-pro/) may need two people to move."
+    },
+    {
+      "heading": "3. Is a corner the best place for a subwoofer?",
+      "body": "It is the best place to **start**. A corner touches all three room dimensions, so it excites every room mode: you get more output and fewer deep nulls than a spot in the middle of a wall. The cost is that a corner can also exaggerate peaks and sound **boomy**. SVS notes that corner-loading facing out is popular but can make the boom worse. If it does, move the sub **1-2 feet** out of the corner along the front wall and listen again, or lower the sub's level by a few dB. A **sealed** subwoofer such as the [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) usually tolerates a corner better than a big ported model, whose port output adds to the corner boost."
+    },
+    {
+      "heading": "4. Where should two subwoofers go?",
+      "body": "SVS lists four layouts for dual subs, in order of how even the bass usually gets:\n\n| Dual sub layout | Result | Practical in a living room? |\n|---|---|---|\n| Opposite diagonal corners (front left + rear right) | Typically excellent | Often hard |\n| Mid-points of the two side walls | Typically excellent | Often hard |\n| Both front corners | Good | Yes |\n| Either side of the centre speaker, inside the main speakers | Good | Yes |\n\nTwo subs do not mainly add volume; they smooth the bass **across several seats**, because their peaks and nulls fall in different places. That matters most in larger rooms and with more than one row of seats. Receivers with two subwoofer outputs, such as the [Denon AVR-X1800H](/gear/denon-avr-x1800h/), can measure and level both. Our [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/) shows where the subs sit in 5.1.2 and 7.1.4 layouts."
+    },
+    {
+      "heading": "5. What crossover should I set for my subwoofer?",
+      "body": "**80 Hz** is the standard: THX requires an 80 Hz crossover in the setup menu of every THX Certified receiver and recommends setting every speaker to **Small**, so the receiver sends all bass below the crossover to the subwoofer. Raise it when your speakers stop short: SVS's rule is to set the crossover **10-15 Hz above the speaker's rated low-frequency limit** (-3 dB point); a speaker rated to 50 Hz would get **60-65 Hz**. By that rule, small satellites rated only down to about 90 Hz need about **100-105 Hz**. Large towers can run lower, but most still benefit from 80 Hz because the sub sits where the bass is even. Our [best tower speakers for home theater](/best-tower-speakers-for-home-theater/) list covers towers rated from **30 Hz** (SVS Prime Tower) to **46 Hz** (KEF Q7 Meta), so check your pair's rating before you set it. See [crossover](/glossary/crossover/) for the term."
+    },
+    {
+      "heading": "6. Should subwoofer phase be 0 or 180?",
+      "body": "Start at **0**, as SVS advises when the sub is connected to an AV receiver, then let room correction set the distance (delay). Try **180** only if the bass around the crossover sounds thinner with the sub on than with it off. With the sub's phase at the setting that sounds fullest at the seat, leave it alone. Also turn the sub's own **low-pass filter** off or fully up (often marked **LFE**): the receiver already does the crossover, and two filters stacked thin out the blend."
+    },
+    {
+      "heading": "7. How loud should the subwoofer be?",
+      "body": "Let your receiver's room correction (Audyssey, YPAO, Dirac and others) set the level first; it measures every speaker at your seat. SVS suggests starting its digital-volume subs at **-15** before calibration, and if you like more bass afterwards, raising the sub **2-4 dB** above flat; much more and the bass will overwhelm the speakers. Keep the [LFE](/glossary/lfe/) channel at 0 dB in the receiver so movie bass plays at the level it was mixed."
+    },
+    {
+      "heading": "8. Why is my subwoofer boomy or weak, and how do you fix it?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| One-note boom on some bass notes | A room peak, often from a corner | Move the sub 1-2 ft out of the corner; rerun room correction |\n| Almost no bass at the seat, plenty elsewhere | Your seat is in a null | Crawl again; try a side-wall spot or a second sub |\n| You can tell where the sub is | Crossover too high, or sub far to one side | Crossover to 80 Hz; move the sub towards the front stage (SVS) |\n| Bass thin around 80-120 Hz | Phase or distance wrong | Phase 0 vs 180 test; rerun calibration |\n| Rattles in the room | Loose items, not the sub | Find and damp them; lower the sub 2-3 dB |\n| No bass at all from a soundbar sub | Wireless sub lost its link | Power-cycle the bar and sub, then reconnect (see our soundbar fix guides) |\n\nFor wireless subs that drop out, our [Samsung soundbar not working](/samsung-soundbar-not-working/) and [Bose soundbar not working](/bose-soundbar-not-working/) guides cover the reconnect steps for each brand."
+    },
+    {
+      "heading": "9. Does a subwoofer need to be on the floor?",
+      "body": "For almost all subs, yes. Floor contact adds a boundary that strengthens bass, and the crawl assumes a floor position. Keep the front-firing driver or port **unblocked** and leave a few inches behind a rear-ported sub such as the [Klipsch R-120SW](/gear/klipsch-r-120sw/). Inside a cabinet, the enclosure can rattle and resonate; if you must hide it, use a cabinet with an open front and test with the crawl first. For whole-room planning, including where the sofa should go, see [home theater room design](/home-theater-room-design/), and for brand questions see [is SVS a good brand](/is-svs-good/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Judging the bass next to the sub",
+      "body": "Listen at the seat. The room decides what you hear there."
+    },
+    {
+      "title": "Leaving speakers set to Large",
+      "body": "Set them to Small with an 80 Hz crossover so the sub handles the bass, as THX recommends."
+    },
+    {
+      "title": "Using the sub's crossover knob with a receiver",
+      "body": "Turn the low-pass filter off or fully up (LFE) and let the receiver do the crossover."
+    },
+    {
+      "title": "Turning the sub up to fix a null",
+      "body": "A null is a position problem. Move the sub or the seat; more level only adds boom elsewhere."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where is the best place to put a subwoofer?",
+      "a": "Start in a front corner (SVS), then use the subwoofer crawl to find the spot with the most even bass at your seat."
+    },
+    {
+      "q": "Can a subwoofer go behind the couch?",
+      "a": "Yes. Near-field placement behind or beside the sofa makes bass louder at the seat relative to the room, which suits small rooms and late-night listening."
+    },
+    {
+      "q": "Should a subwoofer be in a corner?",
+      "a": "Try the corner first for maximum output and fewer nulls. If it sounds boomy, move it 1-2 feet out along the wall."
+    },
+    {
+      "q": "What should I set my subwoofer crossover to?",
+      "a": "80 Hz with speakers set to Small, THX's standard. Raise it to 10-15 Hz above your speakers' rated bass limit if they stop above about 65 Hz."
+    },
+    {
+      "q": "Should subwoofer phase be 0 or 180?",
+      "a": "Start at 0 with an AV receiver, run room correction, and switch to 180 only if the bass near the crossover sounds thinner."
+    },
+    {
+      "q": "Where do you put two subwoofers?",
+      "a": "Opposite diagonal corners or the mid-points of the side walls for the most even bass; both front corners or either side of the centre speaker in a living room."
+    },
+    {
+      "q": "Does subwoofer placement matter if it is wireless?",
+      "a": "Yes. The room shapes bass the same way; wireless only removes the cable."
+    }
+  ],
+  "related": [
+    "best-subwoofer-for-home-theater",
+    "is-svs-good",
+    "dolby-atmos-speaker-layout-chart",
+    "home-theater-room-design",
+    "home-theater-setup-guide"
+  ],
+  "bottomLine": "Start in a **front corner**, do the **4-step crawl**, and move the sub a foot or two at a time, listening at the seat. Set speakers to **Small**, crossover to **80 Hz**, phase to **0**, the sub's low-pass to **LFE/off**, then run room correction. Two subs smooth bass for more seats. Pick the sub itself from our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide.",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "note": "Published. Placement and crawl steps from SVS's placement, dual-subwoofer and calibration guides; crossover and Small setting from THX's receiver requirements and FAQ; Dolby's speaker guide on subwoofer location."
+    }
+  ]
+}
