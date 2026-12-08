@@ -1,0 +1,157 @@
+# Bing search report for https://besthometheaterreview.com/, last 7 days (since 2026-12-01)
+
+## Daily totals (last 14 days)
+2026-11-22  impressions     0  clicks 0
+2026-11-23  impressions     9  clicks 0
+2026-11-24  impressions    32  clicks 1
+2026-11-25  impressions    25  clicks 0
+2026-11-26  impressions    23  clicks 0
+2026-11-27  impressions    15  clicks 1
+2026-11-28  impressions    21  clicks 1
+2026-11-29  impressions    20  clicks 0
+2026-11-30  impressions    41  clicks 2
+2026-12-01  impressions    18  clicks 0
+2026-12-02  impressions    25  clicks 1
+2026-12-03  impressions    40  clicks 1
+2026-12-04  impressions    38  clicks 2
+2026-12-05  impressions    26  clicks 0
+Total 7 d: 147 impressions, 4 clicks (CTR 2.7%)
+
+## Top queries (90 on-topic)   impr  clk    ctr   pos
+    1    2 200.0%     8  3 way tower speaker with year
+    2    1  50.0%     3  top rated home theater tower speakers
+    1    1 100.0%     6  dayton audio cs1200 review
+    1    1 100.0%     3  klipsch r-600f 5.1 home theater system review
+    1    1 100.0%     6  hisense c2 ultra vs xgimi horizon 20 max
+    3    0   0.0%     6  best budget home theater system
+    3    0   0.0%     8  kef r 7 meta review
+    2    0   0.0%     6  been on home theater receivers
+    2    0   0.0%     7  projectorcentral valerion visionmaster max specifications
+    2    0   0.0%     7  outlaw audio 5000x review
+    2    0   0.0%     1  best hi end front tower home theater speakers
+    2    0   0.0%    10  +onkyo txnr5100 review
+    2    0   0.0%    10  best polk audio 5.1 speaker set
+    2    0   0.0%     8  using 3 klipsch rebellion for home theatre? lrc
+    2    0   0.0%     1  epson home theatre projector reviews
+    2    0   0.0%    10  polk audio signature elite es20 review
+    2    0   0.0%     8  epson ls11000 dynamic contrast on or off
+    2    0   0.0%     8  klipsch rp-600m vs elac debut 2.0 b6.2
+    2    0   0.0%     3  budget home theater speakers
+    2    0   0.0%     6  monitor xt60
+    2    0   0.0%    10  hisense u8qg / u7sg mini-led لوحة va
+    2    0   0.0%     7  home theatre surge protector
+    1    0   0.0%     7  jbl bar 1300mk2 center channel level large room
+    1    0   0.0%     9  tower speaker
+    1    0   0.0%     5  denon avr-x3800h vs 2850h
+    1    0   0.0%     8  best budget 5.1 receiver
+    1    0   0.0%     4  dangbei n2 mini projector review
+    1    0   0.0%     1  elite screens spectrum motorized screen wavy ripples review
+    1    0   0.0%     6  klipsch reference r-600f reviews
+    1    0   0.0%     8  dayton audio cs1200 revoew
+    1    0   0.0%     8  vizio 2.1 aio (sv210y
+    1    0   0.0%    10  polk audio monitor xt20 review
+    1    0   0.0%     6  optoma uhz36 specs
+    1    0   0.0%     5  how loud is a vizio sv210y-0808
+    1    0   0.0%     1  polk monitor xt90 atmos up-firing modul
+    1    0   0.0%     4  smpte viewing distance 16:9 screen size viewing angle recommendation
+    1    0   0.0%     6  best bose home teather set up
+    1    0   0.0%     5  cheap home theater setup on a small budget price
+    1    0   0.0%     1  sony vpl-xw5000es hdr tone mapping dynamic hdr enhancer specs
+    1    0   0.0%     8  brst high end home theatrr doeskers
+    1    0   0.0%     6  bose home theater systems 2026
+    1    0   0.0%     1  bose home theater system reviews
+    1    0   0.0%     8  nacson tower speaker
+    1    0   0.0%     4  home theater brand
+    1    0   0.0%     7  white cheap good subwoofer
+    1    0   0.0%     1  sony ht-s40r subwoofer wired rear amplifier hdmi arc review
+    1    0   0.0%     6  fluance db10w revew
+    1    0   0.0%     2  are any speakers for home theater wireless
+    1    0   0.0%     6  ls11000  projectorcentral
+    1    0   0.0%     1  best home theater for tcl tv sonos
+
+## Top pages (59)                impr  clk    ctr   pos
+   19    3  15.8%     5  https://www.besthometheaterreview.com/best-tower-speakers-for-home-theater/
+   11    1   9.1%     6  https://www.besthometheaterreview.com/gear/dayton-classic-cs1200/
+    4    1  25.0%     4  https://www.besthometheaterreview.com/gear/klipsch-r-600f/
+    1    1 100.0%     6  https://www.besthometheaterreview.com/compare/hisense-c2-ultra-vs-xgimi-horizon-20-max/
+    7    0   0.0%     5  https://www.besthometheaterreview.com/best-budget-home-theater-system/
+    6    0   0.0%     7  https://www.besthometheaterreview.com/gear/epson-ls11000/
+    5    0   0.0%     6  https://www.besthometheaterreview.com/gear/polk-monitor-xt60/
+    5    0   0.0%     3  https://www.besthometheaterreview.com/sonos-home-theater-review/
+    3    0   0.0%     8  https://www.besthometheaterreview.com/gear/hisense-u7sg/
+    3    0   0.0%     7  https://www.besthometheaterreview.com/klipsch-home-theater-review/
+    3    0   0.0%     4  https://www.besthometheaterreview.com/bose-home-theater-review/
+    3    0   0.0%     8  https://www.besthometheaterreview.com/gear/kef-r7-meta/
+    3    0   0.0%     7  https://www.besthometheaterreview.com/polk-audio-review/
+    2    0   0.0%     8  https://www.besthometheaterreview.com/gear/polk-rc80i/
+    2    0   0.0%     7  https://www.besthometheaterreview.com/gear/denon-avr-x1800h/
+    2    0   0.0%     6  https://www.besthometheaterreview.com/best-home-theater-receiver/
+    2    0   0.0%     8  https://www.besthometheaterreview.com/gear/onkyo-tx-nr5100/
+    2    0   0.0%    10  https://www.besthometheaterreview.com/gear/polk-signature-elite-es20/
+    2    0   0.0%     8  https://www.besthometheaterreview.com/compare/elac-debut-b62-vs-klipsch-rp-600m-ii/
+    2    0   0.0%     7  https://www.besthometheaterreview.com/best-surge-protector-for-home-theater/
+    2    0   0.0%     1  https://www.besthometheaterreview.com/epson-projector-review/
+    2    0   0.0%     5  https://www.besthometheaterreview.com/gear/optoma-uhz36/
+    2    0   0.0%     7  https://www.besthometheaterreview.com/gear/outlaw-audio-5000x/
+    2    0   0.0%     4  https://www.besthometheaterreview.com/gear/elite-screens-spectrum/
+    2    0   0.0%     4  https://www.besthometheaterreview.com/brands/
+    2    0   0.0%     7  https://www.besthometheaterreview.com/gear/valerion-visionmaster-max/
+    2    0   0.0%     3  https://www.besthometheaterreview.com/best-budget-home-theater-speakers/
+    1    0   0.0%     3  https://www.besthometheaterreview.com/best-popcorn-machine-for-home-theater/
+    1    0   0.0%     6  https://www.besthometheaterreview.com/best-movies-for-home-theater/
+    1    0   0.0%     4  https://www.besthometheaterreview.com/gear/kef-q6-meta/
+    1    0   0.0%     5  https://www.besthometheaterreview.com/gear/vizio-soundbar-se-sv210y/
+    1    0   0.0%     4  https://www.besthometheaterreview.com/gear/jmgo-n1s-ultimate/
+    1    0   0.0%     8  https://www.besthometheaterreview.com/best-high-end-home-theater-speakers/
+    1    0   0.0%     7  https://www.besthometheaterreview.com/best-budget-subwoofer-for-home-theater/
+    1    0   0.0%     4  https://www.besthometheaterreview.com/tools/viewing-distance-calculator/
+    1    0   0.0%     6  https://www.besthometheaterreview.com/gear/yamaha-a-s501/
+    1    0   0.0%     7  https://www.besthometheaterreview.com/compare/bose-smart-soundbar-vs-sonos-beam-gen-2/
+    1    0   0.0%     1  https://www.besthometheaterreview.com/gear/denon-avr-x3800h/
+    1    0   0.0%     6  https://www.besthometheaterreview.com/gear/fluance-db10/
+    1    0   0.0%     7  https://www.besthometheaterreview.com/gear/edifier-s3000mkii/
+
+## SNIPPET REWRITES: pages with impressions and CTR under 2% (0)
+(none with 20+ impressions)
+
+## NEW-PAGE CANDIDATES: on-topic queries with no matching page (79)
+    3    0   0.0%     8  kef r 7 meta review
+    2    1  50.0%     3  top rated home theater tower speakers
+    2    0   0.0%     6  been on home theater receivers
+    2    0   0.0%     7  projectorcentral valerion visionmaster max specifications
+    2    0   0.0%     7  outlaw audio 5000x review
+    2    0   0.0%     1  best hi end front tower home theater speakers
+    2    0   0.0%    10  +onkyo txnr5100 review
+    2    0   0.0%    10  best polk audio 5.1 speaker set
+    2    0   0.0%     8  using 3 klipsch rebellion for home theatre? lrc
+    2    0   0.0%     1  epson home theatre projector reviews
+    2    0   0.0%     8  epson ls11000 dynamic contrast on or off
+    2    0   0.0%     8  klipsch rp-600m vs elac debut 2.0 b6.2
+    2    0   0.0%     6  monitor xt60
+    2    0   0.0%    10  hisense u8qg / u7sg mini-led لوحة va
+    2    0   0.0%     7  home theatre surge protector
+    1    2 200.0%     8  3 way tower speaker with year
+    1    1 100.0%     6  dayton audio cs1200 review
+    1    1 100.0%     3  klipsch r-600f 5.1 home theater system review
+    1    1 100.0%     6  hisense c2 ultra vs xgimi horizon 20 max
+    1    0   0.0%     7  jbl bar 1300mk2 center channel level large room
+    1    0   0.0%     9  tower speaker
+    1    0   0.0%     5  denon avr-x3800h vs 2850h
+    1    0   0.0%     4  dangbei n2 mini projector review
+    1    0   0.0%     1  elite screens spectrum motorized screen wavy ripples review
+    1    0   0.0%     6  klipsch reference r-600f reviews
+    1    0   0.0%     8  dayton audio cs1200 revoew
+    1    0   0.0%     8  vizio 2.1 aio (sv210y
+    1    0   0.0%    10  polk audio monitor xt20 review
+    1    0   0.0%     6  optoma uhz36 specs
+    1    0   0.0%     5  how loud is a vizio sv210y-0808
+    1    0   0.0%     1  polk monitor xt90 atmos up-firing modul
+    1    0   0.0%     4  smpte viewing distance 16:9 screen size viewing angle recommendation
+    1    0   0.0%     6  best bose home teather set up
+    1    0   0.0%     5  cheap home theater setup on a small budget price
+    1    0   0.0%     1  sony vpl-xw5000es hdr tone mapping dynamic hdr enhancer specs
+    1    0   0.0%     8  brst high end home theatrr doeskers
+    1    0   0.0%     8  nacson tower speaker
+    1    0   0.0%     4  home theater brand
+    1    0   0.0%     7  white cheap good subwoofer
+    1    0   0.0%     1  sony ht-s40r subwoofer wired rear amplifier hdmi arc review
