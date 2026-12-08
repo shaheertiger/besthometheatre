@@ -33,7 +33,7 @@
     },
     {
       "heading": "Why does the projector say no signal from the laptop?",
-      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| \"No signal\" | Wrong input selected | Press Source/Input and pick the HDMI port you used |\n| \"No signal\" with right input | Laptop not sending video | Press Win + P and choose Duplicate; on a Mac open Displays and check the projector is listed |\n| Nothing over USB-C | Port does not carry video | Use a port marked DisplayPort or Thunderbolt, or a laptop HDMI port |\n| Picture flickers or drops | Cable too long or too slow | Try a shorter or certified high-speed cable; use an active cable for long runs |\n| Picture cut off or blurry | Resolution mismatch | Set the laptop to the projector's native resolution at 60 Hz |\n| Streaming app shows a black screen | Copy protection (HDCP) | Connect directly, not through an old adapter or capture device |\n| Video but no sound | Wrong audio output | Select the projector or HDMI device as the sound output |\n\nStill nothing? Restart both devices with the cable connected, update the laptop's graphics driver, and try another HDMI port on the projector."
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| \"No signal\" | Wrong input selected | Press Source/Input and pick the HDMI port you used |\n| \"No signal\" with right input | Laptop not sending video | Press Win + P and choose Duplicate; on a Mac open Displays and check the projector is listed |\n| Nothing over USB-C | Port does not carry video | Use a port marked DisplayPort or Thunderbolt, or a laptop HDMI port |\n| Picture flickers or drops | Cable too long or too slow | Try a shorter or certified high-speed cable; use an active cable for long runs |\n| Picture cut off or blurry | Resolution mismatch | Set the laptop to the projector's native resolution at 60 Hz |\n| Streaming app shows a black screen | Copy protection (HDCP) | Connect directly, not through an old adapter or capture device |\n| Video but no sound | Wrong audio output | Select the projector or HDMI device as the sound output |\n\nStill nothing? Restart both devices with the cable connected, update the laptop's graphics driver, and try another HDMI port on the projector.\n\nOn an Epson, the status lights tell you more: see [Epson projector not working](/epson-projector-not-working/) for what each light means and Epson's no-signal checklist."
     },
     {
       "heading": "Which projectors are easiest to connect to a laptop?",
@@ -87,7 +87,8 @@
   "related": [
     "best-projector-for-home-theater",
     "projector-throw-distance-chart",
-    "best-budget-home-theater-projector"
+    "best-budget-home-theater-projector",
+    "epson-projector-not-working"
   ],
   "bottomLine": "Connect with an HDMI cable or a video-capable USB-C adapter, select the projector's HDMI input, then use **Win + P** on Windows or **Displays** on a Mac. If it says no signal, fix the input, the display mode and the resolution in that order. Then place the projector with the [throw distance chart](/projector-throw-distance-chart/), and if you are shopping, start with the [best projector for home theater](/best-projector-for-home-theater/).",
   "published": "2026-11-27",

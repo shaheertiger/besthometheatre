@@ -131,6 +131,8 @@ Written 4 Dec 2026 (do not repeat): is Klipsch good, is Denon a good brand, is a
 chart, how much does a soundbar cost.
 Written 5 Dec 2026 (do not repeat): Vizio soundbar not working, how much does a Sonos surround system cost, is Bose
 worth it, speaker wire gauge chart, is Panamax a good brand.
+Written 8 Dec 2026 (do not repeat): Epson projector not working, Bose soundbar not working, Samsung soundbar not
+working, is Sonos worth it, is SVS a good brand.
 
 Next, biggest measured demand first:
 
@@ -198,4 +200,5 @@ Write the date and the numbers next to every change.
 | 2026-11-29 | First clicks on this site (Bing page report): `/best-tower-speakers-for-home-theater/` 1 click from 3 impressions (pos 3.7) and `/gear/polk-monitor-xt60/` 1 of 3. The tower roundup is the reference layout for every roundup; `/best-sound-bars-for-tv/` built on it. Too little data to call proven (rule: 14 days, 5+ pages). |
 | 2026-12-04 | No format has 14 days and 5+ live pages yet (the 27 Nov guides are 7 days old), so no rule changed. Observed: Bing 229 impr / 6 clicks (30 d); search landings are spread thin (top page 3-4 visitors), led by `/best-tower-speakers-for-home-theater/` and `/gear/vizio-soundbar-se-sv210y/`. Wrote the next 5 double-down pages next to those earners (brand trust x3, chart, cost). Re-check the 27 Nov formats on 11 Dec. |
 | 2026-12-05 | No rule changed: no format has 14 days and 5+ live pages yet (27 Nov guides are 8 days old; re-check 11 Dec). Observed: `/best-projector-for-home-theater/` became the top search landing (6 visitors, all since 28 Nov), ahead of `/gear/vizio-soundbar-se-sv210y/` (5). Next runs should put projector pages next to it (Epson setup/troubleshooting, double-down item 2) and give it more exact-anchor in-body links. |
+| 2026-12-08 | No rule changed: no format has 14 days and 5+ live pages yet (27 Nov guides are 11 days old; re-check 11 Dec). Observed: Bing 333 impr / 9 clicks (30 d), 147 / 4 (7 d); `/best-tower-speakers-for-home-theater/` is the one page with real Bing CTR (20 impr, 3 clicks, 15%, pos 5); `/best-projector-for-home-theater/` stays the #1 search landing (6). Following the owner's THR study (topic demand + inbound links decide), today's pages sit next to those earners and every new page has 4-5 in-paragraph links in with the exact query as anchor. Next: give the tower and projector roundups more exact-anchor in-body links before writing new siblings. |
 | 2026-11-28 | Added the Honest Reviewers formula (Bing head-term titles, count + year H1, truth-first openings, list-first order, award in pick H3s) and its link structure (pillar, Before You Buy, Everything Else, 3+ in-body links, sitemap priority); applied site-wide. |
