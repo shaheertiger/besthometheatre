@@ -1,0 +1,125 @@
+{
+  "slug": "samsung-soundbar-not-working",
+  "kind": "guide",
+  "title": "Samsung Soundbar Not Working? 10 Fixes From Samsung Support",
+  "metaDescription": "10 fixes for a Samsung soundbar not working: turn on Anynet+, pick the bar in Sound Output, set the TV to PCM, unplug 30 sec, then reset (hold Vol + and -).",
+  "h1": "Samsung Soundbar Not Working? How to Fix It",
+  "keyword": "samsung soundbar not working",
+  "keywords": [
+    "samsung soundbar not working",
+    "samsung soundbar no sound",
+    "samsung sound bar not working",
+    "how to reset samsung soundbar",
+    "samsung soundbar factory reset",
+    "samsung soundbar not connecting to tv",
+    "samsung soundbar subwoofer not working",
+    "samsung soundbar turns off by itself",
+    "samsung soundbar bluetooth pairing",
+    "samsung soundbar"
+  ],
+  "hub": "guides",
+  "intro": "**Most Samsung soundbars that \"stop working\" are fine: the TV is still sending sound to its own speakers, or the bar is on the wrong input.** Samsung's own HDMI ARC checklist starts with three settings: the bar's source should read **TV ARC** (or **D.IN**), **Anynet+ (HDMI-CEC)** must be on, and the TV's **Sound Output** must name the soundbar. If the TV sends a format the bar cannot handle, setting the TV's digital output to **PCM** clears it.\n\nBelow are 10 fixes in the order that solves the most cases, a symptom table, the reset (hold **Volume + and Volume - for 5 seconds** until **INIT**), how to re-pair a subwoofer with **ID SET**, and when to call Samsung. Steps come from Samsung's US support pages for Q-series bars such as the [HW-Q990F](/gear/samsung-hw-q990f/) and [HW-Q800F](/gear/samsung-hw-q800f/); menu names differ slightly between TV years, so check your model on the back label. If your bar is not a Samsung, our general [soundbar no sound over HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/) guide covers every brand.",
+  "quickAnswer": "**Try these in order:** (1) press Source until the bar shows **D.IN** (it should switch to **TV ARC** after about 2 seconds); (2) on the TV, turn on **Anynet+** (Settings > General > External Device Manager); (3) choose the bar in **Settings > Sound > Sound Output**; (4) set **Digital Output Audio Format** to **PCM**; (5) use the TV's **ARC/eARC** HDMI port and a different HDMI cable; (6) unplug the bar, sub and rears for **30 seconds**; (7) update the firmware in **SmartThings**; (8) reset: hold **Volume + and Volume - for 5 seconds** until **INIT**. Subwoofer silent? Re-pair it with **ID SET**.",
+  "sections": [
+    {
+      "heading": "How do you fix a Samsung soundbar that is not working? 10 fixes in order",
+      "body": "Work down the list and test after each step. Steps 1-4 fix most no-sound cases and take a minute each.\n\n1. **Check the input.** Samsung: set the soundbar's source to **D.IN**; with HDMI ARC it should switch to **TV ARC** after about 2 seconds. Expect a **4-5 second** delay before sound starts after any source change.\n2. **Turn on Anynet+ (HDMI-CEC).** On a Samsung TV: Settings > General > **External Device Manager > Anynet+**. On other TVs it is the CEC setting (SimpLink on LG, Bravia Sync on Sony).\n3. **Send TV sound to the bar.** Settings > Sound > **Sound Output** > choose the soundbar by name.\n4. **Set the digital output format.** Settings > All Settings > Sound > Expert Settings > **Digital Output Audio Format**. Samsung's options: **PCM** (2 channels, the choice if the system struggles), **Dolby Digital** (up to 5.1), **Auto** (follows the content) and **Pass-through** (sends the original audio to the bar). Start with PCM; switch back to Auto once sound works.\n5. **Use the right port and cable.** Connect the bar's **HDMI OUT** to the TV port labelled **ARC** or **eARC**. If the bar never switches to TV ARC, Samsung's fix is to **replace the HDMI cable**. On newer Samsung TVs, set **HDMI-eARC Mode** to **Auto** in Sound > Expert Settings.\n6. **Power-cycle everything.** Unplug the soundbar, subwoofer and rear speakers for **30 seconds**, then plug them back in. This erases nothing.\n7. **Update the firmware.** In the SmartThings app: open the soundbar, tap the three dots > **Information > Firmware Update > Update Now**. Samsung notes a 2023 Q-series auto-update fault that firmware **v1004.0 or later** fixes.\n8. **Rule out the source.** Play the TV's own tuner or a different app. If one app is silent, it is sending a format the bar cannot play: back to step 4.\n9. **Try optical.** If HDMI will not work, an optical cable carries up to **5.1** channels (no Dolby Atmos). Auto Power Link (below) then turns the bar on and off with the TV.\n10. **Factory reset.** Hold **Volume + and Volume - for more than 5 seconds** until **INIT** appears (see the reset section). This erases settings and pairings.\n\nStill silent after step 10? See when to contact Samsung, at the end of this guide."
+    },
+    {
+      "heading": "Why does my Samsung soundbar have no sound from the TV?",
+      "body": "| Symptom | Likely cause | Fix (Samsung support) |\n|---|---|---|\n| Bar on, display not showing TV ARC | Wrong input or CEC off | Source to **D.IN**; turn on **Anynet+** |\n| Sound still from the TV speakers | TV output not set to the bar | **Sound Output** > select the soundbar |\n| Picture fine, one app silent | Format the bar cannot play | **Digital Output Audio Format > PCM** |\n| Bar never switches to TV ARC | Cable or wrong TV port | ARC/eARC port; **replace the HDMI cable** |\n| Sound starts late after changing input | Normal handshake | Wait **4-5 seconds** |\n| Optical: bar turns off on its own | Auto Power Link: source off for **20 min** | Normal; toggle with the Auto Power button |\n| Sub silent, bar plays | Sub unpaired | Re-pair with **ID SET** |\n\nThe usual culprit after a TV update or a power cut is **Sound Output** quietly switching back to the TV speakers. Check it first."
+    },
+    {
+      "heading": "How do you reset a Samsung soundbar?",
+      "body": "**Restart (safe):** unplug the soundbar, subwoofer and rears for **30 seconds**.\n\n**Factory reset (Q-series and current models):** with the bar **on**, hold **Volume - and Volume + together for more than 5 seconds** until **INIT** appears on the display. All settings return to default. Bars without a text display (Samsung's S-series lifestyle bars such as the LS60D) show a light sequence instead: a white sweep, cyan blinking three times, then red blinking and off. These steps are from Samsung's support pages for its 2024 (D) models; older bars may use a different combination, so check your user manual if INIT does not appear.\n\nAfter the reset, re-add the bar in SmartThings and re-pair any sub or rear speakers."
+    },
+    {
+      "heading": "Why is my Samsung soundbar subwoofer not working?",
+      "body": "A soundbar that plays but a silent subwoofer means the wireless link dropped. Samsung's re-pairing steps:\n\n1. Hold **ID SET** on the back of the subwoofer until **STANDBY** goes off and the blue **LINK** LED blinks fast.\n2. With the soundbar **off**, hold **Mute** (or **Up** on some remotes) on the soundbar remote until **ID SET** shows on the bar.\n3. Turn the soundbar on. A **solid blue** LINK light on the sub means it is paired.\n\nIf it still drops, unplug the bar, sub and rears for 30 seconds and try again, and keep the sub away from Wi-Fi routers and microwaves. The HW-Q990F and HW-Q800F ship with a wireless sub, so this applies to both."
+    },
+    {
+      "heading": "Why does my Samsung soundbar turn off by itself?",
+      "body": "Two Samsung features cause it, both by design:\n\n- **Auto Power Link (optical only):** the bar turns on and off with the source it detects. Samsung says it turns off if the connected device is off for **20 minutes**. Toggle it with the **Auto Power** button, or hold **left** on the remote's direction pad. It is on by default and works only over optical.\n- **Auto standby:** with no signal, Samsung bars go to standby after a set time (Samsung's support pages give **20 minutes** with no signal and **8 hours** with no button press; timers can vary by model).\n\nIf the bar turns off mid-film with sound playing, that is not standby: check the power cable and outlet, then contact Samsung."
+    },
+    {
+      "heading": "Why won't my Samsung soundbar pair with Bluetooth or Wi-Fi?",
+      "body": "**Bluetooth:** press **Source** until the display shows **BT**, then **WAIT** and **BT PAIRING**. If it shows **BT READY** instead, hold **Source** until it reads **BT PAIRING**, then pair from your phone. Samsung notes that soundbars cannot pair with other Bluetooth speakers or headphones. A Samsung TV lists the bar under Sound Output > **Bluetooth Speaker List**.\n\n**Wi-Fi (SmartThings):** switch the bar's source to Wi-Fi mode, then in SmartThings tap **+ > Device > AV**. If registration fails, Samsung's fix is to unplug the bar for 30 seconds, remove it from the phone's Bluetooth list, and register again."
+    },
+    {
+      "heading": "How do you control a Samsung soundbar with the TV remote?",
+      "body": "Over HDMI with Anynet+ on, a Samsung TV remote controls the bar automatically. With other TVs or optical, hold the **WOOFER** button on the soundbar remote for about **5 seconds** until **ON - TV REMOTE** appears; the bar then learns your TV remote's volume commands. Holding it again turns this off."
+    },
+    {
+      "heading": "How do you update Samsung soundbar firmware?",
+      "body": "- **SmartThings (easiest):** open the soundbar, tap the three dots > **Information > Firmware Update > Update Now**.\n- **USB:** download the file for your model from samsung.com, unzip it to the **root** of a USB drive (no folder), insert it with the bar **off**, power on and select the USB source. The display flashes **UPDATE**. When the bar powers off, hold **Play/Pause for 5 seconds** until **INIT** appears.\n- **Check the version:** hold the Sound Control (gear) button for **6 seconds** and read the numbers after **B**.\n\nUpdate whenever sound drops out or the bar behaves oddly after a TV update: the TV and the bar both have to speak the same HDMI language."
+    },
+    {
+      "heading": "When should you contact Samsung support?",
+      "body": "Contact Samsung (samsung.com/us/support) when the bar will not power on from a working outlet, will not show **INIT** when reset, loses sound on every input including Bluetooth, or the sub will not pair after ID SET and a power cycle. Have the model and serial number from the back label ready. If you are replacing rather than repairing it, see our [Samsung home theater review](/samsung-home-theater-review/) for the current lineup and our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide, where the HW-Q990F scores **87/100**."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Resetting before checking Sound Output",
+      "body": "After a TV update or power cut the TV often switches Sound Output back to its own speakers. Check Settings > Sound > Sound Output before resetting anything."
+    },
+    {
+      "title": "Leaving the TV on Pass-through",
+      "body": "Pass-through sends the original format; if the bar cannot play it, one app goes silent. PCM always works; go back to Auto once sound is back."
+    },
+    {
+      "title": "Using the wrong HDMI port",
+      "body": "Only one TV port is labelled ARC or eARC. The bar's HDMI OUT must go there, not to any free HDMI input."
+    },
+    {
+      "title": "Changing inputs too fast",
+      "body": "Samsung bars take 4-5 seconds to start sound after a source change. Pressing Source again restarts the handshake."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I reset my Samsung soundbar?",
+      "a": "With the bar on, hold Volume - and Volume + together for more than 5 seconds until INIT appears. This returns all settings to default. Try unplugging the bar, sub and rears for 30 seconds first; that erases nothing."
+    },
+    {
+      "q": "Why is my Samsung soundbar on but no sound?",
+      "a": "Usually the TV is still using its own speakers or the bar is on the wrong input. Set the bar's source to D.IN (it should show TV ARC), turn on Anynet+, choose the bar in Sound Output and set Digital Output Audio Format to PCM."
+    },
+    {
+      "q": "How do I connect my Samsung subwoofer to the soundbar?",
+      "a": "Hold ID SET on the back of the sub until the blue LINK light blinks fast. With the bar off, hold Mute (or Up) on the remote until ID SET shows, then turn the bar on. A solid blue LINK light means it is paired."
+    },
+    {
+      "q": "Why does my Samsung soundbar keep turning off?",
+      "a": "Over optical, Auto Power Link turns it off when the source has been off for 20 minutes. With no signal, auto standby does the same. Toggle Auto Power Link with the Auto Power button or by holding left on the remote's direction pad."
+    },
+    {
+      "q": "Why does my Samsung soundbar say TV ARC but no sound?",
+      "a": "The link is up, so check the format: set the TV's Digital Output Audio Format to PCM, make sure the TV is not muted or on its own speakers in Sound Output, and update the soundbar firmware in SmartThings."
+    },
+    {
+      "q": "Can I use optical instead of HDMI on a Samsung soundbar?",
+      "a": "Yes, but optical is limited to 5.1 channels, so no Dolby Atmos. Auto Power Link then turns the bar on and off with the TV."
+    },
+    {
+      "q": "How do I update my Samsung soundbar?",
+      "a": "In SmartThings, open the soundbar and tap the three dots > Information > Firmware Update > Update Now. Or put the file on the root of a USB drive, insert it with the bar off, power on and select USB."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "samsung-home-theater-review",
+    "vizio-soundbar-not-working",
+    "bose-soundbar-not-working"
+  ],
+  "bottomLine": "A silent Samsung soundbar is usually a settings problem: the input should read **TV ARC**, **Anynet+** must be on, **Sound Output** must name the bar, and **PCM** fixes format problems. Unplug everything for 30 seconds, update in SmartThings, and only then reset (**Volume + and - for 5 seconds** until INIT). A silent sub needs **ID SET**. Replacing it? See our [best soundbar for home theater](/best-soundbar-for-home-theater/) picks.",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "note": "Published. Steps from Samsung US support pages (HDMI ARC troubleshooting, Sound Output, Digital Output Audio Format, Auto Power Link, Bluetooth, SmartThings, firmware, subwoofer ID SET) and Samsung's soundbar reset page."
+    }
+  ]
+}

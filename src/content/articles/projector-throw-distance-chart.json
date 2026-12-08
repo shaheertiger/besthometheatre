@@ -41,7 +41,7 @@
     },
     {
       "heading": "How high should the projector be mounted?",
-      "body": "Throw distance sets the picture size; lens offset and [lens shift](/glossary/throw-ratio/) set its height. A 120-inch 16:9 screen is about **58.8 inches tall**, and a 100-inch screen about **49 inches**. Projectors with vertical lens shift (the Epson 3800 and 5050UB, Sony XW5000ES) can move the picture up or down without tilting the projector. Models without lens shift must sit at the offset the maker specifies, or you tilt them and correct the trapezoid digitally (keystone), which softens the image. Keep keystone at zero where you can."
+      "body": "Throw distance sets the picture size; lens offset and [lens shift](/glossary/throw-ratio/) set its height. A 120-inch 16:9 screen is about **58.8 inches tall**, and a 100-inch screen about **49 inches**. Projectors with vertical lens shift (the Epson 3800 and 5050UB, Sony XW5000ES) can move the picture up or down without tilting the projector. Models without lens shift must sit at the offset the maker specifies, or you tilt them and correct the trapezoid digitally (keystone), which softens the image. Keep keystone at zero where you can.\n\nLeave room around the vents when you mount it: Epson asks for about 20 cm (7.9 in) on the Home Cinema 2350, and overheating is the first cause in our [Epson projector not working](/epson-projector-not-working/) guide."
     },
     {
       "heading": "How far from the screen should you sit?",
@@ -95,7 +95,8 @@
   "related": [
     "best-projector-for-home-theater",
     "tv-size-viewing-distance-chart",
-    "epson-projector-review"
+    "epson-projector-review",
+    "epson-projector-not-working"
   ],
   "bottomLine": "Throw distance is throw ratio × screen width. For a 120-inch screen that means about **11 ft 6 in** at 1.32:1, **13 ft 1 in** at 1.5:1 and **6 ft** at 0.69:1. Measure where the projector can go, read the reverse table for the biggest screen that fits, then check the exact model in the [throw calculator](/tools/projector-throw-calculator/). For picks by room, see the [best projector for home theater](/best-projector-for-home-theater/) and the [Epson lineup](/epson-projector-review/).",
   "published": "2026-11-27",

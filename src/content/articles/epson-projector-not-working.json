@@ -1,0 +1,129 @@
+{
+  "slug": "epson-projector-not-working",
+  "kind": "guide",
+  "title": "Epson Projector Not Working? 10 Fixes From Epson's Manuals",
+  "metaDescription": "10 fixes for an Epson projector not working: press Source for No Signal, read the orange Temp or Lamp light, clean the filter, then run Reset All Config.",
+  "h1": "Epson Projector Not Working? How to Fix It",
+  "keyword": "epson projector not working",
+  "keywords": [
+    "epson projector not working",
+    "epson projector troubleshooting",
+    "epson projector no signal",
+    "epson projector lights meaning",
+    "epson projector temp light flashing orange",
+    "epson projector lamp light",
+    "epson projector blurry",
+    "epson projector no sound",
+    "epson projector reset",
+    "epson projectors"
+  ],
+  "hub": "guides",
+  "intro": "**Most Epson projectors that \"stop working\" are telling you why with a light: a flashing orange Temp light means it is too hot, a flashing orange Lamp light means the lamp is due, and a blank screen with \"No Signal\" means it is on the wrong input.** Epson's own user's guides list those causes before anything else, and almost all of them are fixed without a service call: press **Source**, clear the vents, clean the air filter, or replace the lamp.\n\nBelow are 10 fixes in the order that solves the most cases, a table of what each Epson light means, the no-sound fix for EpiqVision models with HDMI ARC, the factory reset, and when to call Epson. Steps come from Epson's user's guides for the [Home Cinema 2350](/gear/epson-home-cinema-2350/) (a three-light lamp model), the [Home Cinema 5050UB](/gear/epson-home-cinema-5050ub/) and the laser [EpiqVision Ultra LS800](/gear/epson-ls800/); other Epson models use the same menus with small differences, so check your model's guide at epson.com/support. If you are choosing a new projector instead, start with our [best projector for home theater](/best-projector-for-home-theater/) picks.",
+  "quickAnswer": "**Try these in order:** (1) press **Source** (Source Search on the LS800) and pick the input your device uses; (2) on a laptop press **Windows+P** and choose **Duplicate**; (3) check the lights: **Temp orange** = too hot (clear the vents, clean the filter), **Lamp flashing orange** = replace the lamp soon; (4) swap to a shorter or **Premium High Speed** HDMI cable; (5) focus with the focus ring or slider and use **lens shift** before keystone; (6) for no sound, set the source to **PCM** and check Sound Output; (7) last, run **Reset > Reset All Config**. Lamp and Temp lights both solid orange means an internal error: unplug and contact Epson.",
+  "sections": [
+    {
+      "heading": "How do you fix an Epson projector that is not working? 10 fixes in order",
+      "body": "Work down the list and test after each step. Steps 1-4 fix most \"no picture\" cases and take a minute each.\n\n1. **Read the lights first.** On lamp models such as the Home Cinema 2350 there are three: Status, Lamp and Temp. A **solid blue Status light** means it is working; **flashing blue** means it is warming up or cooling down (wait). Any **orange** light is a fault; see the table in the next section.\n2. **Pick the right input.** If the screen says \"No Signal\", Epson's first fix is to press the **Source** button on the remote or projector and choose the input your device is on, then wait a few seconds. On the EpiqVision Ultra LS800, press **Source Search**.\n3. **Wake the source.** Turn the source on and press play. A sleeping laptop, streaming stick or console sends nothing, and the projector shows No Signal.\n4. **Set a laptop to show on the projector.** On Windows press **Windows+P** and choose **Duplicate**; on older laptops hold **Fn** and press the monitor key. On a Mac open System Preferences > Displays > Arrangement and tick **Mirror Displays**. Our [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/) guide walks through every cable and setting.\n5. **Check the cable.** Epson says to try a different or **shorter HDMI cable** and to connect the source **directly** to the projector, not through a switch or receiver. The 2350 guide gives **24 ft (7.3 m)** as the longest HDMI run before noise. For 4K at 60 Hz (18 Gbps), the LS800 guide asks for a **Premium High Speed** HDMI cable.\n6. **Take the lens cover off and unmute.** Epson's \"no image\" list starts with the lens cover and the **A/V Mute** button, which blanks the picture on purpose.\n7. **Let it breathe.** A Temp light means heat. Clear anything within **20 cm (7.9 in)** of the vents (**30 cm / 11.8 in** on the exhaust side for the 2350), and never run it in a closed cabinet.\n8. **Clean the air filter.** Clean the vents with a small computer vacuum or a very soft brush. Epson says **not** to vacuum or rinse the filter and not to use canned air; replace it if it is torn or will not come clean.\n9. **Replace the lamp when it asks.** A darker picture, a replace-lamp message or a **flashing orange Lamp light** all mean the lamp is due. Epson warns that running past this point raises the chance the lamp breaks.\n10. **Reset the settings.** Menu > **Reset > Reset All Config**. It leaves Language, Lamp Hours, Memory and Panel Alignment alone, so it is safe to try.\n\nStill no picture? See when to contact Epson, at the end of this guide."
+    },
+    {
+      "heading": "What do the lights on an Epson projector mean?",
+      "body": "From the \"Projector Light Status\" table in Epson's Home Cinema 2350 user's guide (three lights: Status, Lamp, Temp):\n\n| Light pattern | Meaning | What Epson says to do |\n|---|---|---|\n| Status **blue**, others off | Normal operation | Nothing |\n| Status **flashing blue** | Warming up or cooling down | Wait; the remote may not respond |\n| All lights off | Standby or sleep | Press Power |\n| Temp **flashing orange** | Running too hot | Clear the vents, clean or replace the filter, cool the room |\n| Temp **solid orange**, Status off | Overheated and shut down | Leave off about **5 minutes**, then check vents, filter, room temperature and **High Altitude Mode** |\n| Lamp **flashing orange** | Lamp near end of life | Replace the lamp soon; stop using it |\n| Lamp **solid orange** | Lamp or lamp-cover problem | Check the lamp is not burned out or loose; reseat or replace it and check the cover |\n| Lamp **and** Temp solid orange | Internal error | Turn off, unplug, contact Epson |\n| Any other pattern | Unlisted fault | Turn off, unplug, contact Epson |\n\nLaser models with a single light, such as the **EpiqVision Ultra LS800**, use a shorter code: **blue** is normal, **flashing blue** is warming up or shutting down, **solid orange** means it overheated (cool for about 5 minutes) or that an obstacle or movement warning has dimmed the light (clear the area in front of the lens), and **flashing orange** means a laser, fan or sensor fault: unplug it and contact Epson. Other models such as the Home Cinema 880, 3800 and LS11000 have their own tables in their user's guides."
+    },
+    {
+      "heading": "Why does my Epson projector say No Signal?",
+      "body": "\"No Signal\" means the projector is on and working but sees nothing on the input it is set to. Epson's fixes, in order:\n\n| Cause | Fix |\n|---|---|\n| Wrong input selected | Press **Source** (or **Source Search**) and choose the port your device is in |\n| Source asleep or off | Turn it on and press play; wake the laptop |\n| Laptop not sending to an external display | **Windows+P > Duplicate**; Mac: Displays > Mirror Displays |\n| Cable too long or too slow | Shorter cable (2350: under **24 ft**); **Premium High Speed** for 4K 60 Hz on the LS800 |\n| A switch, splitter or receiver in the path | Connect the source **directly** to the projector to test |\n| Settings changed | Turn both off and on, then **Reset All Config** |\n\nOn the LS800, the dedicated gaming button jumps straight to **HDMI3 (Game)**; if your console is in another port, switch ports or inputs. A game console or 4K streamer can also send more bandwidth than an older cable carries, which looks like no signal or a flickering picture. Lower the source's output to 1080p to test the cable."
+    },
+    {
+      "heading": "Why does my Epson projector keep shutting off or overheating?",
+      "body": "A projector that shuts itself off is almost always protecting itself from heat. Epson's sequence for a **solid orange Temp light** is: leave it off about **5 minutes** to cool, then check four things:\n\n1. **Vents.** Keep at least **20 cm (7.9 in)** from walls and **30 cm (11.8 in)** clear on the exhaust side (Home Cinema 2350 guide). The LS800 is a short-throw that sits close to the wall by design, and its own guide gives different clearances (as little as **2.3 cm / 0.9 in** at the back), so check your model's diagram.\n2. **Air filter.** A clogged filter is the most common cause. Epson says filter intervals \"depend on the environment\" and gives no fixed hours, so check it whenever the Temp light comes on, and more often in a dusty room or with pets. Epson also notes that damage from an unmaintained filter **may not be covered** by the projector or lamp warranty.\n3. **Room temperature.** A hot room or a ceiling mount above a heat source pushes it over the limit.\n4. **High Altitude Mode.** Thinner air cools less well; Epson lists this menu setting in its overheating checklist, and your model's guide gives the altitude at which to turn it on.\n\nIf it keeps overheating with clean vents and filter, unplug it and contact Epson. A shelf or closed cabinet is never a safe place for it: Epson says not to use it in an enclosed space without ventilation."
+    },
+    {
+      "heading": "Why is my Epson projector picture dark, dim or fading?",
+      "body": "On a lamp projector a gradually dimming picture is the lamp ageing. Epson's rated lamp life for two common models:\n\n| Model | Light source | Rated life (Epson) |\n|---|---|---|\n| Home Cinema 2350 | Lamp | Up to about **4,500 h** (High/Standard), **7,500 h** (Low) |\n| Home Cinema 5050UB | Lamp | Up to about **3,500 h** (High), **5,000 h** (ECO) |\n| EpiqVision Ultra LS800 | Laser | Up to about **20,000 h** |\n\nReplace the lamp when the picture is clearly darker, when the projector shows a replace-lamp message, or when the **Lamp light flashes orange**. After fitting a new one, reset the counter: **Menu > Reset > Reset Lamp Hours > Yes**; otherwise the warning comes straight back. Before buying a lamp, check the cheap causes: a **low power or ECO mode**, a dirty lens, a dusty filter (the projector may dim itself to stay cool), or a picture mode built for a dark room. A screen that is too big for the projector's brightness also looks dim; our [projector throw distance chart](/projector-throw-distance-chart/) and [projector screen size chart](/projector-screen-size-chart/) show what size suits your room."
+    },
+    {
+      "heading": "Why is my Epson projector picture blurry or not rectangular?",
+      "body": "**Blurry:** Epson's fixes are to adjust the **focus** ring or slider, clean the lens, let a projector brought in from the cold warm to room temperature before focusing (condensation fogs the lens), move it closer to the screen, keep the keystone angle small, and set the computer to the projector's **native resolution**. Sharpness in the image menu is the last step, not the first.\n\n**Not rectangular (a trapezoid):** place the projector **square to the centre of the screen**. Then use **lens shift** (on models such as the 2350, 5050UB and LS11000) to move the picture up, down or sideways without distorting it. Epson recommends lens shift over keystone for picture quality, because keystone scales the image digitally and softens it. Keystone, in the menu or with the horizontal slider, is the fallback when the projector cannot sit square.\n\nIf the picture is the wrong **size**, no setting fixes it: move the projector. The distance for each screen size is in our [projector throw distance chart](/projector-throw-distance-chart/); the [throw ratio](/glossary/throw-ratio/) on your model's spec sheet gives the exact figure."
+    },
+    {
+      "heading": "Why is there no sound from my Epson projector?",
+      "body": "Most Epson home cinema projectors are built to feed a separate sound system; EpiqVision models such as the LS800 have built-in speakers and **HDMI ARC**. Epson's no-sound steps for the LS800:\n\n1. Check the volume and **mute**.\n2. Set the HDMI source (streamer, console, Blu-ray player) to output **PCM**.\n3. Check **Sound Output** in the Sound menu.\n4. **For a soundbar over ARC:** use the **HDMI2 (ARC)** port, turn on **HDMI CEC** and **HDMI2 ARC** in Settings, and set Sound Output to **ARC/Optical (PCM)** or **ARC/Optical (Auto)**.\n\nThree limits catch people out. The projector's own speakers go **silent while audio is sent over ARC** (that is by design). ARC sends **no sound when the input is HDMI3 (Game)**. And ARC carries at most **5.1-channel** Dolby Digital or DTS from HDMI sources; the built-in Android TV apps send **2-channel PCM**. If your soundbar is silent, our [soundbar no sound over HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/) guide covers the soundbar side, and [eARC](/glossary/earc/) explains why some formats need eARC rather than ARC."
+    },
+    {
+      "heading": "Why is my Epson projector remote not working?",
+      "body": "Epson's checklist: fresh batteries in the right way round; stay within range (the Home Cinema 2350 remote works to **19.7 ft / 6 m**, within **±30°** side to side and **±15°** up and down); wait until warm-up or cool-down ends (the remote is ignored while the Status light flashes); check for a stuck button; and on Android TV models use the **projector** remote, not a generic Android TV one. Bright **fluorescent light or direct sunlight** on the sensor can also block it. If the remote fails but the projector's own buttons work, the remote is the problem; if neither works, the projector is still busy or faulty."
+    },
+    {
+      "heading": "How do you reset an Epson projector to factory settings?",
+      "body": "There are two levels.\n\n- **Settings reset (lamp models such as the 2350 and 5050UB):** Menu > **Reset > Reset All Config**. It restores picture and menu settings but keeps **Language, Lamp Hours, Memory and Panel Alignment**, so you do not lose your lamp count or saved picture memories.\n- **Full factory reset (EpiqVision Ultra LS800 and other Android TV models):** Home > Android TV settings > **Device Preferences > About > Factory reset > Erase everything**. This deletes installed apps and your Google sign-in, so use it last.\n\nReset after the cheaper fixes, not before: a reset does nothing for a clogged filter, a tired lamp or the wrong input."
+    },
+    {
+      "heading": "When should you contact Epson support?",
+      "body": "Stop troubleshooting and contact Epson when: the **Lamp and Temp lights are both solid orange** (internal error), the LS800's light **flashes orange** (laser, fan or sensor fault), the projector keeps overheating with clean vents and filter, or a light pattern is not in your guide.\n\n| Epson contact (US) | Detail |\n|---|---|\n| Support site | epson.com/support (manuals, drivers, warranty) |\n| Projector support | (562) 276-4394, Mon-Fri 7 AM-4 PM Pacific (Canada: (905) 709-3839) |\n| PrivateLine (in warranty) | (800) 637-7661 |\n\nWarranty length depends on the model: Epson's warranty documents give **two years** on the projector and **90 days** on the lamp for the Home Cinema 3200/3800, and **three years** for the Pro Cinema LS12000. Check the warranty card that came with yours. If you decide to replace it rather than repair it, compare current models in our [Epson projector review](/epson-projector-review/) and our [best projector for home theater](/best-projector-for-home-theater/) guide."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying a lamp for a Temp light",
+      "body": "A flashing orange **Temp** light means heat, not a dead lamp. Clear the vents and clean the filter first; only the **Lamp** light means the lamp."
+    },
+    {
+      "title": "Vacuuming or rinsing the filter",
+      "body": "Epson says to clean the vents with a soft brush or small vacuum but not to vacuum, rinse or blow canned air through the filter. Replace a filter that will not come clean."
+    },
+    {
+      "title": "Fixing a crooked picture with keystone first",
+      "body": "Keystone scales the image digitally and softens it. Square the projector to the screen and use lens shift where your model has it; keystone is the fallback."
+    },
+    {
+      "title": "Forgetting to reset lamp hours",
+      "body": "After a new lamp, run Reset > Reset Lamp Hours, or the replace-lamp warning returns and the counter no longer tells you when the next one is due."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my Epson projector on but not showing a picture?",
+      "a": "It is usually on the wrong input. Press Source (Source Search on the LS800) and choose your device's port, wake the source, take off the lens cover and check A/V Mute is off. On a laptop press Windows+P and choose Duplicate."
+    },
+    {
+      "q": "What does a flashing orange light on an Epson projector mean?",
+      "a": "On three-light models, a flashing orange Temp light means it is too hot (clear the vents, clean the filter) and a flashing orange Lamp light means the lamp needs replacing soon. On the single-light LS800, flashing orange is a laser, fan or sensor fault: unplug and call Epson."
+    },
+    {
+      "q": "How long does an Epson projector lamp last?",
+      "a": "Epson rates the Home Cinema 2350 lamp at up to about 4,500 hours in High or Standard mode and 7,500 hours in Low, and the 5050UB at about 3,500 hours (High) and 5,000 hours (ECO). Laser models such as the LS800 are rated at about 20,000 hours."
+    },
+    {
+      "q": "How do I reset my Epson projector?",
+      "a": "On lamp models open Menu > Reset > Reset All Config; it keeps Language, Lamp Hours, Memory and Panel Alignment. On Android TV models such as the LS800, Device Preferences > About > Factory reset erases everything, including apps and your Google sign-in."
+    },
+    {
+      "q": "Why does my Epson projector keep turning off?",
+      "a": "It is overheating. Leave it off about 5 minutes, then clear the vents (20 cm / 7.9 in from walls on the 2350, 30 cm on the exhaust side), clean the filter, cool the room and turn on High Altitude Mode if you live high up."
+    },
+    {
+      "q": "Why is there no sound from my Epson projector?",
+      "a": "Check volume and mute, set the source to PCM, and check Sound Output. With a soundbar on the LS800's HDMI2 (ARC) port, turn on HDMI CEC and HDMI2 ARC; the projector's speakers go silent by design, and ARC sends nothing from the HDMI3 (Game) input."
+    },
+    {
+      "q": "How do I clean an Epson projector filter?",
+      "a": "Clean the vents with a small computer vacuum or very soft brush. Epson says not to vacuum or rinse the filter and not to use canned air; replace it if it is torn or the dust will not come off."
+    }
+  ],
+  "related": [
+    "best-projector-for-home-theater",
+    "epson-projector-review",
+    "how-to-connect-projector-to-laptop",
+    "projector-throw-distance-chart",
+    "projector-screen-size-chart"
+  ],
+  "bottomLine": "An Epson projector that is not working is usually telling you why: **No Signal** means press Source and check the cable, an orange **Temp** light means clear the vents and clean the filter, and a flashing orange **Lamp** light means a new lamp (then reset the lamp hours). Use lens shift before keystone for a square picture, PCM for missing sound, and **Reset All Config** last. Lamp and Temp lights both solid orange means call Epson. If it is time to replace it, see our [best projector for home theater](/best-projector-for-home-theater/) picks.",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "note": "Published. Steps from Epson's user's guides for the Home Cinema 2350, Home Cinema 5050UB and EpiqVision Ultra LS800, and Epson's warranty documents."
+    }
+  ]
+}

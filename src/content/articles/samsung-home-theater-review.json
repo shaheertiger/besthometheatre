@@ -81,7 +81,7 @@
     },
     {
       "heading": "Where Does Samsung Fall Short?",
-      "body": "**No Dolby Vision on Samsung TVs.** Samsung uses HDR10+ instead. Content mastered in Dolby Vision plays in HDR10.\n\n**Patchy DTS history.** Samsung TVs dropped DTS decoding for several years, and passthrough support varies by model. Disc fans should connect players to the soundbar or receiver directly.\n\n**Best features need Samsung on both ends.** Q-Symphony and wireless Atmos do not work with other TV or soundbar brands.\n\n**Less multiroom.** Samsung bars support streaming and AirPlay on many models, but nothing close to Sonos's whole-home system.\n\n**Bass limits.** The included subs are good for soundbar systems, but a receiver with a dedicated 12-inch sub will dig deeper in large rooms. See our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide."
+      "body": "**No Dolby Vision on Samsung TVs.** Samsung uses HDR10+ instead. Content mastered in Dolby Vision plays in HDR10.\n\n**Patchy DTS history.** Samsung TVs dropped DTS decoding for several years, and passthrough support varies by model. Disc fans should connect players to the soundbar or receiver directly.\n\n**Best features need Samsung on both ends.** Q-Symphony and wireless Atmos do not work with other TV or soundbar brands.\n\n**Less multiroom.** Samsung bars support streaming and AirPlay on many models, but nothing close to Sonos's whole-home system.\n\n**Bass limits.** The included subs are good for soundbar systems, but a receiver with a dedicated 12-inch sub will dig deeper in large rooms. See our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide.\n\nIf a Samsung bar you own has no sound, our [Samsung soundbar not working](/samsung-soundbar-not-working/) guide walks through Anynet+, Sound Output, ID SET and the INIT reset."
     },
     {
       "heading": "Is Samsung Better Than Sonos, Sony or LG?",
@@ -147,7 +147,8 @@
   "related": [
     "best-soundbar-for-home-theater",
     "best-tv-for-home-theater",
-    "sony-home-theater-review"
+    "sony-home-theater-review",
+    "samsung-soundbar-not-working"
   ],
   "bottomLine": "The best home theater for a Samsung smart TV is the [HW-Q990F](/gear/samsung-hw-q990f/), which puts a bar, sub and up-firing rears with DTS:X in one box for less than rival systems; smaller rooms and budgets should choose the [HW-Q800F](/gear/samsung-hw-q800f/). If you are buying the TV too, the [S95F](/gear/samsung-s95f/) is the best Samsung for home theater and the [S90F](/gear/samsung-s90f/) is the value pick. Just remember the two catches, no Dolby Vision and patchy DTS on the TV side, and connect disc players to the soundbar or a receiver.\n\nIf the bar goes silent after setup, work through [our HDMI ARC and eARC fixes](/soundbar-no-sound-hdmi-arc-earc/).",
   "updates": [
