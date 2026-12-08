@@ -1,0 +1,119 @@
+{
+  "slug": "hdmi-port-not-working",
+  "kind": "guide",
+  "title": "HDMI Port Not Working on a TV or Receiver? 9 Fixes in Order",
+  "metaDescription": "9 fixes for an HDMI port not working: power-cycle everything for 60 sec, reseat or swap the cable, pick the right input, set the 4K port format, then reset.",
+  "h1": "HDMI Port Not Working? How to Fix It",
+  "keyword": "hdmi port not working",
+  "keywords": [
+    "hdmi port not working",
+    "hdmi no signal",
+    "tv hdmi port not working",
+    "hdmi port not working on receiver",
+    "hdmi works on one port but not another",
+    "hdmi no signal after update",
+    "how to fix hdmi port on tv",
+    "hdmi cable not working 4k"
+  ],
+  "hub": "guides",
+  "intro": "**Most HDMI ports that \"stop working\" are not broken: the TV and the source failed their handshake, the cable cannot carry the signal, or the port is set to the wrong format.** A full power-cycle of every device in the chain fixes a large share of \"No Signal\" screens, because HDMI devices exchange capability and copy-protection (HDCP) information each time they connect. The thing most people get wrong is blaming the port first, when the cheaper suspects are the cable and the settings.\n\nBelow are 9 fixes in order, a symptom table, the brand setting names (Samsung **Input Signal Plus** and **HDMI Delay**, LG **HDMI Ultra HD Deep Colour**, Sony **HDMI signal format**), cable requirements from HDMI Licensing, and how to tell a dead port. For no sound through ARC/eARC specifically, see [soundbar no sound through HDMI ARC or eARC](/soundbar-no-sound-hdmi-arc-earc/).",
+  "quickAnswer": "**Fixes in order:** 1) Turn off the TV, receiver/soundbar and source, **unplug all of them for 60 seconds**, then power on the TV first and the source last. 2) Reseat the cable at both ends. 3) Select the exact input (HDMI 1/2/3). 4) Try another cable: **Premium High Speed** (18 Gbps) for 4K60 HDR, **Ultra High Speed** (48 Gbps) for 4K120. 5) Try another port. 6) Set the port's enhanced format to match the source (Samsung Input Signal Plus, LG HDMI Ultra HD Deep Colour, Sony HDMI signal format). 7) Plug the source straight into the TV to rule out the receiver. 8) Update TV and receiver firmware. 9) Factory-reset, then contact the maker if the port still shows nothing with known-good gear.",
+  "sections": [
+    {
+      "heading": "1. How do you fix an HDMI port that is not working? 9 fixes in order",
+      "body": "1. **Power-cycle the whole chain.** Turn off the TV, any receiver or soundbar, and the source (console, streaming stick, cable box). Unplug all of them from the wall for **60 seconds**. Power on the TV first, then the receiver, then the source. This repeats the HDMI handshake. Samsung also tells owners to turn the TV off and on after connecting or disconnecting an HDMI cable.\n2. **Reseat the cable** firmly at both ends. HDMI plugs have no latch and work loose behind wall-mounted TVs.\n3. **Choose the right input.** The input name must match the numbered port on the back (HDMI 1, 2, 3). Some TVs hide inputs with nothing detected; plug in, then press Source/Input.\n4. **Swap the cable** for one you know works. For 4K60 HDR use a **Premium High Speed** cable (certified for **18 Gbps**); for 4K120 or 8K use an **Ultra High Speed** cable (up to **48 Gbps**).\n5. **Try a different port.** On many TVs only some ports support 4K120, eARC or enhanced formats.\n6. **Set the port's format** to match the source (section 3). An enhanced format on a device that cannot handle it, or a standard format on a 4K HDR source, can show no picture or a flashing one.\n7. **Remove the middle box.** Plug the source directly into the TV. If it works, the receiver or soundbar's HDMI pass-through or its settings are the problem (section 5).\n8. **Update firmware** on the TV, receiver and source, then power-cycle again.\n9. **Reset**, then call support. Use the TV's factory reset (you will lose settings and apps). If a known-good cable and source show nothing on one port but work on the others, the port is likely faulty."
+    },
+    {
+      "heading": "2. HDMI not working: symptom, cause and fix table",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| \"No Signal\" on every port | Source off, wrong input, handshake stuck | Fix 1, then fix 3 |\n| \"No Signal\" on one port only | Port format setting, bad cable, or faulty port | Fixes 4-6; test another device on that port |\n| Picture flashes on and off | Cable cannot carry the bandwidth, or HDCP handshake failing | Shorter or certified cable; Samsung HDMI Delay Slow 1/Slow 2; power-cycle |\n| Picture but no sound | TV or receiver audio output setting | See our [ARC/eARC no sound](/soundbar-no-sound-hdmi-arc-earc/) fixes |\n| 4K works but not HDR or 120 Hz | Port in standard format, or wrong cable | Enable the enhanced format on that port; Ultra High Speed cable |\n| Worked until a firmware update | Changed format or CEC settings | Recheck port format and HDMI-CEC; power-cycle |\n| Works direct to TV, not through receiver | Receiver pass-through, input assignment or its 4K/8K setting | Section 5 |\n| Laptop not detected | Laptop display output not switched | See [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/) for the display-mode keys |"
+    },
+    {
+      "heading": "3. Which TV settings stop an HDMI port from working?",
+      "body": "Every major TV brand has a per-port setting that switches the port into a higher-bandwidth mode for 4K60 HDR. It must match the device you plug in.\n\n- **Samsung:** **Input Signal Plus** (in External Device Manager) expands the port's signal range. Owners on Samsung's community forums report that turning it **off** on a port fed by a cable box fixed \"No Signal\". Samsung's own HDMI checklist adds **HDMI Delay** under **Settings > Support > Device Care > Self-Diagnosis > Signal Information**: **Slow 1** or **Slow 2** makes the TV wait longer before deciding there is no signal, which Samsung says can help with a low-quality cable (the delay also applies when you change source).\n- **LG:** **HDMI Ultra HD Deep Colour**, set per port. LG says **On** supports 4K at 60 Hz in 4:4:4, 4:2:2 and 4:2:0; **Off** supports 4K at 60 Hz in 4:2:0 only, and if the connected device does not support it, set it to **Off**. On 2022 webOS 6.0 models it is under **General > Devices > HDMI Settings**; on 2020 webOS 5.0 under **Picture > Additional Settings**.\n- **Sony:** **HDMI signal format** under External inputs: **Standard format** or **Enhanced format**. Sony says to use Enhanced only with compatible devices, that it needs a Premium High Speed cable for 4K high-quality signals, and that on some models Enhanced is offered only on **HDMI IN 2 and 3**; if picture or sound fails in Enhanced, use a port set to Standard.\n\nRule of thumb: turn the enhanced setting **on** for a 4K HDR console or streaming player, and **off** for older cable boxes, DVD players and some PCs."
+    },
+    {
+      "heading": "4. Is it the HDMI cable? What cable do you need?",
+      "body": "HDMI Licensing (HDMI LA) runs cable certification programmes with a scannable label on the box:\n\n| Cable label | Certified bandwidth | Use for |\n|---|---|---|\n| High Speed | 10.2 Gbps | 1080p, basic 4K30 |\n| **Premium High Speed** | **18 Gbps** | 4K60, HDR, BT.2020 |\n| **Ultra High Speed** | **48 Gbps** | 4K120, 8K60, HDMI 2.1 features |\n| Ultra96 (HDMI 2.2) | 96 Gbps | Future 4K240 / 8K sources |\n\nHDMI LA tests every length of a certified Premium or Ultra High Speed cable and requires the certification label, which you can check with its scanning app. Long uncertified cables are the usual culprit when a 4K HDR or 120 Hz source flickers or drops out while a 1080p source works. A cable that worked for years can still fail after a move: the plug's contacts wear and wall-mount bends damage the conductors."
+    },
+    {
+      "heading": "5. Why does HDMI work on the TV but not through my receiver or soundbar?",
+      "body": "The receiver sits in the middle of the handshake, so it has to support the source's format and pass it on. Check, in order:\n\n1. **Input assignment:** the receiver's input (for example \"Game\" or \"Media Player\") must be assigned to the HDMI socket you used.\n2. **4K/8K signal format:** most receivers have a setting like Denon's **4K/8K Signal Format** (Standard or Enhanced; Yamaha and others have an equivalent); set it to match the source and TV.\n3. **HDMI-CEC:** turn it **on** in both the TV and receiver (Samsung calls it **Anynet+**, LG **SIMPLINK**, Sony **BRAVIA Sync**). Samsung notes Anynet+ will not work while the TV is scanning channels or resetting.\n4. **4K120 sources** need a receiver with 4K/120 pass-through on that input. Our receiver data shows, for example, the [Denon AVR-X1800H](/gear/denon-avr-x1800h/) and [Yamaha RX-V6A](/gear/yamaha-rx-v6a/) both pass **8K/60 and 4K/120**, while the [Sony STR-DH590](/gear/sony-str-dh590/) passes **4K HDR** only.\n5. **Pull the power** on the receiver for 60 seconds, not just standby.\n\nIf a source works through one receiver input but not another, it is the input's setting, not the source. Our [best home theater receiver](/best-home-theater-receiver/) list notes each pick's HDMI inputs and 4K/120 support."
+    },
+    {
+      "heading": "6. How do you know if an HDMI port is actually broken?",
+      "body": "Treat a port as faulty only after a **known-good cable and a known-good source** fail on that port while working on the TV's other ports, and after a power-cycle and the format setting have been tried both ways. Other signs: the plug feels loose in that port only, or visible bent pins or debris inside it. Samsung TVs show the incoming signal under **Signal Information** in Self-Diagnosis; if that port never registers a signal from a device that works elsewhere, contact the manufacturer. A port failure on a TV in warranty is a repair claim; do not open the TV yourself."
+    },
+    {
+      "heading": "7. How do you fix HDMI on a projector?",
+      "body": "The same order applies: power-cycle, reseat, right input, cable, port. Projectors add two common causes: long cable runs to a ceiling mount (use a certified cable for the full length, or a certified active or optical cable for long runs) and a laptop that is not sending its display. See our [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/) guide and, for Epson models, [Epson projector not working](/epson-projector-not-working/). The projectors we rank are in the [best projector for home theater](/best-projector-for-home-theater/) guide."
+    },
+    {
+      "heading": "8. When should you call the TV or receiver maker?",
+      "body": "Call after fixes 1-9 fail with a known-good cable and source, when one port shows no signal from any device, after physical damage, or when the problem started right after a firmware update and a reset did not clear it. Have the model number, firmware version and which port fails ready. For the TVs we rank and their HDMI 2.1 and eARC support, see the [best TV for home theater](/best-tv-for-home-theater/) guide."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Pressing standby instead of unplugging",
+      "body": "Standby can leave the HDMI chip powered. Unplug every device for 60 seconds."
+    },
+    {
+      "title": "Blaming the port first",
+      "body": "Swap the cable and source before deciding the port is broken."
+    },
+    {
+      "title": "Using an uncertified cable for 4K120",
+      "body": "4K120 and 8K need an Ultra High Speed cable; look for the certification label."
+    },
+    {
+      "title": "Leaving enhanced format on for an old device",
+      "body": "Some older cable boxes and players show no picture with the enhanced setting on. Turn it off for that port."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does my TV say no signal when HDMI is plugged in?",
+      "a": "Usually the source is off, the TV is on the wrong input, or the handshake stalled. Unplug every device for 60 seconds, power the TV on first and the source last, and select the exact HDMI number."
+    },
+    {
+      "q": "Can an HDMI port go bad?",
+      "a": "Yes, but rarely. Suspect it only when a known-good cable and source fail on that port and work on the TV’s other ports."
+    },
+    {
+      "q": "How do I reset my HDMI port?",
+      "a": "There is no separate reset. Power-cycle the TV and connected devices for 60 seconds, toggle the port’s enhanced format setting, and update firmware; a factory reset is the last step."
+    },
+    {
+      "q": "Why does HDMI work on one port but not another?",
+      "a": "Ports differ: some support 4K120, eARC or enhanced formats and others do not, and the format setting is set per port."
+    },
+    {
+      "q": "What HDMI cable do I need for 4K?",
+      "a": "A certified Premium High Speed cable (18 Gbps) for 4K60 HDR, and an Ultra High Speed cable (48 Gbps) for 4K120 or 8K."
+    },
+    {
+      "q": "Why does HDMI not work through my receiver?",
+      "a": "Check the receiver’s input assignment and 4K/8K signal format, turn on HDMI-CEC on both devices, and confirm the receiver passes the source’s format."
+    },
+    {
+      "q": "Why does my HDMI keep cutting out?",
+      "a": "Most often the cable cannot carry the bandwidth or the HDCP handshake is failing. Try a certified cable and, on Samsung TVs, HDMI Delay Slow 1 or Slow 2."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "how-to-connect-projector-to-laptop",
+    "samsung-soundbar-not-working",
+    "best-home-theater-receiver"
+  ],
+  "bottomLine": "Unplug every device for **60 seconds**, reseat the cable, pick the right input, then swap in a certified cable (**18 Gbps** for 4K60 HDR, **48 Gbps** for 4K120) and try another port. Match the port's enhanced format to the source, take the receiver out of the chain to test, update firmware, and only then suspect the port. Our [best TV for home theater](/best-tv-for-home-theater/) guide notes each pick's HDMI 2.1 and eARC support.",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "updates": [
+    {
+      "date": "2026-12-08",
+      "note": "Published. Steps from Samsung's HDMI connection troubleshooting page, LG's HDMI Ultra HD Deep Colour help pages, Sony's BRAVIA help guide (HDMI signal format) and HDMI LA's cable certification pages; receiver pass-through from our spec data."
+    }
+  ]
+}
