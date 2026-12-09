@@ -1,0 +1,122 @@
+{
+  "slug": "how-to-set-up-sonos-amp",
+  "kind": "guide",
+  "title": "How to Set Up a Sonos Amp: TV, Speakers and Sub in 5 Steps",
+  "metaDescription": "Set up a Sonos Amp in 5 steps: 4-8 ohm speakers on the terminals, HDMI to the TV's ARC port, a powered sub on the RCA out, then the app. 125 W into 8 ohms.",
+  "h1": "How to Set Up a Sonos Amp With a TV and Speakers",
+  "keyword": "how to set up sonos amp",
+  "keywords": [
+    "how to set up sonos amp",
+    "sonos amp",
+    "sonos amp setup",
+    "sonos amp tv setup",
+    "sonos amp speakers",
+    "sonos amp impedance",
+    "sonos amp subwoofer",
+    "sonos amp surround speakers",
+    "sonos amp hdmi arc",
+    "sonos amp 4 ohm speakers"
+  ],
+  "hub": "guides",
+  "intro": "**A Sonos Amp turns a pair of ordinary passive speakers into a Sonos TV system: it is a 2-channel, 125 W-per-channel amplifier (into 8 ohms) with an HDMI ARC input for the TV and an RCA output for a powered subwoofer.** Sonos's Amp guide sets two hard limits before you buy speakers for it: do not connect speakers rated below **4 ohms**, and use speakers rated for at least **125 W at 8 ohms** or **200 W at 4 ohms**.\n\nBelow are the 5 setup steps from Sonos's guide, a speaker-matching table, how to wire two pairs, the speaker wire to use, where a subwoofer plugs in, and the three home theater roles an Amp can play (TV fronts, surrounds for a Sonos soundbar, or a stereo with a turntable). Facts come from the Amp product guide on sonos.com; we have not set one up hands-on. If you are choosing between an Amp and a full receiver, our [best home theater amplifier](/best-home-theater-amplifier/) guide covers the multichannel options.",
+  "quickAnswer": "**Sonos Amp setup in 5 steps:** (1) check the speakers are **4-8 ohms** and rated **125 W+ at 8 ohms** (200 W+ at 4 ohms); (2) wire them to the Amp's terminals with banana plugs; (3) plug in power; (4) connect HDMI to the TV's **HDMI ARC** port (or use the optical adapter if the TV has none); (5) finish in the **Sonos app**. A powered subwoofer goes on the **RCA sub out**; the Amp detects it and sets the crossover automatically.",
+  "sections": [
+    {
+      "heading": "How do you set up a Sonos Amp? 5 steps",
+      "body": "From Sonos's Amp guide:\n\n1. **Check the speakers.** Each must be rated at least **125 W at 8 ohms** or **200 W at 4 ohms**, and never below **4 ohms**. The rating is on the speaker's back label or spec sheet.\n2. **Wire the speakers.** Attach speaker wire to the banana plugs and insert them into the matching terminals on the Amp: red to red (+), black to black (-), left to left, right to right.\n3. **Plug in power.**\n4. **Connect the TV.** Run an HDMI cable from the Amp's HDMI ARC port to the TV's **HDMI ARC** port. If your TV has no ARC port, Sonos says you need the **optical adapter**, which plugs into the TV's optical digital out.\n5. **Finish in the Sonos app.** Add the Amp as a new product; the app walks you through the TV connection and remote.\n\nThen turn on **HDMI-CEC** on the TV (Anynet+, SimpLink, BRAVIA Sync and the other brand names are in our [HDMI ARC/eARC fix guide](/soundbar-no-sound-hdmi-arc-earc/)) and set the TV's sound output to the external speaker so the TV remote controls the Amp's volume."
+    },
+    {
+      "heading": "What speakers work with a Sonos Amp? Impedance and power table",
+      "body": "| Speaker rating | Works with Sonos Amp? | Sonos's power rule |\n|---|---|---|\n| 8 ohms | Yes | Speaker rated **125 W or more** |\n| 6 ohms | Yes (between Sonos's 4-ohm floor and 8 ohms) | Use the 8-ohm rule as a minimum |\n| 4 ohms | Yes, the minimum | Speaker rated **200 W or more** |\n| Below 4 ohms | **No** | \"Do not connect speakers rated at less than 4 ohm\" |\n| Two pairs of 8-ohm speakers in parallel | Yes (Sonos supports it) | Each channel then sees **4 ohms** (two 8-ohm loads in parallel) |\n\nThe power figure on a speaker is how much it can take, not how much it needs. The number that decides how loud a speaker plays on the Amp is **sensitivity**: an 86 dB speaker needs about 4x the power of a 92 dB speaker for the same volume (the maths is in our [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/) and the [speaker sensitivity](/glossary/speaker-sensitivity/) glossary entry)."
+    },
+    {
+      "heading": "How do you connect two pairs of speakers to a Sonos Amp?",
+      "body": "Sonos's guide: \"Two pairs of 8 ohm speakers wired in parallel are also supported.\" Parallel means both speakers on a channel connect to the same two terminals: both positives to + and both negatives to -.\n\n- Two **8-ohm** speakers in parallel present **4 ohms**, which is the Amp's floor. So only do this with 8-ohm speakers.\n- Two **6-ohm** or **4-ohm** speakers in parallel drop below 4 ohms (3 ohms and 2 ohms) and break Sonos's rule.\n- With four speakers sharing the Amp's power, each gets less, so pick efficient speakers.\n\nCommon uses: in-ceiling speakers in two rooms, or two in-wall pairs in an open-plan space. For in-wall and in-ceiling models, see our [best in-wall speakers for home theater](/best-in-wall-speakers-for-home-theater/) guide."
+    },
+    {
+      "heading": "What speaker wire should you use with a Sonos Amp?",
+      "body": "Sonos only says to \"use high-quality speaker wire\". Gauge depends on run length and impedance; from our [speaker wire gauge chart](/speaker-wire-gauge-chart/) (copper, 5% rule):\n\n| One-way run | 8-ohm speakers | 4-ohm load (incl. two 8-ohm pairs in parallel) |\n|---|---|---|\n| Up to 31 ft | 18 AWG | 16 AWG covers 25 ft; use 14 AWG to 40 ft |\n| Up to 50 ft | 16 AWG | 12 AWG (63 ft) |\n| Up to 79 ft | 14 AWG | 10 AWG (100 ft) |\n| Up to 126 ft | 12 AWG | Move the Amp closer |\n\nInside walls, use wire rated **CL2 or CL3**. The Amp's terminals take banana plugs, which keeps the strands from shorting."
+    },
+    {
+      "heading": "How do you add a subwoofer to a Sonos Amp?",
+      "body": "The Amp has a dedicated **subwoofer output**. Sonos: \"Connect a powered subwoofer to this output using a standard RCA cable.\" The Amp detects the connection and **adjusts the crossover automatically**, sending the deep bass to the sub and the rest to your speakers.\n\n- The sub must be **powered** (its own amplifier). A passive subwoofer will not work on an RCA line output.\n- Set the sub's own low-pass dial to its highest setting or LFE/bypass so it does not fight the Amp's crossover.\n- Start with the sub in a front corner, then use the crawl method in our [subwoofer placement guide](/subwoofer-placement-guide/) to find the smoothest bass at your seat.\n\nFor which subs suit a two-channel TV system, see our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) picks."
+    },
+    {
+      "heading": "Can a Sonos Amp be used for home theater surround sound?",
+      "body": "Sonos's guide lists three uses:\n\n| Role | How | What you get |\n|---|---|---|\n| **TV front speakers** | Amp on the TV's HDMI ARC, a pair of passive speakers | \"Two front audio channels\" for TV sound, plus a sub on the RCA out |\n| **Surrounds** | Amp plus passive speakers, added to a Sonos home theater speaker already on the TV | Rear channels for a Sonos soundbar system |\n| **Music** | A turntable or player on the **analogue RCA line-in**, chosen under Line-In in the Sonos app | Stereo playback that can be grouped with other Sonos rooms |\n\nWhat it is not: a multichannel receiver. One Amp drives **two channels**, with no centre channel output, so a TV-only Amp setup is stereo (plus sub). For a real 5.1 or Atmos system with a centre speaker, use an AV receiver; see our [best home theater receiver](/best-home-theater-receiver/) picks and the [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/). For the all-Sonos route (soundbar, Sub, Era rears), see our [Sonos home theater setup](/sonos-home-theater-review/) guide and [how much a Sonos surround system costs](/how-much-does-a-sonos-surround-system-cost/)."
+    },
+    {
+      "heading": "What ports does the Sonos Amp have?",
+      "body": "From the Amp guide on sonos.com:\n\n| Port | Use |\n|---|---|\n| HDMI ARC | TV connection (optical via adapter if the TV has no ARC) |\n| Speaker terminals | Left and right passive speakers, banana plugs |\n| Subwoofer out (RCA) | Powered subwoofer, automatic crossover |\n| Analogue audio in (RCA) | Turntable (with a phono preamp if it has none built in), CD player, other line sources |\n| 2 x Ethernet | Wired network; optional |\n| Join button | Pairing during setup |\n| AC power | Supplied cord only |"
+    },
+    {
+      "heading": "Why is my Sonos Amp not playing TV sound?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Silent from the TV | HDMI in a standard TV input | Move it to the TV's HDMI ARC port |\n| Silent after setup | TV still using its own speakers | Set the TV sound output to external; turn on CEC |\n| Silent on optical | TV sending a format the link cannot carry | Set the TV's digital audio output to PCM |\n| One speaker silent | Loose banana plug or swapped wire | Reseat plugs; check red to red, black to black |\n| Thin bass, no sub | Sub not powered or low-pass set low | Power the sub; set its dial to max/LFE |\n| Shuts off at high volume | Load below 4 ohms (e.g. 6-ohm speakers in parallel) | Rewire to one pair, or use 8-ohm pairs |\n\nThe Amp's factory reset uses the **Join** button, the same as the Arc and Beam: steps in our [Sonos soundbar not working](/sonos-soundbar-not-working/) guide."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Wiring 4- or 6-ohm speakers in parallel",
+      "body": "Two pairs in parallel are only supported with 8-ohm speakers. Anything lower drops each channel below the Amp's 4-ohm floor."
+    },
+    {
+      "title": "Expecting a centre channel",
+      "body": "The Amp has two channels. For dialogue from a centre speaker and 5.1, use an AV receiver."
+    },
+    {
+      "title": "Using a passive subwoofer",
+      "body": "The sub out is an RCA line output. It needs a powered subwoofer."
+    },
+    {
+      "title": "Plugging into any HDMI port",
+      "body": "Only the TV port labelled ARC sends sound out. Other HDMI ports are inputs."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I set up my Sonos Amp?",
+      "a": "Wire 4-8 ohm speakers to the terminals, plug in power, connect HDMI to the TV's ARC port (or the optical adapter), then finish setup in the Sonos app."
+    },
+    {
+      "q": "How many watts is the Sonos Amp?",
+      "a": "Sonos rates it at 125 W per channel into 8 ohms, two channels, Class-D."
+    },
+    {
+      "q": "Can the Sonos Amp drive 4-ohm speakers?",
+      "a": "Yes. Sonos sets 4 ohms as the minimum and asks for speakers rated at least 200 W at 4 ohms. Do not go below 4 ohms."
+    },
+    {
+      "q": "Can I connect 4 speakers to a Sonos Amp?",
+      "a": "Yes, two pairs of 8-ohm speakers wired in parallel are supported. Each channel then sees 4 ohms, the Amp's minimum."
+    },
+    {
+      "q": "Does the Sonos Amp have a subwoofer output?",
+      "a": "Yes. Connect a powered sub with an RCA cable; the Amp detects it and sets the crossover automatically."
+    },
+    {
+      "q": "Can a Sonos Amp be used as surrounds?",
+      "a": "Yes. Sonos says an Amp with passive speakers can add surround sound to a Sonos home theater speaker already connected to the TV."
+    },
+    {
+      "q": "Does the Sonos Amp need HDMI ARC?",
+      "a": "For TV sound, HDMI ARC is the main connection. Without ARC, Sonos says to use the optical adapter on the TV's optical output."
+    }
+  ],
+  "related": [
+    "best-home-theater-amplifier",
+    "receiver-power-speaker-impedance-chart",
+    "speaker-wire-gauge-chart",
+    "sonos-home-theater-review",
+    "subwoofer-placement-guide",
+    "how-to-connect-sonos-arc-to-tv"
+  ],
+  "bottomLine": "Set up a Sonos Amp by matching the speakers first (**4-8 ohms**, rated **125 W at 8 ohms** or **200 W at 4 ohms**), then wire, power, HDMI to the TV's **ARC** port and finish in the Sonos app. Add a powered sub on the RCA out and the Amp sets the crossover itself. It is a great two-channel TV and music amp, not a surround receiver: for 5.1 or Atmos with a centre speaker, see our [best home theater amplifier](/best-home-theater-amplifier/) and receiver guides.",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "note": "Published. Power, impedance, ports, sub output and setup steps from the Sonos Amp product guide on sonos.com; wire gauges from our speaker wire gauge chart."
+    }
+  ]
+}

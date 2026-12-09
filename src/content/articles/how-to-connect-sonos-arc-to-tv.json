@@ -1,0 +1,122 @@
+{
+  "slug": "how-to-connect-sonos-arc-to-tv",
+  "kind": "guide",
+  "title": "How to Connect a Sonos Arc to a TV: HDMI eARC in 6 Steps",
+  "metaDescription": "Connect a Sonos Arc to a TV in 6 steps: HDMI into the TV port marked ARC or eARC, turn on HDMI-CEC, finish in the Sonos app. No ARC? Use the optical adapter.",
+  "h1": "How to Connect a Sonos Arc to a TV",
+  "keyword": "how to connect sonos arc to tv",
+  "keywords": [
+    "how to connect sonos arc to tv",
+    "sonos arc setup",
+    "sonos arc ultra setup",
+    "connect sonos arc ultra to tv",
+    "sonos arc hdmi arc or earc",
+    "sonos arc optical adapter",
+    "sonos arc no ARC port",
+    "sonos arc dolby atmos not working",
+    "sonos arc tv remote setup",
+    "sonos beam connect to tv"
+  ],
+  "hub": "guides",
+  "intro": "**A Sonos Arc connects to a TV with one HDMI cable, and it has to go into the one TV port labelled ARC or eARC.** Sonos's own guide is blunt about it: plug the soundbar into a standard HDMI port \"and you won't hear any sound.\" The same rule applies to the [Sonos Arc Ultra](/gear/sonos-arc-ultra/) and the [Sonos Beam (Gen 2)](/gear/sonos-beam-gen-2/), which also connect over HDMI eARC.\n\nBelow are the 6 steps in order, the TV settings that matter (HDMI-CEC and the audio output), what to do if your TV has no ARC port (Sonos's optical adapter, and what you give up), how to check that Dolby Atmos is actually arriving, and the fixes when the Arc is connected but silent. Every step comes from Sonos's \"Set up your Sonos Arc\" support article and the Arc product guide on sonos.com; we have not set one up hands-on for this guide. If you are still deciding which Sonos bar to buy, our [Sonos home theater setup](/sonos-home-theater-review/) guide compares the Arc Ultra, Beam and Ray.",
+  "quickAnswer": "**Plug the Arc's HDMI cable into the TV port marked ARC or eARC, plug the Arc into power, open the Sonos app (iOS or Android, not the old S1 Controller) and follow the setup.** Turn on **HDMI-CEC** in the TV's settings so the TV remote controls volume. If the TV has no ARC/eARC port, attach Sonos's **optical adapter** to the HDMI cable and plug it into the TV's optical digital OUT: you get sound, but no Dolby Atmos and no voice control of the TV's power.",
+  "sections": [
+    {
+      "heading": "How do you connect a Sonos Arc to a TV? 6 steps",
+      "body": "1. **Find the TV's ARC or eARC port.** Sonos: \"Look for a port labeled ARC, eARC, or ARC/eARC.\" Most TVs have only one, and the label is printed next to the port or in the TV manual. The other HDMI ports are inputs and will not send sound back to the bar.\n2. **Plug the Arc into power.** Sonos's guide says to use only the supplied power cord; it warns that a third-party cord voids the warranty.\n3. **Connect the HDMI cable** from the Arc's HDMI port to the TV's ARC/eARC port. Keep the optical adapter nearby in case you need it (step 6 of the troubleshooting list below).\n4. **Open the Sonos app** on iOS or Android. Sonos: \"Your Arc needs to be set up using the Sonos app before it can play TV audio.\" The Arc is **not compatible with the Sonos S1 Controller app**.\n5. **Add the Arc.** New system: choose *Speaker or component*, sign in or create a Sonos account, then select *Add* on the pop-up that shows your Arc. Existing system: *Settings > Add Speaker or Component*. The app tells you which cable and port to use and walks you through remote setup.\n6. **Turn on HDMI-CEC on the TV** (see the brand names below) and set the TV's sound output to the external speaker or receiver. Then play something from a built-in TV app to confirm sound.\n\nThe Arc has an optional **Ethernet** port for a wired connection to your router; you do not need it if your Wi-Fi reaches the TV."
+    },
+    {
+      "heading": "Should the Sonos Arc go in the HDMI ARC or eARC port?",
+      "body": "Use **whichever one your TV has**: Sonos accepts ARC, eARC or ARC/eARC. The difference is what the TV can send:\n\n| TV port | What reaches the Arc | Dolby Atmos |\n|---|---|---|\n| **eARC** (HDMI 2.1 TVs) | Dolby Digital Plus, Dolby TrueHD and multichannel PCM | Yes, from streaming apps and from lossless sources such as a 4K Blu-ray player plugged into the TV |\n| **ARC** | Compressed formats such as Dolby Digital Plus | Yes, from streaming apps (Atmos inside Dolby Digital Plus); not lossless TrueHD Atmos |\n| **Optical** (via adapter) | Stereo PCM or compressed 5.1 | **No** (Sonos: Atmos needs the HDMI ARC input) |\n\nIf your TV has both a plain HDMI ARC label and an eARC setting in its menus, use that port and switch the eARC mode on in the TV's sound settings; many TVs ship with it off. More on the difference in our [eARC explainer](/glossary/earc/)."
+    },
+    {
+      "heading": "What is HDMI-CEC called on my TV, and why does the Sonos Arc need it?",
+      "body": "Sonos says the TV \"needs to have HDMI-CEC enabled\" for the Arc's voice commands to turn the TV on and off and change volume, and CEC is also what lets the TV's own remote control the Arc. Each brand gives it a different name:\n\n| TV brand | Setting name |\n|---|---|\n| Samsung | Anynet+ (HDMI-CEC) |\n| LG | SimpLink (HDMI-CEC) |\n| Sony | BRAVIA Sync / Control for HDMI |\n| Vizio | CEC |\n| TCL / Roku TV | HDMI-CEC / T-Link; on Roku TV, *Control other devices (CEC)* |\n| Hisense | CEC Function |\n| Philips | EasyLink |\n\nWhile you are in the TV's sound menu, set the speaker output to the external audio system (names include *Receiver*, *HDMI ARC*, *Audio System* or *External Speaker*) and turn the TV's built-in speakers off."
+    },
+    {
+      "heading": "How do you connect a Sonos Arc to a TV with no HDMI ARC port?",
+      "body": "Use Sonos's **optical adapter**. Sonos's Arc guide: attach the optical adapter to the HDMI cable and connect it to the TV's **optical digital OUT** port, lining up the D-shaped connector correctly so you do not damage it. Then set the TV's digital audio output to optical (often *Digital Audio Out*) and, if the Arc is silent, to **PCM**.\n\nWhat you lose over optical, from Sonos's support article:\n\n- **No Dolby Atmos.** \"Arc must be connected to your TV's HDMI-ARC input to play Dolby Atmos content.\"\n- **No voice control of the TV's power.** \"Voice commands for turning the TV on and off will not work if Arc is connected via optical adapter.\"\n- **No CEC volume control from the TV remote.** Teach the Arc your TV remote's IR volume buttons in the Sonos app instead (remote setup can be redone at any time).\n\nIf your TV has neither ARC nor optical out, the Arc is the wrong bar for it. Our [best sound bars for TV](/best-sound-bars-for-tv/) guide lists which bars take HDMI ARC, eARC, optical or analogue inputs."
+    },
+    {
+      "heading": "How do you know if Dolby Atmos is working on a Sonos Arc?",
+      "body": "Sonos: \"If Arc is receiving an Atmos signal, we will display that within the Sonos App.\" Open the app's Now Playing screen while an Atmos title plays; if it shows Dolby Digital Plus or Dolby Atmos you are set. If it shows Stereo or PCM:\n\n1. Confirm the Arc is on HDMI ARC/eARC, not the optical adapter.\n2. Set the TV's digital audio output to **Auto**, **Bitstream** or **Passthrough**, not PCM.\n3. Turn on the TV's eARC mode if it has one.\n4. Check the streaming app's own audio setting and that your plan includes Atmos.\n5. For a 4K Blu-ray player or games console plugged into the TV, you need **eARC**: plain ARC cannot pass lossless TrueHD Atmos.\n\nThe Arc Ultra and the original Arc decode Dolby Atmos but **not DTS:X** (our [Arc Ultra spec sheet](/gear/sonos-arc-ultra/) lists \"no DTS:X\"); set Blu-ray players to send Dolby or PCM. Where Atmos height speakers would sit in a full system is in our [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/)."
+    },
+    {
+      "heading": "Why is my Sonos Arc connected but not playing TV sound?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| No sound at all | Cable in a standard HDMI input | Move it to the port marked ARC/eARC |\n| No sound after setup | Arc not finished in the Sonos app | Complete setup in the current Sonos app; S1 Controller cannot set up an Arc |\n| Sound from TV apps only, not a console or player | Format the TV cannot pass over ARC | Set TV audio out to Auto or PCM; use eARC for lossless formats |\n| TV remote does not change volume | CEC off, or remote not learned | Turn on CEC; redo remote setup in the app |\n| Sound drops or the TV loses the Arc | CEC handshake | Unplug TV and Arc for a minute, power the Arc first, then the TV; try another HDMI cable |\n| Silent on optical | TV sending a format the adapter path cannot carry | Set the TV's digital audio output to PCM |\n\nIf none of that works, go to our [Sonos soundbar not working](/sonos-soundbar-not-working/) guide for the status lights, restart and factory reset steps, or the brand-by-brand [soundbar no sound over HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/) checklist. If the TV shows no picture from other devices either, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "What else should you set up after connecting a Sonos Arc?",
+      "body": "- **Trueplay.** Sonos's guide says Trueplay \"measures how sound reflects off walls, furnishings, and other surfaces in a room\"; advanced tuning takes about 5 minutes and needs an iPhone or iPad. Our Arc Ultra product data also lists a quick tune that uses the bar's own microphones.\n- **TV remote.** Done during setup; you can program a different remote at any time.\n- **Voice.** The Arc has a microphone array for voice control; the Arc SL has no microphone, so voice services cannot be set up on it.\n- **Sub and surrounds.** Add a [Sonos Sub 4](/gear/sonos-sub-4/) and two [Era 100](/gear/sonos-era-100/) speakers wirelessly from the same app. What each step adds to the bill is in [how much a Sonos surround system costs](/how-much-does-a-sonos-surround-system-cost/).\n- **Placement.** Sonos's guide lists the Arc's drivers as eight woofers and three tweeters, and it fires sound upward for Atmos height, so do not put it inside a cabinet or under a shelf that blocks the top."
+    },
+    {
+      "heading": "Is the Sonos Arc Ultra or Beam set up the same way?",
+      "body": "Yes. The [Arc Ultra](/gear/sonos-arc-ultra/) and [Beam (Gen 2)](/gear/sonos-beam-gen-2/) both use a single HDMI eARC port with optical via Sonos's adapter, the same Sonos app setup and the same CEC rules. Two differences matter:\n\n- The **Arc Ultra** adds Bluetooth, and its factory reset uses the Bluetooth button rather than the Join button (steps in our [Sonos soundbar not working](/sonos-soundbar-not-working/) guide).\n- The **[Sonos Ray](/gear/sonos-ray/)** has **no HDMI at all**: it connects by optical cable only, so it never plays Atmos. Plug it into the TV's optical out and set the TV to PCM if it is silent.\n\nBest Buy also listed a Sonos **Beam Ultra** (7.1.2) on 9 Dec 2026; it is not in our product data yet, so check Sonos's own guide for its ports.\n\nStill deciding? [Is Sonos worth it](/is-sonos-worth-it/) weighs the price against rival bars, and our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide ranks the Arc Ultra against Bose, Samsung and Sony."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using any free HDMI port",
+      "body": "Only the port labelled ARC or eARC sends sound to the bar. Sonos: in a standard HDMI port \"you won't hear any sound.\""
+    },
+    {
+      "title": "Setting up with the S1 Controller app",
+      "body": "The Arc is not compatible with the Sonos S1 Controller. Use the current Sonos app for iOS or Android."
+    },
+    {
+      "title": "Leaving the TV on PCM after fixing silence",
+      "body": "PCM is a good test setting, but it turns off Dolby Atmos. Switch the TV back to Auto or Bitstream once sound works."
+    },
+    {
+      "title": "Expecting Atmos over optical",
+      "body": "Sonos says Atmos needs the HDMI ARC input. The optical adapter gives sound, not Atmos, and no voice power control of the TV."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I connect my Sonos Arc to my TV?",
+      "a": "Plug the HDMI cable into the TV port marked ARC or eARC, plug the Arc into power, then finish setup in the Sonos app and turn on HDMI-CEC on the TV."
+    },
+    {
+      "q": "Does the Sonos Arc need HDMI ARC or eARC?",
+      "a": "Either works. eARC also carries lossless Dolby TrueHD Atmos from a Blu-ray player or console plugged into the TV; ARC carries Atmos from streaming apps."
+    },
+    {
+      "q": "Can I connect a Sonos Arc without HDMI ARC?",
+      "a": "Yes, with Sonos's optical adapter on the TV's optical digital out. You get sound, but no Dolby Atmos and no voice control of the TV's power."
+    },
+    {
+      "q": "Why is my Sonos Arc not playing TV sound?",
+      "a": "Usually the cable is in a standard HDMI port, setup is not finished in the Sonos app, or HDMI-CEC is off. Move the cable to ARC/eARC, finish setup, turn on CEC."
+    },
+    {
+      "q": "Does the Sonos Arc come with an HDMI cable?",
+      "a": "Sonos's setup article says to keep the included HDMI cable and optical audio adapter ready, so the original Arc ships with both. Check the box list for the Arc Ultra."
+    },
+    {
+      "q": "Can I set up a Sonos Arc with the S1 app?",
+      "a": "No. Sonos says the Arc is not compatible with the Sonos S1 Controller app; use the current Sonos app on iOS or Android."
+    },
+    {
+      "q": "Does the Sonos Arc play DTS?",
+      "a": "Our Arc Ultra spec sheet lists Dolby Atmos but no DTS:X. Set Blu-ray players and consoles to send Dolby or PCM to it."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "sonos-home-theater-review",
+    "sonos-soundbar-not-working",
+    "how-much-does-a-sonos-surround-system-cost",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "is-sonos-worth-it"
+  ],
+  "bottomLine": "Connecting a Sonos Arc takes one cable in the right port: the TV's **ARC or eARC** HDMI port, then setup in the current Sonos app and **HDMI-CEC** on. eARC is best if you have it; optical works as a fallback but drops Dolby Atmos. If it still will not play, work through our [Sonos soundbar not working](/sonos-soundbar-not-working/) fixes, and if you are still shopping, start with our [best soundbar for home theater](/best-soundbar-for-home-theater/) picks.",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "note": "Published. Steps from Sonos's \"Set up your Sonos Arc\" support article and the Arc product guide on sonos.com; port and format facts from our Sonos product data."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "acoustic-panel-placement-guide",
+  "kind": "guide",
+  "title": "Acoustic Panel Placement: Where to Put Panels, With a Chart",
+  "metaDescription": "Put 2 acoustic panels on each side wall first, at the reflection points about 2-3 ft and 5-8 ft from the speakers (see chart), then the ceiling and corners.",
+  "h1": "Acoustic Panel Placement for a Home Theater",
+  "keyword": "acoustic panel placement",
+  "keywords": [
+    "acoustic panel placement",
+    "where to put acoustic panels",
+    "acoustic panels for walls",
+    "acoustic wall panels home theater",
+    "first reflection points",
+    "mirror trick acoustic panels",
+    "acoustic ceiling panels placement",
+    "how many acoustic panels do i need",
+    "acoustic panel height",
+    "bass trap placement"
+  ],
+  "hub": "guides",
+  "intro": "**Put acoustic panels on the first reflection points first: the spots on each side wall where sound from a front speaker bounces straight to your seat.** In a typical living room they sit about **2-3 ft** and **5-8 ft** from the speakers along each side wall (chart below). GIK Acoustics, a panel maker, calls this the next step after fixing your seating position, \"typically followed by treating the ceiling and corners\", because those early bounces arrive a few milliseconds after the direct sound and blur it (comb filtering).\n\nThis guide gives the order to treat a home theater, a reflection-point chart worked out from your room width and seat distance, the mirror trick to check it, panel height and thickness, and the common mistakes. The chart is plain geometry (the mirror-image method); thickness advice is GIK's. We have not measured a room for this guide. For the rest of the room (carpet, paint, lighting, soundproofing), see [home theater room design](/home-theater-room-design/).",
+  "quickAnswer": "**Order:** (1) side-wall first reflection points, 2 per wall (one for each front speaker); (2) the ceiling between the speakers and the seats; (3) corners, with thick bass traps; (4) the wall behind the seats. **Where on the side wall:** for a seat centred in a 14 ft wide room, 10 ft from speakers that stand 2 ft off the side walls, about **2.2 ft** and **6.3 ft** from the speakers. **Height:** centre the panel on seated ear height. **Thickness:** GIK says 2-inch panels are the usual choice for reflection points; 4-inch adds bass trapping.",
+  "sections": [
+    {
+      "heading": "Where should acoustic panels go in a home theater? The order",
+      "body": "| Priority | Where | Why | Typical panel |\n|---|---|---|---|\n| 1 | **Side-wall first reflection points**, two per wall | The strongest early reflections reach your ears from here | 2-inch panels |\n| 2 | **Ceiling** between speakers and seats (a \"cloud\") | Same effect, from above | 2-inch, hung or surface-mounted |\n| 3 | **Corners** | Bass builds up in corners | 4-inch or thicker bass traps |\n| 4 | **Rear wall** behind the seats | Stops slap-back echo off the back wall; absorption or diffusion | 2-4 inch, or diffusers in larger rooms |\n| 5 | **Front wall** behind the speakers | Helps where the screen wall is bare drywall | 2-4 inch |\n\nGIK's sequence is seating position first, then first reflections, then ceiling and corners \"depending on what the room may need\". Fix the seat first: moving your chair off the exact middle of the room length often does more for bass than any panel."
+    },
+    {
+      "heading": "Where are the first reflection points? Chart by room width and seat distance",
+      "body": "Assumptions: front left and right speakers stand **2 ft from the side walls**, the main seat is **centred** between the side walls, and the distance is measured from the speakers' front edge toward the seat. Each wall has two points: the **near** one reflects the speaker on that side, the **far** one reflects the opposite speaker.\n\n| Room width | Seat distance from speakers | Near point (from the speaker line) | Far point (from the speaker line) |\n|---|---|---|---|\n| 12 ft | 8 ft | **2 ft** | **5 ft** |\n| 12 ft | 10 ft | **2.5 ft** | **6.3 ft** |\n| 12 ft | 12 ft | **3 ft** | **7.5 ft** |\n| 14 ft | 8 ft | **1.8 ft** | **5.1 ft** |\n| 14 ft | 10 ft | **2.2 ft** | **6.3 ft** |\n| 14 ft | 12 ft | **2.7 ft** | **7.6 ft** |\n| 16 ft | 8 ft | **1.6 ft** | **5.1 ft** |\n| 16 ft | 10 ft | **2 ft** | **6.4 ft** |\n| 16 ft | 12 ft | **2.4 ft** | **7.6 ft** |\n\n**Formula** (mirror-image method): distance along the wall = seat distance x s / (s + l), where *s* is the speaker's distance from that side wall and *l* is the listener's distance from the same wall. For the far speaker, *s* is the room width minus 2 ft.\n\nExample: a 14 ft room, seat 10 ft back: near point = 10 x 2 / (2 + 7) = **2.2 ft**; far point = 10 x 12 / (12 + 7) = **6.3 ft**. A 2 x 4 ft panel turned on its side and centred on each point covers it, with room for small errors."
+    },
+    {
+      "heading": "What if you have more than one seat? Reflection zones",
+      "body": "A panel centred for the middle seat misses the outer seats. Move the seat 2 ft toward the left wall and the left wall's points move: in a 14 ft room with the seat 10 ft back, the near point goes from **2.2 ft to 2.9 ft** and the far point from **6.3 ft to 7.1 ft**; move it 2 ft the other way and they shift to **1.8 ft and 5.7 ft**.\n\nSo for a row of three seats about 2 ft apart, treat a **zone** on each wall rather than a point: roughly **1.8-2.9 ft** and **5.7-7.1 ft** from the speakers in that example, which is two 2 ft wide panels per zone, or one 4 ft panel turned horizontally. GIK makes the same point: talking about a single \"first reflection point\" can be misleading, and in larger rooms they suggest diffusion or hybrid panels across early-reflection zones. For seat spacing and riser layout, see our [home theater seating](/best-home-theater-seating/) guide."
+    },
+    {
+      "heading": "How do you find reflection points with the mirror trick?",
+      "body": "GIK's method needs a helper, a mirror and a marker:\n\n1. Sit in the main seat with your head where it is when you watch.\n2. Your helper holds a mirror flat against the side wall at speaker height and slides it from the front of the room toward the back.\n3. Wherever you can see the **left speaker** in the mirror, mark the wall. Keep going until you can see the **right speaker** too, and mark that spot.\n4. Repeat on the other wall, then on the ceiling (helper on a ladder, mirror held flat against the ceiling).\n\nThe marks should land close to the chart above. If they do not, your speakers or seat are not where you think: measure from the tweeter, not the speaker's back."
+    },
+    {
+      "heading": "How high should acoustic panels be hung?",
+      "body": "Centre each side-wall panel on **seated ear height**, which is also where Dolby asks for the front speakers' tweeters in its home theater speaker guide. Measure it: sit in the seat and measure floor to ear. A 4 ft tall panel centred on that height covers people of different heights and the slight up or down angle of the sound.\n\nFor a stepped second row on a riser, the rear row's ears are higher by the riser height, so either use taller panels or stack two. Ceiling panels go flat (or a few inches below the ceiling on hangers) midway between the speakers and the seats when tweeters and ears are at similar heights."
+    },
+    {
+      "heading": "How thick should acoustic panels be?",
+      "body": "GIK: **2-inch** panels made from rigid fiberglass or rockwool are the most common product for treating reflection points, and **4-inch** panels are a great option when you also want bass trapping.\n\n| Thickness | Best use |\n|---|---|\n| 1 inch (or thin foam) | Treble only; can leave a room dull but still boomy. Avoid as your main treatment |\n| 2 inch | First reflection points, ceiling clouds, rear wall |\n| 4 inch | Reflection points where you also want bass control; front wall |\n| Thick corner traps | Corners, floor to ceiling where possible |\n\nWhen comparing panels, look for a published absorption test to **ASTM C423** (the standard manufacturers use), not just a \"soundproofing\" claim. Absorption panels reduce echo inside the room; they do not stop sound getting out (for that, see the soundproofing section of [home theater room design](/home-theater-room-design/))."
+    },
+    {
+      "heading": "How many acoustic panels do you need for a home theater?",
+      "body": "A sensible first round for a small or medium room:\n\n| Area | Panels (2 x 4 ft) |\n|---|---|\n| Side-wall first reflections | 4 (2 per wall), or 6 for a row of seats |\n| Ceiling cloud | 2 |\n| Front corners (bass traps) | 2 |\n| Rear wall | 2 |\n| **Total first round** | **10-12** |\n\nStart with the side walls, listen, then add. Covering every wall makes a room sound dead and closed-in. GIK offers a panel calculator and a free room consultation if you want a plan for your exact room. After any treatment, rerun your receiver's [room correction](/glossary/room-correction/) so it measures the new room."
+    },
+    {
+      "heading": "Where should the subwoofer and speakers go before you add panels?",
+      "body": "Panels fix reflections; they do not fix a bad layout. Before buying any:\n\n- Put the front speakers and seats where Dolby's layout puts them (angles in our [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/)).\n- Place the subwoofer with the crawl method in our [subwoofer placement guide](/subwoofer-placement-guide/): the right spot often removes the boom that people try to cure with corner traps.\n- Keep the main seat off the exact middle of the room's length and away from the back wall.\n\nIf you are still choosing speakers for the room, our [best home theater speakers](/best-home-theater-speakers/) guide sizes picks to the room."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Panels at random spots",
+      "body": "Panels placed for looks miss the reflection points. Use the chart or the mirror trick so each panel sits where the sound actually bounces."
+    },
+    {
+      "title": "Covering every wall",
+      "body": "Too much absorption makes a room sound dead. Treat first reflections, ceiling and corners, then listen before adding more."
+    },
+    {
+      "title": "Thin foam for bass problems",
+      "body": "Thin foam only absorbs treble. Boomy bass needs thick corner traps and better subwoofer placement."
+    },
+    {
+      "title": "Treating before fixing the seat",
+      "body": "GIK puts seating position first. Moving the seat off the room's centre line often helps bass more than panels."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where should acoustic panels be placed?",
+      "a": "First on the side-wall first reflection points (two per wall), then the ceiling between speakers and seats, then corners with bass traps, then the rear wall."
+    },
+    {
+      "q": "How do I find first reflection points?",
+      "a": "Sit in the main seat while a helper slides a mirror along the side wall at speaker height. Mark every spot where you can see a speaker in the mirror."
+    },
+    {
+      "q": "How high should acoustic panels be?",
+      "a": "Centre side-wall panels on seated ear height, measured from the floor while sitting. A 4 ft tall panel covers different heights."
+    },
+    {
+      "q": "How many acoustic panels do I need?",
+      "a": "A first round for a small or medium theater is about 10-12 panels of 2 x 4 ft: 4-6 on the side walls, 2 ceiling, 2 corners, 2 rear wall."
+    },
+    {
+      "q": "Are 1-inch acoustic panels enough?",
+      "a": "Not as the main treatment. They absorb only treble. GIK says 2-inch panels are the usual choice for reflection points and 4-inch adds bass trapping."
+    },
+    {
+      "q": "Do acoustic panels soundproof a room?",
+      "a": "No. They reduce echo inside the room. Stopping sound leaking out needs mass, seals and decoupling."
+    },
+    {
+      "q": "Should acoustic panels go on the ceiling?",
+      "a": "Yes, after the side walls. A cloud midway between the speakers and the seats treats the ceiling reflection."
+    }
+  ],
+  "related": [
+    "best-home-theater-speakers",
+    "home-theater-room-design",
+    "subwoofer-placement-guide",
+    "dolby-atmos-speaker-layout-chart",
+    "home-theater-setup-guide"
+  ],
+  "bottomLine": "Acoustic panel placement starts at the side-wall **first reflection points**: about **2-3 ft** and **5-8 ft** from the speakers in most living rooms, centred on seated ear height. Then add a ceiling cloud, corner bass traps and the rear wall, using **2-inch** panels for reflections and **4-inch** or thicker for bass. Listen between rounds and rerun room correction. Choosing speakers for the room? See our [best home theater speakers](/best-home-theater-speakers/) guide.",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "note": "Published. Treatment order, mirror trick and panel thickness from GIK Acoustics' first-reflection guides; reflection-point chart computed with the mirror-image method; tweeter height from Dolby's home theater speaker guide."
+    }
+  ]
+}
