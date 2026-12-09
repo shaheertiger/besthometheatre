@@ -1,0 +1,118 @@
+{
+  "slug": "sonos-soundbar-not-working",
+  "kind": "guide",
+  "title": "Sonos Soundbar Not Working? 8 Fixes and the Factory Reset",
+  "metaDescription": "8 fixes for a Sonos soundbar not working: use the TV's ARC/eARC port, turn on HDMI-CEC, try PCM, then factory reset (hold Join while plugging in power).",
+  "h1": "Sonos Soundbar Not Working? How to Fix It",
+  "keyword": "sonos soundbar not working",
+  "keywords": [
+    "sonos soundbar not working",
+    "sonos soundbar no sound",
+    "sonos arc not working",
+    "how to reset sonos soundbar",
+    "sonos arc factory reset",
+    "sonos arc ultra reset",
+    "sonos beam reset",
+    "sonos soundbar lights meaning",
+    "sonos flashing orange and white",
+    "sonos product not found during setup"
+  ],
+  "hub": "guides",
+  "intro": "**A Sonos soundbar that \"stops working\" usually has a connection problem, not a broken bar: the HDMI cable is in the wrong TV port, HDMI-CEC is off, or the TV is sending a format the bar cannot take.** Sonos's own Arc guide says that in a standard HDMI port \"you won't hear any sound\", and the bar must be set up in the Sonos app before it plays TV audio at all.\n\nBelow are 8 fixes in the order that solves the most cases, what each status light means (from Sonos's \"Sonos LED lights\" article), the exact factory reset for the [Arc Ultra](/gear/sonos-arc-ultra/) and for the Arc, [Beam (Gen 2)](/gear/sonos-beam-gen-2/) and [Ray](/gear/sonos-ray/), and when to call Sonos. Steps come from Sonos's support pages; we have not reproduced the faults hands-on. For other brands, see our [Bose](/bose-soundbar-not-working/), [Samsung](/samsung-soundbar-not-working/) and [Vizio](/vizio-soundbar-not-working/) fix guides.",
+  "quickAnswer": "**Try these in order:** (1) move the HDMI cable to the TV port marked **ARC or eARC**; (2) turn on **HDMI-CEC** and set the TV's sound output to the external speaker; (3) set the TV's digital audio output to **PCM** to test; (4) unplug the bar for a minute and plug it back in; (5) update it in the Sonos app. **Factory reset** last: unplug, hold **Join** (Arc Ultra: **Bluetooth**) while reconnecting power until the light flashes orange and white; green means done. A **Ray** has no HDMI, so check its optical cable instead.",
+  "sections": [
+    {
+      "heading": "How do you fix a Sonos soundbar that is not working? 8 fixes in order",
+      "body": "Test sound after each step. Steps 1-4 fix most no-sound problems.\n\n1. **Check the port.** HDMI bars (Arc, Arc Ultra, Beam) must use the TV's port labelled **ARC, eARC or ARC/eARC**. Any other HDMI port is an input and gives silence. The **Ray** is optical-only: check the optical cable is pushed fully into the TV's optical digital out.\n2. **Turn on HDMI-CEC** on the TV (Anynet+ on Samsung, SimpLink on LG, BRAVIA Sync on Sony; full list in our [HDMI ARC/eARC fix guide](/soundbar-no-sound-hdmi-arc-earc/)) and set the TV's sound output to the external speaker or receiver.\n3. **Test with PCM.** Set the TV's digital audio output to PCM. If sound returns, the TV was sending a format the link could not carry; later switch back to Auto or Bitstream so Dolby Atmos works.\n4. **Restart.** Unplug the bar's power for about a minute, plug it back in, wait for the light to settle, then power the TV.\n5. **Finish or redo setup in the Sonos app.** Sonos: the Arc \"needs to be set up using the Sonos app before it can play TV audio\". The Arc is not compatible with the old S1 Controller app.\n6. **Update.** In the Sonos app, check for a system update; a light flashing orange and white during an update is normal, so do not unplug it.\n7. **Isolate other HDMI devices.** Unplug consoles and streaming sticks from the TV for a test: another device can grab CEC control and drop the bar.\n8. **Factory reset** (steps below). It erases the bar's settings, so do it last."
+    },
+    {
+      "heading": "What do the lights on a Sonos soundbar mean?",
+      "body": "From Sonos's \"Sonos LED lights\" support article:\n\n| Light | Meaning (Sonos) | What to do |\n|---|---|---|\n| No light | Not powered on | Check the power cord and outlet |\n| Flashing white | Booting, or waiting to connect to the network | Wait; if it never stops, check Wi-Fi or plug in Ethernet |\n| Solid green | Nothing in the queue or nothing played recently | Normal |\n| Flashing orange and white | Update or factory reset in progress (rarely a fault) | Do not unplug; wait |\n| Flashing green | Factory reset finished, ready to set up | Set it up in the Sonos app |\n| Flashing red | A new or reset product was not set up within 30 minutes of power-on | Reboot it, then set it up |\n| Flashing blue | Bluetooth pairing mode (Arc Ultra) | Pair your phone |\n| Solid blue | Connected to a Bluetooth device | Normal |\n| Solid orange (Sub) | Sub added but not bonded to a speaker | Add it to the soundbar's room in the app |\n| Flashing red, white, orange and green | Hardware diagnostic mode | Contact Sonos |"
+    },
+    {
+      "heading": "How do you factory reset a Sonos soundbar?",
+      "body": "Sonos's reset article gives two button sequences.\n\n**Sonos Arc Ultra**\n1. Unplug the power cord.\n2. Press and hold the **Bluetooth** button while reconnecting the power cord.\n3. Keep holding until the front light **flashes orange and white**.\n4. When the light **flashes green**, the reset is complete and the bar is ready to set up.\n\n**Sonos Arc, Beam (Gen 2), Ray, Playbar, Playbase, Sub and Sub Mini** (\"all other Sonos products\")\n1. Unplug the power cord.\n2. Press and hold the **Join** button (an infinity symbol in a circle, or a rounded square with two inward arrows) while reconnecting the power cord. No Join button? Hold **Play/Pause** or the **Mute microphone** button instead.\n3. Keep holding until the light flashes orange and white.\n4. Flashing green means the reset is done.\n\nSonos adds that a Sub can take longer, and if the light keeps flashing white after a reset, the product may need an **Ethernet** connection to finish. A reset removes the bar from your system, so you will add it again in the app and redo Trueplay and remote setup."
+    },
+    {
+      "heading": "Why does my Sonos soundbar have no sound from the TV?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Silent from every source | Cable in a standard HDMI port | Move to ARC/eARC |\n| Silent right after unboxing | Setup not finished | Complete setup in the Sonos app |\n| TV apps work, console or Blu-ray silent | Format the TV cannot pass to the bar | TV audio out to Auto or PCM; use eARC for lossless formats; Sonos bars do not decode DTS:X |\n| Sound cuts in and out | CEC conflict or cable | Restart in order (bar first, then TV); unplug other HDMI devices; swap the HDMI cable |\n| Ray silent | Optical cable loose or TV sending an unsupported format | Reseat the cable; set TV digital out to PCM |\n| Lip sync off | Processing delay | Adjust Audio Delay in the Sonos app's TV settings |\n| TV remote does nothing | CEC off or remote not learned | Turn on CEC; redo remote setup in the app |\n\nThe full HDMI checklist is in our [soundbar no sound over HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/) guide, and the cable and port steps are in [how to connect a Sonos Arc to a TV](/how-to-connect-sonos-arc-to-tv/)."
+    },
+    {
+      "heading": "Why does the Sonos app say my soundbar is not found?",
+      "body": "Sonos's setup article links a separate \"Product not found\" page for this. The common causes it points to:\n\n- **Phone and bar on different networks.** Put the phone on the same home Wi-Fi the bar will use, not a guest network.\n- **The bar was never reset after a previous owner.** A second-hand bar still belongs to the old system; factory reset it first (above).\n- **The light is flashing red.** The bar was not set up within 30 minutes; reboot it and start setup straight away.\n- **Weak Wi-Fi at the TV.** Plug an Ethernet cable from the router into the bar's Ethernet port for setup.\n- **Wrong app.** The Arc cannot be set up with the S1 Controller app."
+    },
+    {
+      "heading": "Why is Dolby Atmos not working on my Sonos soundbar?",
+      "body": "Sonos: \"Arc must be connected to your TV's HDMI-ARC input to play Dolby Atmos content\", and the Sonos app shows when an Atmos signal arrives. Atmos fails when:\n\n- the bar is on the **optical adapter** (no Atmos over optical), or it is a **Ray** (no HDMI, no Atmos);\n- the TV's digital audio output is set to **PCM** (switch to Auto, Bitstream or Passthrough);\n- the source is a Blu-ray player or console with **lossless TrueHD Atmos** and the TV has plain ARC, not eARC;\n- the TV's **eARC** mode is off in its menu;\n- the content is **DTS:X**, which Sonos bars do not decode.\n\nThe Beam (Gen 2) creates height virtually; only the Arc and Arc Ultra have up-firing drivers. Where real height speakers go is in our [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/)."
+    },
+    {
+      "heading": "When should you contact Sonos support?",
+      "body": "Contact Sonos (support.sonos.com) when:\n\n- there is **no light** on a known-good outlet with the supplied power cord;\n- the bar shows the **red, white, orange and green** diagnostic pattern;\n- a factory reset never reaches flashing green, even on Ethernet;\n- sound fails on **every** TV port, cable and source after the 8 fixes.\n\nHave the serial number from the Sonos app or the label on the bar ready. If you are weighing a repair against a new bar, [is Sonos worth it](/is-sonos-worth-it/) compares Sonos with Bose and Samsung, and our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide lists the current picks."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Factory resetting first",
+      "body": "A reset erases your setup and does nothing for the commonest causes: the wrong HDMI port, CEC off or an unsupported format."
+    },
+    {
+      "title": "Unplugging during orange-and-white flashing",
+      "body": "Sonos says that pattern means an update or reset is in progress. Wait for it to finish."
+    },
+    {
+      "title": "Leaving the TV on PCM",
+      "body": "PCM is a test. Once sound works, switch back to Auto or Bitstream or you lose Dolby Atmos."
+    },
+    {
+      "title": "Looking for HDMI on a Ray",
+      "body": "The Ray is optical-only. Check the optical cable and the TV's optical output setting instead."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I reset my Sonos soundbar?",
+      "a": "Unplug it, hold the Join button (Arc Ultra: Bluetooth button) while plugging power back in, and keep holding until the light flashes orange and white. Flashing green means done."
+    },
+    {
+      "q": "Why is my Sonos soundbar not working with my TV?",
+      "a": "Most often the HDMI cable is in a standard port instead of ARC/eARC, HDMI-CEC is off, or setup was never finished in the Sonos app."
+    },
+    {
+      "q": "What does a flashing orange and white light mean on Sonos?",
+      "a": "Sonos says it means an update or factory reset is in progress, and only rarely a fault. Do not unplug the bar while it flashes."
+    },
+    {
+      "q": "What does a flashing red light mean on a Sonos soundbar?",
+      "a": "A new or reset product was not set up within 30 minutes of power-on. Reboot it and set it up in the Sonos app."
+    },
+    {
+      "q": "How do I restart a Sonos soundbar?",
+      "a": "Unplug the power cord for about a minute and plug it back in. A restart changes no settings; a factory reset erases them."
+    },
+    {
+      "q": "Why does my Sonos Arc have no sound but the TV picture is fine?",
+      "a": "The TV is sending audio somewhere else or in a format the link cannot carry. Set the TV sound output to the external speaker and try PCM."
+    },
+    {
+      "q": "Why is my Sonos soundbar not found during setup?",
+      "a": "Phone and bar are on different networks, the bar still belongs to another system, or it timed out (flashing red). Reset or reboot it and use the same Wi-Fi."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "how-to-connect-sonos-arc-to-tv",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "bose-soundbar-not-working",
+    "samsung-soundbar-not-working",
+    "is-sonos-worth-it"
+  ],
+  "bottomLine": "A silent Sonos soundbar is almost always a port, CEC or format problem: HDMI into the TV's **ARC/eARC** port, **CEC** on, **PCM** to test, then a restart. The factory reset (hold **Join**, or **Bluetooth** on the Arc Ultra, while plugging in power until orange and white, then green) comes last. No light on a working outlet, or the diagnostic pattern, means calling Sonos. Replacing it? Start with our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide.",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "note": "Published. Reset steps from Sonos's \"Reset your Sonos product\" article; light meanings from \"Sonos LED lights\"; setup and Atmos rules from \"Set up your Sonos Arc\" and the Arc guide on sonos.com."
+    }
+  ]
+}
