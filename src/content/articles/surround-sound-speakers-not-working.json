@@ -1,0 +1,129 @@
+{
+  "slug": "surround-sound-speakers-not-working",
+  "kind": "guide",
+  "title": "Surround Sound Speakers Not Working? 9 Receiver Fixes",
+  "metaDescription": "9 fixes for surround speakers not working: check the source is 5.1 not stereo, set Speaker Layout, retwist bare wires, test each channel, then rerun setup.",
+  "h1": "Surround Sound Speakers Not Working? How to Fix Them",
+  "keyword": "surround sound speakers not working",
+  "keywords": [
+    "surround sound speakers not working",
+    "speakers not working",
+    "rear speakers not working",
+    "surround speakers no sound",
+    "center channel speaker not working",
+    "receiver no sound from speakers",
+    "only front speakers working on receiver",
+    "receiver protection mode",
+    "subwoofer not working with receiver"
+  ],
+  "hub": "guides",
+  "intro": "**When surround sound speakers stop working, the speakers are rarely broken: the receiver is getting a stereo signal, its speaker setup says those speakers are not there, or a wire has come loose.** Denon's own manual for the AVR-X1800H puts it plainly: in **Stereo** sound mode, audio comes only from the front speakers and the subwoofer. That is the one thing most owners miss. A TV that sends 2-channel PCM over HDMI ARC, or a sound mode left on Stereo, leaves the surrounds and centre silent even though every cable is fine.\n\nBelow are 9 fixes in order, a symptom table, what the receiver menus are called (with Denon's menu names quoted from its online manual), how to spot protection mode, and when to call the maker. If you are choosing new gear, our [best home theater receiver](/best-home-theater-receiver/) guide lists each pick's channel count and speaker terminals. If the receiver gets no sound from the TV at all, start with [HDMI port not working](/hdmi-port-not-working/) instead.",
+  "quickAnswer": "**Fixes in order:** 1) Play something you know is **5.1** (a Dolby Digital or DTS movie track) and set the sound mode to **Dolby Surround, DTS or Multi-channel**, not **Stereo** or **Direct**. 2) Set the TV or player's digital audio output to **Bitstream/Auto**, not PCM. 3) In the receiver's speaker setup, make sure the silent speakers are not set to **No/None**. 4) Play the **test tone** on each channel. 5) With the receiver **unplugged**, check every wire: correct terminal, **+ to + and - to -**, about **10 mm (3/8 in)** of bare wire, no stray strands. 6) Check **Speakers A/B** and amp-assign settings. 7) Rerun room correction (Audyssey, YPAO, AccuEQ, DCAC). 8) Swap a working speaker onto the silent channel to find a bad cable or speaker. 9) Factory-reset, then call support.",
+  "sections": [
+    {
+      "heading": "1. How do you fix surround sound speakers that are not working? 9 fixes in order",
+      "body": "Work down the list and test after each step. Most cases end at step 3.\n\n1. **Play a real surround source.** Use a streaming movie or Blu-ray with a Dolby Digital, Dolby Digital Plus, DTS or Dolby Atmos track. TV broadcasts, YouTube and music are often stereo, and a stereo signal has nothing for the rear speakers.\n2. **Change the sound mode.** In **Stereo** or **Direct**, a receiver plays what the signal contains. Pick the movie mode (Dolby Surround, DTS Neural:X, Multi-channel) or an upmixer so stereo sources also use the surrounds. Denon's manual says that in Stereo, audio comes only from the front speakers and subwoofer.\n3. **Check the speaker setup.** In the receiver's speaker menu, each surround, centre and back speaker must be set to a size or **Yes**, not **No/None**. Denon says to check that a setting other than \"No\" is chosen in **Speaker Layout** and to check the **Amp Assign** setting.\n4. **Play the test tone.** Most receivers have a test tone under the speaker **Levels** menu (Denon: **Levels > Test Tone Start**). If the tone plays from a speaker, that speaker and its wire work and the problem is the signal or sound mode. If one channel is silent on the tone, go to step 5.\n5. **Check the wiring with the receiver unplugged.** Denon tells owners to unplug the receiver before touching speaker terminals, strip about **3/8 inch (10 mm)**, twist the core tightly, match **red (+) to +** and **black (-) to -**, and tighten the terminals. A stray strand touching the other terminal or the chassis can trigger the protection circuit. Our [speaker wire gauge chart](/speaker-wire-gauge-chart/) covers what wire to use for long runs to the rears.\n6. **Check Speakers A/B and terminal assignment.** On receivers with Front B or assignable surround-back terminals, the speaker may be wired to terminals that are assigned to something else (Zone 2, bi-amp or height). Make the assignment match the wiring.\n7. **Rerun room correction.** Audyssey (Denon, Marantz), YPAO (Yamaha), AccuEQ/Dirac (Onkyo), DCAC (Sony) measure which speakers are connected. A run done with a loose wire can mark a speaker as missing. Rerun it after fixing the wiring.\n8. **Swap to isolate.** Connect a front speaker, with its known-good cable, to the silent channel's terminals. If it plays, the original speaker or cable is at fault; if it stays silent, the receiver channel or its setting is.\n9. **Update, reset, then call.** Update the receiver's firmware, then do a factory reset (you will lose your setup) and rerun the setup assistant. A channel that stays silent with a known-good speaker after a reset points to the receiver."
+    },
+    {
+      "heading": "2. Surround speakers not working: symptom, cause and fix table",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Only the front speakers play | Stereo/PCM 2-channel source, or sound mode set to Stereo | Play a 5.1 track; choose a surround or upmix mode; set the TV/player output to Bitstream or Auto |\n| Surrounds play the test tone, but not movies | The source or TV sends stereo | Fix the TV's digital audio output (section 3) |\n| One speaker silent on the test tone | Wire, polarity, terminal or speaker set to \"No\" | Steps 3, 5 and 8 |\n| Centre channel silent, dialogue from the fronts | Centre set to **None** in speaker setup | Set the centre to Small/Large or Yes; rerun room correction |\n| Surround back silent with one rear-back speaker | Wired to the wrong terminal or a virtualizer setting | Denon: a single surround-back speaker goes on **SURROUND BACK L** |\n| Subwoofer silent | Sub off, set to \"No\", or fronts set to Full Range | Section 6 |\n| Receiver shuts off, light flashes red | Protection circuit (short or overheating) | Section 5 |\n| Rear wireless speakers of a soundbar silent | Wireless link lost | Re-pair the rears (section 7) |"
+    },
+    {
+      "heading": "3. Why do only my front speakers work? Is the TV sending stereo?",
+      "body": "This is the most common cause. When the receiver gets sound from the TV over HDMI ARC or optical, the TV decides the format. If the TV's digital audio output is set to **PCM**, many TVs send just **2 channels**: Samsung's own settings describe PCM as 2-channel, with Dolby Digital up to 5.1 and Auto or Pass-through to follow the content. A 2-channel signal has no centre or surround information, so in Stereo mode only the fronts play.\n\nFix it in this order:\n\n1. On the TV, set the digital audio output to **Auto**, **Bitstream** or **Pass-through**.\n2. On a Blu-ray player, streaming box or console, set its audio output to **Bitstream** (or Auto). Denon notes that some devices default to PCM or have digital output turned off.\n3. Remember that the original **ARC** link carries compressed 5.1 (Dolby Digital, DTS on some TVs) but not lossless multichannel PCM, Dolby TrueHD or DTS-HD. Those need **eARC** on both ends, or a source plugged straight into the receiver. Denon's manual says Dolby Atmos, TrueHD, DTS-HD and Dolby Digital Plus need an HDMI connection.\n4. Look at the receiver's front display or info screen. It shows the incoming format: \"PCM 2ch\" or \"Stereo\" means the problem is upstream, not the speakers.\n\nIf HDMI audio is missing entirely, our [soundbar no sound through HDMI ARC or eARC](/soundbar-no-sound-hdmi-arc-earc/) fixes apply to receivers too (HDMI-CEC on, TV output set to the receiver). For a quick primer on the formats, see the [eARC glossary entry](/glossary/earc/)."
+    },
+    {
+      "heading": "4. Which receiver settings turn off surround or centre speakers?",
+      "body": "Every brand has the same three settings under different names:\n\n- **Speaker layout / configuration:** tells the receiver which speakers exist. A speaker set to **No** or **None** gets no signal, and the receiver folds its sound into the others (centre into the fronts, surrounds into the fronts). Denon calls it **Speaker Layout**; check it first.\n- **Amp assign / terminal assignment:** decides what a pair of terminals drives: surround back, height, Front B, bi-amp or Zone 2. A rear speaker wired to terminals assigned to Zone 2 plays nothing in the main room.\n- **Sound mode:** **Stereo**, **Direct** and **Pure Direct** play the signal as it arrives. Use a surround or upmix mode (Dolby Surround or DTS Neural:X on Denon) to send stereo sources to all speakers.\n\nDenon also notes a quirk worth knowing: with **Speaker Layout > Surround Back** set to **1 spkr** and **Speaker Virtualizer** on, the surround back speaker is silent. If your layout uses height speakers, our [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/) shows which terminals each layout (5.1.2, 7.1.4) uses."
+    },
+    {
+      "heading": "5. What is receiver protection mode, and how do you clear it?",
+      "body": "A receiver shuts itself off to protect its amplifier when it sees a short circuit or gets too hot. On the Denon AVR-X1800H the manual gives two patterns:\n\n| Power light | Denon's cause | What to do |\n|---|---|---|\n| Flashes red about every **2 seconds** | Temperature rise inside the unit | Turn it off, wait about **an hour**, improve ventilation |\n| Flashes red about every **0.5 seconds** | Speaker wires touching each other or the rear panel | Unplug, re-twist the core wires, reconnect; turn the volume down and power on |\n\nIf it repeats with clean wiring, Denon says the amplifier circuit may have failed and to contact service. Other brands show it as a \"PROTECT\" or \"CHECK SP WIRES\" message; the causes are the same.\n\n**Impedance is the other trigger.** Denon specifies speakers of **4-16 ohms** and has a speaker-impedance setting (8, 6 or 4 ohms) for lower-impedance speakers, set to match the lowest-impedance speaker connected. Driving 4-ohm speakers loud with the receiver set for 8 ohms on a hot shelf is a classic shutdown recipe. Our [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/) shows what each receiver is rated for at 8 and 4 ohms."
+    },
+    {
+      "heading": "6. Why is my subwoofer not working with my receiver?",
+      "body": "From Denon's troubleshooting list, the usual causes are:\n\n- The sub is off, or its cable is in the wrong jack (use the receiver's **SUBWOOFER** pre-out, not a speaker terminal).\n- **Speaker Layout > Subwoofer** is set to **No**. Set it to **Yes**.\n- The front speakers are set to **Full Range** (Large). Depending on the signal and mode, the sub may then get nothing; set the fronts to Small with a crossover such as 80 Hz.\n- The source has no **LFE** track (much music and TV). Denon's fix is **Subwoofer Output: LFE + Main**, which also sends bass from the other speakers to the sub.\n\nAlso check the sub's own controls: power switch on or Auto, volume above minimum, and its low-pass set high or to LFE/bypass when the receiver handles the crossover. Our [subwoofer placement guide](/subwoofer-placement-guide/) covers where to put it once it plays, and the [LFE glossary entry](/glossary/lfe/) explains the channel."
+    },
+    {
+      "heading": "7. Why are a soundbar's wireless rear speakers not working?",
+      "body": "Soundbar systems with wireless rears fail differently: the rears lose their wireless link to the bar. Power-cycle the bar, sub and rears (unplug for 30 seconds), then re-pair them using the maker's steps:\n\n- **Sonos:** rears are added or re-added as surrounds to the soundbar's room in the Sonos app; see our [Sonos soundbar not working](/sonos-soundbar-not-working/) fixes.\n- **Samsung:** rear kits and subs pair with an **ID SET** button; see [Samsung soundbar not working](/samsung-soundbar-not-working/).\n- **Bose and Vizio:** see [Bose soundbar not working](/bose-soundbar-not-working/) and [Vizio soundbar not working](/vizio-soundbar-not-working/).\n\nThe stereo-source rule applies here too: many soundbars play stereo TV audio from the bar alone unless a surround or upmix mode is on, so test with a 5.1 movie track before re-pairing."
+    },
+    {
+      "heading": "8. How do you tell if a speaker or receiver channel is broken?",
+      "body": "Use the swap test (fix 8). Unplug the receiver, move a known-good speaker and cable to the silent channel's terminals, and play the test tone:\n\n| Result | What it means |\n|---|---|\n| Good speaker plays on that channel | The original speaker or its cable is faulty: test the cable with the good speaker on a working channel |\n| Good speaker silent on that channel, settings correct | The receiver channel is likely faulty |\n| Silent speaker plays on a working channel | The speaker works; the channel, wire or setting is the problem |\n\nA speaker with a blown tweeter still plays bass and midrange, and one with a failed woofer still plays treble, so \"thin\" or \"muffled\" is a speaker fault, while total silence is usually wiring or settings."
+    },
+    {
+      "heading": "9. When should you call the receiver maker?",
+      "body": "Call support when a known-good speaker and cable stay silent on one channel after a factory reset, when protection mode returns with clean wiring and adequate ventilation, or when the receiver shows no incoming format from any source. Have the model, serial number, firmware version and what you have tried ready. Check the warranty first: Denon, Yamaha, Onkyo and Sony all publish warranty terms on their support sites, and opening the case usually voids them.\n\nIf you are replacing the receiver, our [best home theater receiver](/best-home-theater-receiver/) guide ranks current models from the [Denon AVR-X1800H](/gear/denon-avr-x1800h/) to the [Yamaha RX-V6A](/gear/yamaha-rx-v6a/), with channel counts and terminals for each."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Testing with a stereo source",
+      "body": "TV shows, YouTube and music are often 2-channel. Test the surrounds with a Dolby Digital or DTS movie track."
+    },
+    {
+      "title": "Leaving the TV on PCM",
+      "body": "Many TVs send just 2 channels as PCM over ARC. Set the output to Auto, Bitstream or Pass-through."
+    },
+    {
+      "title": "Touching terminals with the receiver plugged in",
+      "body": "Denon tells owners to unplug the receiver before connecting speakers; a stray strand can also trip protection."
+    },
+    {
+      "title": "Running room correction with a loose wire",
+      "body": "The setup marks the speaker as missing. Fix the wiring, then rerun Audyssey, YPAO or AccuEQ."
+    },
+    {
+      "title": "Blaming the speaker first",
+      "body": "Swap a known-good speaker onto the silent channel before buying anything."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why are my surround sound speakers not working?",
+      "a": "Usually the source is stereo, the sound mode is Stereo or Direct, or the speakers are set to None in the receiver's speaker setup. Play a 5.1 movie track, choose a surround mode, and check the speaker layout before touching the wiring."
+    },
+    {
+      "q": "Why do only my front speakers work on my receiver?",
+      "a": "The receiver is getting a 2-channel signal or is in Stereo mode. Set the TV or player's digital audio output to Bitstream or Auto instead of PCM, and pick a surround or upmix sound mode."
+    },
+    {
+      "q": "Why is my center channel speaker not working?",
+      "a": "Most often the centre is set to None in speaker setup, so dialogue goes to the fronts. Set it to Small or Large, check its wiring and polarity, and play the test tone on the centre channel."
+    },
+    {
+      "q": "How do I test my surround speakers?",
+      "a": "Use the receiver's test tone in the speaker Levels menu. It plays a tone from each channel in turn, so you can hear which speaker is silent and set levels at the same time."
+    },
+    {
+      "q": "Why did my receiver turn off and flash red?",
+      "a": "That is the protection circuit. On Denon receivers a fast red flash points to a speaker-wire short and a slow flash to overheating. Unplug it, fix stray wire strands or improve ventilation, and turn the volume down before powering on."
+    },
+    {
+      "q": "Can a TV send 5.1 surround sound to a receiver?",
+      "a": "Yes, over HDMI ARC as compressed Dolby Digital (and DTS on some TVs) if the TV's audio output is set to Auto or Bitstream. Lossless formats such as Dolby TrueHD need eARC on both the TV and receiver."
+    },
+    {
+      "q": "Why is my subwoofer not working with my receiver?",
+      "a": "Check that the sub is on, cabled to the SUBWOOFER pre-out and set to Yes in speaker setup. With fronts set to Full Range or a source with no LFE track, the sub may stay silent; Denon's fix is Subwoofer Output set to LFE + Main."
+    }
+  ],
+  "related": [
+    "best-home-theater-receiver",
+    "receiver-power-speaker-impedance-chart",
+    "speaker-wire-gauge-chart",
+    "dolby-atmos-speaker-layout-chart",
+    "subwoofer-placement-guide",
+    "hdmi-port-not-working"
+  ],
+  "bottomLine": "Most silent surround speakers are a **stereo signal**, a **Stereo sound mode** or a speaker set to **None**: play a 5.1 movie track, set the TV and player to Bitstream or Auto, pick a surround mode and check the speaker layout. Then play the test tone, check every wire with the receiver unplugged (**+ to +**, about **10 mm** stripped, no stray strands), rerun room correction, and use the swap test before blaming the receiver. Protection mode means a short or heat. If you need a new receiver, start with our [best home theater receiver](/best-home-theater-receiver/) guide.",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "note": "Published."
+    }
+  ]
+}
