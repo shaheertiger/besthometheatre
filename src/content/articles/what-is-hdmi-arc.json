@@ -1,0 +1,125 @@
+{
+  "slug": "what-is-hdmi-arc",
+  "kind": "guide",
+  "title": "What Is HDMI ARC? ARC vs eARC Chart and Which Cable to Use",
+  "metaDescription": "HDMI ARC sends TV sound to a soundbar over 1 HDMI cable; eARC adds lossless Dolby TrueHD Atmos, DTS:X and 7.1 PCM at up to 37 Mbps. Chart, cables, settings.",
+  "h1": "What Is HDMI ARC? ARC vs eARC Explained, With a Chart",
+  "keyword": "what is hdmi arc",
+  "keywords": [
+    "what is hdmi arc",
+    "hdmi arc",
+    "hdmi arc meaning",
+    "hdmi earc",
+    "earc hdmi",
+    "what is earc",
+    "what is hdmi earc",
+    "hdmi arc cable",
+    "hdmi arc vs earc",
+    "earc vs arc"
+  ],
+  "hub": "guides",
+  "intro": "**HDMI ARC (Audio Return Channel) lets your TV send its sound back down the same HDMI cable to a soundbar or AV receiver, so one cable carries picture in and audio out.** ARC arrived with the HDMI 1.4 specification in 2009. **eARC (enhanced ARC)** is the newer version: according to HDMI Licensing Administrator, it carries audio at up to 192 kHz / 24-bit, uncompressed 5.1 and 7.1, and up to 32 channels, including Dolby TrueHD, Dolby Atmos, DTS-HD Master Audio and DTS:X. Plain ARC cannot carry uncompressed or lossless audio.\n\nThe practical difference: if you mostly stream, ARC already gets you Dolby Atmos (inside Dolby Digital Plus). If you play 4K Blu-rays or want multichannel PCM from a game console through the TV, you need eARC on **both** the TV and the soundbar or receiver. Below: the ARC vs eARC chart, how to find the port, which cable to buy, and the setting name on each TV brand.",
+  "quickAnswer": "**HDMI ARC** is an HDMI feature that sends audio from the TV to a soundbar or receiver over the TV's HDMI port marked **ARC**. It handles stereo PCM, Dolby Digital and, on most TVs, Dolby Digital Plus (which carries streaming Dolby Atmos). **eARC** is the HDMI 2.1 upgrade: up to **37 Mbps** of audio bandwidth, uncompressed **5.1/7.1 PCM**, and lossless **Dolby TrueHD Atmos** and **DTS:X**. Use the port labelled ARC or eARC, turn on HDMI-CEC, and use a certified **Premium High Speed** or **Ultra High Speed** HDMI cable.",
+  "sections": [
+    {
+      "heading": "1. HDMI ARC vs eARC: what is the difference? (chart)",
+      "body": "| | HDMI ARC | HDMI eARC |\n|---|---|---|\n| Introduced | HDMI 1.4 (2009) | HDMI 2.1 (now part of HDMI 2.2) |\n| Maximum audio bandwidth | Compressed audio only | Up to **37 Mbps** |\n| Sample rate / bit depth | Compressed formats | Up to **192 kHz / 24-bit** |\n| Uncompressed multichannel PCM | No (stereo PCM only) | **5.1 and 7.1**, up to **32 channels** |\n| Dolby Digital (5.1) | Yes | Yes |\n| Dolby Digital Plus, including streaming Dolby Atmos | Yes on most TVs | Yes |\n| Dolby TrueHD / lossless Dolby Atmos (Blu-ray) | **No** | **Yes** |\n| DTS-HD Master Audio / DTS:X | No | Yes (if the TV supports DTS) |\n| Finding the other device | Relies on HDMI-CEC | Discovery built in |\n| Port label | ARC | eARC (also works as ARC) |\n\nSources: HDMI Licensing Administrator's eARC page and blog (192 kHz/24-bit, 32 channels, 37 Mbps, ARC introduced in 2009), Sonos support (most Atmos plays over ARC as Dolby Digital Plus; lossless Atmos in Dolby TrueHD needs eARC), Dolby's developer page for Dolby Digital Plus (up to 7.1 channels and Dolby Atmos).\n\n**Reading the chart:** the line that matters for most people is Dolby TrueHD. Streaming apps send Atmos inside Dolby Digital Plus, which ARC can carry. Disc players send lossless Atmos inside Dolby TrueHD, which only eARC can carry. More on the format itself in our [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/) and the [Dolby Atmos](/glossary/dolby-atmos/) glossary entry."
+    },
+    {
+      "heading": "2. What is HDMI ARC used for?",
+      "body": "ARC exists to cut a cable. Before it, getting TV sound into a soundbar or receiver meant a second, separate audio cable (usually optical) next to the HDMI cable. With ARC, the TV becomes the hub: plug your streaming stick, cable box and console into the TV, and the TV returns their audio to the soundbar over the one HDMI cable.\n\nARC also brings **one remote** with it. Because ARC works alongside HDMI-CEC, the TV remote can turn the soundbar on and off and change its volume. That is why most modern soundbars, from a [Vizio SV210Y](/gear/vizio-soundbar-se-sv210y/) to a [Sonos Arc Ultra](/gear/sonos-arc-ultra/), use an HDMI ARC or eARC port as their main TV connection.\n\nARC is the right choice when:\n\n- Your sources (streaming apps, a streaming stick, cable box) plug into the TV, not into the soundbar.\n- Your soundbar has **no HDMI inputs**, only an ARC/eARC port, which is true of most bars.\n- You want the TV remote to control the soundbar's volume.\n\nIf you have a receiver with several HDMI inputs, you can skip ARC for video sources and plug them into the receiver instead; ARC then only carries the TV's own apps back to the receiver."
+    },
+    {
+      "heading": "3. What is eARC, and do I need it?",
+      "body": "**eARC (Enhanced Audio Return Channel)** is the HDMI 2.1 version of ARC. HDMI Licensing Administrator describes it as supporting high-bitrate formats up to **192 kHz, 24-bit**, uncompressed **5.1 and 7.1**, **32-channel** uncompressed audio, and **DTS-HD Master Audio, DTS:X, Dolby TrueHD and Dolby Atmos**, with a maximum audio bandwidth of **37 Mbps**. It also has device discovery built in, so it depends less on the HDMI-CEC handshake that makes plain ARC flaky.\n\nYou need eARC if any of these are true:\n\n1. **You play 4K Blu-ray or Blu-ray discs** through a player plugged into the TV and want the lossless Dolby TrueHD Atmos or DTS:X track.\n2. **A game console or PC sends multichannel PCM** through the TV and you want true 5.1 or 7.1 at the soundbar or receiver.\n3. **Your TV is the HDMI switch** for everything, and you want the original audio from every source, not a re-encoded version.\n\nYou probably do not need it if you only stream Netflix, Disney+, Max or similar: Sonos's support page says most Dolby Atmos audio plays over HDMI ARC using Dolby Digital Plus. In that case eARC is nice to have, not required.\n\n**Both ends must support eARC.** An eARC TV with an ARC-only soundbar falls back to ARC, and so does an eARC soundbar on an ARC-only TV. Samsung says all its TVs and soundbars released in **2020 or later** support eARC; for other brands, check the port label and the spec sheet. Our [eARC](/glossary/earc/) and [HDMI 2.1](/glossary/hdmi-2-1/) glossary entries cover the terms."
+    },
+    {
+      "heading": "4. What does HDMI ARC mean on my TV port?",
+      "body": "A port labelled **ARC** or **eARC** (sometimes \"HDMI 2 (ARC)\" or \"eARC/ARC\") is the one HDMI input that can also send sound out. On most TVs only **one** port has it, so:\n\n1. **Look at the labels** printed beside the HDMI ports on the back or side of the TV. The ARC/eARC port is usually HDMI 2 or HDMI 3, but the number varies by model.\n2. **Check the soundbar too.** Use its port marked **HDMI ARC**, **eARC** or **TV**, not an HDMI IN port meant for a source.\n3. **No label at all?** The TV may not support ARC. Check the manual's connection diagram; if it has no ARC, use the digital optical output instead.\n\nAn eARC port is backward compatible: it works as a plain ARC port with an older soundbar. Samsung notes the eARC port is the same physical port as ARC.\n\nPlugged into the right port and still silent? That is almost always a setting, covered step by step in [soundbar no sound over HDMI ARC](/soundbar-no-sound-hdmi-arc-earc/). If the port gives no picture either, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "5. Which HDMI ARC cable do I need for ARC and eARC?",
+      "body": "There is no special \"ARC cable\". Any certified HDMI cable of the right type works. What HDMI Licensing Administrator says about each type:\n\n| Cable name on the jacket | Rated bandwidth | ARC | eARC |\n|---|---|---|---|\n| Standard HDMI Cable | 1080i / 720p era | Older cable; replace it | Not recommended |\n| High Speed HDMI Cable | 10.2 Gbps | Works for ARC | Not one HDMI LA names for eARC |\n| High Speed HDMI Cable with Ethernet | 10.2 Gbps + HDMI Ethernet Channel | Works for ARC | Samsung lists HEC/HEAC cables as eARC-compatible |\n| Premium High Speed HDMI Cable (with Ethernet) | 18 Gbps, certified | Yes | **Yes** (HDMI LA: \"you can use a Premium High Speed HDMI Cable with Ethernet\") |\n| Ultra High Speed HDMI Cable | 48 Gbps, certified | Yes | **Yes**, and needed for all HDMI 2.1 features (4K120, VRR) |\n| Ultra96 HDMI Cable | 96 Gbps (HDMI 2.2) | Yes | Yes |\n\nHDMI LA's own advice: either a Premium High Speed or an Ultra High Speed cable \"can provide the best audio performance\", so choose by your **video** needs. If the TV-to-soundbar cable also carries 4K at 120 Hz from a console through a receiver, buy **Ultra High Speed**. For a soundbar that only receives audio back from the TV, a certified Premium High Speed cable is enough.\n\nHow to tell a real certified cable: the official cable name must be printed on the jacket, and Premium and Ultra High Speed packages carry a certification label you can scan with a phone's QR code app. A cable sold as \"8K\" or \"2.1\" without the label is not certified."
+    },
+    {
+      "heading": "6. How do I turn on HDMI ARC or eARC on my TV?",
+      "body": "ARC depends on **HDMI-CEC**, and every TV brand gives CEC its own name. Roku's support page notes that many TVs require CEC to be on for ARC to work.\n\n| TV brand | HDMI-CEC name | eARC setting |\n|---|---|---|\n| Samsung | Anynet+ (HDMI-CEC): Settings > General > External Device Manager | Sound > Expert Settings > **HDMI eARC Mode** > Auto (off by default) |\n| LG | SIMPLINK (HDMI-CEC) | Varies by model; check the TV's sound settings or LG's manual |\n| Sony | BRAVIA Sync | Varies by model; check the TV's help guide |\n| Vizio | CEC | Varies by model |\n| Roku TV | Control other devices (CEC) | Varies by model |\n\nThen, on any TV:\n\n1. Connect the soundbar or receiver to the TV's **ARC/eARC** port.\n2. Turn on **HDMI-CEC** (the name in the table).\n3. Set the TV's **sound output** to the soundbar, receiver, HDMI ARC or external speaker, and turn the TV speakers off.\n4. If you have eARC on both ends, turn on the TV's **eARC mode**.\n5. Set **digital audio output** to Auto or Pass-through. If there is no sound, try **PCM**, which Samsung also suggests when eARC audio misbehaves.\n\nMenu paths change with software updates; search the TV's settings for \"CEC\" or \"eARC\" if yours differ. For a full walkthrough with a soundbar, see [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/); for Sonos specifically, [how to connect a Sonos Arc to a TV](/how-to-connect-sonos-arc-to-tv/)."
+    },
+    {
+      "heading": "7. Why can't I get Dolby Atmos over HDMI ARC?",
+      "body": "Three common reasons, in order of likelihood:\n\n1. **The source is lossless.** A 4K Blu-ray's Dolby TrueHD Atmos track cannot pass through plain ARC. Sonos's support page says that when a TV cannot pass the format through, the TV in most cases **re-encodes it to Dolby Digital 5.1**, so you get surround but not Atmos. The fix is eARC on both ends, or plugging the disc player into a receiver directly.\n2. **The TV does not pass Dolby Digital Plus.** Some TVs, especially older ones, send only Dolby Digital and stereo PCM over ARC. Sonos notes that some TVs do not support Dolby Atmos even when the streaming device plugged into them does.\n3. **The TV's output is set to PCM.** PCM always works, but over ARC it is stereo only. Set digital audio out to Auto, Bitstream or Pass-through to get Atmos.\n\nIf you stream and the soundbar shows Dolby Digital instead of Atmos, also check that the app's audio is set to Atmos and that you are on a plan that includes it."
+    },
+    {
+      "heading": "8. Is HDMI ARC better than optical?",
+      "body": "For most setups, yes. Sonos's compatibility table shows its optical adapter carrying stereo PCM and Dolby Digital 5.1 only: no Dolby Atmos in either form. ARC adds Dolby Digital Plus (and with it streaming Atmos) on most TVs, eARC adds lossless formats, and both let the TV remote control the soundbar through HDMI-CEC.\n\n| Connection | Stereo PCM | Dolby Digital 5.1 | Atmos in Dolby Digital Plus | Lossless Atmos (TrueHD) | TV remote controls volume |\n|---|---|---|---|---|---|\n| Optical | Yes | Yes | No | No | Usually not (IR learning only) |\n| HDMI ARC | Yes | Yes | Yes on most TVs | No | Yes, via CEC |\n| HDMI eARC | Yes | Yes | Yes | Yes | Yes, via CEC |\n\nOptical is still the fallback when a TV has no ARC port or ARC will not stay connected. If you are buying a new bar, our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide notes which picks use eARC, ARC or optical."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Plugging the soundbar into a non-ARC HDMI port",
+      "body": "Only the TV port labelled ARC or eARC sends audio out. Any other HDMI input gives you silence."
+    },
+    {
+      "title": "Buying eARC on one end only",
+      "body": "eARC needs the TV and the soundbar or receiver to support it. Mixed pairs fall back to plain ARC and lose lossless Atmos."
+    },
+    {
+      "title": "Leaving HDMI-CEC off",
+      "body": "Many TVs will not run ARC without CEC (Anynet+, SIMPLINK, BRAVIA Sync, CEC). Turn it on first."
+    },
+    {
+      "title": "Paying for a premium-priced \"ARC cable\"",
+      "body": "There is no such thing. A certified Premium High Speed or Ultra High Speed HDMI cable, identified by its label, is all eARC needs."
+    },
+    {
+      "title": "Setting the TV to PCM and expecting Atmos",
+      "body": "PCM over ARC is stereo. Use Auto, Bitstream or Pass-through for Dolby formats, and PCM only as a no-sound fix."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is HDMI ARC in simple terms?",
+      "a": "HDMI ARC is a feature that lets one HDMI cable carry sound from the TV back to a soundbar or receiver, instead of needing a separate optical cable. It works through the TV port labelled ARC and lets the TV remote control the soundbar's volume through HDMI-CEC."
+    },
+    {
+      "q": "What is eARC on a TV?",
+      "a": "eARC (enhanced Audio Return Channel) is the HDMI 2.1 upgrade to ARC. It carries up to 37 Mbps of audio, including uncompressed 5.1 and 7.1 PCM, Dolby TrueHD with Dolby Atmos, DTS-HD Master Audio and DTS:X. Both the TV and the soundbar or receiver must support it."
+    },
+    {
+      "q": "Is eARC better than ARC?",
+      "a": "Yes for lossless audio. eARC passes Blu-ray Dolby TrueHD Atmos and multichannel PCM that ARC cannot. For streaming apps the gap is small, because most streaming Atmos uses Dolby Digital Plus, which ARC already carries on most TVs."
+    },
+    {
+      "q": "Do I need a special HDMI cable for ARC or eARC?",
+      "a": "No special ARC cable exists. For eARC, HDMI Licensing Administrator says a Premium High Speed HDMI Cable with Ethernet works, and an Ultra High Speed HDMI Cable is needed for all HDMI 2.1 video features such as 4K at 120 Hz. Look for the certification label."
+    },
+    {
+      "q": "Can I plug an eARC soundbar into an ARC TV?",
+      "a": "Yes. eARC is backward compatible, so the pair runs as plain ARC. You keep Dolby Digital and, on most TVs, Dolby Digital Plus Atmos from streaming apps, but lose lossless Dolby TrueHD and multichannel PCM."
+    },
+    {
+      "q": "How do I know if my TV has HDMI ARC?",
+      "a": "Look at the labels next to the TV's HDMI ports: one should say ARC or eARC. If none does, check the manual's connection page. TVs without ARC can still send sound to a soundbar through the digital optical output."
+    },
+    {
+      "q": "Does HDMI ARC carry Dolby Atmos?",
+      "a": "Usually, yes, from streaming apps. Sonos's support page says most Dolby Atmos audio can play over HDMI ARC using Dolby Digital Plus. Lossless Atmos from a Blu-ray player uses Dolby TrueHD and needs eARC."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "hdmi-port-not-working",
+    "how-to-connect-sonos-arc-to-tv",
+    "how-to-connect-soundbar-to-tv"
+  ],
+  "bottomLine": "**HDMI ARC** sends TV sound to a soundbar or receiver over one HDMI cable and carries Dolby Digital and, on most TVs, streaming Atmos in Dolby Digital Plus. **eARC** adds up to 37 Mbps, uncompressed 7.1 PCM and lossless Dolby TrueHD Atmos and DTS:X, but only when both ends support it. Use the port marked ARC or eARC, turn on HDMI-CEC, and buy a certified Premium High Speed or Ultra High Speed cable. If the bar stays silent, work through [soundbar no sound over HDMI ARC](/soundbar-no-sound-hdmi-arc-earc/); if you are shopping, start with the [best soundbar for home theater](/best-soundbar-for-home-theater/).",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "note": "Published."
+    }
+  ]
+}
