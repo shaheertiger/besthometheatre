@@ -7505,5 +7505,160 @@
         null
       ]
     ]
+  },
+  "what-is-hdmi-arc": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 2480,
+    "keywords": [
+      [
+        "hdmi arc",
+        751,
+        null
+      ],
+      [
+        "what is hdmi arc",
+        466,
+        null
+      ],
+      [
+        "hdmi earc",
+        366,
+        null
+      ],
+      [
+        "earc hdmi",
+        271,
+        null
+      ],
+      [
+        "hdmi arc meaning",
+        249,
+        null
+      ],
+      [
+        "hdmi arc cable",
+        242,
+        null
+      ],
+      [
+        "what is earc",
+        90,
+        null
+      ],
+      [
+        "what is hdmi earc",
+        45,
+        null
+      ]
+    ]
+  },
+  "tv-size-chart": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 3279,
+    "keywords": [
+      [
+        "tv sizes",
+        2333,
+        null
+      ],
+      [
+        "standard tv sizes",
+        451,
+        null
+      ],
+      [
+        "tv size calculator",
+        206,
+        null
+      ],
+      [
+        "tv size",
+        167,
+        null
+      ],
+      [
+        "tv size chart",
+        122,
+        null
+      ]
+    ]
+  },
+  "how-to-connect-soundbar-to-tv": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 2470,
+    "keywords": [
+      [
+        "connect to tv",
+        1737,
+        null
+      ],
+      [
+        "connect to tv wirelessly",
+        557,
+        null
+      ],
+      [
+        "how to connect to tv",
+        176,
+        null
+      ],
+      [
+        "how to connect soundbar to tv",
+        null,
+        null
+      ]
+    ]
+  },
+  "costco-soundbar-guide": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 33,
+    "keywords": [
+      [
+        "costco sonos",
+        33,
+        null
+      ],
+      [
+        "costco soundbar",
+        null,
+        null
+      ],
+      [
+        "costco return policy electronics",
+        null,
+        null
+      ],
+      [
+        "costco tv warranty",
+        null,
+        null
+      ]
+    ]
+  },
+  "surround-sound-speakers-not-working": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 1730,
+    "keywords": [
+      [
+        "speakers not working",
+        1730,
+        null
+      ],
+      [
+        "surround sound speakers not working",
+        null,
+        null
+      ],
+      [
+        "receiver no sound from speakers",
+        null,
+        null
+      ]
+    ]
   }
 }
