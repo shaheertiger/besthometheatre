@@ -1,0 +1,130 @@
+{
+  "slug": "how-to-connect-soundbar-to-tv",
+  "kind": "guide",
+  "title": "How to Connect a Soundbar to a TV: HDMI, Optical, Bluetooth",
+  "metaDescription": "Connect a soundbar to a TV in 4 steps: HDMI into the TV port marked ARC or eARC, CEC on, TV sound output set to the bar. No ARC? Use optical or Bluetooth.",
+  "h1": "How to Connect a Soundbar to a TV",
+  "keyword": "how to connect soundbar to tv",
+  "keywords": [
+    "how to connect soundbar to tv",
+    "connect to tv",
+    "how to connect to tv",
+    "connect soundbar to tv wirelessly",
+    "connect to tv wirelessly",
+    "connect soundbar to tv with hdmi arc",
+    "connect soundbar to tv with optical cable",
+    "connect soundbar to tv bluetooth",
+    "soundbar for tv",
+    "soundbar to tv without hdmi arc"
+  ],
+  "hub": "guides",
+  "intro": "**To connect a soundbar to a TV, run one HDMI cable from the bar's HDMI ARC/eARC (TV) port to the one TV port labelled ARC or eARC, turn on HDMI-CEC, and set the TV's sound output to the soundbar.** That is the best of the 6 ways to connect, because it carries Dolby surround formats and lets the TV remote run the bar's volume. If your TV has no ARC port, use a digital optical cable; if you want no cable at all, Bluetooth works but is stereo-only and can lag behind the picture.\n\nBelow: the 6 connection methods in one table (what each carries, Atmos or not), numbered steps for HDMI, optical and Bluetooth, what the settings are called on Samsung, LG, Sony, Vizio, TCL/Roku and Hisense TVs, notes for Sonos, Bose, Samsung and Vizio bars, and a symptom-cause-fix table for when it stays silent. Steps come from the TV and soundbar makers' own support pages and manuals, as cited in our brand troubleshooting guides; we have not wired up every pairing hands-on. If you are still choosing a bar, start with our [best sound bars for TV](/best-sound-bars-for-tv/) guide, which lists the inputs of every pick.",
+  "quickAnswer": "**Best: HDMI eARC/ARC.** Plug the HDMI cable into the TV port marked **ARC or eARC** (not any HDMI input), turn on **HDMI-CEC** (Anynet+ on Samsung, SimpLink on LG, BRAVIA Sync on Sony, CEC on Vizio), and set the TV's **sound output** to the soundbar or external speaker. **No ARC port:** connect a digital **optical** cable to the TV's optical out and set the TV to **PCM** if it is silent (no Dolby Atmos). **Wireless:** pair over **Bluetooth** from the TV's sound output menu (stereo, possible lip-sync delay).",
+  "sections": [
+    {
+      "heading": "1. What is the best way to connect a soundbar to a TV?",
+      "body": "There are 6 ways, and they are not equal. HDMI eARC carries everything a soundbar can play; each step down the table gives something up.\n\n| Connection | What it carries | Dolby Atmos | TV remote controls the bar | Use it when |\n|---|---|---|---|---|\n| **HDMI eARC** | Uncompressed 5.1/7.1 PCM, Dolby TrueHD, DTS-HD MA, DTS:X, plus everything ARC carries | Yes, including lossless TrueHD Atmos | Yes (CEC) | TV and bar both have eARC (most HDMI 2.1 TVs) |\n| **HDMI ARC** | Stereo PCM, Dolby Digital, DTS, Dolby Digital Plus | Yes from streaming apps (Atmos inside Dolby Digital Plus); not lossless | Yes (CEC) | The TV port says ARC only |\n| **Optical (Toslink)** | Stereo PCM or compressed 5.1 (Dolby Digital, DTS) | **No** | No; the bar learns the TV remote by IR | TV has no ARC port, or ARC keeps dropping |\n| **Bluetooth** | Compressed stereo | **No** | Sometimes (TV volume) | No cable possible; casual TV and music |\n| **Wi-Fi (AirPlay 2, Chromecast, brand apps)** | Music and casting from a phone; TV audio only on some same-brand pairs | Depends on the pair | Via app | Streaming music to the bar; same-brand TV and bar |\n| **3.5 mm / RCA analog** | Stereo | **No** | No | Older TVs with only a headphone or audio out |\n\nThe ARC and eARC rows come from the HDMI specification as summed up in our [what is HDMI ARC](/what-is-hdmi-arc/) guide and the [eARC glossary entry](/glossary/earc/). The optical row matches what Sonos says about its own adapter: \"Arc must be connected to your TV's HDMI-ARC input to play Dolby Atmos content.\"\n\nRule of thumb: **use HDMI if the TV has an ARC or eARC port, optical if it does not, and Bluetooth only if you cannot run a cable.** Every soundbar in our [best sound bars for TV](/best-sound-bars-for-tv/) guide has HDMI ARC or eARC except the [Sonos Ray](/gear/sonos-ray/), which is optical only."
+    },
+    {
+      "heading": "2. How do you connect a soundbar to a TV with HDMI ARC or eARC? 7 steps",
+      "body": "1. **Find the TV's ARC or eARC port.** Most TVs have exactly one; the label is printed beside the port (ARC, eARC or ARC/eARC) or shown in the manual. The other HDMI ports are inputs and send no sound back to the bar.\n2. **Find the soundbar's TV port.** It is labelled **HDMI OUT (TV-ARC)**, **HDMI eARC** or **TV**. Bars with extra HDMI inputs, such as the [JBL Bar 1000](/gear/jbl-bar-1000/) and [Hisense AX5120G](/gear/hisense-ax5120g/), also have HDMI IN ports for a console or player; those are not the TV connection.\n3. **Connect the cable** between those two ports. For eARC, use a cable certified **High Speed with Ethernet** or **Ultra High Speed**; the one in the box is fine.\n4. **Turn on HDMI-CEC** on the TV (brand names in section 5). ARC depends on it, and it is what lets the TV remote change the bar's volume.\n5. **Set the TV's sound output** to the external device: the option is called something like *Receiver*, *HDMI ARC*, *Audio System*, *External Speaker* or the bar's model name. Turn the TV's own speakers off.\n6. **Set digital audio out to Auto** (also called Bitstream or Pass-through). If the bar stays silent, switch to **PCM** to test, then back to Auto once sound works so Dolby formats get through.\n7. **Turn on eARC mode** if the TV has a separate switch for it. Many TVs ship with it off; Samsung calls it **HDMI-eARC Mode** (set it to Auto under Sound > Expert Settings).\n\nThen play something from a built-in TV app and change the volume with the TV remote. If both work, you are done. If a game console or Blu-ray player is plugged into the TV and stays silent while TV apps play, that source is sending a format plain ARC cannot carry: set its audio output to PCM or use eARC."
+    },
+    {
+      "heading": "3. How do you connect a soundbar to a TV with an optical cable?",
+      "body": "Use optical when the TV has no ARC port, or as a fallback when ARC keeps dropping.\n\n1. **Remove the protective caps** from both ends of the optical cable and from the ports. The plug is D-shaped; line it up before pushing it in.\n2. **Connect the TV's Digital Audio Out (Optical)** to the soundbar's **Optical / D.IN** input. Sonos bars with HDMI only (Arc, Arc Ultra, Beam) need Sonos's optical adapter on the end of their HDMI cable.\n3. **Switch the bar to its optical input.** On Samsung bars, Samsung says to set the source to **D.IN**.\n4. **Set the TV's sound output** to optical or external speaker and turn the TV speakers off.\n5. **Set the TV's digital audio format to PCM** if the bar is silent. Optical cannot carry Dolby Digital Plus, so a TV that sends it gets silence; PCM always plays.\n6. **Teach the bar your TV remote.** Without HDMI-CEC, the TV remote will not control the bar until it learns the remote's IR volume codes. Samsung bars do this by holding **WOOFER** for about **5 seconds** until **ON - TV REMOTE** appears; Sonos, Bose and Vizio do it in their apps or setup.\n\nWhat you give up over optical: Dolby Atmos, lossless formats and CEC power and volume control. Samsung also notes that its **Auto Power Link** feature works only over optical and turns the bar off when the source has been off for **20 minutes**, which is normal, not a fault."
+    },
+    {
+      "heading": "4. How do you connect a soundbar to a TV wirelessly with Bluetooth?",
+      "body": "1. **Put the soundbar in pairing mode.** On Samsung bars, press **Source** until the display shows **BT**, then **BT PAIRING** (hold Source if it says BT READY). On the Vizio SV210Y, quick-press **Bluetooth**: the LED stays blue for 5 seconds, then blinks fast with two tones.\n2. **Open the TV's Bluetooth audio menu.** On a Samsung TV it is Sound Output > **Bluetooth Speaker List**; other brands put it under Sound or Remotes & Accessories. Choose the bar.\n3. **Check lip sync.** Bluetooth adds delay. If voices lag the lips, use the TV's or bar's AV sync / audio delay setting.\n4. **Keep it close.** Vizio gives a Bluetooth range of **up to 30 feet**, shortened by walls, microwaves and cordless phones.\n\nBluetooth is stereo and compressed, so it never carries Dolby Atmos or 5.1. Use it for a bedroom TV or a bar that cannot reach the TV with a cable; for a main TV, an HDMI cable is worth running.\n\n**What about Wi-Fi?** AirPlay 2, Chromecast and the brand apps (Sonos, Bose, Samsung SmartThings) stream music and casts from your phone, not general TV audio. A few same-brand pairs do send TV sound over Wi-Fi, for example Samsung's wireless Dolby Atmos with compatible Samsung TVs; check both model pages before you count on it."
+    },
+    {
+      "heading": "5. What are the soundbar settings called on Samsung, LG, Sony, Vizio, TCL and Hisense TVs?",
+      "body": "| TV brand | HDMI-CEC name | Sound output setting |\n|---|---|---|\n| Samsung | Anynet+ (HDMI-CEC), under Settings > General > External Device Manager | Settings > Sound > **Sound Output** > choose the soundbar |\n| LG | SimpLink (HDMI-CEC) | Sound settings: choose HDMI ARC or optical as the output |\n| Sony | BRAVIA Sync / Control for HDMI | Sound settings: choose the audio system as the speaker |\n| Vizio | CEC | Audio settings: TV speakers off; audio output **Fixed or Standard** |\n| TCL / Roku TV | T-Link or HDMI-CEC; on Roku TV, System > Control other devices (CEC) | Audio settings: choose the external audio output |\n| Hisense | CEC Function | Sound settings: choose the ARC or optical output |\n| Philips | EasyLink | Sound settings |\n\nThe CEC names are the ones each brand prints in its menus; the exact path to the sound output differs by model year, so we give Samsung's full path (from Samsung's support pages) and the setting to look for on the others.\n\nSamsung's support pages also give the format menu: Settings > All Settings > Sound > Expert Settings > **Digital Output Audio Format**, with **PCM** (2 channels), **Dolby Digital** (up to 5.1), **Auto** and **Pass-through**. Menu names move with software updates; if you cannot find a setting, search the TV's settings for \"CEC\" or \"ARC\". If no HDMI device works on that port at all, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "6. How do you connect a Sonos, Bose, Samsung or Vizio soundbar to a TV?",
+      "body": "**Sonos (Arc Ultra, Arc, Beam Gen 2, Ray).** The HDMI bars go into the TV's ARC/eARC port and must be set up in the current Sonos app before they play TV sound; the [Sonos Ray](/gear/sonos-ray/) has no HDMI and connects by optical only. Full steps in [how to connect a Sonos Arc to a TV](/how-to-connect-sonos-arc-to-tv/).\n\n**Bose (Smart Soundbar, Smart Ultra, TV Speaker).** The [Bose Smart Soundbar](/gear/bose-smart-soundbar/) and [Smart Ultra](/gear/bose-smart-ultra-soundbar/) list HDMI eARC, optical and Bluetooth; the [Bose TV Speaker](/gear/bose-tv-speaker/) lists HDMI ARC, optical, AUX and Bluetooth. Finish setup in the Bose app so the bar gets firmware updates. If it stays silent, see [Bose soundbar not working](/bose-soundbar-not-working/).\n\n**Samsung (HW-Q series).** Connect the bar's **HDMI OUT** to the TV's ARC/eARC port; the display should switch to **TV ARC** about 2 seconds after the source is set to D.IN, and Samsung says to expect a **4-5 second** pause before sound starts. On a Samsung TV, turn on Anynet+ and pick the bar under Sound Output. If it never shows TV ARC, Samsung's fix is to replace the HDMI cable. More in [Samsung soundbar not working](/samsung-soundbar-not-working/).\n\n**Vizio (SV210Y and current bars).** The [Vizio SV210Y](/gear/vizio-soundbar-se-sv210y/) connects by **HDMI eARC, Bluetooth and USB**; it has no optical input. Vizio's guide reminds you that the TV port must be \"an audio output, not an audio input,\" and that the TV's audio output should be **Fixed or Standard, not Variable**. If its input LED flashes rapidly, the TV is sending a format it cannot play: set the TV to PCM. Step by step in [Vizio soundbar not working](/vizio-soundbar-not-working/)."
+    },
+    {
+      "heading": "7. Why is my soundbar connected but there is no sound?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Nothing plays | Cable in a standard HDMI input, not ARC/eARC | Move it to the port labelled ARC or eARC |\n| Sound still from the TV speakers | TV sound output not set to the bar | Sound Output > soundbar / external speaker |\n| TV remote does not change the bar's volume | HDMI-CEC off, or optical with no learned remote | Turn on CEC; teach the bar the TV remote |\n| TV apps play, console or Blu-ray silent | Format plain ARC or optical cannot carry | Source and TV to PCM, or use eARC |\n| Optical connection silent | TV sending Dolby Digital Plus | TV digital audio format to PCM |\n| Sound drops every few seconds | CEC handshake or cable | Unplug both for a minute, power the bar first, then the TV; swap the cable; update firmware |\n| Voices lag behind lips | Bluetooth or processing delay | Use the AV sync / audio delay setting; switch to HDMI |\n| No Dolby Atmos | Optical, Bluetooth, or TV set to PCM | HDMI ARC/eARC with digital out on Auto |\n\nThe most common cause after a TV update or power cut is the TV's sound output quietly switching back to its own speakers. Check that first. The full brand-by-brand checklist is in [soundbar no sound over HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/)."
+    },
+    {
+      "heading": "8. Can you connect a soundbar to a TV without HDMI ARC?",
+      "body": "Yes, in three ways, in this order:\n\n1. **Optical**, if the TV has a Digital Audio Out (Optical) port and the bar has an optical input (Bose, Samsung, Polk, JBL and Hisense bars in our data do; the Vizio SV210Y, Sony Bravia Theater bars and LG S70TY do not). Sonos HDMI bars use Sonos's adapter.\n2. **Analog (3.5 mm or RCA)** from the TV's headphone or audio out to the bar's AUX input, on bars that have one, such as the [Bose TV Speaker](/gear/bose-tv-speaker/) and Hisense AX5120G. Stereo only, and on many TVs the headphone jack mutes the speakers and uses the TV's volume.\n3. **Bluetooth**, if the TV can send audio over Bluetooth.\n\nIf the TV has none of those, a bar is the wrong add-on for it. A streaming soundbar like the [Roku Streambar SE](/gear/roku-streambar-se/) still needs HDMI ARC for TV sound. For an older TV, compare inputs in our [best sound bars for TV](/best-sound-bars-for-tv/) guide before you buy, and check the bar's width against the screen in the [soundbar size chart](/soundbar-size-chart/)."
+    },
+    {
+      "heading": "9. When should you contact TV or soundbar support?",
+      "body": "Call the maker when the bar has **no power light on a working outlet**, stays silent on **every** input including Bluetooth, or fails after a factory reset. Call the **TV maker** instead when no HDMI device works on the ARC port, or the TV's sound output menu does not list the bar at all after a firmware update. Have the model and serial numbers from the back labels ready. Reset steps and warranty terms for each brand are in our [Samsung](/samsung-soundbar-not-working/), [Vizio](/vizio-soundbar-not-working/), [Bose](/bose-soundbar-not-working/) and [Sonos](/sonos-soundbar-not-working/) not-working guides.\n\nIf you are replacing the bar rather than fixing it, what each price tier buys is in [how much does a soundbar cost](/how-much-does-a-soundbar-cost/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using any free HDMI port",
+      "body": "Only the TV port labelled ARC or eARC sends sound to the bar. The others are inputs and leave the bar silent."
+    },
+    {
+      "title": "Leaving HDMI-CEC off",
+      "body": "ARC depends on CEC, and so does TV-remote volume control. Turn it on under the brand's name (Anynet+, SimpLink, BRAVIA Sync, CEC)."
+    },
+    {
+      "title": "Leaving the TV on PCM after fixing silence",
+      "body": "PCM is the right test setting, but it turns off Dolby surround and Atmos. Switch back to Auto once sound works."
+    },
+    {
+      "title": "Expecting Atmos over optical or Bluetooth",
+      "body": "Optical carries stereo or compressed 5.1; Bluetooth carries stereo. Dolby Atmos needs HDMI ARC or eARC."
+    },
+    {
+      "title": "Setting the TV's audio output to Variable",
+      "body": "Vizio's manual says to use Fixed or Standard; on Variable the TV's own volume can sit at zero and the bar sounds dead."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I connect my soundbar to my TV?",
+      "a": "Run an HDMI cable from the soundbar's HDMI ARC/eARC (TV) port to the TV port labelled ARC or eARC, turn on HDMI-CEC in the TV's settings, and set the TV's sound output to the soundbar. Without an ARC port, use an optical cable."
+    },
+    {
+      "q": "How do I connect a soundbar to my TV wirelessly?",
+      "a": "Put the soundbar in Bluetooth pairing mode, then choose it in the TV's Bluetooth audio or sound output menu. Expect stereo only and some lip-sync delay; a few same-brand pairs, such as Samsung TVs and bars, can also send TV audio over Wi-Fi."
+    },
+    {
+      "q": "Is HDMI ARC or optical better for a soundbar?",
+      "a": "HDMI ARC. It carries Dolby Digital Plus (including streaming Dolby Atmos) and lets the TV remote control the bar through CEC. Optical carries only stereo or compressed 5.1 and no Atmos."
+    },
+    {
+      "q": "Which HDMI port do I plug a soundbar into?",
+      "a": "The one labelled ARC or eARC on the TV, usually just one port. On the soundbar, use the port marked HDMI OUT (TV-ARC), eARC or TV, not an HDMI input."
+    },
+    {
+      "q": "Why is my soundbar connected but no sound comes out?",
+      "a": "Usually the cable is in a non-ARC port, HDMI-CEC is off, or the TV's sound output is still set to its own speakers. Fix those three, then set the TV's digital audio out to PCM to test."
+    },
+    {
+      "q": "Do I need a special HDMI cable for a soundbar?",
+      "a": "For ARC, any working High Speed HDMI cable works. For eARC, use a cable certified High Speed with Ethernet or Ultra High Speed; the cable in the soundbar's box qualifies."
+    },
+    {
+      "q": "Can I connect a soundbar to an old TV with no HDMI?",
+      "a": "Yes, if the TV has an optical or analog audio out and the bar has a matching input, or if the TV supports Bluetooth audio. You get stereo or compressed 5.1, not Dolby Atmos."
+    }
+  ],
+  "related": [
+    "best-sound-bars-for-tv",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "how-to-connect-sonos-arc-to-tv",
+    "what-is-hdmi-arc",
+    "samsung-soundbar-not-working",
+    "vizio-soundbar-not-working"
+  ],
+  "bottomLine": "The right way to connect a soundbar to a TV is one HDMI cable into the TV's **ARC or eARC** port, **HDMI-CEC** on, and the TV's **sound output** set to the bar. Optical is the fallback for TVs without ARC (no Atmos), and Bluetooth is the cable-free option (stereo, possible lag). If it still will not play, work through our [soundbar no sound over HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/) checklist; if you are still shopping, our [best sound bars for TV](/best-sound-bars-for-tv/) guide lists each bar's inputs.",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "note": "Published. Steps and setting names from Samsung, Vizio and Sonos support pages and manuals (as cited in our brand troubleshooting guides) and the HDMI ARC/eARC format limits; soundbar inputs from our product data."
+    }
+  ]
+}
