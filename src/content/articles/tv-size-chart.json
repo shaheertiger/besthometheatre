@@ -1,0 +1,120 @@
+{
+  "slug": "tv-size-chart",
+  "kind": "guide",
+  "title": "TV Sizes Chart: Width and Height of 32- to 115-Inch TVs",
+  "metaDescription": "A 65-inch TV screen is 56.7 in wide and 31.9 in tall; a 75-inch is 65.4 x 36.8 in. Width, height and area of every TV size from 32 to 115 inches.",
+  "h1": "TV Sizes Chart: Width and Height of Every Standard TV Size",
+  "keyword": "tv sizes",
+  "keywords": [
+    "tv sizes",
+    "standard tv sizes",
+    "tv size chart",
+    "tv size calculator",
+    "tv size",
+    "tv dimensions chart",
+    "how wide is a 65 inch tv",
+    "how wide is a 75 inch tv",
+    "tv sizes in cm"
+  ],
+  "hub": "guides",
+  "intro": "**TV sizes are measured on the diagonal, so a 65-inch TV has a screen about 56.7 inches wide and 31.9 inches tall, and a 75-inch is about 65.4 by 36.8 inches.** For any 16:9 TV, the screen width is **0.872 times the size** and the height is **0.490 times the size**. The chart below gives the width, height and area of every standard TV size from 32 to 115 inches, in inches and centimetres.\n\nThese are screen (visible picture) dimensions, calculated from the 16:9 shape. The TV's frame adds a little on every side, and the stand adds height and depth, so check the maker's spec sheet for the exact \"without stand\" size before you buy for a tight alcove. Once you know what fits the wall, our [TV size viewing distance chart](/tv-size-viewing-distance-chart/) tells you whether it suits your seat, and the [best TV for home theater](/best-tv-for-home-theater/) guide covers which models come in each size.",
+  "quickAnswer": "Screen width = size x **0.872**; height = size x **0.490**. A **55-inch** TV is 47.9 x 27.0 in, a **65-inch** 56.7 x 31.9 in, a **75-inch** 65.4 x 36.8 in, an **85-inch** 74.1 x 41.7 in and a **100-inch** 87.2 x 49.0 in. Add the frame (see the spec sheet) for the full cabinet size.",
+  "sections": [
+    {
+      "heading": "1. What are the width and height of each TV size?",
+      "body": "Every figure below is the visible 16:9 screen, worked out from the diagonal. Areas are rounded to one decimal.\n\n| TV size (diagonal) | Screen width | Screen height | Width (cm) | Height (cm) | Screen area |\n|---|---|---|---|---|---|\n| 32-inch | 27.9 in | 15.7 in | 70.8 cm | 39.8 cm | 3.0 sq ft |\n| 40-inch | 34.9 in | 19.6 in | 88.6 cm | 49.8 cm | 4.7 sq ft |\n| 42-inch | 36.6 in | 20.6 in | 93.0 cm | 52.3 cm | 5.2 sq ft |\n| 43-inch | 37.5 in | 21.1 in | 95.2 cm | 53.5 cm | 5.5 sq ft |\n| 48-inch | 41.8 in | 23.5 in | 106.3 cm | 59.8 cm | 6.8 sq ft |\n| 50-inch | 43.6 in | 24.5 in | 110.7 cm | 62.3 cm | 7.4 sq ft |\n| 55-inch | 47.9 in | 27.0 in | 121.8 cm | 68.5 cm | 9.0 sq ft |\n| 65-inch | 56.7 in | 31.9 in | 143.9 cm | 80.9 cm | 12.5 sq ft |\n| 75-inch | 65.4 in | 36.8 in | 166.0 cm | 93.4 cm | 16.7 sq ft |\n| 77-inch | 67.1 in | 37.8 in | 170.5 cm | 95.9 cm | 17.6 sq ft |\n| 83-inch | 72.3 in | 40.7 in | 183.7 cm | 103.4 cm | 20.4 sq ft |\n| 85-inch | 74.1 in | 41.7 in | 188.2 cm | 105.8 cm | 21.4 sq ft |\n| 98-inch | 85.4 in | 48.0 in | 217.0 cm | 122.0 cm | 28.5 sq ft |\n| 100-inch | 87.2 in | 49.0 in | 221.4 cm | 124.5 cm | 29.7 sq ft |\n| 115-inch | 100.2 in | 56.4 in | 254.6 cm | 143.2 cm | 39.2 sq ft |\n\nTwo things stand out. Going from 65 to 75 inches adds only 8.7 inches of width but **about a third more screen area** (12.5 to 16.7 sq ft). And a 100-inch TV has more than **three times** the picture area of a 55-inch, even though the number is less than double. Picture area, not the diagonal, is what your eyes notice."
+    },
+    {
+      "heading": "2. How do you calculate a TV's width and height from its size?",
+      "body": "A 16:9 screen is a right-angled triangle with sides of 16 and 9 units, so the diagonal is the square root of (16² + 9²) = √337, about 18.36 units. That gives the two constants used on this page:\n\n- **Width = diagonal x 16 ÷ √337 = diagonal x 0.8716**\n- **Height = diagonal x 9 ÷ √337 = diagonal x 0.4903**\n- **Area = width x height** (divide square inches by 144 for square feet)\n\nWorked example for a 77-inch TV: 77 x 0.8716 = 67.1 inches wide; 77 x 0.4903 = 37.8 inches tall; 67.1 x 37.8 = 2,536 sq in, or 17.6 sq ft. To go the other way, divide the width you have by 0.8716: a 60-inch-wide space fits a screen of up to about 68.8 inches on the diagonal.\n\nThe same maths works for projector screens, which use the same 16:9 shape; our [projector screen size chart](/projector-screen-size-chart/) runs it from 80 to 150 inches."
+    },
+    {
+      "heading": "3. What size TV fits my wall or TV stand?",
+      "body": "Measure the width of the space (between alcove walls, cabinet sides or speakers), then read across. The last column leaves **2 inches of clearance** for the TV's frame; thin-bezel models need little more than that, but check the spec sheet.\n\n| Space width available | Largest screen that fits exactly | Standard size to buy (2 in clearance) |\n|---|---|---|\n| 36 in (91 cm) | 41-inch | 32-inch (27.9 in wide) |\n| 40 in (102 cm) | 46-inch | 43-inch (37.5 in wide) |\n| 45 in (114 cm) | 52-inch | 48-inch (41.8 in wide) |\n| 50 in (127 cm) | 57-inch | 55-inch (47.9 in wide) |\n| 55 in (140 cm) | 63-inch | 55-inch (47.9 in wide) |\n| 60 in (152 cm) | 69-inch | 65-inch (56.7 in wide) |\n| 66 in (168 cm) | 76-inch | 65-inch (56.7 in wide) |\n| 72 in (183 cm) | 83-inch | 77-inch (67.1 in wide) |\n| 80 in (203 cm) | 92-inch | 85-inch (74.1 in wide) |\n| 90 in (229 cm) | 103-inch | 100-inch (87.2 in wide) |\n| 100 in (254 cm) | 115-inch | 100-inch (87.2 in wide) |\n\nOn a TV stand, the screen can be wider than the top as long as the TV's feet fit. Many TVs put their feet near the outer edges, so the feet spacing in the spec sheet matters more than the screen width. If the feet are too far apart for your stand, look for a model with a centre pedestal or wall-mount it."
+    },
+    {
+      "heading": "4. What are the standard TV sizes in 2026?",
+      "body": "There is no official list, but brands build around the same panel sizes, so the market settles into a familiar set. From the spec sheets of the TVs we track:\n\n- **OLED:** the [LG C5 OLED](/gear/lg-c5-oled/) and [Samsung S90F](/gear/samsung-s90f/) both come in **42, 48, 55, 65, 77 and 83 inches**. OLED's odd sizes (48, 77, 83) come from the panels OLED makers produce.\n- **Mini-LED and LCD:** the [Sony Bravia 9](/gear/sony-bravia-9/) comes in **65, 75 and 85 inches**; the [TCL QM7K](/gear/tcl-qm7k/) runs **55 to 98 inches** and the [Hisense U8QG](/gear/hisense-u8qg/) **55 to 100 inches**.\n- **Budget and small TVs** commonly come in 32, 40, 43 and 50 inches.\n\nSo the standard sizes you will see on shelves are roughly **32, 43, 50, 55, 65, 75, 85 and 98-100 inches**, with 42, 48, 77 and 83 mostly in OLED. A 77-inch OLED is 1.7 inches wider than a 75-inch LCD; an 83-inch is 1.8 inches narrower than an 85-inch."
+    },
+    {
+      "heading": "5. How do you measure a TV's size?",
+      "body": "Measure the **visible screen diagonally**, from one corner of the picture to the opposite corner, not including the frame. Brands often sell sizes as a \"class\" because the visible diagonal can measure a fraction under the class number. To find the full cabinet size for a cabinet or alcove, use the maker's \"TV without stand\" width, height and depth, not the screen size."
+    },
+    {
+      "heading": "6. What size TV should I get for my seating distance?",
+      "body": "Size is only half the question; the other half is how far away you sit. The THX recommendation is a screen that fills about **40 degrees** of your view, which means sitting about **1.2 times the diagonal** away, and SMPTE's 30-degree minimum puts you about 1.6 times away:\n\n| TV size | THX 40° distance | SMPTE 30° distance |\n|---|---|---|\n| 55-inch | 5 ft 6 in | 7 ft 5 in |\n| 65-inch | 6 ft 6 in | 8 ft 10 in |\n| 75-inch | 7 ft 6 in | 10 ft 2 in |\n| 85-inch | 8 ft 6 in | 11 ft 6 in |\n| 100-inch | 10 ft 0 in | 13 ft 7 in |\n\nThe full table, including the 4K detail distance and a reverse lookup from your seat, is in our [TV size viewing distance chart](/tv-size-viewing-distance-chart/), and the [viewing distance calculator](/tools/viewing-distance-calculator/) handles any size in between."
+    },
+    {
+      "heading": "7. How wide should a soundbar be for each TV size?",
+      "body": "A soundbar looks right when it is about as wide as the screen or a little narrower. Use the widths above: a 55-inch TV is 47.9 inches wide, a 65-inch 56.7 inches and a 75-inch 65.4 inches. Our [soundbar size chart](/soundbar-size-chart/) matches real soundbar widths to each TV size, and the [best sound bars for TV](/best-sound-bars-for-tv/) guide lists the picks. Check the bar's height too: a tall bar in front of a TV on short feet can block the bottom of the picture or the IR receiver."
+    },
+    {
+      "heading": "8. Which TV size should I buy for a home theater?",
+      "body": "For a dedicated room, buy the biggest size that fits the wall and sits close to the THX line from your main seat; at 8 to 10 feet that is usually 75 to 85 inches, and 98-100 inches is now a realistic TV option rather than a projector-only size. Before you hook it up, make sure you know which HDMI port carries [eARC](/glossary/earc/) for the sound system; if a port gives trouble, see [HDMI port not working](/hdmi-port-not-working/). For models in every size, see the [best TV for home theater](/best-tv-for-home-theater/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Measuring the space but not the TV's frame and feet",
+      "body": "The screen dimensions on this chart are the picture only. The frame adds width and the feet may sit wider than your stand. Use the spec sheet's \"without stand\" size and feet spacing."
+    },
+    {
+      "title": "Thinking a 75-inch is only a little bigger than a 65-inch",
+      "body": "It is 8.7 inches wider but has about 34% more picture area. Size jumps feel bigger on the wall than the numbers suggest."
+    },
+    {
+      "title": "Comparing sizes by the diagonal alone",
+      "body": "Doubling the diagonal quadruples the area. A 100-inch TV has about 3.3 times the picture of a 55-inch."
+    },
+    {
+      "title": "Ignoring viewing distance",
+      "body": "A TV that fits the wall can still be too small or too big for the sofa. Check the distance table before buying."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How wide is a 65-inch TV?",
+      "a": "The screen of a 65-inch 16:9 TV is about 56.7 inches (143.9 cm) wide and 31.9 inches (80.9 cm) tall. With the frame the whole TV is a little bigger; check the maker's \"without stand\" width."
+    },
+    {
+      "q": "How wide is a 75-inch TV?",
+      "a": "The screen is about 65.4 inches (166.0 cm) wide and 36.8 inches (93.4 cm) tall, with about 16.7 sq ft of picture. The full TV is slightly wider because of the frame."
+    },
+    {
+      "q": "How big is a 55-inch TV in inches?",
+      "a": "A 55-inch TV's screen is about 47.9 inches wide and 27.0 inches tall (121.8 x 68.5 cm). The 55 inches is the diagonal."
+    },
+    {
+      "q": "How do I calculate TV size?",
+      "a": "For a 16:9 TV, multiply the diagonal by 0.872 for the width and by 0.490 for the height. To find the largest screen for a space, divide the space width by 0.872 and round down to a standard size."
+    },
+    {
+      "q": "What are the standard TV sizes?",
+      "a": "Common sizes are 32, 43, 50, 55, 65, 75, 85 and 98-100 inches. OLED TVs add 42, 48, 77 and 83 inches; the LG C5 and Samsung S90F both come in 42 to 83 inches."
+    },
+    {
+      "q": "Is the TV size the screen or the whole TV?",
+      "a": "The screen. TV size is the diagonal of the visible picture, measured corner to corner, without the frame. Many brands sell sizes as a \"class\", so a 65-inch class TV may measure just under 65 inches."
+    },
+    {
+      "q": "How tall is an 85-inch TV?",
+      "a": "The screen is about 41.7 inches (105.8 cm) tall and 74.1 inches (188.2 cm) wide. On its stand the TV is taller, so check the spec sheet if it sits under a shelf."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "tv-size-viewing-distance-chart",
+    "soundbar-size-chart",
+    "projector-screen-size-chart",
+    "hdmi-port-not-working"
+  ],
+  "bottomLine": "TV size is the screen diagonal: multiply it by **0.872 for the width** and **0.490 for the height**, so a 65-inch screen is 56.7 x 31.9 inches and a 75-inch 65.4 x 36.8 inches. Use the reverse table to find the biggest size your wall or stand takes, check the seat distance in the [TV size viewing distance chart](/tv-size-viewing-distance-chart/), size the bar with the [soundbar size chart](/soundbar-size-chart/), then pick a model from the [best TV for home theater](/best-tv-for-home-theater/).",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "note": "Published."
+    }
+  ]
+}
