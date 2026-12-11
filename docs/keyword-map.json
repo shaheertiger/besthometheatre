@@ -7660,5 +7660,123 @@
         null
       ]
     ]
+  },
+  "lg-soundbar-not-working": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 537,
+    "keywords": [
+      [
+        "lg soundbar",
+        537,
+        582
+      ],
+      [
+        "lg soundbar not working",
+        null,
+        null
+      ],
+      [
+        "lg soundbar no sound",
+        null,
+        null
+      ],
+      [
+        "how to reset lg soundbar",
+        null,
+        null
+      ]
+    ]
+  },
+  "roku-soundbar-not-working": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 394,
+    "keywords": [
+      [
+        "roku soundbar",
+        394,
+        null
+      ],
+      [
+        "roku soundbar not working",
+        null,
+        null
+      ],
+      [
+        "roku streambar no sound",
+        null,
+        null
+      ],
+      [
+        "how to reset roku streambar",
+        null,
+        null
+      ]
+    ]
+  },
+  "is-yamaha-good": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 1427,
+    "keywords": [
+      [
+        "yamaha receivers",
+        729,
+        867
+      ],
+      [
+        "yamaha speakers",
+        383,
+        null
+      ],
+      [
+        "yamaha stereo receiver",
+        191,
+        null
+      ],
+      [
+        "yamaha av receiver",
+        124,
+        null
+      ],
+      [
+        "is yamaha a good brand",
+        null,
+        null
+      ],
+      [
+        "are yamaha receivers good",
+        null,
+        null
+      ]
+    ]
+  },
+  "walmart-soundbar-guide": {
+    "kind": "guide",
+    "source": "Bing keyword research 2026-11-27 (impressions, 90 d; null = below reporting)",
+    "totalVolume": 681,
+    "keywords": [
+      [
+        "walmart vizio tv",
+        384,
+        null
+      ],
+      [
+        "onn soundbar",
+        297,
+        null
+      ],
+      [
+        "walmart sound bars",
+        null,
+        null
+      ],
+      [
+        "walmart return policy electronics",
+        null,
+        null
+      ]
+    ]
   }
 }

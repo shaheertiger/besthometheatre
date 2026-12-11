@@ -522,7 +522,7 @@
       }
     ],
     "summary": "A 5.2-channel Yamaha with MusicCast streaming and YPAO calibration that decodes Atmos but has no channels for real height speakers.",
-    "verdict": "Count the amps first: the RX-V4A has **five amplified channels**. That is a 5.1 system: left, center, right and two surrounds, plus a subwoofer. There are no spare channels for height speakers, so while it decodes [Dolby Atmos](/glossary/dolby-atmos/) and DTS:X, it can only render them virtually through Dolby Atmos Height Virtualization. If you want physical 5.1.2, you need seven channels, which means the [Yamaha RX-V6A](/gear/yamaha-rx-v6a/) or a Denon 7.2 model.\n\nYamaha rates it at **80 W/ch (8 Ω, 20 Hz–20 kHz, 0.06% THD, 2 ch driven)**. In a 5.1 system that is a reasonable match for bookshelf speakers. With 87 dB speakers, 80 W gives about 87 + 19 = 106 dB at 1 m, or roughly 96.5 dB at a 3 m seat. Remember the two-channel test: with five speakers playing at once, each gets less, so lean on a powered sub with an 80 Hz [crossover](/glossary/crossover/) to unload the amps.\n\nYou get YPAO [room correction](/glossary/room-correction/), MusicCast multiroom, AirPlay 2 and 8K-ready HDMI on four inputs. It suits a small living room that will stay 5.1. For more options at this price, see our [best budget home theater receiver](/best-budget-home-theater-receiver/) guide.",
+    "verdict": "Count the amps first: the RX-V4A has **five amplified channels**. That is a 5.1 system: left, center, right and two surrounds, plus a subwoofer. There are no spare channels for height speakers, so while it decodes [Dolby Atmos](/glossary/dolby-atmos/) and DTS:X, it cannot render height effects: Yamaha lists no Dolby Atmos Height Virtualization on this model (the RX-V6A has it). If you want physical 5.1.2, you need seven channels, which means the [Yamaha RX-V6A](/gear/yamaha-rx-v6a/) or a Denon 7.2 model.\n\nYamaha rates it at **80 W/ch (8 Ω, 20 Hz–20 kHz, 0.06% THD, 2 ch driven)**. In a 5.1 system that is a reasonable match for bookshelf speakers. With 87 dB speakers, 80 W gives about 87 + 19 = 106 dB at 1 m, or roughly 96.5 dB at a 3 m seat. Remember the two-channel test: with five speakers playing at once, each gets less, so lean on a powered sub with an 80 Hz [crossover](/glossary/crossover/) to unload the amps.\n\nYou get YPAO [room correction](/glossary/room-correction/), MusicCast multiroom, AirPlay 2 and 8K-ready HDMI on four inputs. It suits a small living room that will stay 5.1. For more options at this price, see our [best budget home theater receiver](/best-budget-home-theater-receiver/) guide.",
     "bestFor": "Small living rooms that will stay 5.1",
     "skipIf": "You want real Dolby Atmos height speakers",
     "pros": [
@@ -542,7 +542,7 @@
       "HDMI inputs": "4 in / 1 out",
       "8K/4K120 HDMI": "Yes (8K/60, 4K/120 pass-through)",
       "Room correction": "YPAO",
-      "Atmos/DTS:X": "Decodes Dolby Atmos and DTS:X; virtual height only",
+      "Atmos/DTS:X": "Decodes Dolby Atmos and DTS:X; no height playback",
       "Streaming": "MusicCast, AirPlay 2, Spotify Connect, Bluetooth",
       "Pre-outs": "2 subwoofer"
     },
@@ -555,7 +555,7 @@
     "faqs": [
       {
         "q": "Does the Yamaha RX-V4A support Dolby Atmos?",
-        "a": "It decodes Dolby Atmos and DTS:X, but with only five amplified channels it cannot power height speakers. It uses Dolby Atmos Height Virtualization to simulate overhead effects from the ear-level speakers."
+        "a": "It decodes Dolby Atmos and DTS:X, but with only five amplified channels it cannot power height speakers. Yamaha's comparison table lists no Dolby Atmos Height Virtualization on it, so expect a conventional 5.1 mix."
       },
       {
         "q": "RX-V4A vs RX-V6A: which should I get?",
