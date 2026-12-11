@@ -1,0 +1,145 @@
+{
+  "slug": "roku-soundbar-not-working",
+  "kind": "guide",
+  "title": "Roku Soundbar Not Working? 10 Fixes From Roku Support",
+  "metaDescription": "10 fixes for a Roku soundbar not working: use the TV's ARC port, turn on ARC and CEC, set TV audio to PCM-Stereo, unplug 10 seconds, then factory reset.",
+  "h1": "Roku Soundbar Not Working? How to Fix It",
+  "keyword": "roku soundbar not working",
+  "keywords": [
+    "roku soundbar not working",
+    "roku soundbar",
+    "roku streambar no sound",
+    "roku streambar se not working",
+    "how to reset roku streambar",
+    "roku soundbar no sound from tv",
+    "roku subwoofer not pairing",
+    "roku wireless speakers not pairing",
+    "roku streambar remote not working",
+    "roku streambar bluetooth"
+  ],
+  "hub": "guides",
+  "intro": "**A Roku soundbar not working is usually a TV setting, not a broken bar.** Roku's own checklist for a silent Streambar has four items: the bar must be in the TV's HDMI port labelled **ARC**, the TV's **ARC** and **CEC** settings must be on (both can be off by default), and the TV's audio output should be set to **PCM-Stereo** (or Stereo), because the Streambar SE cannot play Dolby Audio or DTS. Those four fix most cases of sound from apps but not from cable, or no sound at all.\n\nBelow are 10 fixes in the order Roku support gives them, a symptom table, both ways to restart and factory reset (the Settings menu and the **Reset** button on the back), how to pair a Roku wireless subwoofer and wireless speakers, remote and Bluetooth fixes, and when to contact Roku. The steps cover the **Roku Streambar SE**, **Streambar**, **Streambar Pro** and **Roku Smart Soundbar**, plus a short section on the Roku TV Wireless Soundbar. If your bar is a different brand, our [soundbar no sound over HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/) guide covers every make.",
+  "quickAnswer": "**Try these in order:** (1) plug the Streambar into the TV's **HDMI ARC** port; (2) turn on **ARC** and **CEC** in the TV's settings (Samsung calls it Anynet+, LG SIMPLINK, Sony BRAVIA Sync); (3) set the TV's audio output to **PCM-Stereo**; (4) reseat the HDMI and optical cables and raise the volume with the Roku remote; (5) restart: **Settings > System > Power > System restart**, or unplug the power for **at least 10 seconds**; (6) factory reset: **Settings > System > Advanced system settings > Factory reset**, or hold the **Reset** button on the back for about **10 seconds**. A Roku subwoofer that will not pair needs its own Reset button held for **10 seconds**.",
+  "sections": [
+    {
+      "heading": "How do you fix a Roku soundbar that is not working? 10 fixes in order",
+      "body": "Test after each step. Steps 1-4 come straight from Roku's article on Streambar no-audio problems and take a minute each.\n\n1. **Use the TV's ARC port.** Roku recommends the HDMI port labelled **ARC** (Audio Return Channel). One cable then carries video from the Streambar to the TV and sound from the TV, and anything plugged into it, back to the Streambar. If no HDMI port on your TV says ARC or eARC, the Streambar cannot get sound from a cable box or game console over HDMI; use the included optical cable instead (step 8).\n2. **Turn on ARC on the TV.** Roku notes ARC may be disabled by default. If it is off, the ARC port behaves like a normal HDMI input and you will not hear the TV or its connected devices.\n3. **Turn on HDMI-CEC on the TV.** CEC lets the devices share commands. Without it, Roku says, the Streambar remote cannot turn the TV on or off and the TV remote cannot change the Streambar's volume. Many TVs need CEC on before ARC will work at all.\n4. **Set the TV's audio output to PCM-Stereo (or Stereo).** Roku: the Streambar SE \"cannot play Dolby Audio or DTS audio formats.\" If the TV sends a Dolby or DTS signal, those sources go silent.\n5. **Reseat the cables and check the volume.** Roku's setup troubleshooting starts with unplugging and reseating the HDMI cable (and the optical cable, if used), then turning the volume up with the Roku remote. Only one device can use the ARC port, so move anything else that is in it.\n6. **Check power.** The status LED on the front lights when the Streambar is on. Use the included power cable and a working outlet.\n7. **Restart the Streambar.** Home > **Settings > System > Power > System restart** (if there is no Power menu, System restart sits directly under System). Or unplug the power for **at least 10 seconds**. Neither changes your settings.\n8. **Try optical.** Connect the optical cable from the TV's digital audio output to the Streambar, keep HDMI in any free port for video, and turn on the TV's optical output. Remove the **protective plastic cap** from each end first; Roku warns a capped plug gives a faulty connection.\n9. **Update the software.** Home > **Settings > System > System update > Check now**. If an update is found, it installs and the bar restarts.\n10. **Factory reset.** Home > **Settings > System > Advanced system settings > Factory reset**, or hold the **Reset** button on the back (see the reset section). This erases everything.\n\nStill silent after step 10? See when to contact Roku, at the end of this guide."
+    },
+    {
+      "heading": "Why does my Roku Streambar have no sound from the TV?",
+      "body": "Match what you see to the row, then try the fix.\n\n| Symptom | Likely cause | Fix (Roku support) |\n|---|---|---|\n| Apps play, cable box or console silent | ARC off, or not in the ARC port | ARC port; turn on **ARC** and **CEC** on the TV |\n| No sound at all from the Streambar | Loose cable or volume down | Reseat HDMI/optical; raise volume with the Roku remote |\n| Some shows silent, others fine | TV sending Dolby or DTS | TV audio output to **PCM-Stereo** |\n| TV speakers silent | Normal | Sound plays only through the Streambar |\n| Sound starts a few seconds after the TV turns on | Normal with ARC | Optical plus a regular HDMI port avoids it |\n| Streambar remote will not turn the TV off | CEC off | Turn on **HDMI-CEC** |\n| TV remote will not change volume | CEC off, or TV IR sensor blocked | Turn on CEC; move the bar a few inches |\n| Sound out of sync | TV processing or audio format | TV audio to **PCM**, Game Mode off, Adjust Audio Delay in the app |\n| Subwoofer silent | Sub not paired | Re-pair; Reset button **10 seconds** |\n\nTwo of these are not faults. Roku says it is expected that the TV's own speakers go quiet once a Streambar is set up. And the short delay before sound when the TV powers on is the TV setting up the audio channel over HDMI ARC; Roku's workaround is to connect audio with optical and video to a regular HDMI port. For a deeper look at the ARC link itself, see [what is HDMI ARC](/what-is-hdmi-arc/)."
+    },
+    {
+      "heading": "How do you turn on ARC and CEC for a Roku Streambar on your TV?",
+      "body": "Every TV brand names these settings differently, and some combine ARC and CEC into one switch. Roku's article on enabling them lists these paths:\n\n| TV | CEC name and path | ARC |\n|---|---|---|\n| Roku TV | Home > Settings > System > **Control other devices (CEC)**, check 1-touch play | Settings > Audio > Audio Output, select eARC (after CEC) |\n| Samsung | **Anynet+ (HDMI-CEC)**: Settings > All Settings > Connections > External Device Manager | Turns on with Anynet+ |\n| LG | **SIMPLINK (HDMI-CEC)**: Settings > General | Sound > Sound Out > HDMI ARC |\n| Sony | **BRAVIA Sync**: Settings > Watching TV > External Inputs > BRAVIA Sync settings | Set Audio Output; eARC mode Auto if available |\n| Vizio | Settings > All Settings > System > **CEC** | No separate path listed |\n| Fire TV | Settings > Display & Sound > **HDMI-CEC Devices** | Settings > Display & Sound > ARC > Enable HDMI ARC |\n| Android / Google TV | Inputs or External devices control > **Control Other Devices (CEC)** | Sound/Audio > Audio Output > HDMI ARC / eARC |\n\n**On a Roku TV, setup is automatic.** Roku says the TV turns on ARC and CEC by itself when it detects a Streambar in the ARC port, and a welcome screen appears; select **Begin setup** and the TV shares its Wi-Fi details. The Roku TV needs an internet connection for this. If setup does not start within seconds, follow the non-Roku TV steps instead.\n\nWhile you are in the TV's sound menu, set the digital audio output to **PCM** or **Stereo**. For the full hookup from scratch, see [how to connect soundbar to TV](/how-to-connect-soundbar-to-tv/)."
+    },
+    {
+      "heading": "Why is there no picture or no signal through my Roku Streambar?",
+      "body": "A Streambar is also a streaming player, so it sends video to the TV. A black screen or **No Signal** message usually means the TV is on the wrong input or the HDMI link is not set up.\n\n- **Check the input.** Roku's first step: with the TV remote, make sure the input the Streambar is plugged into is selected. You should see the Roku logo, then a setup screen.\n- **Reseat the HDMI cable** at both ends.\n- **On a Roku TV, the Streambar's input is hidden on purpose.** After automatic setup, the TV does the streaming and the Streambar's HDMI tile is hidden. To use the Streambar's own player, press Home on the TV remote and go to **Settings > TV inputs > Roku Streambar > Show input**. The tile then appears in the app grid; control it with the Streambar's remote. To hide it again, highlight the tile, press **Star** and choose **Hide input**.\n- **Run Set display type.** On a non-Roku TV, Roku's setup uses **Set display type** to detect the resolution. You can run it again later from **Settings > Display type**.\n\n**No 4K or HDR?** Roku lists five requirements: a 4K TV, an HDMI port that supports **HDCP 2.2** (if the ARC port does not, content plays at 720p or 1080p), about **25 Mbps** of internet speed, a streaming plan that includes 4K or HDR, and the included **Premium High Speed HDMI cable**. If your TV's ARC port lacks HDCP 2.2, connect HDMI to a port that has it and send audio over optical. If the TV shows nothing from any device, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "How do you reset a Roku Streambar or Roku soundbar?",
+      "body": "Start with the gentlest option. Each step below erases more.\n\n**1. System restart (keeps everything).** Home > **Settings > System > Power > System restart**, or unplug the power cord for **at least 10 seconds**. Roku lists this for the Streambar SE, Streambar, Streambar Pro and Roku Smart Soundbar.\n\n**2. Factory reset from the menu.** Home > **Settings > System > Advanced system settings > Factory reset**, then follow the on-screen steps.\n\n**3. Factory reset with the Reset button.** The Streambar SE quick start guide shows a **RESET** button on the back panel, next to the optical and power connectors. Roku's instructions for players: with the device **on**, press and hold Reset for about **10 seconds** until the status LED blinks rapidly, then release.\n\n**What a factory reset does:** Roku says it erases your preferences, unlinks the device from your Roku account, and removes apps and account information. You then run setup again: language, Wi-Fi, software update, display type, remote setup and account activation.\n\n**Roku wireless audio devices reset separately.** Wireless speakers, the Roku TV Wireless Soundbar, and the Wireless Bass and Bass Pro subwoofers are reset one at a time. If one is still paired: Home > **Settings > Remotes & devices > Speakers**, choose it, select **Factory reset** and enter the code on screen. If it is not paired, hold its **Reset** button for **at least 10 seconds**. A short press only restarts it. The LED goes dark briefly and then blinks when the reset is done."
+    },
+    {
+      "heading": "Why is my Roku wireless subwoofer not working or pairing?",
+      "body": "Roku's wireless subwoofer pairs with the **Streambar SE, Streambar, Streambar Pro and Roku Smart Soundbar**, or with a Roku TV that has Roku wireless speakers or a Roku TV Wireless Soundbar connected. It does not work with non-Roku audio products. Roku's pairing steps:\n\n1. **Update the host:** Home > Settings > System > System update > **Check now**.\n2. **Plug in the subwoofer.** It powers on and enters pairing mode by itself. A **flashing** status LED on the back means it is ready; no light means check the outlet and power cable.\n3. **Start pairing:** press and hold **Home** on the Roku remote for **5 seconds** and select **Subwoofer**, or go to Settings > Remotes & devices > **Pair new device > Subwoofer**.\n4. **Let it finish.** The screen shows Searching, Pairing, Updating and Restarting (the last two only if the sub needs an update). Keep the internet connected the whole time and do not exit.\n5. **Confirm the test sound.** If you hear nothing, select **No**, then **Try again**. If that fails, **Exit setup** factory resets the sub; wait for the flashing LED and pair again.\n\n**\"Subwoofer not found\"?** Roku's fixes: keep it within **30 feet** of the host, away from Wi-Fi routers and microwaves, with no metal, concrete or electronics in the path. If it was paired to another device, hold the **Reset** button on the back for **10 seconds** (a short press only restarts it). Only **one subwoofer** can pair to a host; to replace one, factory reset the old sub first."
+    },
+    {
+      "heading": "Why won't Roku wireless speakers pair with my Streambar?",
+      "body": "First check that your bar supports them. Roku's compatibility chart says Roku wireless speakers work with the **Streambar** and **Streambar Pro** (both now marked discontinued) and the **Roku Smart Soundbar**, but **not the Streambar SE**. The SE supports 2.0 on its own or 2.1 with a Roku subwoofer only. If you own an SE, the speakers will never appear as an option.\n\nOn a compatible bar, Roku's pairing steps:\n\n1. Plug each speaker into power and wait for its spoken instructions.\n2. With the Streambar on, press and hold **Home** for **5 seconds** and select **Wireless speakers**, or go to Settings > Remotes & devices > **Set up a new device**.\n3. Follow the on-screen steps. Each speaker plays a sound; choose its location.\n\n**If they will not pair:** put the host back into pairing mode from the Wireless speakers menu, turn the Roku device off for **10 seconds** and back on, and press the **Restart** button on the back of each speaker. The host uses **Wi-Fi** to find them; on a wired setup, unplug Ethernet, pair over Wi-Fi, then reconnect the cable. Roku allows up to **4 speakers** with a Streambar, Streambar Pro or Smart Soundbar, within **30 feet**.\n\n**Speakers already paired to a Roku TV?** Roku says they cannot pair to the TV while a Streambar or Smart Soundbar is connected; they pair to the bar as surrounds instead. Factory reset each speaker (Reset button, 10 seconds) and pair it again to the bar."
+    },
+    {
+      "heading": "Why is my Roku Streambar remote not working?",
+      "body": "The fix depends on which remote you have.\n\n- **Streambar SE:** it ships with a Roku **simple remote**, which is infrared. Roku says to use fresh, matching batteries and **point it at the front of the Streambar** with nothing in the way.\n- **Streambar, Streambar Pro, Roku Smart Soundbar:** these ship with a Roku **voice remote**, which pairs automatically and does not need to be aimed. (The onn. Roku Smart Soundbar, model 9100, comes with a simple remote.)\n\n**Remote controls the bar but not the TV's power?** Set it up again: **Settings > Remotes & devices > Remotes >** your remote **> Set up remote for TV control**. CEC must also be on in the TV's settings.\n\n**TV remote stopped working after installing the bar?** Roku's article on this says the soundbar is usually blocking the TV's infrared receiver, which sits along the bottom edge of most screens. Moving the bar or the TV \"only a few inches\" is often enough. On a Roku TV with a Streambar connected, Roku says you only need the TV remote; the Streambar works as the TV's soundbar.\n\n**Lost or broken remote?** Roku says the free Roku mobile app for iOS and Android can also control the Streambar SE."
+    },
+    {
+      "heading": "Why won't my Roku Streambar connect to Bluetooth?",
+      "body": "Roku lists the Streambar SE, Streambar, Streambar Pro, Roku Smart Soundbar and onn. Roku Smart Soundbar as Bluetooth-capable. The bar must be fully set up first. To play music from a phone, tablet or computer:\n\n1. Press Home, then go to **Settings > Remotes & devices > Smartphones & tablets > Add a new smartphone or tablet**.\n2. On the phone, open Bluetooth settings and select the Roku from the list.\n3. Start playing audio. The Roku's **Bluetooth app** opens automatically.\n\nIf the phone is not in the Roku's list, it is not paired yet. You usually pair only once. Roku's tip for listening with the TV off: connect the Bluetooth device **before** you turn off the TV.\n\n**Headphones for quiet listening:** Settings > Remotes & devices > **Wireless headphones > Add new wireless headphones**, put the headphones in pairing mode and wait up to 30 seconds for the scan. During playback you can press **Star** and choose Wireless headphones. Roku requires headphones with **Bluetooth 4.2 or later**, and it disconnects them when the screensaver starts or no audio plays for several minutes. That is why headphones seem to drop on their own."
+    },
+    {
+      "heading": "How do you fix sound settings and audio sync on a Roku soundbar?",
+      "body": "**Sound settings.** While something is playing, press **Star** on the Roku remote and choose **Sound settings** (or Advanced sound settings). The Streambar SE quick start guide lists **Volume leveling** (quiets loud commercials), **Speech clarity** (clearer voices) and **Night mode** (lowers loud scenes, lifts quiet ones). On the Streambar Pro and Roku Smart Soundbar, Roku's sound settings article adds sound modes (Standard, Dialogue, Movie, Music, Night), Speech clarity (Off, Low, High, Auto), Treble, Bass and Virtual surround. If dialogue sounds odd or the volume pumps up and down, turn these off one at a time. Some settings cannot change during streaming; use the Roku mobile app (Devices > your device > Settings > Sound settings) instead.\n\n**Sound out of sync.** Roku's order:\n\n1. Try another title or app. If only one is affected, the content or app is the cause.\n2. On the TV, look for **A/V Sync**, **Audio delay** or **Lip-sync** under Settings > Audio.\n3. Sound **ahead** of the picture: turn off motion smoothing and video noise reduction in the TV's picture settings.\n4. Sound **behind** the picture: set the TV's digital audio output to **PCM** and turn off **Game Mode**.\n5. In the Roku mobile app: Devices > your Streambar > Remote > Settings > **Adjust Audio Delay**, allow camera access, follow the steps, and repeat if needed.\n\n**Placement matters too.** Roku advises centering the bar under the screen with its front edge flush with the furniture, not inside a cabinet, which muddies the sound."
+    },
+    {
+      "heading": "What if a Roku TV Wireless Soundbar is not working?",
+      "body": "The Roku TV Wireless Soundbar is a different product: it pairs wirelessly with the TV, and Roku says it works **only with a Roku TV running Roku OS 10.0 or higher**, not with other TVs or Roku streaming players. Roku's steps:\n\n1. Plug in the soundbar. It enters pairing mode and speaks instructions; a **flashing** LED confirms it.\n2. On the TV remote, hold **Home** for **5 seconds** and select **Wireless soundbar**, or go to Settings > Remotes & devices > Set up a new device > **Wireless soundbar**.\n3. Keep it within **30 feet** of the TV, away from routers and microwaves, and keep the internet connected until pairing finishes.\n\nIf it was paired to another TV, hold the **Reset** button on the back for **10 seconds** (a short press only restarts it). Only one Wireless Soundbar pairs to a TV."
+    },
+    {
+      "heading": "When should you contact Roku support?",
+      "body": "Contact Roku at support.roku.com when the status LED never lights from a working outlet, the bar will not factory reset with the menu or the Reset button, there is no sound on any input including Bluetooth, or a subwoofer or speakers will not pair after a reset and a restart.\n\n**Replacing it?** On paper the [Roku Streambar SE](/gear/roku-streambar-se/) is a two-speaker bar with a bass port, HDMI ARC and Bluetooth, and no subwoofer or [Dolby Atmos](/glossary/dolby-atmos/). It scores **64/100** on our spec-sheet scale and sits in the **$80–$100** price band, so it suits a bedroom or small room. For a living room, a bar with a subwoofer will sound far bigger; see our [best soundbar for home theater](/best-soundbar-for-home-theater/) picks.\n\nOther brands: [Samsung soundbar not working](/samsung-soundbar-not-working/) and [Vizio soundbar not working](/vizio-soundbar-not-working/) use the same order of fixes with each brand's own setting names."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Plugging the Streambar into any free HDMI port",
+      "body": "Only the TV port labelled ARC (or eARC) sends TV sound back to the bar. In a normal HDMI port the Streambar still shows its home screen, but cable and console audio stays silent."
+    },
+    {
+      "title": "Leaving the TV's audio output on Dolby",
+      "body": "Roku says the Streambar SE cannot play Dolby Audio or DTS. Set the TV's audio output to PCM-Stereo (or Stereo) or some sources play nothing."
+    },
+    {
+      "title": "Factory resetting before restarting",
+      "body": "A system restart or 10 seconds unplugged keeps every setting. A factory reset unlinks your Roku account and means running setup again. Restart first."
+    },
+    {
+      "title": "Tapping the Reset button instead of holding it",
+      "body": "On Roku subwoofers, speakers and the Wireless Soundbar, a short press only restarts the device. A factory reset needs the button held for 10 seconds."
+    },
+    {
+      "title": "Trying to add wireless speakers to a Streambar SE",
+      "body": "Roku's compatibility chart says the Streambar SE does not support Roku wireless speakers. It works as 2.0, or 2.1 with a Roku wireless subwoofer."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I reset my Roku Streambar?",
+      "a": "Restart first: Settings > System > Power > System restart, or unplug it for at least 10 seconds. To factory reset, go to Settings > System > Advanced system settings > Factory reset, or hold the Reset button on the back for about 10 seconds until the LED blinks rapidly. A factory reset unlinks your Roku account."
+    },
+    {
+      "q": "Why is my Roku soundbar on but no sound?",
+      "a": "Usually the TV's settings. Plug the Streambar into the TV's HDMI ARC port, turn on ARC and CEC in the TV's menu, set the TV's audio output to PCM-Stereo, then reseat the HDMI cable and raise the volume with the Roku remote."
+    },
+    {
+      "q": "Why does my Roku Streambar play apps but not cable TV?",
+      "a": "Cable audio reaches the bar only through HDMI ARC or optical. If the Streambar is not in the ARC port, or ARC is off on the TV, its own apps still play but the cable box stays silent. Turn on ARC and CEC, or use the optical cable."
+    },
+    {
+      "q": "Why is there no sound from my TV speakers with a Roku Streambar?",
+      "a": "That is expected. Roku says that once a Streambar is set up, audio plays only through the Streambar, not the TV's built-in speakers."
+    },
+    {
+      "q": "How do I pair a Roku subwoofer to my Streambar?",
+      "a": "Plug the sub in so its rear LED flashes, then hold Home on the Roku remote for 5 seconds and select Subwoofer, or go to Settings > Remotes & devices > Pair new device > Subwoofer. Keep it within 30 feet. If it was paired elsewhere, hold its Reset button for 10 seconds first."
+    },
+    {
+      "q": "Can I add Roku wireless speakers to a Streambar SE?",
+      "a": "No. Roku's compatibility chart says the Streambar SE does not support wireless speakers. It can add one Roku wireless subwoofer for 2.1 sound. The Streambar, Streambar Pro and Roku Smart Soundbar accept up to 4 wireless speakers."
+    },
+    {
+      "q": "Does the Roku Streambar SE support Dolby Digital?",
+      "a": "No. Roku says the Streambar SE cannot play Dolby Audio or DTS formats, so set your TV's audio output to PCM-Stereo (or Stereo) when the SE is connected."
+    },
+    {
+      "q": "Why does my Roku Streambar sound start late when I turn on the TV?",
+      "a": "Roku says this is normal with HDMI ARC, because the TV takes time to set up the audio channel. To avoid it, connect audio with the optical cable and video to a regular HDMI port."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "how-to-connect-soundbar-to-tv",
+    "vizio-soundbar-not-working",
+    "samsung-soundbar-not-working"
+  ],
+  "bottomLine": "A silent Roku soundbar is almost always the TV: put the Streambar in the **ARC** port, turn on **ARC** and **CEC**, and set the TV's audio to **PCM-Stereo**. Restart with **System restart** or 10 seconds unplugged before you factory reset (**Settings > System > Advanced system settings > Factory reset**, or hold **Reset** about 10 seconds). Subwoofers and speakers pair from **Home held 5 seconds**, and the Streambar SE takes a sub but not speakers. Replacing it? See our [best soundbar for home theater](/best-soundbar-for-home-theater/) picks.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "note": "Published. Steps from Roku support pages read 11 Dec 2026: Streambar no audio from cable or other sources, Streambar setup with Roku and non-Roku TVs, Streambar Pro / Smart Soundbar setup, enabling HDMI-CEC and ARC, system restart, factory reset (players and wireless audio devices), subwoofer and wireless speaker pairing, compatibility chart, sound settings, A/V sync, Bluetooth, Headphone Mode, TV control after installation, Roku TV Wireless Soundbar pairing, and the Streambar SE quick start guide."
+    }
+  ]
+}
