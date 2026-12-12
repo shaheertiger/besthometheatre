@@ -1,6 +1,6 @@
 # What works on besthometheaterreview.com (rules for every new page)
 
-Last updated: 11 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
+Last updated: 12 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
 including the daily-publish skill's priority order.**
 
 ## Why these rules (the evidence)
@@ -140,6 +140,8 @@ Written 10 Dec 2026 (do not repeat): what is HDMI ARC (ARC vs eARC chart), TV si
 connect a soundbar to a TV, Costco sound bars (store guide), surround sound speakers not working.
 Written 11 Dec 2026 (do not repeat): LG soundbar not working, Roku soundbar not working, is Yamaha a good brand,
 Walmart sound bars (store guide). Short throw stays inside the laser roundup and throw chart (no separate page).
+Written 12 Dec 2026 (do not repeat): how to set up a Sonos Port, how to set up Sonos surround sound (rears + sub),
+how much does a projector cost, how much does a receiver cost. Sonos review got a tier chart (position fix).
 
 Next, biggest measured demand first:
 
@@ -212,4 +214,5 @@ Write the date and the numbers next to every change.
 | 2026-12-09 | No rule changed: no format has 14 days and 5+ live pages yet (27 Nov guides are 12 days old; re-check 11 Dec). Observed: Bing 404 impr / 10 clicks (30 d), 200 / 5 (7 d); `/best-projector-for-home-theater/` still the #1 search landing (5 of ~58 search visitors in 7 d). Built a Sonos cluster (Arc hookup, not working/reset, Amp setup) around `/sonos-home-theater-review/` (#4.5, no clicks) and `/is-sonos-worth-it/`, the first store guide (Best Buy), and the acoustic panel chart; each new page has 3-6 in-body links in with the query as anchor. Judge on 23 Dec. |
 | 2026-12-10 | No rule changed: no format has 14 days and 5+ live pages yet (27 Nov guides are 13 days old; re-check 11 Dec). Observed: Bing 445 impr / 12 clicks (30 d), 216 / 6 (7 d); `/best-projector-for-home-theater/` still the #1 search landing (7 in 30 d). THR step (d) applied before new pages: `/best-budget-home-theater-system/` (#5, 0 clicks) went from 3 to 12 exact-anchor in-body links; judge on 24 Dec. New pages chosen by the biggest measured Bing demand left in winning formats (HDMI ARC, TV sizes, connect soundbar to TV, speakers not working) plus the Costco store guide. |
 | 2026-12-11 | 14-day re-check of the 27 Nov formats: no rule changed, because no format has 5+ pages at 14 days (27 Nov: 4 charts, 1 how-to, 1 brand trust, 1 fix, 1 deal). But the signal so far is one-sided: all 41 guides together have **0 Bing page impressions** in 30 days and **3 search visitors** (Vercel), while roundups and gear pages earn every Bing click (472 impr / 15 clicks in 30 d; /best-projector-for-home-theater 8 visitors, /best-tower-speakers-for-home-theater 15% CTR). Read with the THR study (page age decides: THR wins came from pages given months), guides are not yet disproven; re-check 18 Dec, and if guides still have no impressions at 25 Dec (4 weeks for the 27 Nov batch), shift runs toward deepening and linking earning roundups (THR steps b and d) over new guides. Applied today: /best-surge-protector-for-home-theater/ 9 -> 23 exact-anchor linking articles; judge 25 Dec. |
+| 2026-12-12 | No rule changed: no format has 5+ pages at 14 days (re-check 18 Dec). Observed: Bing 518 impr / 17 clicks (30 d), 211 / 8 (7 d), best day yet 46 impr; Bing-family search visitors 94 (30 d), 44 (7 d). Guides moved from 3 to ~6 search visitors in 30 d but still have 0 Bing page impressions; roundups, brand reviews and gear pages hold every Bing impression. So today's new pages sit beside the earners (Sonos review #4.5, projector roundup #1 landing, receiver roundup) and two are cost pages built only from our priceBand data. The 18 Dec / 25 Dec guide checkpoints stand. |
 | 2026-11-28 | Added the Honest Reviewers formula (Bing head-term titles, count + year H1, truth-first openings, list-first order, award in pick H3s) and its link structure (pillar, Before You Buy, Everything Else, 3+ in-body links, sitemap priority); applied site-wide. |

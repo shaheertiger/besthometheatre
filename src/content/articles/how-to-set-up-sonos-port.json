@@ -1,0 +1,121 @@
+{
+  "slug": "how-to-set-up-sonos-port",
+  "kind": "guide",
+  "title": "How to Set Up a Sonos Port: Receiver, Amp and Turntable",
+  "metaDescription": "Set up a Sonos Port in 3 steps: power, RCA or coax out to your receiver or amp, then the Sonos app. Pick Fixed, Variable or Pass-Through line-out level.",
+  "h1": "How to Set Up a Sonos Port With a Receiver or Amp",
+  "keyword": "how to set up sonos port",
+  "keywords": [
+    "how to set up sonos port",
+    "sonos port",
+    "sonos port setup",
+    "sonos port receiver",
+    "sonos port line out fixed or variable",
+    "sonos port 12v trigger",
+    "sonos port turntable",
+    "sonos connect",
+    "sonos port vs amp"
+  ],
+  "hub": "guides",
+  "intro": "**A Sonos Port adds Sonos streaming to a receiver or amplifier you already own: it has no amplifier and no speakers, just an analogue RCA line out, a digital coaxial out, an analogue RCA line in, a 12V trigger and two Ethernet ports.** Setup is three steps in Sonos's guide: plug in power, connect the Port to your audio equipment, then finish in the Sonos app. The one setting that decides whether it works the way you expect is the **line-out level**: Fixed, Variable or Pass-Through.\n\nBelow are the setup steps, a table of every connection and what it is for, which line-out level to pick, how to wire the 12V trigger so your receiver wakes up when music starts, how to add a turntable, and when a [Sonos Amp](/how-to-set-up-sonos-amp/) is the better buy. Facts come from the Port product guide on sonos.com; we have not set one up hands-on. If you are building a whole Sonos TV system instead, start with our [Sonos home theater setup](/sonos-home-theater-review/) guide.",
+  "quickAnswer": "**Sonos Port setup in 3 steps:** (1) plug in the power cord; (2) connect the Port's **analogue RCA out** (cable included) or **digital coaxial out** to an input on your receiver or amp; (3) open the **Sonos app** and add the Port as a new product. Then set the **line-out level**: **Fixed** if you will control volume from the receiver, **Variable** if you want the Sonos app to control volume, **Pass-Through** only if your amp supports it. Run a 3.5 mm cable from the **12V trigger** to the amp's trigger input if you want it to switch on automatically.",
+  "sections": [
+    {
+      "heading": "How do you set up a Sonos Port? 3 steps",
+      "body": "From Sonos's Port guide:\n\n1. **Connect the power cord and plug in your Port.** It uses the supplied cord only (12 V DC, 1 A output per the spec sheet).\n2. **Connect Port to your audio equipment.** Use the included RCA cable from the Port's **analogue audio out** to a line-level input on your receiver or amplifier (labelled AUX, CD, Line or similar), or a **digital coaxial** cable from the Port's coax out to the amp's coaxial digital input.\n3. **Install the Sonos app** if you do not have it, and add the Port as a new product. The app walks you through joining your WiFi.\n\nAfter setup, select the input you used on the receiver, start music in the Sonos app, and set the **line-out level** (next section) before you turn anything up. An Ethernet cable from either of the Port's two Ethernet ports to your router is optional; Sonos lists it for a wired connection."
+    },
+    {
+      "heading": "What ports does a Sonos Port have? Connection table",
+      "body": "From the Port specifications on sonos.com:\n\n| Connection | What it does | Typical use |\n|---|---|---|\n| Analogue audio out (RCA) | Line-level stereo out | Receiver or amp AUX/CD input; powered speakers |\n| Digital audio out (coaxial) | Digital stereo out | Receiver or amp coaxial input (uses the amp's DAC) |\n| Analogue audio in (RCA), auto-detecting | Line-level in | Turntable with phono preamp, CD player, projector |\n| 12V trigger | Wakes a third-party amp when Sonos plays | 3.5 mm cable to the amp's trigger input |\n| 2 x Ethernet, 10/100 Mbps | Wired network | Router, or pass the network on to another device |\n| Power | Supplied cord only | Wall outlet |\n\nOther specs Sonos lists: **THD+N under 0.009%, 20 Hz-20 kHz**; WiFi 802.11a/b/g/n/ac/ax on 2.4 and 5 GHz (S2); **1.6 x 5.4 x 5.4 inches** and **1 lb**. What is not on the list: **HDMI** and **speaker terminals**. The Port cannot take TV sound over HDMI ARC and cannot drive passive speakers on its own."
+    },
+    {
+      "heading": "Should the Sonos Port line-out be fixed or variable?",
+      "body": "Sonos gives three line-out levels, set in the Sonos app under the Port's settings:\n\n| Line-out level | Who controls volume | Pick it when |\n|---|---|---|\n| **Fixed** | Your receiver or amp only; the Sonos app cannot change volume or EQ | The receiver is the centre of your system and you use its remote |\n| **Variable** | The Sonos app | You want to change volume from your phone; set the amp to your usual listening level first |\n| **Pass-Through** | Port stays at a fixed level and sends volume commands to the amp | Only if your amplifier supports it; otherwise volume control will not work |\n\nThe safe routine with **Variable**: turn the Sonos volume down, set the receiver to a normal level, then raise volume in the app. Switching from Fixed to Variable with the receiver already turned up can produce a sudden loud jump, because Fixed outputs full line level.\n\nPort plays **stereo** by default. To change it, Sonos's path is **Settings > Port > Sound > Stereo/Mono**."
+    },
+    {
+      "heading": "How do you use the Sonos Port 12V trigger?",
+      "body": "Sonos: \"Use a stereo cable or a 3.5mm to 3.5mm cable to wake your third-party amplifier whenever Sonos starts playing audio.\"\n\n1. Check that your amp or receiver has a **12V trigger input** (many power amps and some receivers do; check its manual for how the input behaves).\n2. Run a 3.5 mm cable from the Port's **12V trigger** jack to the amp's trigger **input**.\n3. Leave the amp in standby. When you start music in the Sonos app, the Port sends 12 V and the amp switches on.\n\nThe trigger works one way: it switches the amp on, it does not let the amp control the Port. If your receiver has no trigger input, set it to the Port's input and turn it on by hand, or use the receiver's own network standby if it has one."
+    },
+    {
+      "heading": "Can you connect a turntable to a Sonos Port?",
+      "body": "Yes, through the **analogue line in**. Sonos's guide says to use \"an audio device, like a projector, CD player, or turntable (with a built-in phono preamp)\". The steps:\n\n1. Connect the turntable's RCA outputs to the Port's **analogue audio in**.\n2. If the turntable has **no built-in phono preamp**, put an external phono preamp between the turntable and the Port. A raw turntable signal is far too quiet for a line input.\n3. In the Sonos app, choose **Line-In** as the source. The line in is auto-detecting.\n\nOnce the turntable plays through the Port, you can group it with other Sonos rooms and send the record around the house. The same input works for a CD player or other line-level source."
+    },
+    {
+      "heading": "Sonos Port vs Sonos Amp: which do you need?",
+      "body": "| You have | Buy | Why |\n|---|---|---|\n| A receiver or amplifier you like | **Port** | It is a streamer with a built-in DAC; your amp does the amplifying |\n| Passive speakers and no amp | **Amp** | It has 125 W per channel (8 ohms) and speaker terminals |\n| A TV you want on the system | **Amp** or a Sonos soundbar | Both have HDMI ARC; the Port has no HDMI |\n| A multichannel AV receiver for movies | **Port** for music, receiver for TV | The receiver keeps decoding surround; Port adds Sonos streaming on one input |\n\nThe Port replaced the older **Sonos Connect**, which did the same job. If you are wiring a pair of passive speakers straight to Sonos, see [how to set up a Sonos Amp](/how-to-set-up-sonos-amp/); for receiver picks with good line inputs, see our [best home theater receiver](/best-home-theater-receiver/) guide, and for stereo integrated amps, the [best home theater amplifier](/best-home-theater-amplifier/) guide."
+    },
+    {
+      "heading": "Why is my Sonos Port not playing through my receiver?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Silence, app shows playing | Receiver on the wrong input | Select the input the Port is wired to (AUX, CD, Coax) |\n| Silence on coax | Receiver's coax input not assigned | Assign the coax input to that source in the receiver's setup menu |\n| Volume buttons in the app do nothing | Line-out set to **Fixed** | Change to **Variable** in the Port's settings |\n| Volume jumps very loud | Switched to Variable with the receiver turned up | Lower the receiver, then raise volume in the app |\n| Pass-Through volume does not work | Amp does not support it | Switch to Fixed or Variable |\n| Amp does not wake up | No trigger cable, or cable in the amp's trigger output | Run 3.5 mm from Port's 12V trigger to the amp's trigger **input** |\n| Turntable very quiet | No phono preamp | Use a turntable with a built-in preamp or add one |\n\nIf the Port drops off the network, the general Sonos reset and reconnect steps are in our [Sonos soundbar not working](/sonos-soundbar-not-working/) guide. For receiver-side problems such as one speaker staying silent, see [surround sound speakers not working](/surround-sound-speakers-not-working/)."
+    },
+    {
+      "heading": "Where does a Sonos Port fit in a home theater?",
+      "body": "In a receiver-based home theater, the Port is a **music source**, not part of the movie chain. Your TV and players still connect to the receiver over HDMI, and the receiver decodes Dolby Atmos and DTS:X for your speakers. The Port sits on a spare line or coax input and adds Sonos streaming, grouping with other Sonos rooms, and control from the Sonos app.\n\nThat makes it the low-cost way to keep a good receiver and speaker system and still have music in every room. If you are pricing a receiver to go with it, see [how much does a receiver cost](/how-much-does-a-receiver-cost/). If you would rather go all-Sonos for the TV, see [how to set up Sonos surround sound](/how-to-set-up-sonos-surround-sound/) and [how much a Sonos surround system costs](/how-much-does-a-sonos-surround-system-cost/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Expecting the Port to power speakers",
+      "body": "The Port has no amplifier and no speaker terminals. Passive speakers need a receiver, an amp, or a Sonos Amp."
+    },
+    {
+      "title": "Leaving line-out on Fixed and wondering why the app volume does nothing",
+      "body": "Fixed hands volume to the receiver. Switch to Variable if you want app control."
+    },
+    {
+      "title": "Plugging a turntable in without a phono preamp",
+      "body": "Sonos's guide specifies a turntable with a built-in phono preamp. Without one the signal is too quiet."
+    },
+    {
+      "title": "Buying a Port to get TV sound into Sonos",
+      "body": "The Port has no HDMI. For TV sound use an Amp (HDMI ARC) or a Sonos soundbar."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I set up my Sonos Port?",
+      "a": "Plug in power, connect the Port's RCA or coaxial output to your receiver or amp, then add it in the Sonos app and set the line-out level."
+    },
+    {
+      "q": "Should Sonos Port be set to fixed or variable?",
+      "a": "Fixed if you control volume from the receiver; Variable if you want the Sonos app to control volume. Pass-Through only if your amp supports it."
+    },
+    {
+      "q": "Does the Sonos Port have an amplifier?",
+      "a": "No. It is a streamer with a built-in DAC and line-level outputs. It needs a receiver, amp or powered speakers."
+    },
+    {
+      "q": "Does the Sonos Port have HDMI?",
+      "a": "No. Its connections are RCA line in and out, coaxial digital out, a 12V trigger and two Ethernet ports. For TV sound, use a Sonos Amp or soundbar."
+    },
+    {
+      "q": "Can I connect a turntable to a Sonos Port?",
+      "a": "Yes, to the analogue line in, if the turntable has a built-in phono preamp or you add one. Choose Line-In in the Sonos app."
+    },
+    {
+      "q": "What does the 12V trigger on the Sonos Port do?",
+      "a": "It wakes a third-party amplifier with a trigger input whenever Sonos starts playing, using a 3.5 mm cable."
+    },
+    {
+      "q": "What replaced the Sonos Connect?",
+      "a": "The Sonos Port, which does the same job of adding Sonos streaming to an existing receiver or amp."
+    }
+  ],
+  "related": [
+    "how-to-set-up-sonos-amp",
+    "best-home-theater-receiver",
+    "sonos-home-theater-review",
+    "how-to-set-up-sonos-surround-sound",
+    "how-much-does-a-receiver-cost",
+    "sonos-soundbar-not-working"
+  ],
+  "bottomLine": "Set up a Sonos Port in three steps (power, **RCA or coax** to the receiver, the Sonos app), then choose the line-out level: **Fixed** for receiver control, **Variable** for app control. Wire the **12V trigger** if your amp has a trigger input. The Port is for people who already own a good receiver or amp; with passive speakers and no amp, a [Sonos Amp](/how-to-set-up-sonos-amp/) is the right box, and for picking the receiver itself, see our [best home theater receiver](/best-home-theater-receiver/) guide.",
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "updates": [
+    {
+      "date": "2026-12-12",
+      "note": "Published. Connections, specs, setup steps, line-out levels, 12V trigger and line-in guidance from the Sonos Port product guide on sonos.com."
+    }
+  ]
+}

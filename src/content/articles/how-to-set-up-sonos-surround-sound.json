@@ -1,0 +1,118 @@
+{
+  "slug": "how-to-set-up-sonos-surround-sound",
+  "kind": "guide",
+  "title": "How to Set Up Sonos Surround Sound: Rears and Sub in 4 Steps",
+  "metaDescription": "Set up Sonos surround sound in 4 steps: 2 matching rears at ear level about 10 ft from your seat, then Settings > soundbar > Add Surrounds, then Connect Sub.",
+  "h1": "How to Set Up Sonos Surround Sound With Rear Speakers and a Sub",
+  "keyword": "how to set up sonos surround sound",
+  "keywords": [
+    "how to set up sonos surround sound",
+    "sonos surround sound setup",
+    "how to add sonos surround speakers",
+    "sonos era 100 as surrounds",
+    "sonos era 300 as surrounds",
+    "sonos rear speakers setup",
+    "how to connect sonos sub",
+    "sonos surround speaker placement",
+    "sonos era 100",
+    "sonos era 300"
+  ],
+  "hub": "guides",
+  "intro": "**Sonos surround sound takes two matching Sonos speakers as rears, placed at about ear level roughly 10 feet from your seat, added to the soundbar in the Sonos app under Settings > your soundbar > Add Surrounds.** A Sonos Sub is added from the same screen with Connect Sub. The rule most people miss: the two rears must be the **same model**. One Era 100 and one Era 300 will not pair as surrounds, and grouping two speakers or making a stereo pair does **not** give you surround sound.\n\nBelow are the 4 setup steps from Sonos's own product guides, which speakers work as rears with which soundbar, where to put them, how to add the Sub, and what to check when the rears stay quiet. We have not set this up hands-on; the facts come from the Era 100, Era 300 and Arc Ultra guides on sonos.com, and prices are the bands from our product data. For which Sonos combination to buy for your room, see our [best Sonos home theater setup](/sonos-home-theater-review/) guide.",
+  "quickAnswer": "**Sonos surround setup in 4 steps:** (1) set up the soundbar on the TV first ([Arc Ultra hookup](/how-to-connect-sonos-arc-to-tv/)); (2) place **two speakers of the same model** behind or beside your seat, at about ear level, **about 10 ft** from you, angled in, with **8 inches** of clearance; (3) in the **Sonos app**, open **Settings**, pick the soundbar and choose **Add Surrounds**; (4) to add a sub, choose **Connect Sub** on the same screen. Era 100s work as rears with the Sonos soundbars; **Era 300s** pair with **Arc, Arc Ultra or Beam (Gen 2)**.",
+  "sections": [
+    {
+      "heading": "How do you set up Sonos surround sound? 4 steps",
+      "body": "From Sonos's Era 100, Era 300 and Arc Ultra product guides:\n\n1. **Set up the soundbar first.** It must already be on the TV and in the Sonos app. HDMI goes to the TV's **eARC or ARC** port (the Ray uses optical instead); step by step in [how to connect a Sonos Arc to a TV](/how-to-connect-sonos-arc-to-tv/).\n2. **Place the rear speakers.** Two speakers of the same model, each about **10 feet** from your main seat and angled toward it (Era 100 guide), at about **ear level** and behind your seated position with the grilles facing the TV (Era 300 guide), with at least **8 inches** of clearance around each. Plug each into power.\n3. **Add the surrounds in the app.** Open the Sonos app, select **Settings**, choose the soundbar's room and select **Add Surrounds** (on the Arc Ultra the button reads **+ Set up Surrounds**). The app finds the speakers and walks you through assigning left and right.\n4. **Add a sub (optional).** On the same soundbar screen, select **+ Connect Sub**.\n\nSonos says surround sound is optimised for your room during setup. Then watch something with a 5.1 or Atmos soundtrack and check the rears are playing (troubleshooting table below)."
+    },
+    {
+      "heading": "Which Sonos speakers work as surrounds? Compatibility chart",
+      "body": "| Rear speakers | Works with | What you get | Price band (pair) |\n|---|---|---|---|\n| 2 x [Sonos Era 100](/gear/sonos-era-100/) | Sonos soundbars (Ray, Beam, Arc, Arc Ultra) | Real rear channels | $400-$500 |\n| 2 x [Sonos Era 300](/gear/sonos-era-300/) | **Arc, Arc Ultra, Beam (Gen 2) only** | Rear channels plus rear height effects for Atmos | $800-$1,000 |\n| Sonos Amp + passive speakers | A Sonos soundbar already on the TV | Rears through your own speakers | Amp not in our price data |\n| 1 Era 100 + 1 Era 300 | **Does not work** | Surrounds must be the same model | n/a |\n\nThe Era 300 guide states it plainly: \"Pair two Era 300 speakers with Sonos Arc or Beam (Gen 2) for multichannel surround sound\", and Sonos's Arc Ultra guide pairs the Arc Ultra with Era 300 rears. The **Ray** does not decode Dolby Atmos, so Era 300s add nothing there; use Era 100s. The Amp route is in [how to set up a Sonos Amp](/how-to-set-up-sonos-amp/).\n\nPrices for every full system, from a Ray with two Era 100s ($600-$780) to the Arc Ultra flagship ($2,450-$2,900), are in [how much does a Sonos surround system cost](/how-much-does-a-sonos-surround-system-cost/)."
+    },
+    {
+      "heading": "Where should Sonos surround speakers go?",
+      "body": "Sonos's placement rules, with the Dolby layout they match:\n\n| Rule | Era 100 guide | Era 300 guide |\n|---|---|---|\n| Distance | About **10 ft** from the main seat | Behind the seated position |\n| Height | About ear level | Around **ear level** |\n| Aim | Angled toward the seating area | Front grilles facing the TV |\n| Clearance | At least **8 in (203 mm)** around each | At least **8 in (20.32 cm)** at the sides |\n\nIn Dolby's 5.1 layout the surround speakers sit about **90-110 degrees** from the centre line (per our chart), slightly behind or beside the listener. If your sofa is against the back wall, put the rears on stands at the sides of the sofa, a little behind your ears, rather than on the wall behind you. Angles for every layout are in our [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/).\n\nThe Era 300 fires sound upward and sideways, so do not put it in a bookshelf cubby or tight against a wall corner; the 8-inch clearance matters more for it than for the Era 100."
+    },
+    {
+      "heading": "How do you connect a Sonos Sub to a soundbar?",
+      "body": "1. Place the sub. Sonos subs are wireless, so it only needs a power outlet; a spot along the front wall is the usual start.\n2. Plug it in and add it to the Sonos app if it is new.\n3. In **Settings**, choose the soundbar and select **+ Connect Sub**.\n\nThe [Sonos Sub 4](/gear/sonos-sub-4/) is in the **$750-$900** band in our data; the smaller Sub Mini is not in our price data. Bass changes a lot with position, so if the sub sounds boomy or thin, try a few spots with the crawl method in our [subwoofer placement guide](/subwoofer-placement-guide/). Should the sub or the rears come first? In a medium living room, rears usually add more, because a bar like the Arc Ultra already has some bass; in a small room with a Beam, the sub fixes the bigger gap. The reasoning is in our [Sonos home theater setup](/sonos-home-theater-review/) guide."
+    },
+    {
+      "heading": "What surround settings should you change in the Sonos app?",
+      "body": "Sonos's surround audio settings include **Music Playback**, with two choices:\n\n| Setting | What it does | Pick it when |\n|---|---|---|\n| **Ambient** | Subtle rear level for music | You want the rears as background fill for music |\n| **Full** | Louder, full-range rears for music | You want music to fill the room from every speaker |\n\nSonos notes this does not apply to Dolby Atmos Music. Films and TV use the surround channels in the soundtrack either way. If the rears sound too quiet or too loud with films, adjust the surround level in the soundbar's sound settings rather than moving the speakers further away."
+    },
+    {
+      "heading": "Can you use one Sonos speaker as a surround?",
+      "body": "Not as a proper surround pair. Sonos's guides describe surrounds as **two speakers of the same model**. A single speaker can still play in the same room as part of a group, but grouping or stereo pairing is not surround sound: Sonos says \"If you group the rooms or create a stereo pair instead, you won't have surround sound.\"\n\nIf budget is the issue, the cheapest real Sonos surround system in our data is a [Sonos Ray](/gear/sonos-ray/) with two Era 100s, **$600-$780** in total."
+    },
+    {
+      "heading": "Why are my Sonos surround speakers not working?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Rears silent on everything | Speakers grouped or stereo-paired, not added as surrounds | Ungroup, then Settings > soundbar > Add Surrounds |\n| Add Surrounds does not find the speakers | Mixed models, or one speaker not set up in the app | Use two of the same model; set each up first |\n| Era 300s will not pair | Soundbar is a Ray or an older bar | Era 300s pair with Arc, Arc Ultra or Beam (Gen 2) only |\n| Rears quiet on music | Music Playback set to Ambient | Switch to Full |\n| Rears silent on one TV app | That app is sending stereo | Check the app's audio setting for 5.1 or Atmos |\n| No sound at all from the system | Soundbar link to the TV | Follow the ARC/eARC checks in [Sonos soundbar not working](/sonos-soundbar-not-working/) |\n\nReset steps for a speaker that will not join are also in the [Sonos soundbar not working](/sonos-soundbar-not-working/) guide."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Mixing an Era 100 and an Era 300",
+      "body": "Surrounds must be a matching pair. Buy two of the same model."
+    },
+    {
+      "title": "Grouping or stereo-pairing instead of adding surrounds",
+      "body": "Sonos is explicit that grouping or a stereo pair does not give surround sound. Use Add Surrounds on the soundbar."
+    },
+    {
+      "title": "Buying Era 300s for a Ray",
+      "body": "Era 300 surrounds pair with Arc, Arc Ultra or Beam (Gen 2). The Ray is not on that list."
+    },
+    {
+      "title": "Pushing the rears into a corner or shelf",
+      "body": "Sonos asks for at least 8 inches of clearance around each speaker, and the up-firing Era 300 needs it most."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I add surround speakers to my Sonos soundbar?",
+      "a": "Place two matching speakers near your seat, then in the Sonos app go to Settings, choose the soundbar and select Add Surrounds."
+    },
+    {
+      "q": "Can I use Era 100 as Sonos surrounds?",
+      "a": "Yes. Two Era 100s work as rear surrounds with the Sonos soundbars. Sonos suggests about 10 feet from your seat, angled in."
+    },
+    {
+      "q": "Which Sonos soundbars work with Era 300 surrounds?",
+      "a": "Sonos lists the Arc and Beam (Gen 2), and its Arc Ultra guide pairs the Arc Ultra with Era 300 rears. The Ray is not supported."
+    },
+    {
+      "q": "Can I mix different Sonos speakers as surrounds?",
+      "a": "No. The two surrounds must be the same model."
+    },
+    {
+      "q": "How do I connect a Sonos Sub?",
+      "a": "Plug it in, add it to the app, then in Settings choose the soundbar and select Connect Sub."
+    },
+    {
+      "q": "Do Sonos surround speakers need to be plugged in?",
+      "a": "Yes. They connect to the soundbar wirelessly, but each needs a power outlet."
+    },
+    {
+      "q": "Where should Sonos rear speakers be placed?",
+      "a": "At about ear level, behind or beside your seat, about 10 feet away and angled toward you, with 8 inches of clearance."
+    }
+  ],
+  "related": [
+    "sonos-home-theater-review",
+    "how-much-does-a-sonos-surround-system-cost",
+    "how-to-connect-sonos-arc-to-tv",
+    "sonos-soundbar-not-working",
+    "dolby-atmos-speaker-layout-chart",
+    "how-to-set-up-sonos-port"
+  ],
+  "bottomLine": "Sonos surround sound is two **matching** rear speakers at ear level about **10 ft** from your seat, added under **Settings > soundbar > Add Surrounds**, plus an optional Sub from **Connect Sub**. Era 100s are the value rears ($400-$500 a pair); Era 300s add rear height for Atmos but only pair with Arc, Arc Ultra or Beam (Gen 2). For which combination suits your room, see our [best Sonos home theater setup](/sonos-home-theater-review/) guide, and for every system priced, [how much does a Sonos surround system cost](/how-much-does-a-sonos-surround-system-cost/).",
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "updates": [
+    {
+      "date": "2026-12-12",
+      "note": "Published. Setup steps, placement and compatibility from the Era 100, Era 300 and Arc Ultra product guides on sonos.com; prices are priceBand values from our product data; Dolby angles from our Atmos layout chart."
+    }
+  ]
+}

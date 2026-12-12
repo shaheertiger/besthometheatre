@@ -57,6 +57,10 @@ export const PILLAR: Record<string, string> = {
   'roku-soundbar-not-working': 'best-soundbar-for-home-theater',
   'is-yamaha-good': 'best-home-theater-receiver',
   'surround-sound-speakers-not-working': 'best-home-theater-receiver',
+  'how-to-set-up-sonos-port': 'best-home-theater-receiver',
+  'how-to-set-up-sonos-surround-sound': 'best-soundbar-for-home-theater',
+  'how-much-does-a-projector-cost': 'best-projector-for-home-theater',
+  'how-much-does-a-receiver-cost': 'best-home-theater-receiver',
   // brand reviews
   'bose-home-theater-review': 'best-soundbar-for-home-theater',
   'epson-projector-review': 'best-projector-for-home-theater',
@@ -68,9 +72,9 @@ export const PILLAR: Record<string, string> = {
   'yamaha-home-theater-review': 'best-home-theater-receiver',
 };
 
-const PROJECTOR_Q = ['projector-throw-distance-chart', 'projector-screen-size-chart', 'how-to-connect-projector-to-laptop', 'tv-size-viewing-distance-chart'];
+const PROJECTOR_Q = ['how-much-does-a-projector-cost', 'projector-throw-distance-chart', 'projector-screen-size-chart', 'how-to-connect-projector-to-laptop', 'tv-size-viewing-distance-chart'];
 const SPEAKER_Q = ['acoustic-panel-placement-guide', 'dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'is-polk-audio-good', 'is-klipsch-good', 'home-theater-room-design'];
-const RECEIVER_Q = ['receiver-power-speaker-impedance-chart', 'surround-sound-speakers-not-working', 'dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost', 'is-denon-good', 'is-yamaha-good'];
+const RECEIVER_Q = ['how-much-does-a-receiver-cost', 'receiver-power-speaker-impedance-chart', 'surround-sound-speakers-not-working', 'dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost', 'is-denon-good', 'is-yamaha-good'];
 const SYSTEM_Q = ['how-much-does-a-home-theater-cost', 'soundbar-vs-home-theater', 'home-theater-setup-guide', 'dolby-atmos-speaker-layout-chart'];
 
 export const QUESTIONS: Record<string, string[]> = {
@@ -79,7 +83,7 @@ export const QUESTIONS: Record<string, string[]> = {
   'best-home-theater-system-by-lifestyle': SYSTEM_Q,
   'best-wireless-home-theater-system': ['soundbar-vs-home-theater', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost'],
   'best-dolby-atmos-home-theater-system': ['dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'home-theater-room-design', 'how-much-does-a-home-theater-cost'],
-  'best-soundbar-for-home-theater': ['how-to-connect-sonos-arc-to-tv', 'sonos-soundbar-not-working', 'soundbar-vs-home-theater', 'how-much-does-a-soundbar-cost', 'how-much-does-a-sonos-surround-system-cost', 'vizio-soundbar-not-working', 'bose-soundbar-not-working', 'samsung-soundbar-not-working', 'lg-soundbar-not-working', 'roku-soundbar-not-working', 'is-sonos-worth-it', 'soundbar-size-chart', 'soundbar-no-sound-hdmi-arc-earc', 'what-is-hdmi-arc', 'dolby-atmos-speaker-layout-chart', 'cyber-monday-soundbar-deals', 'tv-size-viewing-distance-chart'],
+  'best-soundbar-for-home-theater': ['how-to-connect-sonos-arc-to-tv', 'how-to-set-up-sonos-surround-sound', 'sonos-soundbar-not-working', 'soundbar-vs-home-theater', 'how-much-does-a-soundbar-cost', 'how-much-does-a-sonos-surround-system-cost', 'vizio-soundbar-not-working', 'bose-soundbar-not-working', 'samsung-soundbar-not-working', 'lg-soundbar-not-working', 'roku-soundbar-not-working', 'is-sonos-worth-it', 'soundbar-size-chart', 'soundbar-no-sound-hdmi-arc-earc', 'what-is-hdmi-arc', 'dolby-atmos-speaker-layout-chart', 'cyber-monday-soundbar-deals', 'tv-size-viewing-distance-chart'],
   'best-sound-bars-for-tv': ['how-to-connect-soundbar-to-tv', 'best-buy-soundbar-guide', 'costco-soundbar-guide', 'walmart-soundbar-guide', 'soundbar-size-chart', 'how-much-does-a-soundbar-cost', 'soundbar-no-sound-hdmi-arc-earc', 'tv-size-viewing-distance-chart', 'soundbar-vs-home-theater', 'cyber-monday-soundbar-deals'],
   'best-projector-for-home-theater': [...PROJECTOR_Q, 'epson-projector-not-working'],
   'best-4k-projector-for-home-theater': PROJECTOR_Q,
@@ -107,7 +111,7 @@ export const QUESTIONS: Record<string, string[]> = {
   'best-universal-remote-for-home-theater': ['home-theater-setup-guide', 'soundbar-no-sound-hdmi-arc-earc'],
   // brand reviews: the questions of their pillar
   'bose-home-theater-review': ['is-bose-worth-it', 'bose-soundbar-not-working', 'soundbar-vs-home-theater', 'soundbar-no-sound-hdmi-arc-earc', 'dolby-atmos-speaker-layout-chart'],
-  'sonos-home-theater-review': ['is-sonos-worth-it', 'how-much-does-a-sonos-surround-system-cost', 'soundbar-vs-home-theater', 'soundbar-no-sound-hdmi-arc-earc', 'dolby-atmos-speaker-layout-chart'],
+  'sonos-home-theater-review': ['is-sonos-worth-it', 'how-much-does-a-sonos-surround-system-cost', 'how-to-set-up-sonos-surround-sound', 'soundbar-vs-home-theater', 'soundbar-no-sound-hdmi-arc-earc', 'dolby-atmos-speaker-layout-chart'],
   'samsung-home-theater-review': ['samsung-soundbar-not-working', 'soundbar-vs-home-theater', 'soundbar-no-sound-hdmi-arc-earc', 'tv-size-viewing-distance-chart'],
   'sony-home-theater-review': ['soundbar-vs-home-theater', 'how-much-does-a-home-theater-cost', 'tv-size-viewing-distance-chart'],
   'epson-projector-review': ['epson-projector-not-working', ...PROJECTOR_Q],
