@@ -1,0 +1,118 @@
+{
+  "slug": "stereo-receiver-vs-av-receiver",
+  "kind": "guide",
+  "title": "Stereo Receiver vs AV Receiver: Which Is Better in 2026?",
+  "metaDescription": "A stereo receiver powers 2 speakers for music; an AV receiver powers 5-9 channels, switches HDMI and decodes surround. Chart, prices and which to buy for TV.",
+  "h1": "Stereo Receiver vs AV Receiver: Which Do You Need?",
+  "keyword": "stereo receiver vs av receiver",
+  "keywords": [
+    "stereo receiver vs av receiver",
+    "stereo receiver",
+    "stereo receivers",
+    "stereo receivers for home",
+    "av receiver vs stereo receiver",
+    "audio receiver",
+    "yamaha stereo receiver",
+    "stereo amplifier",
+    "integrated amplifier vs receiver",
+    "can i use a stereo receiver for home theater"
+  ],
+  "hub": "guides",
+  "intro": "**A stereo receiver powers 2 speakers and is built for music; an AV receiver powers 5 to 9 or more speakers, switches HDMI sources, passes 4K video to the TV and decodes surround formats like Dolby Atmos and DTS:X.** For a TV or projector system, buy an AV receiver: it plays stereo music too, while a stereo receiver cannot run a centre, surrounds or height speakers. Buy a stereo receiver or integrated amplifier only if the system is two speakers for music, perhaps plus a subwoofer.\n\nThe chart and prices below use the **15 AV receivers** and the stereo amplifiers in our database. Channel counts, inputs and power ratings come from the makers' spec sheets in our product data; we have not measured them. Prices are bands from the listings we track, not live sale prices. For ranked AV picks, see our [best home theater receiver](/best-home-theater-receiver/) guide.",
+  "quickAnswer": "**Stereo vs AV receiver:** stereo = 2 channels, analog and sometimes optical/phono inputs, a radio tuner, no HDMI video switching, no surround decoding. AV = 5-11 channels, HDMI inputs with 4K (often 8K/4K120) pass-through, HDMI ARC/eARC, Dolby Atmos/DTS:X, room correction and two or more subwoofer outputs. **In our data the cheapest AV receiver is $250-$350 (Sony STR-DH590, 5.2) and a good 7.2 Atmos model $550-$900.** Movies and TV: AV. Two speakers for records and streaming: stereo.",
+  "sections": [
+    {
+      "heading": "Stereo receiver vs AV receiver: the comparison chart",
+      "body": "| Feature | Stereo receiver / integrated amp | AV (home theater) receiver |\n|---|---|---|\n| Amplified channels | **2** | **5 to 9** (11+ with an external amp) |\n| Surround decoding | None | Dolby Digital, DTS; Dolby Atmos and DTS:X on all but one model in our data |\n| HDMI | Usually none | 4-8 inputs, 1-3 outputs; ARC/eARC to the TV |\n| Video pass-through | No | 4K HDR; 8K/60 and 4K/120 on 14 of the 15 in our data |\n| Room correction | None on the three we track | Audyssey, YPAO, AccuEQ, Dirac Live, D.C.A.C. |\n| Subwoofer output | Some (e.g. Yamaha A-S501) | 2 on most; 4 on the $1,600+ Denon and Marantz |\n| Phono input | On 2 of our 3 (Yamaha, Denon) | Model by model; check the spec sheet |\n| Radio tuner | Yes on a receiver; no on an integrated amp | Usually yes |\n| Price in our data | $100-$700 (stereo amps we track) | $250-$2,600 |\n\nThe one-line difference: an AV receiver is a stereo receiver plus more channels, HDMI switching and surround processing."
+    },
+    {
+      "heading": "What is a stereo receiver?",
+      "body": "A stereo receiver is a two-channel amplifier with a radio tuner and a set of inputs, sold for music systems: two bookshelf or tower speakers, a turntable, a CD player or a streamer. Drop the tuner and the same box is called an **integrated amplifier**. Our database tracks integrated stereo amps rather than tuner models:\n\n| Model | Power (maker's rating) | Inputs | Price band |\n|---|---|---|---|\n| [Yamaha A-S501](/gear/yamaha-a-s501/) | 85 W/ch (8 Ω, 20 Hz-20 kHz) | Optical, coaxial, phono (MM), RCA; sub out | $500-$700 |\n| [Denon PMA-600NE](/gear/denon-pma-600ne/) | 45 W × 2 (8 Ω, 20 Hz-20 kHz) | Bluetooth, optical, coaxial, phono (MM), RCA | $450-$600 |\n| [Fosi Audio V3](/gear/fosi-audio-v3/) | 300 W × 2 (4 Ω, maker's maximum, no distortion stated) | RCA | $100-$200 |\n\nNone of them has HDMI. The Yamaha's subwoofer output makes it the easiest of the three to turn into a 2.1 system."
+    },
+    {
+      "heading": "What is an AV receiver?",
+      "body": "An AV receiver (audio-video receiver, or home theater receiver) sits between your sources and your TV. Every source plugs into its HDMI inputs, the video goes on to the TV through one HDMI output, and the receiver decodes the soundtrack and powers each speaker. Cheapest to dearest in our data:\n\n| Model | Channels | Atmos | Price band |\n|---|---|---|---|\n| [Sony STR-DH590](/gear/sony-str-dh590/) | 5.2 | No | $250-$350 |\n| [Yamaha RX-V4A](/gear/yamaha-rx-v4a/) | 5.2 | Decodes, no height channels | $450-$600 |\n| [Denon AVR-S770H](/gear/denon-avr-s770h/) | 7.2 | Up to 5.1.2 | $550-$700 |\n| [Denon AVR-X1800H](/gear/denon-avr-x1800h/) | 7.2 | Up to 5.1.2 | $700-$900 |\n| [Onkyo TX-RZ50](/gear/onkyo-tx-rz50/) | 9.2 | Up to 5.1.4 or 7.1.2 | $1,200-$1,500 |\n| [Denon AVR-X3800H](/gear/denon-avr-x3800h/) | 9.4 (11.4 processing) | Up to 7.1.4 with an extra amp | $1,600-$2,000 |\n\nThe full price ladder is in [how much does a receiver cost](/how-much-does-a-receiver-cost/)."
+    },
+    {
+      "heading": "Can you use a stereo receiver for a home theater?",
+      "body": "Only as a 2.0 or 2.1 system. Connect the TV's optical or analog audio output to the stereo amp, run two speakers and, if the amp has a sub output, one subwoofer. You get louder, fuller TV sound than the TV's own speakers, but:\n\n- **No centre channel**, so dialogue comes from the two front speakers.\n- **No surround or height speakers**, and no Dolby Atmos.\n- **No HDMI**, so no ARC/eARC link and no lossless soundtracks; you switch sources on the TV.\n\nIf you already own a good stereo amp, you can keep it for music and add an AV receiver for the TV. Many AV receivers also run in a two-channel mode: Denon's AVR-X1800H manual says that in **Stereo** sound mode, audio comes only from the front speakers and the subwoofer."
+    },
+    {
+      "heading": "Is an AV receiver good for music?",
+      "body": "Yes for most listeners. Every AV receiver plays two-channel music through the front pair, and most in our data stream too: the Denon AVR-S770H and AVR-X1800H list HEOS, AirPlay 2 and Bluetooth. Room correction (Audyssey MultEQ on the S770H, MultEQ XT on the X1800H) also corrects bass problems a stereo amp leaves alone.\n\nWhere a stereo amp still wins for music: simpler controls, no TV menus, and a **phono input** for a turntable on both the Yamaha A-S501 and Denon PMA-600NE. Some AV receivers have a phono input and some do not, so check the spec sheet if you play records. If you want both, an AV receiver for the main room and a stereo amp for a second system is a common split. Want streaming on a receiver you already own? A Sonos Port adds it on one input: see [how to set up a Sonos Port](/how-to-set-up-sonos-port/)."
+    },
+    {
+      "heading": "Stereo amp or AV receiver: how much power do you need?",
+      "body": "Less than the box suggests, and the ratings are not comparable across brands. Denon rates the AVR-X1800H at **80 W/ch** (8 Ω, 20 Hz-20 kHz, 2 channels driven); Sony rates the STR-DH590 at **145 W/ch** (6 Ω, 1 kHz, 10% distortion, 1 channel driven). The Sony figure is measured in an easier way, so the bigger number does not mean more real power. Likewise the Fosi V3's 300 W × 2 is a 4 Ω maximum with no distortion figure.\n\nWhat decides whether a receiver drives your speakers is their sensitivity and impedance; the maths is in our [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/). Wire gauge for each run is in the [speaker wire gauge chart](/speaker-wire-gauge-chart/)."
+    },
+    {
+      "heading": "Which should you buy?",
+      "body": "| Your system | Buy | From our data |\n|---|---|---|\n| TV or projector, 5.1 surround | AV receiver | [Denon AVR-S770H](/gear/denon-avr-s770h/) $550-$700 |\n| TV, 5.1.2 Atmos, better room correction | AV receiver | [Denon AVR-X1800H](/gear/denon-avr-x1800h/) $700-$900 |\n| TV on a tight budget, no Atmos | AV receiver | [Sony STR-DH590](/gear/sony-str-dh590/) $250-$350 |\n| Two speakers + turntable | Integrated stereo amp | [Yamaha A-S501](/gear/yamaha-a-s501/) $500-$700 or [Denon PMA-600NE](/gear/denon-pma-600ne/) $450-$600 |\n| Two passive speakers from a streamer, cheapest | Stereo amp | [Fosi Audio V3](/gear/fosi-audio-v3/) $100-$200 |\n\nIf you just want better TV sound without separate speakers, neither is needed: compare [soundbar vs home theater](/soundbar-vs-home-theater/). Brand verdicts are in [is Denon a good brand](/is-denon-good/) and [is Yamaha a good brand](/is-yamaha-good/); setup for the Denon picks is in [how to set up a Denon receiver](/how-to-set-up-a-denon-receiver/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying a stereo receiver for surround",
+      "body": "Two channels cannot drive a centre, surrounds or heights, and there is no HDMI. For movies buy an AV receiver."
+    },
+    {
+      "title": "Comparing watts across brands",
+      "body": "Sony's 145 W at 1 kHz, 10% distortion, one channel is not comparable with Denon's 80 W full-range, two channels."
+    },
+    {
+      "title": "Forgetting the turntable",
+      "body": "Not every AV receiver has a phono input. Check the spec sheet, or add a phono preamp."
+    },
+    {
+      "title": "Assuming 'receiver' and 'amplifier' are the same",
+      "body": "An integrated amp has no tuner; a power amp has no inputs or volume control. Check what the box actually does."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a stereo receiver and an AV receiver?",
+      "a": "A stereo receiver has 2 channels and no HDMI. An AV receiver has 5-9+ channels, HDMI switching and surround decoding."
+    },
+    {
+      "q": "Can I use a stereo receiver with my TV?",
+      "a": "Yes, as 2.0 or 2.1 through the TV's optical or analog output. You get no centre, surrounds or Atmos."
+    },
+    {
+      "q": "Is an AV receiver good for music?",
+      "a": "Yes. It plays stereo through the front pair, and most add streaming and room correction."
+    },
+    {
+      "q": "How much does a stereo amplifier cost?",
+      "a": "The stereo amps we track cost $100-$200 (Fosi V3) to $500-$700 (Yamaha A-S501)."
+    },
+    {
+      "q": "What is the cheapest AV receiver?",
+      "a": "In our data, the Sony STR-DH590 at $250-$350: 5.2 channels, no Dolby Atmos."
+    },
+    {
+      "q": "Do I need an AV receiver for Dolby Atmos?",
+      "a": "For Atmos with separate speakers, yes, with at least 7 channels for 5.1.2. A soundbar is the other route."
+    },
+    {
+      "q": "Is an integrated amplifier a receiver?",
+      "a": "Almost: it is a stereo receiver without the radio tuner."
+    }
+  ],
+  "related": [
+    "best-home-theater-receiver",
+    "best-home-theater-amplifier",
+    "how-much-does-a-receiver-cost",
+    "receiver-power-speaker-impedance-chart",
+    "how-to-set-up-a-denon-receiver",
+    "soundbar-vs-home-theater"
+  ],
+  "bottomLine": "A **stereo receiver** powers two speakers for music; an **AV receiver** powers 5-9+ channels, switches HDMI and decodes Dolby Atmos and DTS:X. For any TV or projector system, buy an AV receiver: in our data a good 7.2 Atmos model is $550-$900 and it plays stereo music too. Choose a stereo amp only for a two-speaker music system. See our ranked [best home theater receiver](/best-home-theater-receiver/) picks.",
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "updates": [
+    {
+      "date": "2026-12-13",
+      "note": "Published. Channels, inputs, streaming, room correction and power ratings from the makers' spec sheets in our product data (15 AV receivers, 3 stereo amplifiers); Stereo-mode behaviour from Denon's AVR-X1800H online manual. Prices are priceBand values, not live sale prices."
+    }
+  ]
+}

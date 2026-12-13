@@ -1,0 +1,122 @@
+{
+  "slug": "subwoofer-size-chart",
+  "kind": "guide",
+  "title": "Subwoofer Size Chart: 8, 10, 12 and 13-Inch Subs Compared",
+  "metaDescription": "Subwoofer size chart from 22 subs: 8-inch models reach 32-35 Hz, 10-inch 25-40 Hz, 12-inch 16-29 Hz and the 13-inch SVS 18 Hz. Specs and cabinet sizes.",
+  "h1": "Subwoofer Size Chart: Which Driver Size Do You Need?",
+  "keyword": "subwoofer size chart",
+  "keywords": [
+    "subwoofer size chart",
+    "subwoofer sizes",
+    "what size subwoofer do i need",
+    "12 inch subwoofer",
+    "10 inch subwoofer",
+    "8 inch subwoofer",
+    "what is a subwoofer",
+    "10 vs 12 inch subwoofer",
+    "sealed vs ported subwoofer",
+    "subwoofer dimensions"
+  ],
+  "hub": "guides",
+  "intro": "**Home theater subwoofers come in 8, 10, 12 and 13-inch driver sizes, and in our data the bigger drivers usually reach lower: 8-inch subs are rated to 32-35 Hz, 10-inch to 25-40 Hz, 12-inch to 16-29 Hz and the one 13-inch sub to 18 Hz.** But size is not the whole answer. The 12-inch [SVS PB-2000 Pro](/gear/svs-pb-2000-pro/) is rated **16 Hz ±3 dB** and the 12-inch [Klipsch R-12SW](/gear/klipsch-r-12sw/) **29 Hz ±3 dB**: same driver size, very different bass. The amplifier and the cabinet decide as much as the cone.\n\nThe chart below covers the **22 subwoofers** in our database. Driver size, amplifier power, frequency response and dimensions come from each maker's spec sheet in our product data; we have not measured them. A figure listed with \"no tolerance\" is the maker's number without a ±3 dB range, so treat it as optimistic. For ranked picks, see our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide.",
+  "quickAnswer": "**Subwoofer size chart (our 22-model data):** 8-inch: 125-150 W, rated to 32-35 Hz, cabinets about 11-12 in a side. 10-inch: 45-500 W, rated to 25-40 Hz, about 14-16 in. 12-inch: 50-550 W, rated to 16-29 Hz, about 13.5-21 in. 13-inch: 800 W, 18 Hz ±3 dB, 15.6 × 15.2 × 17.8 in. **For most living rooms a 10- or 12-inch sub fits; pick by the rated ±3 dB figure and the cabinet you can place, not the driver alone.**",
+  "sections": [
+    {
+      "heading": "Subwoofer size chart: driver size, power and bass extension",
+      "body": "| Driver | Amplifier (rated) | Lowest rated bass | Typical cabinet (W × H × D) | Price bands | Models in our data |\n|---|---|---|---|---|---|\n| **8-inch** | 125-150 W | 32-35 Hz | about 11-12 in a side | $250-$900 | [Kanto SUB8](/gear/kanto-sub8/), [REL T/5x](/gear/rel-t5x/) |\n| **10-inch** | 45-500 W | 25-40 Hz | about 14 × 14 × 16 in | $100-$750 | [Polk PSW10](/gear/polk-psw10/), [Sony SA-CS9](/gear/sony-sa-cs9/), [Yamaha NS-SW100](/gear/yamaha-ns-sw100/), [Fluance DB10](/gear/fluance-db10/), [Monolith M-10 V2](/gear/monolith-m-10-v2/) |\n| **12-inch** | 50-550 W | 16-29 Hz | 13.5 × 13.0 × 14.8 in (sealed) to 20.9 × 17.3 × 23.6 in (ported) | $200-$1,400 | 12 models, from the [Polk Monitor XT12](/gear/polk-monitor-xt12/) to the [SVS PB-2000 Pro](/gear/svs-pb-2000-pro/) |\n| **13-inch** | 800 W | 18 Hz ±3 dB | 15.6 × 15.2 × 17.8 in | $1,300-$1,700 | [SVS SB-3000](/gear/svs-sb-3000/) |\n\nTwelve of our 22 subs use a 12-inch driver, which is why that row spans the widest range of prices and performance. Prices are bands from the listings we track, not live sale prices; the full price breakdown is in [how much does a subwoofer cost](/how-much-does-a-subwoofer-cost/)."
+    },
+    {
+      "heading": "What is a subwoofer, and what does the driver size change?",
+      "body": "A subwoofer is a speaker with its own amplifier that plays only the lowest notes: the **LFE** (\".1\") channel in a movie soundtrack, plus the bass your receiver redirects from smaller speakers below the crossover point. Denon's AVR-X1800H manual sets that crossover to **80 Hz** by default, saying it \"will work best with the widest variety of speakers\". See our [LFE](/glossary/lfe/) and [crossover](/glossary/crossover/) glossary entries.\n\nA larger cone moves more air for each stroke, so for the same excursion it can play the same bass louder, or lower at the same volume. That is why the deepest ±3 dB ratings in our data (16-21 Hz) all come from 12- and 13-inch subs. But a strong amplifier and a long-throw driver let a 10-inch sub do work a weak 12-inch cannot: the 10-inch [Monolith M-10 V2](/gear/monolith-m-10-v2/) has a 500 W RMS amp, ten times the 50 W of the 12-inch [Polk Monitor XT12](/gear/polk-monitor-xt12/)."
+    },
+    {
+      "heading": "12-inch subwoofer chart: all 12 models side by side",
+      "body": "| Model | Amplifier (RMS) | Rated response | Enclosure | Price band |\n|---|---|---|---|---|\n| [Polk Monitor XT12](/gear/polk-monitor-xt12/) | 50 W | 24-160 Hz (no tolerance) | Ported | $200-$300 |\n| [Dayton Classic CS1200](/gear/dayton-classic-cs1200/) | 200 W | 26-200 Hz (no tolerance) | Ported | $200-$275 |\n| [Klipsch R-12SW](/gear/klipsch-r-12sw/) | 200 W | 29-120 Hz ±3 dB | Ported | $250-$300 |\n| [Klipsch R-120SW](/gear/klipsch-r-120sw/) | 200 W | 29-120 Hz ±3 dB | Rear port | $300-$400 |\n| [BIC Acoustech PL-200 II](/gear/bic-acoustech-pl-200-ii/) | 250 W | 21-200 Hz ±3 dB | Front ports | $300-$450 |\n| [Klipsch SPL-120](/gear/klipsch-spl-120/) | 300 W | 24-125 Hz (no tolerance) | Ported | $500-$700 |\n| [ELAC Debut 3030](/gear/elac-debut-sub3030/) | 500 W | 25-150 Hz (no tolerance) | Passive radiator | $500-$700 |\n| [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) | 325 W | 20-270 Hz ±3 dB | Sealed | $650-$800 |\n| [SVS PB-1000 Pro](/gear/svs-pb-1000-pro/) | 325 W | 17-260 Hz ±3 dB | Ported | $750-$950 |\n| [Polk Signature Elite ES12](/gear/polk-signature-elite-es12/) | 300 W | 22-250 Hz (−3 dB) | Dual ports | $850-$950 |\n| [SVS SB-2000 Pro](/gear/svs-sb-2000-pro/) | 550 W | 19-240 Hz ±3 dB | Sealed | $950-$1,200 |\n| [SVS PB-2000 Pro](/gear/svs-pb-2000-pro/) | 550 W | 16-290 Hz ±3 dB | Ported | $1,100-$1,400 |\n\nIf you only compare 12-inch subs, the rated ±3 dB figure and the amplifier tell them apart; the driver size tells you nothing."
+    },
+    {
+      "heading": "10-inch vs 12-inch subwoofer: which should you buy?",
+      "body": "In our data the 10-inch subs are rated from **25-40 Hz** and the 12-inch subs from **16-29 Hz**, and the cheapest 10-inch ([Polk PSW10](/gear/polk-psw10/), $100-$200) costs about $100 less than the cheapest 12-inch ([Polk Monitor XT12](/gear/polk-monitor-xt12/), $200-$300). The cabinets are close: the PSW10 is 14.4 × 14.0 × 16.1 in, the XT12 16.4 × 16.0 × 17.9 in.\n\n- **Pick 10-inch** for a small room, a tight budget or a TV-and-soundbar upgrade where the sub must hide beside furniture.\n- **Pick 12-inch** for a dedicated room or an open-plan living space, or if you want the deepest movie effects. At $200-$300 the 12-inch Dayton Classic CS1200 and Polk XT12 cost about the same as the better 10-inch models.\n\nBoth sizes need good placement more than anything: see our [subwoofer placement guide](/subwoofer-placement-guide/)."
+    },
+    {
+      "heading": "Is an 8-inch subwoofer big enough?",
+      "body": "For a small room or a desk-and-bookshelf system, yes. Our two 8-inch subs are the [Kanto SUB8](/gear/kanto-sub8/) (sealed, 150 W RMS, 35-175 Hz with no tolerance, 11.9 × 11.0 × 11.0 in, $250-$350) and the down-firing [REL T/5x](/gear/rel-t5x/) (sealed, 125 W, **32 Hz at −6 dB**, 12.0 × 11.8 × 12.3 in, $700-$900). Neither reaches the 16-21 Hz of the bigger SVS and BIC subs on paper.\n\nThe [Sonos Sub 4](/gear/sonos-sub-4/) is a special case: two force-cancelling 5 × 8-inch elliptical woofers in a cabinet only 6.2 inches deep, and Sonos rates it down to 25 Hz with no tolerance. It only works with Sonos soundbars; see [is Sonos worth it](/is-sonos-worth-it/)."
+    },
+    {
+      "heading": "Sealed vs ported subwoofer: how much bigger is the box?",
+      "body": "SVS sells the same 12-inch driver and 325 W amplifier in two cabinets, so the trade is easy to see:\n\n| | [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) (sealed) | [SVS PB-1000 Pro](/gear/svs-pb-1000-pro/) (ported) |\n|---|---|---|\n| Rated response | 20-270 Hz ±3 dB | 17-260 Hz ±3 dB |\n| Dimensions | 13.5 × 13.0 × 14.8 in | 18.9 × 15.0 × 20.0 in |\n| Weight | 26.0 lb | 42.5 lb |\n| Price band | $650-$800 | $750-$950 |\n\nThe port buys **3 Hz** of deeper rated bass for a cabinet that is about twice the volume and 16.5 lb heavier. The same holds one step up: the sealed SB-2000 Pro (19 Hz, 14.6 × 14.2 × 15.6 in) against the ported PB-2000 Pro (16 Hz, 20.9 × 17.3 × 23.6 in). Sealed fits a living room; ported suits a room built around the screen."
+    },
+    {
+      "heading": "What size subwoofer do you need for your room?",
+      "body": "Makers publish driver size, power and response, but in our data none of these 22 spec sheets gives a room-size rating, so we will not invent one. What the specs do support:\n\n| Your setup | Size that fits | Examples from our data |\n|---|---|---|\n| Soundbar upgrade, small room, under-furniture | 8-inch or a flat wireless sub | [Kanto SUB8](/gear/kanto-sub8/), [Sonos Sub 4](/gear/sonos-sub-4/) |\n| Bedroom or small living room, 5.1 on a budget | 10-inch | [Polk PSW10](/gear/polk-psw10/), [Yamaha NS-SW100](/gear/yamaha-ns-sw100/), [Fluance DB10](/gear/fluance-db10/) |\n| Typical living room, movies first | 12-inch, 200-325 W | [Dayton CS1200](/gear/dayton-classic-cs1200/), [BIC PL-200 II](/gear/bic-acoustech-pl-200-ii/), [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) |\n| Large or open-plan room, dedicated theater | 12-13 inch, 550-800 W, or two subs | [SVS PB-2000 Pro](/gear/svs-pb-2000-pro/), [SVS SB-3000](/gear/svs-sb-3000/) |\n\nTwo smaller subs often beat one big one for evenness across seats; the reasoning and positions are in our [subwoofer placement guide](/subwoofer-placement-guide/). The receiver needs a pre-out for each: prices are in [how much does a receiver cost](/how-much-does-a-receiver-cost/)."
+    },
+    {
+      "heading": "How do you read a subwoofer spec sheet?",
+      "body": "1. **Frequency response with a tolerance.** \"20-270 Hz ±3 dB\" is a real claim. \"24-160 Hz\" with no tolerance may be measured at −10 dB; Polk lists the ES12 as 22 Hz at −3 dB and **18 Hz at −10 dB**, which shows how much the reference point moves the number.\n2. **RMS, not peak.** The SVS SB-1000 Pro is 325 W RMS and 820 W peak; compare the RMS figures.\n3. **Enclosure.** Sealed is smaller and tighter; ported or passive-radiator designs reach lower for their size.\n4. **Inputs.** LFE/line-level RCA for a receiver; speaker-level inputs for a stereo amplifier with no sub out (the Dayton CS1200, BIC PL-200 II, Polk PSW10 and XT12 have them).\n5. **Room EQ.** SVS and ELAC add app EQ; others rely on your receiver's [room correction](/glossary/room-correction/).\n\nIf a new sub stays silent, the fixes are in [surround sound speakers not working](/surround-sound-speakers-not-working/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying by driver size alone",
+      "body": "A 12-inch sub in our data is rated anywhere from 16 Hz to 29 Hz. Check the ±3 dB figure and the RMS amplifier."
+    },
+    {
+      "title": "Comparing numbers measured differently",
+      "body": "A response with no tolerance, or at −6 or −10 dB, is not comparable with a ±3 dB figure."
+    },
+    {
+      "title": "Ignoring the cabinet",
+      "body": "A ported 12-inch can be 21 × 17 × 24 inches. Measure the spot before you buy."
+    },
+    {
+      "title": "Expecting a big sub to fix bad placement",
+      "body": "Room position changes bass more than an inch of cone. Try the corner and the crawl test first."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What size subwoofer is best for a home theater?",
+      "a": "A 12-inch is the most common in our data (12 of 22 subs) and suits most living rooms. Pick by the rated ±3 dB figure."
+    },
+    {
+      "q": "Is a 10-inch or 12-inch subwoofer better?",
+      "a": "In our data 12-inch subs are rated lower (16-29 Hz vs 25-40 Hz). A 10-inch is fine for small rooms."
+    },
+    {
+      "q": "What is a subwoofer?",
+      "a": "A powered speaker that plays only the lowest bass: the LFE (.1) channel and bass below the receiver's crossover, often 80 Hz."
+    },
+    {
+      "q": "Are sealed or ported subwoofers better?",
+      "a": "Sealed boxes are smaller; ported ones reach lower. SVS's ported PB-1000 Pro reaches 17 Hz vs 20 Hz for the sealed SB-1000 Pro."
+    },
+    {
+      "q": "How big is a 12-inch subwoofer?",
+      "a": "From 13.5 × 13.0 × 14.8 in (SVS SB-1000 Pro, sealed) to 20.9 × 17.3 × 23.6 in (SVS PB-2000 Pro, ported) in our data."
+    },
+    {
+      "q": "Is an 8-inch subwoofer enough?",
+      "a": "For small rooms and soundbar upgrades, yes. Our 8-inch subs are rated to 32-35 Hz."
+    },
+    {
+      "q": "Is two subwoofers better than one bigger one?",
+      "a": "Often, for evenness across seats. Your receiver needs two sub outputs; most in our data have them."
+    }
+  ],
+  "related": [
+    "best-subwoofer-for-home-theater",
+    "best-budget-subwoofer-for-home-theater",
+    "how-much-does-a-subwoofer-cost",
+    "subwoofer-placement-guide",
+    "is-svs-good",
+    "speaker-wire-gauge-chart"
+  ],
+  "bottomLine": "In our data **8-inch** subs reach 32-35 Hz, **10-inch** 25-40 Hz, **12-inch** 16-29 Hz and the **13-inch** SVS SB-3000 18 Hz. A 12-inch sub suits most living rooms, but compare the rated ±3 dB figure, the RMS amplifier and the cabinet you can fit, because those split subs of the same size. See our ranked [best subwoofer for home theater](/best-subwoofer-for-home-theater/) picks.",
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "updates": [
+    {
+      "date": "2026-12-13",
+      "note": "Published. Driver, amplifier, frequency response, enclosure and dimensions from the makers' spec sheets in our product data for 22 subwoofers; crossover default from Denon's AVR-X1800H online manual. Prices are priceBand values, not live sale prices."
+    }
+  ]
+}

@@ -61,6 +61,11 @@ export const PILLAR: Record<string, string> = {
   'how-to-set-up-sonos-surround-sound': 'best-soundbar-for-home-theater',
   'how-much-does-a-projector-cost': 'best-projector-for-home-theater',
   'how-much-does-a-receiver-cost': 'best-home-theater-receiver',
+  'how-much-does-a-subwoofer-cost': 'best-subwoofer-for-home-theater',
+  'subwoofer-size-chart': 'best-subwoofer-for-home-theater',
+  'how-much-does-a-projector-screen-cost': 'best-projector-screen-for-home-theater',
+  'stereo-receiver-vs-av-receiver': 'best-home-theater-receiver',
+  'how-to-set-up-a-denon-receiver': 'best-home-theater-receiver',
   // brand reviews
   'bose-home-theater-review': 'best-soundbar-for-home-theater',
   'epson-projector-review': 'best-projector-for-home-theater',
@@ -72,9 +77,9 @@ export const PILLAR: Record<string, string> = {
   'yamaha-home-theater-review': 'best-home-theater-receiver',
 };
 
-const PROJECTOR_Q = ['how-much-does-a-projector-cost', 'projector-throw-distance-chart', 'projector-screen-size-chart', 'how-to-connect-projector-to-laptop', 'tv-size-viewing-distance-chart'];
+const PROJECTOR_Q = ['how-much-does-a-projector-cost', 'how-much-does-a-projector-screen-cost', 'projector-throw-distance-chart', 'projector-screen-size-chart', 'how-to-connect-projector-to-laptop', 'tv-size-viewing-distance-chart'];
 const SPEAKER_Q = ['acoustic-panel-placement-guide', 'dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'is-polk-audio-good', 'is-klipsch-good', 'home-theater-room-design'];
-const RECEIVER_Q = ['how-much-does-a-receiver-cost', 'receiver-power-speaker-impedance-chart', 'surround-sound-speakers-not-working', 'dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost', 'is-denon-good', 'is-yamaha-good'];
+const RECEIVER_Q = ['how-much-does-a-receiver-cost', 'how-to-set-up-a-denon-receiver', 'stereo-receiver-vs-av-receiver', 'receiver-power-speaker-impedance-chart', 'surround-sound-speakers-not-working', 'dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost', 'is-denon-good', 'is-yamaha-good'];
 const SYSTEM_Q = ['how-much-does-a-home-theater-cost', 'soundbar-vs-home-theater', 'home-theater-setup-guide', 'dolby-atmos-speaker-layout-chart'];
 
 export const QUESTIONS: Record<string, string[]> = {
@@ -89,7 +94,7 @@ export const QUESTIONS: Record<string, string[]> = {
   'best-4k-projector-for-home-theater': PROJECTOR_Q,
   'best-laser-projector-for-home-theater': PROJECTOR_Q,
   'best-budget-home-theater-projector': PROJECTOR_Q,
-  'best-projector-screen-for-home-theater': ['projector-screen-size-chart', 'projector-throw-distance-chart', 'tv-size-viewing-distance-chart'],
+  'best-projector-screen-for-home-theater': ['how-much-does-a-projector-screen-cost', 'projector-screen-size-chart', 'projector-throw-distance-chart', 'tv-size-viewing-distance-chart'],
   'best-home-theater-receiver': RECEIVER_Q,
   'best-budget-home-theater-receiver': RECEIVER_Q,
   'best-home-theater-amplifier': ['how-to-set-up-sonos-amp', ...RECEIVER_Q],
@@ -101,8 +106,8 @@ export const QUESTIONS: Record<string, string[]> = {
   'best-high-end-home-theater-speakers': SPEAKER_Q,
   'best-in-wall-speakers-for-home-theater': ['speaker-wire-gauge-chart', 'dolby-atmos-speaker-layout-chart', 'home-theater-room-design', 'home-theater-setup-guide'],
   'best-wireless-speakers-for-home-theater': ['soundbar-vs-home-theater', 'home-theater-setup-guide', 'dolby-atmos-speaker-layout-chart'],
-  'best-subwoofer-for-home-theater': ['subwoofer-placement-guide', 'is-svs-good', 'home-theater-setup-guide', 'home-theater-room-design', 'dolby-atmos-speaker-layout-chart'],
-  'best-budget-subwoofer-for-home-theater': ['subwoofer-placement-guide', 'is-svs-good', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost', 'home-theater-room-design'],
+  'best-subwoofer-for-home-theater': ['how-much-does-a-subwoofer-cost', 'subwoofer-size-chart', 'subwoofer-placement-guide', 'is-svs-good', 'home-theater-setup-guide', 'home-theater-room-design', 'dolby-atmos-speaker-layout-chart'],
+  'best-budget-subwoofer-for-home-theater': ['how-much-does-a-subwoofer-cost', 'subwoofer-size-chart', 'subwoofer-placement-guide', 'is-svs-good', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost', 'home-theater-room-design'],
   'best-tv-for-home-theater': ['tv-size-viewing-distance-chart', 'tv-size-chart', 'what-is-hdmi-arc', 'hdmi-port-not-working', 'soundbar-vs-home-theater', 'soundbar-no-sound-hdmi-arc-earc'],
   'best-home-theater-seating': ['home-theater-room-design', 'tv-size-viewing-distance-chart', 'how-much-does-a-home-theater-cost'],
   'best-popcorn-machine-for-home-theater': ['best-movies-for-home-theater', 'home-theater-room-design'],
