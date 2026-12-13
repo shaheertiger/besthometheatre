@@ -1,0 +1,130 @@
+{
+  "slug": "how-to-set-up-a-denon-receiver",
+  "kind": "guide",
+  "title": "How to Set Up a Denon Receiver: 9 Steps, Wiring to Audyssey",
+  "metaDescription": "Set up a Denon receiver in 9 steps: wire speakers unplugged, TV on HDMI ARC/eARC, run Setup Assistant, then Audyssey from up to 8 mic positions at ear height.",
+  "h1": "How to Set Up a Denon Receiver (Step by Step)",
+  "keyword": "how to set up a denon receiver",
+  "keywords": [
+    "how to set up a denon receiver",
+    "denon receiver setup",
+    "denon setup assistant",
+    "denon audyssey setup",
+    "how to calibrate denon receiver",
+    "denon receivers",
+    "denon avr-x1800h setup",
+    "denon avr-s770h setup",
+    "connect denon receiver to tv",
+    "denon receiver crossover setting"
+  ],
+  "hub": "guides",
+  "intro": "**To set up a Denon receiver: place and wire the speakers with the receiver unplugged, connect the TV to the receiver's HDMI output (ARC or eARC), plug your sources into the HDMI inputs, power on and follow the Setup Assistant on the TV screen, then run Audyssey with the supplied microphone at seated ear height from up to 8 positions.** Most of the work is the wiring; Audyssey's first measurement \"requires several minutes\", Denon says.\n\nThe steps and menu names below are quoted from Denon's online manual for the **AVR-X1800H**, the 7.2-channel model in our [best home theater receiver](/best-home-theater-receiver/) guide. Other Denon receivers follow the same pattern, but channel counts and some menu items differ, so keep your own model's manual (manuals.denon.com) open. We have not set these receivers up ourselves; the specs come from Denon and our product data.",
+  "quickAnswer": "**Denon receiver setup in 9 steps:** 1) Place speakers. 2) Unplug the receiver; wire each speaker + to +, - to -, about 3/8 in (10 mm) bare. 3) TV to the HDMI output (ARC/eARC). 4) Sources to the HDMI inputs. 5) Sub's LFE input to SUBWOOFER pre-out. 6) Power on; follow **Setup Assistant** (or **SETUP > Setup Assistant > Begin Setup...**). 7) Set **Speaker Layout** and **Amp Assign**. 8) Run **Audyssey Setup**: mic on a stand at seated ear height, pointing at the ceiling, up to 8 positions. 9) Check crossovers (default **80 Hz**), connect Wi-Fi/HEOS, play a test.",
+  "sections": [
+    {
+      "heading": "1. Where should the speakers go before you wire anything?",
+      "body": "Put the speakers in their final spots first, because Audyssey measures distance and level from where they stand. For 5.1: left and right fronts either side of the screen, the centre directly above or below it, surrounds beside or slightly behind the seats, and the subwoofer near the front wall. For 5.1.2 Atmos, the two height speakers go above and slightly in front of the seats.\n\nAngles and heights for each layout are in our [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/); the sub's best spot is in the [subwoofer placement guide](/subwoofer-placement-guide/). The AVR-X1800H tops out at **7.2 channels**, which Denon lists as Dolby Atmos up to **5.1.2**."
+    },
+    {
+      "heading": "2. How do you wire speakers to a Denon receiver?",
+      "body": "1. **Unplug the receiver.** Denon tells owners to unplug it before touching the speaker terminals.\n2. Strip about **3/8 inch (10 mm)** of insulation, twist the strands tightly so none stray.\n3. Match **red (+) to +** and **black (-) to -** on both the speaker and the receiver. A reversed pair still plays but sounds thin.\n4. Use the terminal labelled for each speaker: FRONT, CENTER, SURROUND, and the extra pair for surround back or height.\n5. Tighten each binding post and tug the wire.\n\nPick the wire gauge by run length with our [speaker wire gauge chart](/speaker-wire-gauge-chart/). If your speakers are 4-ohm, check what the receiver supports in our [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/)."
+    },
+    {
+      "heading": "3. How do you connect a Denon receiver to a TV?",
+      "body": "Run one HDMI cable from the receiver's HDMI monitor output to the TV's **HDMI ARC or eARC** input. Denon's manual explains that ARC \"sends audio back to this unit using the same HDMI cable\", so TV apps and the TV tuner play through the receiver; eARC adds high-bitrate multichannel formats, and Denon says to check the TV's own manual for eARC support. The manual has a separate hookup for TVs without ARC/eARC.\n\nTwo things Denon's TV page also says: a TV with no HDMI input cannot be connected, and \"use a TV with a 2 prong power plug for this unit. Do not connect a TV with a 3 prong power plug, as this may cause noise.\"\n\nThen turn on the TV's HDMI-CEC setting (Samsung calls it Anynet+, LG SimpLink, Sony BRAVIA Sync). What ARC and eARC each carry is in [what is HDMI ARC](/what-is-hdmi-arc/)."
+    },
+    {
+      "heading": "4. Where do your sources and subwoofer plug in?",
+      "body": "- **Sources:** streaming box, game console and Blu-ray player each go into an HDMI input on the receiver, not the TV. That way the receiver gets the full soundtrack (Dolby TrueHD, Atmos, DTS:X) directly. The AVR-X1800H has **6 HDMI inputs and 1 output**, with 8K/60 and 4K/120 pass-through for current consoles.\n- **Subwoofer:** one RCA cable from the receiver's **SUBWOOFER** pre-out to the sub's LFE input. The X1800H has two sub outputs if you add a second sub.\n- **Power:** plug the receiver in last.\n\nIf a port gives no picture or sound later, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "5. How do you start the Denon Setup Assistant?",
+      "body": "Turn on the TV and switch it to the HDMI input the receiver is on, then power on the receiver. The **Setup Assistant** appears on the TV and walks through installation, connections and settings. Denon's menu map lists it as **Setup Assistant > Begin Setup...**: it \"performs basic installation/connections/settings from the beginning according to the guidance indicated on the TV screen\". If the screen does not appear, press **SETUP** on the remote and start it from the menu.\n\nThe assistant asks which speakers you have, checks the connections and leads into the Audyssey measurement. You can rerun it at any time from the same menu."
+    },
+    {
+      "heading": "6. What should Speaker Layout and Amp Assign be set to?",
+      "body": "**Speaker Layout** tells the receiver which speakers exist; set it to match what you wired. Denon's Audyssey procedure starts with it, and the manual warns not to add new speakers in Speaker Layout after calibration: if you do, run Audyssey again.\n\n**Amp Assign** decides what the extra pair of amplified channels does. The AVR-X1800H manual lists:\n\n| Amp Assign | What the extra channels drive |\n|---|---|\n| **7.1ch** | All amplifiers in the main room (up to 7.1) |\n| **5.1ch + ZONE2** | A stereo pair in a second room |\n| **5.1ch (Bi-Amp)** | The front speakers, bi-amped |\n| **5.1ch + Front B** | A second pair of front speakers, switched with the Front Speaker setting |\n\nA speaker wired to terminals assigned to Zone 2 plays nothing in the main room, which is a common cause of a silent surround: see [surround sound speakers not working](/surround-sound-speakers-not-working/)."
+    },
+    {
+      "heading": "7. How do you run Audyssey on a Denon receiver?",
+      "body": "From Denon's **Audyssey Setup** procedure for the AVR-X1800H:\n\n1. Fit the supplied microphone to its stand (or a tripod) at the **main listening position**, pointing **at the ceiling**, at \"the height of the ears of a listener in a seated position\".\n2. Prepare the sub. If it has a direct mode, turn it **On** and disable its volume and crossover. If not: volume at the **10 o'clock** position, crossover to its highest frequency, low-pass filter **off**, standby **off**.\n3. Plug the mic into the **SETUP MIC** jack, select **Start**, set **Speaker Layout**, and if you have Dolby Atmos Enabled (upfiring) speakers enter their distance to the ceiling under **Dolby Speaker Setup**.\n4. Select **Begin Test**. The first position takes several minutes. If ERROR or CAUTION appears, check the wiring the message names.\n5. Move the mic and select **Continue** for each new position, **up to eight**. You can select **Complete** after three positions.\n6. Choose **Audyssey Dynamic EQ** (corrects tonal balance at low volume) and **Dynamic Volume** (keeps loudness consistent) on the analysis screen.\n7. Unplug the mic. On the first run, results save to **Speaker Preset 1**.\n\nDenon notes the subwoofer may show a larger distance than its real one; that is normal."
+    },
+    {
+      "heading": "8. What crossover should you set on a Denon receiver?",
+      "body": "Audyssey sets the crossovers for you, but check them afterwards in the speaker settings. The AVR-X1800H offers **Full Range** and 40, 60, 70, 80, 90, 100, 110, 120, 150, 180, 200 and 250 Hz. Denon's default is **80 Hz**, which it says \"will work best with the widest variety of speakers\", and it recommends setting each speaker by \"the lower limit frequency\" it can play, higher for small speakers.\n\n| Speakers | Starting point (then check the speaker's rated low limit) |\n|---|---|\n| Towers or large bookshelves with a sub | 60-80 Hz |\n| Most bookshelf and centre speakers | 80 Hz (Denon default) |\n| Small satellites | 100-150 Hz, per the speaker's rated low limit |\n\nWhat a crossover does is in our [crossover](/glossary/crossover/) glossary entry, and how driver size changes sub output is in the [subwoofer size chart](/subwoofer-size-chart/)."
+    },
+    {
+      "heading": "9. How do you finish: network, HEOS and a sound check?",
+      "body": "1. **Network.** Connect Ethernet or Wi-Fi when the assistant asks. Denon's manuals pair Wi-Fi setup with signing in to, or creating, a HEOS account; the X1800H lists HEOS, AirPlay 2 and Bluetooth for streaming.\n2. **Firmware.** Let it update when prompted (General > Firmware).\n3. **Sound mode.** Play a movie with a 5.1 or Atmos track. The front display shows the format. If only the fronts play, the mode is on **Stereo**: Denon's manual says that in Stereo, audio comes only from the front speakers and subwoofer.\n4. **Levels.** Use the test tone in the speaker level menu to confirm each speaker plays from the right place.\n\nIf the TV sound itself is missing, work through [soundbar no sound on HDMI ARC/eARC](/soundbar-no-sound-hdmi-arc-earc/); the HDMI ARC steps there apply to receivers too."
+    },
+    {
+      "heading": "Denon setup problems: symptom, cause, fix",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Setup Assistant not on TV | TV on the wrong input | Switch TV to the receiver's HDMI input; or press SETUP |\n| Audyssey shows ERROR or CAUTION | Loose or reversed wire, speaker missing | Check the named speaker's wiring, rerun |\n| Surrounds silent | Stereo sound mode, or Amp Assign set to Zone 2 / Front B | Pick a surround mode; set Amp Assign to 7.1ch |\n| No TV sound | ARC/eARC or HDMI-CEC off on the TV | Enable CEC and ARC on the TV; use the TV's ARC port |\n| Hum or noise | TV with a 3-prong plug on the same system | Denon advises a 2-prong-plug TV with this unit |\n| Power light flashing red | Protection: heat or a shorted wire | See the protection table in [surround sound speakers not working](/surround-sound-speakers-not-working/) |\n\nStill stuck? Denon support and your model's online manual list factory reset steps (General > Reset). Before buying another receiver, read [is Denon a good brand](/is-denon-good/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Wiring with the receiver plugged in",
+      "body": "Denon says to unplug first. A stray strand across terminals can trigger protection mode."
+    },
+    {
+      "title": "Holding the Audyssey mic",
+      "body": "Denon's procedure puts the mic on the supplied stand or a tripod at seated ear height, pointing up. Do the same."
+    },
+    {
+      "title": "Leaving the subwoofer's own crossover on",
+      "body": "Set it to direct mode or its highest frequency, low-pass off, so the receiver handles bass management."
+    },
+    {
+      "title": "Adding a speaker after calibration",
+      "body": "Denon says to rerun Audyssey after changing Speaker Layout."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I start setup on a Denon receiver?",
+      "a": "Turn on the TV on the receiver's HDMI input; the Setup Assistant appears. Or press SETUP and choose Setup Assistant > Begin Setup...."
+    },
+    {
+      "q": "How many Audyssey positions should I measure?",
+      "a": "Denon allows up to eight. You can finish after three; more positions average the room better."
+    },
+    {
+      "q": "How high should the Audyssey microphone be?",
+      "a": "At seated ear height, on the stand or a tripod, pointing at the ceiling, per Denon's manual."
+    },
+    {
+      "q": "What crossover should I use on a Denon receiver?",
+      "a": "80 Hz, Denon's default, suits most speakers. Use higher settings for small satellites."
+    },
+    {
+      "q": "Which HDMI port does the TV connect to?",
+      "a": "The receiver's HDMI monitor output to the TV's ARC or eARC input."
+    },
+    {
+      "q": "Why are my Denon surround speakers silent?",
+      "a": "Usually Stereo sound mode, Amp Assign on Zone 2 or Front B, or a speaker set to None."
+    },
+    {
+      "q": "Do I need to rerun Audyssey if I move a speaker?",
+      "a": "Yes, or after adding one in Speaker Layout. Results save to a Speaker Preset."
+    }
+  ],
+  "related": [
+    "best-home-theater-receiver",
+    "is-denon-good",
+    "how-much-does-a-receiver-cost",
+    "surround-sound-speakers-not-working",
+    "receiver-power-speaker-impedance-chart",
+    "dolby-atmos-speaker-layout-chart"
+  ],
+  "bottomLine": "Set up a Denon receiver in this order: speakers placed, wired with the receiver unplugged, TV on HDMI ARC/eARC, sources on the HDMI inputs, then the **Setup Assistant** and **Audyssey** from up to 8 positions at seated ear height. Check Amp Assign and the 80 Hz crossover afterwards. Choosing one first? See our ranked [best home theater receiver](/best-home-theater-receiver/) picks.",
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "updates": [
+    {
+      "date": "2026-12-13",
+      "note": "Published. Steps, menu names and quotes from Denon's AVR-X1800H online manual (manuals.denon.com: Audyssey Setup procedure, Connecting a TV, Amp Assign, Crossovers, menu map); channels, HDMI and streaming from our product data."
+    }
+  ]
+}
