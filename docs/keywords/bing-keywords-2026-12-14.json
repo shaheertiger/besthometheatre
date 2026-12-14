@@ -1,0 +1,6644 @@
+[
+ {
+  "q": "bose",
+  "impr": 44420,
+  "broad": 203423,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "atmos",
+  "impr": 41611,
+  "broad": 305019,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "connect to a projector or pc",
+  "impr": 23108,
+  "broad": 23108,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "video projector",
+  "impr": 15228,
+  "broad": 15317,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos app",
+  "impr": 11058,
+  "broad": 14776,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector",
+  "impr": 8775,
+  "broad": 140735,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose speakers",
+  "impr": 7300,
+  "broad": 7956,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "polk",
+  "impr": 6794,
+  "broad": 422086,
+  "seeds": [
+   "polk audio"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "receiver",
+  "impr": 6005,
+  "broad": 73928,
+  "seeds": [
+   "av receiver",
+   "yamaha receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "screen size 100",
+  "impr": 5811,
+  "broad": 5811,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "bose brand",
+  "impr": 5746,
+  "broad": 5758,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch speakers",
+  "impr": 5057,
+  "broad": 5110,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose app",
+  "impr": 4806,
+  "broad": 6212,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos speakers",
+  "impr": 4231,
+  "broad": 4434,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound bar",
+  "impr": 3798,
+  "broad": 11439,
+  "seeds": [
+   "lg soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs",
+  "impr": 3417,
+  "broad": 16624,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose updater",
+  "impr": 3402,
+  "broad": 4617,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos black friday 2026",
+  "impr": 3280,
+  "broad": 3280,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "deals"
+ },
+ {
+  "q": "projector screen",
+  "impr": 2793,
+  "broad": 4069,
+  "seeds": [
+   "projector",
+   "projector deals"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson projector",
+  "impr": 2759,
+  "broad": 4146,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "soundbar",
+  "impr": 2617,
+  "broad": 22107,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv sizes",
+  "impr": 2449,
+  "broad": 4127,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "epson iprojection",
+  "impr": 2349,
+  "broad": 4224,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos web app",
+  "impr": 2130,
+  "broad": 2270,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose.com",
+  "impr": 2075,
+  "broad": 2382,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose soundbar",
+  "impr": 2045,
+  "broad": 2433,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "vizio sound bar",
+  "impr": 2021,
+  "broad": 2264,
+  "seeds": [
+   "vizio soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos amp",
+  "impr": 2003,
+  "broad": 2487,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound bars for tv",
+  "impr": 1965,
+  "broad": 4258,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos arc ultra",
+  "impr": 1806,
+  "broad": 2420,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs speakers",
+  "impr": 1727,
+  "broad": 1727,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs subwoofer",
+  "impr": 1687,
+  "broad": 1687,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "mini projector",
+  "impr": 1635,
+  "broad": 2046,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "left right speaker test",
+  "impr": 1582,
+  "broad": 1587,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon receivers",
+  "impr": 1565,
+  "broad": 1565,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speakers not working",
+  "impr": 1522,
+  "broad": 5395,
+  "seeds": [
+   "soundbar not working"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "sonos era 100",
+  "impr": 1439,
+  "broad": 2212,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos soundbar",
+  "impr": 1431,
+  "broad": 1443,
+  "seeds": [
+   "sonos",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projectors",
+  "impr": 1428,
+  "broad": 9887,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "wireless hdmi transmitter and receiver",
+  "impr": 1410,
+  "broad": 1447,
+  "seeds": [
+   "hdmi arc",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hologram projector",
+  "impr": 1376,
+  "broad": 3396,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "what is dolby atmos",
+  "impr": 1295,
+  "broad": 1304,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "screen size 125",
+  "impr": 1293,
+  "broad": 1293,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "overhead projector",
+  "impr": 1278,
+  "broad": 1306,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose connect app",
+  "impr": 1257,
+  "broad": 1563,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "sonos port",
+  "impr": 1252,
+  "broad": 1252,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "uktrendzone.com ocean projector",
+  "impr": 1242,
+  "broad": 1242,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "samsung soundbar",
+  "impr": 1220,
+  "broad": 1751,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround",
+  "impr": 1199,
+  "broad": 12940,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "wireless home theater systems",
+  "impr": 1192,
+  "broad": 1192,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofers",
+  "impr": 1150,
+  "broad": 1700,
+  "seeds": [
+   "subwoofer",
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best sound bars 2026",
+  "impr": 1078,
+  "broad": 1078,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose speaker",
+  "impr": 1057,
+  "broad": 1137,
+  "seeds": [
+   "bose soundbar",
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround sound system",
+  "impr": 1048,
+  "broad": 2301,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "short throw projector",
+  "impr": 1003,
+  "broad": 1759,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose solo soundbar 2",
+  "impr": 963,
+  "broad": 1127,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "samsung sound bars for tv",
+  "impr": 954,
+  "broad": 954,
+  "seeds": [
+   "samsung soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "iprojection epson",
+  "impr": 945,
+  "broad": 1037,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speaker stands",
+  "impr": 899,
+  "broad": 1112,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "receivers",
+  "impr": 890,
+  "broad": 14379,
+  "seeds": [
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson iprojection app",
+  "impr": 881,
+  "broad": 1044,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos beam ultra",
+  "impr": 873,
+  "broad": 1086,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "kicker subwoofer",
+  "impr": 858,
+  "broad": 858,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theater setup",
+  "impr": 835,
+  "broad": 1188,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "soundbar for tv",
+  "impr": 824,
+  "broad": 945,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hdmi arc",
+  "impr": 818,
+  "broad": 2780,
+  "seeds": [
+   "earc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "holographic projector",
+  "impr": 809,
+  "broad": 1247,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "xgimi projector",
+  "impr": 795,
+  "broad": 795,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson projector app",
+  "impr": 788,
+  "broad": 806,
+  "seeds": [
+   "epson projector",
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "roku projector",
+  "impr": 787,
+  "broad": 787,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos beam gen 2",
+  "impr": 786,
+  "broad": 848,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "yamaha receivers",
+  "impr": 764,
+  "broad": 930,
+  "seeds": [
+   "av receiver",
+   "yamaha receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound bars",
+  "impr": 760,
+  "broad": 7422,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos move 2",
+  "impr": 758,
+  "broad": 819,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best soundbars 2026",
+  "impr": 756,
+  "broad": 756,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos desktop app",
+  "impr": 751,
+  "broad": 773,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "galaxy projector",
+  "impr": 738,
+  "broad": 1841,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos beam",
+  "impr": 731,
+  "broad": 2881,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "earc",
+  "impr": 713,
+  "broad": 1880,
+  "seeds": [
+   "hdmi arc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos.com",
+  "impr": 710,
+  "broad": 794,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector devices",
+  "impr": 708,
+  "broad": 708,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "benq projector",
+  "impr": 703,
+  "broad": 732,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "pattern projector",
+  "impr": 701,
+  "broad": 865,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos era 300",
+  "impr": 681,
+  "broad": 726,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bbc subwoofer",
+  "impr": 673,
+  "broad": 827,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector hunting game",
+  "impr": 654,
+  "broad": 1053,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "7.1 surround sound",
+  "impr": 651,
+  "broad": 1191,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson projectors",
+  "impr": 650,
+  "broad": 650,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "outlook search not working",
+  "impr": 640,
+  "broad": 640,
+  "seeds": [
+   "soundbar not working"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "portable projector",
+  "impr": 637,
+  "broad": 1070,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose sound bar",
+  "impr": 633,
+  "broad": 780,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony speakers",
+  "impr": 628,
+  "broad": 702,
+  "seeds": [
+   "sony soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "lg soundbar",
+  "impr": 627,
+  "broad": 681,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos sound bar",
+  "impr": 622,
+  "broad": 622,
+  "seeds": [
+   "sonos",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dj",
+  "impr": 622,
+  "broad": 965,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch subwoofer",
+  "impr": 617,
+  "broad": 617,
+  "seeds": [
+   "klipsch",
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose music app",
+  "impr": 612,
+  "broad": 729,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "custom speaker pods",
+  "impr": 610,
+  "broad": 610,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-x3800h",
+  "impr": 605,
+  "broad": 605,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "emotiva amplifier",
+  "impr": 605,
+  "broad": 605,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "optoma projector",
+  "impr": 602,
+  "broad": 602,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose updater app",
+  "impr": 601,
+  "broad": 601,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos speaker",
+  "impr": 583,
+  "broad": 597,
+  "seeds": [
+   "sonos",
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "madisound speaker components",
+  "impr": 568,
+  "broad": 568,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "rel subwoofer",
+  "impr": 565,
+  "broad": 565,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "movie projector",
+  "impr": 561,
+  "broad": 654,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "stereo receiver",
+  "impr": 559,
+  "broad": 1060,
+  "seeds": [
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "laser projector",
+  "impr": 557,
+  "broad": 707,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "samsung sound bar",
+  "impr": 557,
+  "broad": 605,
+  "seeds": [
+   "samsung soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "outdoor projector",
+  "impr": 546,
+  "broad": 1298,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround sound test",
+  "impr": 543,
+  "broad": 582,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theater seating",
+  "impr": 539,
+  "broad": 623,
+  "seeds": [
+   "home theater",
+   "home theater deals"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer speaker",
+  "impr": 539,
+  "broad": 539,
+  "seeds": [
+   "speaker wire",
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos play",
+  "impr": 539,
+  "broad": 1256,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "audeon soundlite soundbar",
+  "impr": 535,
+  "broad": 546,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "usb receiver",
+  "impr": 534,
+  "broad": 1238,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer box design",
+  "impr": 533,
+  "broad": 533,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose official website",
+  "impr": 533,
+  "broad": 533,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos roam 2",
+  "impr": 531,
+  "broad": 538,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose app for pc",
+  "impr": 531,
+  "broad": 531,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "awol projector",
+  "impr": 519,
+  "broad": 519,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jbl soundbar",
+  "impr": 513,
+  "broad": 578,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ceiling projector",
+  "impr": 507,
+  "broad": 1065,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound bar for tv",
+  "impr": 500,
+  "broad": 696,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector settings",
+  "impr": 500,
+  "broad": 500,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv sound bars",
+  "impr": 499,
+  "broad": 509,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "what is hdmi arc",
+  "impr": 495,
+  "broad": 495,
+  "seeds": [
+   "earc",
+   "hdmi arc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos arc ultra soundbar",
+  "impr": 478,
+  "broad": 478,
+  "seeds": [
+   "sonos",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "vankyo projector",
+  "impr": 476,
+  "broad": 476,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos arc",
+  "impr": 476,
+  "broad": 3124,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos ace ultra",
+  "impr": 472,
+  "broad": 627,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos amp multi",
+  "impr": 470,
+  "broad": 484,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "stereo receivers",
+  "impr": 469,
+  "broad": 1134,
+  "seeds": [
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "star projector",
+  "impr": 465,
+  "broad": 828,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "screen size change",
+  "impr": 462,
+  "broad": 462,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "sony soundbar",
+  "impr": 458,
+  "broad": 476,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "standard tv sizes",
+  "impr": 458,
+  "broad": 458,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "samsung soundbar with subwoofer",
+  "impr": 457,
+  "broad": 457,
+  "seeds": [
+   "samsung soundbar",
+   "soundbar",
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "stereo receivers for home",
+  "impr": 455,
+  "broad": 455,
+  "seeds": [
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "acoustic panels for walls",
+  "impr": 454,
+  "broad": 454,
+  "seeds": [
+   "acoustic panels"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "yamaha speakers",
+  "impr": 447,
+  "broad": 447,
+  "seeds": [
+   "yamaha receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "soundbars",
+  "impr": 443,
+  "broad": 2365,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch sound bar",
+  "impr": 441,
+  "broad": 441,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound amplifier",
+  "impr": 439,
+  "broad": 640,
+  "seeds": [
+   "amplifier",
+   "av receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "roku soundbar",
+  "impr": 434,
+  "broad": 434,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hdmi earc",
+  "impr": 433,
+  "broad": 643,
+  "seeds": [
+   "earc",
+   "hdmi arc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer box calculator",
+  "impr": 428,
+  "broad": 428,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "4k projector",
+  "impr": 424,
+  "broad": 551,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best surround sound systems 2026",
+  "impr": 423,
+  "broad": 423,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "kirei acoustic panels",
+  "impr": 412,
+  "broad": 412,
+  "seeds": [
+   "acoustic panels"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose customer service",
+  "impr": 406,
+  "broad": 606,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos connect",
+  "impr": 405,
+  "broad": 520,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "nebula projector",
+  "impr": 404,
+  "broad": 404,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv sizes chart",
+  "impr": 401,
+  "broad": 401,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "vizio soundbar",
+  "impr": 399,
+  "broad": 399,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theater system",
+  "impr": 398,
+  "broad": 1174,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hunting projector game",
+  "impr": 398,
+  "broad": 420,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose surround sound system",
+  "impr": 398,
+  "broad": 398,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tcl soundbar",
+  "impr": 397,
+  "broad": 514,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "polk audio speakers",
+  "impr": 395,
+  "broad": 395,
+  "seeds": [
+   "polk audio"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos subwoofer",
+  "impr": 388,
+  "broad": 388,
+  "seeds": [
+   "sonos",
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "how to measure tv size",
+  "impr": 386,
+  "broad": 386,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "lg sound bars for tv",
+  "impr": 381,
+  "broad": 381,
+  "seeds": [
+   "lg soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos music",
+  "impr": 376,
+  "broad": 535,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "amplifiers",
+  "impr": 375,
+  "broad": 3480,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "mcintosh amplifier",
+  "impr": 373,
+  "broad": 373,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "polk speakers",
+  "impr": 371,
+  "broad": 371,
+  "seeds": [
+   "polk audio"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos ace",
+  "impr": 370,
+  "broad": 1165,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speaker not working",
+  "impr": 368,
+  "broad": 756,
+  "seeds": [
+   "soundbar not working"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "projector tv",
+  "impr": 364,
+  "broad": 392,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos outdoor speakers",
+  "impr": 363,
+  "broad": 363,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround sound speakers",
+  "impr": 362,
+  "broad": 362,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theater setup ideas",
+  "impr": 353,
+  "broad": 353,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "bose smart soundbar",
+  "impr": 353,
+  "broad": 539,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose store near me",
+  "impr": 350,
+  "broad": 350,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch promedia 2.1",
+  "impr": 349,
+  "broad": 428,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jl audio subwoofer",
+  "impr": 341,
+  "broad": 341,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose support",
+  "impr": 340,
+  "broad": 364,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch rebellion",
+  "impr": 338,
+  "broad": 377,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "onn soundbar",
+  "impr": 337,
+  "broad": 337,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-x1800h",
+  "impr": 337,
+  "broad": 338,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose home theater system",
+  "impr": 333,
+  "broad": 333,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best buy speakers",
+  "impr": 333,
+  "broad": 333,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "store"
+ },
+ {
+  "q": "luna storytime projector",
+  "impr": 333,
+  "broad": 333,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "audio amplifier",
+  "impr": 328,
+  "broad": 376,
+  "seeds": [
+   "amplifier",
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "aurora projector",
+  "impr": 326,
+  "broad": 326,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "what is a subwoofer",
+  "impr": 322,
+  "broad": 322,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos ray",
+  "impr": 321,
+  "broad": 512,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos sub mini",
+  "impr": 319,
+  "broad": 330,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose firmware update",
+  "impr": 313,
+  "broad": 342,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos one",
+  "impr": 309,
+  "broad": 549,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hdmi wireless transmitter and receiver",
+  "impr": 308,
+  "broad": 308,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos radio",
+  "impr": 308,
+  "broad": 312,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ultimea soundbar",
+  "impr": 303,
+  "broad": 362,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "smart sketcher projector",
+  "impr": 302,
+  "broad": 304,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "earc hdmi",
+  "impr": 301,
+  "broad": 337,
+  "seeds": [
+   "earc",
+   "hdmi arc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-s570bt",
+  "impr": 301,
+  "broad": 301,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "smart projector",
+  "impr": 299,
+  "broad": 366,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos multi amp",
+  "impr": 295,
+  "broad": 295,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector screens",
+  "impr": 294,
+  "broad": 303,
+  "seeds": [
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos official website",
+  "impr": 293,
+  "broad": 293,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos sound system",
+  "impr": 292,
+  "broad": 292,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "magcubic projector",
+  "impr": 291,
+  "broad": 291,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "class d amplifier",
+  "impr": 291,
+  "broad": 291,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "amplifier for speakers",
+  "impr": 290,
+  "broad": 320,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose.com usa",
+  "impr": 289,
+  "broad": 289,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "receiver definition",
+  "impr": 285,
+  "broad": 313,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos controller",
+  "impr": 283,
+  "broad": 424,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theater speakers",
+  "impr": 281,
+  "broad": 281,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "pioneer receiver",
+  "impr": 277,
+  "broad": 277,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos roam",
+  "impr": 277,
+  "broad": 824,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "led projector",
+  "impr": 276,
+  "broad": 340,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hdmi arc cable",
+  "impr": 276,
+  "broad": 276,
+  "seeds": [
+   "earc",
+   "hdmi arc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr",
+  "impr": 275,
+  "broad": 441,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best buy sound bars",
+  "impr": 274,
+  "broad": 294,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "store"
+ },
+ {
+  "q": "3d projector",
+  "impr": 272,
+  "broad": 322,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch the fives",
+  "impr": 271,
+  "broad": 296,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch flexus core 300",
+  "impr": 269,
+  "broad": 269,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony sound bar",
+  "impr": 269,
+  "broad": 271,
+  "seeds": [
+   "sony soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speaker rack",
+  "impr": 268,
+  "broad": 288,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos playbar",
+  "impr": 265,
+  "broad": 265,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony receiver",
+  "impr": 264,
+  "broad": 264,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jbl subwoofer",
+  "impr": 264,
+  "broad": 264,
+  "seeds": [
+   "jbl soundbar",
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hdmi arc meaning",
+  "impr": 264,
+  "broad": 264,
+  "seeds": [
+   "earc",
+   "hdmi arc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tube amplifier",
+  "impr": 264,
+  "broad": 284,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "maximize screen size",
+  "impr": 263,
+  "broad": 263,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "bose smart ultra soundbar",
+  "impr": 262,
+  "broad": 262,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos web player",
+  "impr": 262,
+  "broad": 262,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "light projector",
+  "impr": 261,
+  "broad": 3631,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos s1 controller",
+  "impr": 261,
+  "broad": 277,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch flexus core 200",
+  "impr": 260,
+  "broad": 260,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos move",
+  "impr": 258,
+  "broad": 1086,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos play 1",
+  "impr": 258,
+  "broad": 258,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos support",
+  "impr": 258,
+  "broad": 258,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "little tikes projector",
+  "impr": 255,
+  "broad": 343,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "room projector",
+  "impr": 254,
+  "broad": 416,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer lullaby",
+  "impr": 254,
+  "broad": 254,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "art projector",
+  "impr": 252,
+  "broad": 364,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ipad mini screen size",
+  "impr": 250,
+  "broad": 250,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "sonos sub",
+  "impr": 247,
+  "broad": 798,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos era 100 sl",
+  "impr": 247,
+  "broad": 373,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "beamng subwoofer mod",
+  "impr": 246,
+  "broad": 246,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs sound",
+  "impr": 246,
+  "broad": 246,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "flat screen tv sizes",
+  "impr": 246,
+  "broad": 246,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "av receivers 2026",
+  "impr": 244,
+  "broad": 262,
+  "seeds": [
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "yamaha stereo receiver",
+  "impr": 236,
+  "broad": 236,
+  "seeds": [
+   "av receiver",
+   "receiver",
+   "yamaha receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "12 inch subwoofer",
+  "impr": 233,
+  "broad": 233,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "portable projector screen",
+  "impr": 232,
+  "broad": 232,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector screen indoor",
+  "impr": 232,
+  "broad": 232,
+  "seeds": [
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "wireless surround sound system",
+  "impr": 232,
+  "broad": 232,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch heresy",
+  "impr": 231,
+  "broad": 380,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speaker wire connectors",
+  "impr": 231,
+  "broad": 231,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "bose lifestyle ultra soundbar",
+  "impr": 230,
+  "broad": 230,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson projector software",
+  "impr": 230,
+  "broad": 230,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "audio receiver",
+  "impr": 229,
+  "broad": 2442,
+  "seeds": [
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos app for pc",
+  "impr": 228,
+  "broad": 240,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround sound system for tv",
+  "impr": 228,
+  "broad": 228,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speaker cable",
+  "impr": 226,
+  "broad": 226,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jbl sound bar",
+  "impr": 225,
+  "broad": 225,
+  "seeds": [
+   "jbl soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "amazon projector",
+  "impr": 224,
+  "broad": 224,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer for car",
+  "impr": 222,
+  "broad": 222,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos arc soundbar",
+  "impr": 219,
+  "broad": 219,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "powered subwoofer",
+  "impr": 218,
+  "broad": 218,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-s970h",
+  "impr": 217,
+  "broad": 285,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos stock",
+  "impr": 216,
+  "broad": 216,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs sb-1000 pro",
+  "impr": 214,
+  "broad": 214,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos sub 4",
+  "impr": 213,
+  "broad": 213,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "aurzen projector",
+  "impr": 212,
+  "broad": 212,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "5.1 surround sound",
+  "impr": 212,
+  "broad": 226,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "power amplifier",
+  "impr": 212,
+  "broad": 303,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "yamaha receiver",
+  "impr": 210,
+  "broad": 210,
+  "seeds": [
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv screen sizes",
+  "impr": 210,
+  "broad": 210,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "samsung sound bars",
+  "impr": 208,
+  "broad": 1162,
+  "seeds": [
+   "samsung soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv sound bar",
+  "impr": 207,
+  "broad": 207,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best soundbars",
+  "impr": 207,
+  "broad": 965,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hisense soundbar",
+  "impr": 207,
+  "broad": 207,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "cosmo wonder projector",
+  "impr": 207,
+  "broad": 207,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best home theater system",
+  "impr": 206,
+  "broad": 215,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best sound bar",
+  "impr": 206,
+  "broad": 255,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "astra vision projector",
+  "impr": 206,
+  "broad": 206,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon receiver",
+  "impr": 206,
+  "broad": 206,
+  "seeds": [
+   "denon",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "acoustic panels soundproofing",
+  "impr": 206,
+  "broad": 206,
+  "seeds": [
+   "acoustic panels"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv sizes in inches",
+  "impr": 204,
+  "broad": 204,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "bose tv speaker soundbar",
+  "impr": 203,
+  "broad": 203,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos speakers wireless",
+  "impr": 203,
+  "broad": 203,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "www.bose.com",
+  "impr": 203,
+  "broad": 203,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose audio",
+  "impr": 202,
+  "broad": 202,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hsu subwoofer",
+  "impr": 201,
+  "broad": 201,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-x1700h",
+  "impr": 201,
+  "broad": 201,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv projector",
+  "impr": 200,
+  "broad": 243,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "switch 2 screen size",
+  "impr": 200,
+  "broad": 200,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "sonos inc",
+  "impr": 200,
+  "broad": 200,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose customer service number",
+  "impr": 200,
+  "broad": 200,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "outdoor projector screen",
+  "impr": 199,
+  "broad": 199,
+  "seeds": [
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos five",
+  "impr": 199,
+  "broad": 199,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "what is sonos",
+  "impr": 199,
+  "broad": 199,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "acoustic panel",
+  "impr": 199,
+  "broad": 436,
+  "seeds": [
+   "acoustic panels"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "screen projector",
+  "impr": 198,
+  "broad": 198,
+  "seeds": [
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony 5d holographic projector",
+  "impr": 197,
+  "broad": 197,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos amplifier",
+  "impr": 197,
+  "broad": 197,
+  "seeds": [
+   "amplifier",
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos log in",
+  "impr": 197,
+  "broad": 197,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projectors for sale",
+  "impr": 196,
+  "broad": 196,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "deals"
+ },
+ {
+  "q": "speaker jbl",
+  "impr": 195,
+  "broad": 273,
+  "seeds": [
+   "jbl soundbar",
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ipad a16 screen size",
+  "impr": 194,
+  "broad": 194,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "bose website",
+  "impr": 192,
+  "broad": 192,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-s760h",
+  "impr": 191,
+  "broad": 191,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dolby atmos test",
+  "impr": 190,
+  "broad": 192,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "rsl subwoofer",
+  "impr": 189,
+  "broad": 189,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer test",
+  "impr": 188,
+  "broad": 188,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos refurbished",
+  "impr": 188,
+  "broad": 188,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos ray soundbar",
+  "impr": 187,
+  "broad": 187,
+  "seeds": [
+   "sonos",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "drawing projector",
+  "impr": 187,
+  "broad": 339,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "4 channel amplifier",
+  "impr": 187,
+  "broad": 187,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer simulator",
+  "impr": 186,
+  "broad": 201,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon x3800h",
+  "impr": 186,
+  "broad": 186,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "8 inch subwoofer",
+  "impr": 185,
+  "broad": 185,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos ceiling speakers",
+  "impr": 185,
+  "broad": 185,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch rp-600m ii",
+  "impr": 185,
+  "broad": 185,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home projector",
+  "impr": 184,
+  "broad": 219,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "radio receiver",
+  "impr": 184,
+  "broad": 251,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch the nines",
+  "impr": 184,
+  "broad": 209,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dolby atmos app",
+  "impr": 183,
+  "broad": 183,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-x2800h",
+  "impr": 182,
+  "broad": 183,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "stereo amplifier",
+  "impr": 182,
+  "broad": 228,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "gpx all-in-one projector screen bundle",
+  "impr": 181,
+  "broad": 181,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose subwoofer",
+  "impr": 181,
+  "broad": 181,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs audio",
+  "impr": 179,
+  "broad": 179,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose lexie b3",
+  "impr": 178,
+  "broad": 178,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon heos",
+  "impr": 178,
+  "broad": 180,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv soundbar",
+  "impr": 177,
+  "broad": 253,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "microsoft audio home theater effects",
+  "impr": 175,
+  "broad": 175,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose soundbars",
+  "impr": 174,
+  "broad": 186,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon prime 4",
+  "impr": 174,
+  "broad": 235,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound bar with subwoofer",
+  "impr": 173,
+  "broad": 173,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "lg sound bar",
+  "impr": 173,
+  "broad": 193,
+  "seeds": [
+   "lg soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best soundbar",
+  "impr": 172,
+  "broad": 387,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos website",
+  "impr": 172,
+  "broad": 172,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon turntable",
+  "impr": 172,
+  "broad": 172,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "restore screen size to 100",
+  "impr": 168,
+  "broad": 168,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "sonos play 3",
+  "impr": 168,
+  "broad": 168,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose repair",
+  "impr": 168,
+  "broad": 543,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "samsung soundbars",
+  "impr": 168,
+  "broad": 168,
+  "seeds": [
+   "samsung soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "boss speaker",
+  "impr": 168,
+  "broad": 168,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "av receiver",
+  "impr": 167,
+  "broad": 510,
+  "seeds": [
+   "receiver",
+   "yamaha receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "snowlit projector",
+  "impr": 166,
+  "broad": 166,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos system",
+  "impr": 166,
+  "broad": 166,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "yamaha receivers 2026",
+  "impr": 166,
+  "broad": 166,
+  "seeds": [
+   "av receiver",
+   "yamaha receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector games",
+  "impr": 165,
+  "broad": 880,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer mod beamng drive",
+  "impr": 165,
+  "broad": 165,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs subwoofers",
+  "impr": 165,
+  "broad": 165,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose solo soundbar 2 reviews",
+  "impr": 164,
+  "broad": 164,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "samsung surround sound system",
+  "impr": 162,
+  "broad": 162,
+  "seeds": [
+   "samsung soundbar",
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best sound bars for tv",
+  "impr": 160,
+  "broad": 160,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "common source amplifier",
+  "impr": 160,
+  "broad": 160,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson projector calculator",
+  "impr": 159,
+  "broad": 159,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "wall projector",
+  "impr": 158,
+  "broad": 491,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "how to minimize screen size",
+  "impr": 158,
+  "broad": 158,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "sony home theater system",
+  "impr": 157,
+  "broad": 157,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "receiver drier",
+  "impr": 157,
+  "broad": 157,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theater receiver",
+  "impr": 156,
+  "broad": 156,
+  "seeds": [
+   "av receiver",
+   "home theater",
+   "home theater deals",
+   "home theater seating",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "interactive floor projector",
+  "impr": 156,
+  "broad": 440,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch forte iv",
+  "impr": 155,
+  "broad": 155,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "infocus projector",
+  "impr": 154,
+  "broad": 154,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projectors for home theater",
+  "impr": 153,
+  "broad": 167,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "yamaha amplifier",
+  "impr": 153,
+  "broad": 153,
+  "seeds": [
+   "amplifier",
+   "yamaha receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "onn shoes usa",
+  "impr": 153,
+  "broad": 153,
+  "seeds": [
+   "onn soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "golf speaker",
+  "impr": 153,
+  "broad": 285,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose soundbar 700",
+  "impr": 152,
+  "broad": 152,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon cd player",
+  "impr": 151,
+  "broad": 151,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sub box",
+  "impr": 149,
+  "broad": 1278,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "10 inch subwoofer",
+  "impr": 149,
+  "broad": 149,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch heresy iv",
+  "impr": 149,
+  "broad": 149,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "polk soundbar",
+  "impr": 148,
+  "broad": 148,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos s2 app",
+  "impr": 148,
+  "broad": 160,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "b-series b400f soundbar",
+  "impr": 147,
+  "broad": 147,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sub woofer",
+  "impr": 145,
+  "broad": 173,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector and screen",
+  "impr": 144,
+  "broad": 144,
+  "seeds": [
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ir receiver",
+  "impr": 144,
+  "broad": 193,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos s1",
+  "impr": 144,
+  "broad": 528,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "screen size settings",
+  "impr": 143,
+  "broad": 143,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "receiver meaning",
+  "impr": 143,
+  "broad": 143,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "samsung speakers",
+  "impr": 143,
+  "broad": 143,
+  "seeds": [
+   "samsung soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "lg soundbars",
+  "impr": 143,
+  "broad": 166,
+  "seeds": [
+   "lg soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speaker system",
+  "impr": 141,
+  "broad": 210,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating",
+   "speaker wire",
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ipad screen size",
+  "impr": 139,
+  "broad": 153,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "soundbar meme",
+  "impr": 138,
+  "broad": 138,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound amplifier for pc",
+  "impr": 138,
+  "broad": 138,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "samsung q series soundbar",
+  "impr": 137,
+  "broad": 137,
+  "seeds": [
+   "samsung soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer box",
+  "impr": 137,
+  "broad": 1292,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "rf amplifier",
+  "impr": 136,
+  "broad": 136,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv size chart",
+  "impr": 135,
+  "broad": 135,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "floor projector games",
+  "impr": 134,
+  "broad": 294,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dra-900h",
+  "impr": 134,
+  "broad": 134,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "interactive floor projector games for kids",
+  "impr": 133,
+  "broad": 133,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "what is earc",
+  "impr": 132,
+  "broad": 168,
+  "seeds": [
+   "earc",
+   "hdmi arc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dinosaur projector",
+  "impr": 131,
+  "broad": 276,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dp-300f",
+  "impr": 129,
+  "broad": 129,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "15 inch subwoofer",
+  "impr": 128,
+  "broad": 128,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos 5",
+  "impr": 128,
+  "broad": 128,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony surround sound system",
+  "impr": 128,
+  "broad": 128,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "wireless receiver",
+  "impr": 127,
+  "broad": 349,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos sound bars for tv",
+  "impr": 126,
+  "broad": 126,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "10/22 receiver",
+  "impr": 125,
+  "broad": 299,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "how to decrease screen size",
+  "impr": 124,
+  "broad": 124,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "how-to/fix"
+ },
+ {
+  "q": "sonos record player",
+  "impr": 124,
+  "broad": 124,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theater systems",
+  "impr": 123,
+  "broad": 1315,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "floor game projector",
+  "impr": 122,
+  "broad": 158,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos turntable",
+  "impr": 121,
+  "broad": 121,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "stomp squad projector",
+  "impr": 120,
+  "broad": 120,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch rp-600m",
+  "impr": 120,
+  "broad": 305,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jbl small speaker",
+  "impr": 119,
+  "broad": 119,
+  "seeds": [
+   "jbl soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony subwoofer",
+  "impr": 118,
+  "broad": 118,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "cerwin vega subwoofer",
+  "impr": 118,
+  "broad": 118,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tcl soundbar with subwoofer",
+  "impr": 117,
+  "broad": 117,
+  "seeds": [
+   "soundbar",
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "justin bieber speaker",
+  "impr": 117,
+  "broad": 117,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "low noise amplifier",
+  "impr": 117,
+  "broad": 117,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "acoustic paneling",
+  "impr": 117,
+  "broad": 117,
+  "seeds": [
+   "acoustic panels"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose lifestyle ultra",
+  "impr": 116,
+  "broad": 754,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-x3900h",
+  "impr": 116,
+  "broad": 116,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv size comparison",
+  "impr": 116,
+  "broad": 116,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "onkyo receiver",
+  "impr": 115,
+  "broad": 115,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose products",
+  "impr": 115,
+  "broad": 115,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-s770h",
+  "impr": 115,
+  "broad": 115,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "vizio 5.1 sound bar",
+  "impr": 115,
+  "broad": 115,
+  "seeds": [
+   "vizio soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "us speaker",
+  "impr": 114,
+  "broad": 325,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "65 tv size",
+  "impr": 114,
+  "broad": 114,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "yamaha subwoofer",
+  "impr": 113,
+  "broad": 113,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dolby atmos speakers",
+  "impr": 113,
+  "broad": 113,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon pma-600ne",
+  "impr": 113,
+  "broad": 113,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sennheiser soundbar",
+  "impr": 111,
+  "broad": 111,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose amplifier",
+  "impr": 111,
+  "broad": 111,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "class ab amplifier",
+  "impr": 111,
+  "broad": 111,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best soundbar for tv",
+  "impr": 110,
+  "broad": 110,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "snowflake projector",
+  "impr": 110,
+  "broad": 110,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "yamaha av receiver",
+  "impr": 110,
+  "broad": 110,
+  "seeds": [
+   "av receiver",
+   "receiver",
+   "yamaha receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose com",
+  "impr": 110,
+  "broad": 110,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "class a amplifier",
+  "impr": 109,
+  "broad": 109,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "yamaha soundbar",
+  "impr": 107,
+  "broad": 107,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "web video caster receiver",
+  "impr": 107,
+  "broad": 107,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer cable",
+  "impr": 106,
+  "broad": 106,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dj sc live 4",
+  "impr": 106,
+  "broad": 106,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dolby atmos soundbar",
+  "impr": 103,
+  "broad": 106,
+  "seeds": [
+   "dolby atmos speaker placement",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "walmart onn",
+  "impr": 103,
+  "broad": 667,
+  "seeds": [
+   "onn soundbar"
+  ],
+  "format": "store"
+ },
+ {
+  "q": "jbl flip speaker",
+  "impr": 103,
+  "broad": 103,
+  "seeds": [
+   "jbl soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "amplifier circuit",
+  "impr": 102,
+  "broad": 326,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dj prime 4",
+  "impr": 100,
+  "broad": 181,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon amplifier",
+  "impr": 100,
+  "broad": 100,
+  "seeds": [
+   "amplifier",
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "55 tv size",
+  "impr": 100,
+  "broad": 100,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "home theatre system",
+  "impr": 99,
+  "broad": 121,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dolby atmos logo",
+  "impr": 99,
+  "broad": 99,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speaker cables",
+  "impr": 98,
+  "broad": 98,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-s670h",
+  "impr": 97,
+  "broad": 97,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "wireless surround sound",
+  "impr": 97,
+  "broad": 329,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon perl pro",
+  "impr": 96,
+  "broad": 96,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon speakers",
+  "impr": 95,
+  "broad": 95,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony sound bars for tv",
+  "impr": 95,
+  "broad": 95,
+  "seeds": [
+   "sony soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theatre",
+  "impr": 93,
+  "broad": 789,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch flexus core 100",
+  "impr": 93,
+  "broad": 93,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ferrofluid speaker",
+  "impr": 93,
+  "broad": 93,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "at t wireless receiver for tv",
+  "impr": 92,
+  "broad": 92,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "define surround",
+  "impr": 92,
+  "broad": 92,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "18 pro screen size",
+  "impr": 91,
+  "broad": 595,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "yamaha r200a stereo receiver",
+  "impr": 91,
+  "broad": 91,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos surround sound",
+  "impr": 90,
+  "broad": 90,
+  "seeds": [
+   "sonos",
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs imaging",
+  "impr": 89,
+  "broad": 89,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best soundbar 2026",
+  "impr": 88,
+  "broad": 88,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "all screen receiver",
+  "impr": 88,
+  "broad": 88,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best tv soundbars 2026",
+  "impr": 87,
+  "broad": 87,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon audio",
+  "impr": 87,
+  "broad": 87,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "cascode amplifier",
+  "impr": 87,
+  "broad": 89,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "rf power amplifier",
+  "impr": 87,
+  "broad": 87,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ct sounds subwoofer",
+  "impr": 86,
+  "broad": 86,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "wood acoustic panels",
+  "impr": 86,
+  "broad": 86,
+  "seeds": [
+   "acoustic panels"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theater sound system",
+  "impr": 85,
+  "broad": 85,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating",
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson projector management",
+  "impr": 84,
+  "broad": 117,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-x4800h",
+  "impr": 83,
+  "broad": 83,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs press",
+  "impr": 83,
+  "broad": 83,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos player",
+  "impr": 82,
+  "broad": 82,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose .com",
+  "impr": 82,
+  "broad": 82,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos era 100 speakers",
+  "impr": 81,
+  "broad": 81,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch the sevens",
+  "impr": 81,
+  "broad": 94,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon home amp",
+  "impr": 81,
+  "broad": 81,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dj prime 4 g2",
+  "impr": 81,
+  "broad": 81,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr s930h ebay",
+  "impr": 81,
+  "broad": 81,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best budget soundbar",
+  "impr": 80,
+  "broad": 80,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ladybug projector",
+  "impr": 80,
+  "broad": 177,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose usa",
+  "impr": 80,
+  "broad": 90,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "amplifier meaning",
+  "impr": 80,
+  "broad": 80,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tracing projector",
+  "impr": 79,
+  "broad": 116,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv receiver",
+  "impr": 79,
+  "broad": 85,
+  "seeds": [
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "edifier subwoofer",
+  "impr": 79,
+  "broad": 79,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch promedia 2.1 thx",
+  "impr": 79,
+  "broad": 79,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs pb-1000 pro",
+  "impr": 79,
+  "broad": 79,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "kodak flik x4 compact home theater projector",
+  "impr": 78,
+  "broad": 78,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose ultra soundbar",
+  "impr": 78,
+  "broad": 78,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "marantz receiver",
+  "impr": 78,
+  "broad": 78,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony soundbars",
+  "impr": 78,
+  "broad": 78,
+  "seeds": [
+   "sony soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "marantz amplifier",
+  "impr": 78,
+  "broad": 78,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "insignia 2.1 channel soundbar with wireless subwoofer",
+  "impr": 77,
+  "broad": 77,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "s25 screen size",
+  "impr": 77,
+  "broad": 83,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "denon sc live 4",
+  "impr": 77,
+  "broad": 77,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer amplifier",
+  "impr": 76,
+  "broad": 125,
+  "seeds": [
+   "amplifier",
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "55 inch tv size",
+  "impr": 76,
+  "broad": 76,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "speakers with amplifier built in",
+  "impr": 75,
+  "broad": 75,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dog projector toy",
+  "impr": 74,
+  "broad": 74,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-x2900h",
+  "impr": 74,
+  "broad": 74,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony av receiver",
+  "impr": 74,
+  "broad": 74,
+  "seeds": [
+   "av receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "onkyo amplifier",
+  "impr": 74,
+  "broad": 74,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "integrated amplifier",
+  "impr": 74,
+  "broad": 99,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose soundbar 900",
+  "impr": 72,
+  "broad": 72,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "velodyne subwoofer",
+  "impr": 72,
+  "broad": 72,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "town of brookhaven receiver of taxes",
+  "impr": 71,
+  "broad": 71,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "basscraft subwoofer lab",
+  "impr": 71,
+  "broad": 71,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "nad amplifier",
+  "impr": 71,
+  "broad": 71,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "philips soundbar",
+  "impr": 69,
+  "broad": 70,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "meme soundbar",
+  "impr": 69,
+  "broad": 69,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dolby surround",
+  "impr": 69,
+  "broad": 71,
+  "seeds": [
+   "dolby atmos speaker placement",
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs sb-2000 pro",
+  "impr": 69,
+  "broad": 69,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "mmy onn rlkbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+  "impr": 69,
+  "broad": 69,
+  "seeds": [
+   "onn soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch rp-8000f ii",
+  "impr": 68,
+  "broad": 68,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speaker amplifier",
+  "impr": 68,
+  "broad": 68,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose solo soundbar",
+  "impr": 67,
+  "broad": 1256,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon soundbar",
+  "impr": 67,
+  "broad": 67,
+  "seeds": [
+   "denon",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "kef subwoofer",
+  "impr": 67,
+  "broad": 67,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dolby atmos for pc",
+  "impr": 67,
+  "broad": 67,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hdmi arc audio extractor",
+  "impr": 67,
+  "broad": 67,
+  "seeds": [
+   "hdmi arc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround sound systems",
+  "impr": 67,
+  "broad": 509,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "insignia\u2122 2.0-channel soundbar",
+  "impr": 66,
+  "broad": 66,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose smart soundbar 900",
+  "impr": 66,
+  "broad": 66,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "pioneer subwoofer",
+  "impr": 65,
+  "broad": 65,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "65 inch tv size",
+  "impr": 65,
+  "broad": 65,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "floor standing speakers",
+  "impr": 65,
+  "broad": 65,
+  "seeds": [
+   "tower speakers"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "supersonic hd digital video projector",
+  "impr": 64,
+  "broad": 64,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround sound receiver",
+  "impr": 64,
+  "broad": 64,
+  "seeds": [
+   "av receiver",
+   "receiver",
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "game projector",
+  "impr": 62,
+  "broad": 404,
+  "seeds": [
+   "projector",
+   "projector deals"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon d-m41",
+  "impr": 62,
+  "broad": 62,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "valencia home theater seating",
+  "impr": 61,
+  "broad": 61,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dolby atmos renderer",
+  "impr": 60,
+  "broad": 60,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose soundbar 500",
+  "impr": 60,
+  "broad": 60,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "ultimea soundbar review",
+  "impr": 59,
+  "broad": 59,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs sb-1000",
+  "impr": 58,
+  "broad": 272,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "floor projector",
+  "impr": 57,
+  "broad": 873,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "family game projector",
+  "impr": 57,
+  "broad": 57,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "dolby vision atmos",
+  "impr": 57,
+  "broad": 123,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch.com",
+  "impr": 57,
+  "broad": 57,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "servo amplifier",
+  "impr": 57,
+  "broad": 57,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denondj",
+  "impr": 56,
+  "broad": 56,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "interactive projector games",
+  "impr": 55,
+  "broad": 118,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon home 150",
+  "impr": 54,
+  "broad": 54,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "minimize screen size",
+  "impr": 53,
+  "broad": 211,
+  "seeds": [
+   "projector screen size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "sonos web",
+  "impr": 53,
+  "broad": 2585,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson projector driver",
+  "impr": 53,
+  "broad": 56,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector price",
+  "impr": 52,
+  "broad": 53,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "cost"
+ },
+ {
+  "q": "under seat subwoofer",
+  "impr": 52,
+  "broad": 52,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dj prime go",
+  "impr": 52,
+  "broad": 52,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose soundbar 300",
+  "impr": 51,
+  "broad": 51,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector display",
+  "impr": 51,
+  "broad": 51,
+  "seeds": [
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jbl sound bars",
+  "impr": 50,
+  "broad": 50,
+  "seeds": [
+   "jbl soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "wifi amplifier",
+  "impr": 50,
+  "broad": 50,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony home theater",
+  "impr": 49,
+  "broad": 206,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "soundbar reviews",
+  "impr": 49,
+  "broad": 49,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose stereo",
+  "impr": 49,
+  "broad": 117,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon home 200",
+  "impr": 49,
+  "broad": 49,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos beam soundbar",
+  "impr": 48,
+  "broad": 48,
+  "seeds": [
+   "sonos",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos soundbars",
+  "impr": 48,
+  "broad": 80,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose solo 5 soundbar",
+  "impr": 48,
+  "broad": 48,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dp-29f",
+  "impr": 48,
+  "broad": 48,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "skylark speaker",
+  "impr": 47,
+  "broad": 47,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "stereo amplifier for home",
+  "impr": 46,
+  "broad": 46,
+  "seeds": [
+   "amplifier",
+   "av receiver",
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "best stereo receivers 2026",
+  "impr": 46,
+  "broad": 46,
+  "seeds": [
+   "av receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "lg speakers",
+  "impr": 46,
+  "broad": 46,
+  "seeds": [
+   "lg soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "underseat subwoofer",
+  "impr": 45,
+  "broad": 45,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jbl home theater",
+  "impr": 44,
+  "broad": 56,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon pma-1700ne",
+  "impr": 44,
+  "broad": 44,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dcd-600ne",
+  "impr": 44,
+  "broad": 44,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon x1800h",
+  "impr": 44,
+  "broad": 44,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "cardio projector",
+  "impr": 42,
+  "broad": 42,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos s2",
+  "impr": 42,
+  "broad": 202,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "buffer amplifier",
+  "impr": 42,
+  "broad": 42,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose solo soundbar series ii",
+  "impr": 41,
+  "broad": 41,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hdmi receiver",
+  "impr": 41,
+  "broad": 51,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos account",
+  "impr": 41,
+  "broad": 119,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon rcd-n12",
+  "impr": 41,
+  "broad": 45,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon av receiver",
+  "impr": 41,
+  "broad": 41,
+  "seeds": [
+   "av receiver",
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound bar samsung",
+  "impr": 41,
+  "broad": 41,
+  "seeds": [
+   "samsung soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector epson",
+  "impr": 41,
+  "broad": 43,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "internet radio receiver",
+  "impr": 40,
+  "broad": 40,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer game",
+  "impr": 40,
+  "broad": 40,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon d-m41dab",
+  "impr": 40,
+  "broad": 40,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch detroit",
+  "impr": 39,
+  "broad": 39,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "soundbar samsung",
+  "impr": 39,
+  "broad": 39,
+  "seeds": [
+   "samsung soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson project",
+  "impr": 39,
+  "broad": 39,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "samsung subwoofer",
+  "impr": 38,
+  "broad": 38,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "skylrk speaker",
+  "impr": 38,
+  "broad": 38,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "anthem receiver",
+  "impr": 36,
+  "broad": 36,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "epson i projection",
+  "impr": 36,
+  "broad": 36,
+  "seeds": [
+   "epson projector"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "75 inch tv size",
+  "impr": 35,
+  "broad": 35,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "mini amplifier",
+  "impr": 35,
+  "broad": 35,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "pioneer stereo receiver",
+  "impr": 34,
+  "broad": 34,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jl audio 10inch subwoofer with cage",
+  "impr": 34,
+  "broad": 34,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon home",
+  "impr": 34,
+  "broad": 298,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround speakers",
+  "impr": 34,
+  "broad": 229,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround system",
+  "impr": 34,
+  "broad": 39,
+  "seeds": [
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hisense 3.1 channel 480w soundbar with wireless 6.5 subwoofer hs3100",
+  "impr": 33,
+  "broad": 33,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon prime go",
+  "impr": 33,
+  "broad": 33,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs portal",
+  "impr": 33,
+  "broad": 68,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos soundbars for tv",
+  "impr": 32,
+  "broad": 32,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch r-50m",
+  "impr": 32,
+  "broad": 32,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch the three plus",
+  "impr": 31,
+  "broad": 31,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dcd-900ne",
+  "impr": 31,
+  "broad": 31,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jbl soundbars",
+  "impr": 31,
+  "broad": 31,
+  "seeds": [
+   "jbl soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tcl s55h soundbar",
+  "impr": 30,
+  "broad": 30,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos pc app",
+  "impr": 30,
+  "broad": 30,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "pyle amplifier",
+  "impr": 30,
+  "broad": 30,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "samsung b series 2.0 ch soundbar with built in woofer hw-b400f/za",
+  "impr": 29,
+  "broad": 29,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon pma-900hne",
+  "impr": 29,
+  "broad": 29,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "speaker emerita",
+  "impr": 29,
+  "broad": 29,
+  "seeds": [
+   "speaker wire"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound receiver definition",
+  "impr": 28,
+  "broad": 28,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "what is a receiver",
+  "impr": 28,
+  "broad": 28,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "18 inch subwoofer",
+  "impr": 28,
+  "broad": 28,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "lock-in amplifier",
+  "impr": 28,
+  "broad": 28,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "glowfit projector",
+  "impr": 27,
+  "broad": 27,
+  "seeds": [
+   "projector",
+   "projector deals",
+   "projector screen"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon home 600",
+  "impr": 27,
+  "broad": 27,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "polk audio psw10",
+  "impr": 26,
+  "broad": 26,
+  "seeds": [
+   "polk audio"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sony amplifier",
+  "impr": 26,
+  "broad": 26,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hx711 amplifier",
+  "impr": 26,
+  "broad": 26,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "brookhaven receiver of taxes",
+  "impr": 25,
+  "broad": 96,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos official site",
+  "impr": 25,
+  "broad": 25,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch the nines ii",
+  "impr": 25,
+  "broad": 25,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch the fives ii",
+  "impr": 25,
+  "broad": 25,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "yamaha integrated amplifier",
+  "impr": 25,
+  "broad": 25,
+  "seeds": [
+   "amplifier",
+   "yamaha receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "my svs",
+  "impr": 25,
+  "broad": 31,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector screen with stand",
+  "impr": 24,
+  "broad": 24,
+  "seeds": [
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose support website",
+  "impr": 24,
+  "broad": 24,
+  "seeds": [
+   "bose soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch promedia lumina",
+  "impr": 24,
+  "broad": 24,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch r-50pm",
+  "impr": 24,
+  "broad": 24,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose soundbar 2",
+  "impr": 23,
+  "broad": 23,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "kenwood receiver",
+  "impr": 23,
+  "broad": 23,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "surround sound subwoofer speakers",
+  "impr": 23,
+  "broad": 23,
+  "seeds": [
+   "subwoofer",
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "amazon soundbar",
+  "impr": 22,
+  "broad": 22,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch speaker layout 7.1",
+  "impr": 22,
+  "broad": 22,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "sonos beam gen 2 soundbar",
+  "impr": 21,
+  "broad": 21,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose solo soundbar series 2",
+  "impr": 21,
+  "broad": 21,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "vrriis wireless hdmi transmitter and receiver",
+  "impr": 21,
+  "broad": 21,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hdmi arc/earc",
+  "impr": 21,
+  "broad": 21,
+  "seeds": [
+   "earc",
+   "hdmi arc"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch r-12sw",
+  "impr": 21,
+  "broad": 21,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "pioneer av receiver",
+  "impr": 21,
+  "broad": 21,
+  "seeds": [
+   "av receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon home 350",
+  "impr": 20,
+  "broad": 20,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "onn digital picture frame",
+  "impr": 20,
+  "broad": 20,
+  "seeds": [
+   "onn soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "home theater surround sound systems",
+  "impr": 19,
+  "broad": 19,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating",
+   "surround sound"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "tv soundbars",
+  "impr": 19,
+  "broad": 106,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "subwoofer jbl",
+  "impr": 19,
+  "broad": 19,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon rcd-m41",
+  "impr": 19,
+  "broad": 19,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "100 inch tv size",
+  "impr": 19,
+  "broad": 19,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "dolby atmos pc",
+  "impr": 18,
+  "broad": 18,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dp-400",
+  "impr": 18,
+  "broad": 18,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon home 400",
+  "impr": 18,
+  "broad": 18,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dcd-1700ne",
+  "impr": 18,
+  "broad": 18,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "apple soundbar",
+  "impr": 17,
+  "broad": 17,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "bose soundbar 600",
+  "impr": 16,
+  "broad": 16,
+  "seeds": [
+   "bose soundbar",
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "polk audio signature elite es20",
+  "impr": 16,
+  "broad": 16,
+  "seeds": [
+   "polk audio"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jbl home speakers",
+  "impr": 16,
+  "broad": 16,
+  "seeds": [
+   "jbl soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "passive subwoofer",
+  "impr": 15,
+  "broad": 15,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos customer service",
+  "impr": 15,
+  "broad": 15,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs pb-2000 pro",
+  "impr": 15,
+  "broad": 15,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch r-51m",
+  "impr": 14,
+  "broad": 14,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "jackhammer subwoofer",
+  "impr": 13,
+  "broad": 13,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch rp-500m ii",
+  "impr": 13,
+  "broad": 13,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avc-x3800h",
+  "impr": 13,
+  "broad": 13,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sub bass",
+  "impr": 12,
+  "broad": 12,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "hifonics subwoofer",
+  "impr": 12,
+  "broad": 12,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon x1700h",
+  "impr": 12,
+  "broad": 12,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "nad receiver",
+  "impr": 11,
+  "broad": 11,
+  "seeds": [
+   "receiver"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "soundbar dolby atmos",
+  "impr": 11,
+  "broad": 14,
+  "seeds": [
+   "dolby atmos speaker placement"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "technics amplifier",
+  "impr": 11,
+  "broad": 11,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sound bar for sale",
+  "impr": 10,
+  "broad": 10,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "deals"
+ },
+ {
+  "q": "polk audio signa s4",
+  "impr": 10,
+  "broad": 10,
+  "seeds": [
+   "polk audio"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dht-s517",
+  "impr": 9,
+  "broad": 9,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "85 inch tv size",
+  "impr": 9,
+  "broad": 9,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "aiyima amplifier",
+  "impr": 9,
+  "broad": 9,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "soundbar sonos",
+  "impr": 8,
+  "broad": 8,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "svs sb 2000 pro",
+  "impr": 8,
+  "broad": 8,
+  "seeds": [
+   "svs subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "cheap acoustic panels",
+  "impr": 8,
+  "broad": 8,
+  "seeds": [
+   "acoustic panels"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon ceol",
+  "impr": 7,
+  "broad": 27,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "biggest tv size",
+  "impr": 7,
+  "broad": 7,
+  "seeds": [
+   "tv size"
+  ],
+  "format": "chart"
+ },
+ {
+  "q": "majority soundbar",
+  "impr": 6,
+  "broad": 6,
+  "seeds": [
+   "soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "pride subwoofer",
+  "impr": 6,
+  "broad": 6,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon ceol n12",
+  "impr": 6,
+  "broad": 6,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon canada",
+  "impr": 6,
+  "broad": 6,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon store",
+  "impr": 6,
+  "broad": 6,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "allsfar acoustic panels",
+  "impr": 6,
+  "broad": 6,
+  "seeds": [
+   "acoustic panels"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "lg home theater system",
+  "impr": 5,
+  "broad": 5,
+  "seeds": [
+   "home theater",
+   "home theater deals",
+   "home theater seating",
+   "lg soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "edifier t5 subwoofer",
+  "impr": 5,
+  "broad": 5,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch r-60m",
+  "impr": 5,
+  "broad": 5,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon avr-x1600h",
+  "impr": 5,
+  "broad": 5,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "onn bikes",
+  "impr": 5,
+  "broad": 5,
+  "seeds": [
+   "onn soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "sonos radio app",
+  "impr": 4,
+  "broad": 4,
+  "seeds": [
+   "sonos"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon dl-103",
+  "impr": 4,
+  "broad": 4,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "amplifier speaker",
+  "impr": 4,
+  "broad": 4,
+  "seeds": [
+   "amplifier"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "projector screen price",
+  "impr": 3,
+  "broad": 3,
+  "seeds": [
+   "projector screen",
+   "projector screen size"
+  ],
+  "format": "cost"
+ },
+ {
+  "q": "denon ceol n12dab",
+  "impr": 3,
+  "broad": 3,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "klipsch rp 8000f ii",
+  "impr": 2,
+  "broad": 2,
+  "seeds": [
+   "klipsch"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "universiti tun hussein onn malaysia",
+  "impr": 2,
+  "broad": 2,
+  "seeds": [
+   "onn soundbar"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "soundbar subwoofer",
+  "impr": 1,
+  "broad": 1,
+  "seeds": [
+   "subwoofer"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon home soundbar 550",
+  "impr": 1,
+  "broad": 1,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ },
+ {
+  "q": "denon ceol rcd-n12dab",
+  "impr": 1,
+  "broad": 1,
+  "seeds": [
+   "denon"
+  ],
+  "format": "other"
+ }
+]
