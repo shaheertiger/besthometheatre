@@ -1,0 +1,145 @@
+{
+  "slug": "how-to-update-bose-soundbar",
+  "kind": "guide",
+  "title": "Bose Soundbar Update: How to Check, Force and Fix It",
+  "metaDescription": "Bose soundbar update in 10 seconds: hold Volume + and Music on the remote. Wi-Fi models also update overnight on their own; the TV Speaker uses a USB drive.",
+  "h1": "Bose Soundbar Update: How to Update Any Bose Soundbar",
+  "keyword": "bose soundbar update",
+  "keywords": [
+    "bose soundbar update",
+    "how to update bose soundbar",
+    "bose updater",
+    "bose updater app",
+    "bose app",
+    "bose music app",
+    "bose app for pc",
+    "bose app for windows 11",
+    "bose firmware update",
+    "bose tv speaker update"
+  ],
+  "hub": "guides",
+  "intro": "**A Bose soundbar update is automatic on every Wi-Fi model: once the bar is set up in the Bose app and on your Wi-Fi, it checks daily and installs updates overnight.** To force one now on a [Smart Ultra Soundbar](/gear/bose-smart-ultra-soundbar/) or [Smart Soundbar](/gear/bose-smart-soundbar/), hold **Volume + and Music on the remote for 10 seconds**; a white light sliding across the bar means it is downloading or installing. The non-Wi-Fi [Bose TV Speaker](/gear/bose-tv-speaker/) is different: it updates from a file on a **USB drive** plugged into its SERVICE jack.\n\nBelow: which app runs which Bose bar, how to check your version, the remote shortcut for each model, Bose's manual **Direct IP and USB** methods, what **btu.bose.com (Bose Updater)** actually updates, whether there is a **Bose app for PC**, and a table of fixes for updates that fail. Every step comes from Bose's owner's guides and support articles. If your bar has a sound problem rather than a software one, see [bose soundbar not working](/bose-soundbar-not-working/).",
+  "quickAnswer": "**Wi-Fi Bose soundbars (Smart Soundbar, Smart Ultra, 300/600/700/900, 500/550) update themselves** after setup in the Bose app: they check daily and install overnight. To force a check, hold **Volume + and Music for 10 seconds** (Smart Ultra, Smart Soundbar) or **Music for 10 seconds** (Smart Soundbar 700/900). If Wi-Fi updates keep failing, download your model's file from Bose and install it in a browser at the bar's **IP address:17008/update.html**, or over USB in service mode. The **Bose TV Speaker** has no Wi-Fi: copy Bose's file to a **FAT USB drive (32 GB max)** and plug it into the SERVICE jack. There is **no Bose app for Windows**; btu.bose.com (Bose Updater) is for USB updates of Bose Bluetooth speakers and headphones.",
+  "sections": [
+    {
+      "heading": "Which app updates which Bose soundbar? A model-by-model table",
+      "body": "Start here, because the update method depends entirely on whether your bar has Wi-Fi. Bose's own app page says the **Bose app** controls \"the Bose family of smart speakers and soundbars\" and is offered on the **App Store and Google Play**. It is the app Bose used to call **Bose Music**; some Bose product pages still use the old name next to the new one, so if you see either, it is the same app.\n\n| Bose soundbar | Wi-Fi? | App | How it updates |\n|---|---|---|---|\n| [Smart Ultra Soundbar](/gear/bose-smart-ultra-soundbar/) | Yes | Bose app | Automatically over Wi-Fi; manual Direct IP or USB service mode |\n| [Smart Soundbar](/gear/bose-smart-soundbar/) (2024) | Yes | Bose app | Automatically over Wi-Fi; manual Direct IP or USB |\n| Smart Soundbar 300 / 600 / 700 / 900 | Yes | Bose app | Automatically over Wi-Fi; manual remote check and firmware file |\n| Soundbar 500 / 550, Lifestyle Ultra | Yes | Bose app | Automatically over Wi-Fi; model firmware page |\n| [Bose TV Speaker](/gear/bose-tv-speaker/) | No | No app of its own | USB flash drive in the SERVICE jack |\n| Solo 5 / Solo 10 / Solo 15 | No | None | USB method from each model's Bose update article |\n\nTwo points trip people up. First, the **Bose TV Speaker has no Wi-Fi** (our data lists Bluetooth, HDMI ARC, optical and AUX only), and Bose's product page says it does not come with an app. It can join a Bose smart soundbar or speaker through **SimpleSync**, but that grouping is controlled from the smart product in the Bose app. Second, the accessories, the [Bass Module 700](/gear/bose-bass-module-700/) and the [Surround Speakers 700](/gear/bose-surround-speakers-700/), are not added to the app on their own; they connect wirelessly to a smart soundbar, and Bose's troubleshooting for silent accessories is simply to \"make sure the software is current in the Bose app.\"\n\nNot sure which bar you own? The model name is on the label under the bar, and Bose's support site is organised by that name. If you are still choosing a bar, our [best bose home theater system](/bose-home-theater-review/) guide compares the current models."
+    },
+    {
+      "heading": "Do Bose soundbars update automatically?",
+      "body": "**Yes, every Wi-Fi Bose soundbar updates itself once it is set up.** The Smart Soundbar and Smart Ultra Soundbar owner's guides say the same thing in one line: after you complete setup in the Bose app and connect the bar to your Wi-Fi network, \"the soundbar updates automatically.\"\n\nBose's update articles add the detail:\n\n- The bar **checks for an update every day**.\n- If one is available and the bar is online, it **downloads and installs it on its own**.\n- Updates **typically install overnight**, so you rarely see them happen.\n\nThat means three conditions must hold for automatic updates to work: the bar was **set up in the Bose app** (not just plugged into the TV), it is **on your Wi-Fi network**, and its **Wi-Fi is switched on**. Bose lets you disable Wi-Fi from the remote (hold **Mute and Bluetooth** until the light bar pulses white twice), and a bar with Wi-Fi off cannot fetch updates. If you set your bar up with only an HDMI cable years ago and never opened the app, it may be several versions behind.\n\nThe TV Speaker and the Solo bars never update by themselves. They have no network connection, so Bose publishes a file you copy to a USB drive (see the TV Speaker section below)."
+    },
+    {
+      "heading": "How do you check for a Bose soundbar update? 4 steps",
+      "body": "1. **Make sure the app sees the bar.** Open the Bose app on your phone or tablet, on the same Wi-Fi network as the bar. If the bar does not appear, add it from the main screen.\n2. **Look up your current version.** In the Bose app, open the soundbar's **Settings**. Bose's Lifestyle Ultra article shows the firmware number under the Settings icon (top right) in **Technical Info**; other models keep it in the soundbar's settings too, though the wording can differ. Bose also publishes a **Software and firmware versions** page for each model (for example the Smart Ultra Soundbar and Smart Soundbar 300) listing the newest release and what changed.\n3. **Compare.** If your number matches the newest version on that page, you are up to date and there is nothing to force.\n4. **Watch the light bar.** If an update is in progress you will see it: a **white light sliding right to left** means the bar is downloading, and **white sliding left to right** means it is installing. Leave it alone until it stops.\n\nVersion numbers on Bose's pages change often and the pages are not always in sync with each other, so trust the live page for your model over any number quoted in a forum or video."
+    },
+    {
+      "heading": "How do you force a Bose soundbar update? Remote shortcut by model",
+      "body": "If the bar is behind and you do not want to wait for the overnight check, Bose gives a remote shortcut that makes it **check for an update now**:\n\n| Model | Hold on the remote | Bose source |\n|---|---|---|\n| Smart Ultra Soundbar | **Volume +** and **Music** together, **10 seconds** | Smart Ultra update article |\n| Smart Soundbar (2024) | **Volume +** and **Music** together, **10 seconds** | Smart Soundbar update article |\n| Smart Soundbar 900 | **Music** button (left of the TV button), **10 seconds** | Smart Soundbar 900 update article |\n| Smart Soundbar 700 | **Music** button, **10 seconds** | Smart Soundbar 700 update article |\n\nThe Smart Soundbar's owner's guide calls this button the **Bose app button**; it is the one with the Bose app icon. What happens next tells you the result:\n\n- **White light sliding across the bar:** an update was found and is downloading, then installing. Do not unplug it.\n- **The bar reboots with no sliding light:** Bose's Smart Ultra article says this means **no update was available**. You are already current.\n- **Red light pulsing 4 times:** the owner's guide calls this \"request is temporarily unavailable, try again later.\" It usually means the bar could not reach Bose's servers; check your internet and try again later.\n- **Solid red:** an error. Bose's guide says to contact customer service.\n\nThe remote shortcut is the fastest way to force an update. If it fails twice, move on to the manual methods in the next section rather than holding buttons again."
+    },
+    {
+      "heading": "How do you update a Bose soundbar manually? Direct IP and USB methods",
+      "body": "When the Wi-Fi update keeps failing, Bose publishes the firmware file so you can install it from a computer. Both methods start the same way: **download the update file for your exact model** from its Bose firmware page.\n\n| Model | Bose firmware page |\n|---|---|\n| Smart Ultra Soundbar | support.bose.com/UltraSB_FW |\n| Smart Soundbar | support.bose.com/bssb-fw |\n| Soundbar 550 | support.bose.com/SB600FW |\n| Smart Soundbar 700 | worldwide.bose.com/support/SB700FW |\n| Lifestyle Ultra Soundbar | support.bose.com/lu-soundbar-fw |\n\n**Method 1: Direct IP (over your home network).** From Bose's Smart Ultra Soundbar article:\n\n1. Download the update file to a computer on the same network.\n2. Reboot the soundbar: unplug it for **30 seconds** and plug it back in.\n3. Find the soundbar's IP address (your router's device list shows it).\n4. In a browser on the computer, go to that IP address followed by **:17008/update.html**.\n5. Choose the downloaded file and click **Upload**.\n6. Wait until the light bar **stops scrolling**. Do not unplug the bar during this.\n\n**Method 2: USB service mode (no network needed).** Also from the Smart Ultra article:\n\n1. Connect a computer to the bar's **USB-C SERVICE** jack on the back.\n2. On the remote, hold **Mute and Music for 5 seconds** to put the bar in Service mode.\n3. In the computer's browser, open **http://203.0.113.1:17008/update.html**. Bose notes the page only loads after these steps.\n4. Choose the file, upload it and wait for the light bar to stop scrolling.\n\nBose's Smart Soundbar article describes the same pair of methods (Direct IP, or USB through the SERVICE connector) with its own firmware file. Use only the file from your model's page: a file for a different bar will not install."
+    },
+    {
+      "heading": "How do you update a Bose TV Speaker? 6 steps with a USB drive",
+      "body": "The [Bose TV Speaker](/gear/bose-tv-speaker/) has no Wi-Fi and no app of its own, so it cannot update itself. Bose's TV Speaker support article uses a USB flash drive instead:\n\n1. **Prepare a blank USB drive, 32 GB or smaller, formatted FAT.** Bose says you can format it with Disk Utility on a Mac or by right-clicking the drive in Windows.\n2. **Download the update file** from Bose's TV Speaker update article on a computer, and save it to the **top level of the drive**, not inside a folder.\n3. **Power off the TV Speaker and unplug its power cord.**\n4. **Plug the USB drive into the SERVICE jack** on the back.\n5. **Reconnect the power cord.** The update starts on its own. Bose says it usually takes **about 10 minutes**; the front TV light **blinks amber** and turns off when it is done.\n6. **Remove the drive.** The speaker reboots and **plays a tone** when the update is complete.\n\nThe Solo 5, Solo 10 and Solo 15 TV sound systems are also non-Wi-Fi bars, and each has its own Bose update article using the SERVICE jack and a USB drive. Read the article for your exact model, since the file and steps differ.\n\nIf the TV Speaker's problem is sound rather than software, our [bose soundbar not working](/bose-soundbar-not-working/) guide covers the TV settings Bose recommends (fixed output, TV speakers off)."
+    },
+    {
+      "heading": "What is the Bose Updater (btu.bose.com), and does it work for soundbars?",
+      "body": "The **Bose Updater** is Bose's computer tool for updating products over a **USB cable**. Here is what Bose's support pages say today:\n\n- **How it starts:** on a computer, go to **btu.bose.com**. If the Updater application is not installed, the page prompts you to download and install it. Then connect the product by USB and click **Apply Changes**; if there is nothing new, it shows the product is up to date.\n- **Computers it supports:** **Windows 11, Windows 10 and macOS** (the latest two versions), with Chrome, Edge, Firefox or Safari listed as browsers (some product pages list only Chrome, Edge and Firefox).\n- **Phones and tablets:** not supported. Bose says the Updater can only be installed on a Mac or Windows PC.\n- **Name:** some Bose articles now call it the **Bose online product updater**. Its current support pages still describe the same flow, a browser page that installs a small Updater application, and we did not find a Bose page announcing a purely browser-based replacement. Check btu.bose.com itself for the latest.\n\n**Does it update a soundbar?** For Bose's Wi-Fi soundbars, Bose's update articles do not use btu.bose.com; they use automatic Wi-Fi updates, the remote shortcut, and the Direct IP or USB service-mode methods above. The TV Speaker article uses a USB drive. Where btu.bose.com matters for a soundbar owner is the **Bluetooth gear around it**: the Smart Ultra Soundbar's guide says that if a Bose SoundLink speaker or Bose headphones play out of sync with the bar, install their updates \"using the appropriate Bose app on your mobile device or visit btu.Bose.com on your computer.\"\n\nSo if you searched \"Bose updater\" for a soundbar, you most likely want the firmware page for your model instead."
+    },
+    {
+      "heading": "Is there a Bose app for PC or Windows 11?",
+      "body": "**No.** Bose's app page offers the Bose app on the **App Store and Google Play** only, and we found no Windows or Mac version on bose.com or support.bose.com. The Windows software Bose does offer is the **Bose Updater** (Windows 11, Windows 10, macOS), and it only installs firmware over USB; it does not set up a soundbar, change sound settings or stream music.\n\nWhat you can do from a computer:\n\n| Task | What works on a PC or Mac |\n|---|---|\n| Update a Wi-Fi Bose soundbar | The **Direct IP** method in a browser, or **USB service mode** (see above) |\n| Update a Bose TV Speaker | Download the file and copy it to a USB drive |\n| Update Bose Bluetooth speakers or headphones | btu.bose.com and the Bose Updater |\n| Play computer audio on the bar | Pair over **Bluetooth** from the computer's Bluetooth settings (Bose has Bluetooth pairing steps for the Smart Soundbar) |\n| Stream from a Mac | **AirPlay 2** (the Smart Soundbar and Smart Ultra Soundbar support it); Bose's guide says the Apple device and bar must be on the same Wi-Fi network |\n| Set up the bar, change settings, run ADAPTiQ | Not possible; use the Bose app on a phone or tablet |\n\nThird-party \"Bose app for PC\" downloads are not from Bose; skip them. Bose says that if the app does not work on your phone, you should check that the device meets the app's minimum system requirements in its app store, then uninstall and reinstall the app."
+    },
+    {
+      "heading": "Why won't my Bose soundbar update? Symptom, cause and fix",
+      "body": "| Symptom | Likely cause | Fix (from Bose's guides and support articles) |\n|---|---|---|\n| Bar never updates | Not set up in the Bose app, or Wi-Fi turned off | Finish setup in the Bose app; turn Wi-Fi back on (Mute + Bluetooth on the remote toggles it) |\n| Red light pulses 4 times | Request temporarily unavailable | Check your internet; try again later |\n| Solid red light | System error | Unplug for 30 seconds; if it returns, contact Bose |\n| Remote shortcut reboots, no sliding light | No update available | Nothing to do: the bar is current |\n| Bar fell off Wi-Fi after a router change | Network name or password changed | Hold **Mute + Music/Bose app** until amber, join the bar's setup network, finish in the Bose app |\n| Bar will not join Wi-Fi | Phone and bar on different bands | Put phone and bar on the same band (2.4 or 5 GHz); give each band its own name |\n| Wi-Fi update fails repeatedly | Download keeps breaking | Use **Direct IP** or **USB service mode** with the file from your model's page |\n| Direct IP page will not load | Wrong address or bar not rebooted | Unplug 30 seconds, check the IP in your router, add **:17008/update.html** |\n| USB service page will not load | Bar not in Service mode | Hold **Mute + Music for 5 seconds**, then open 203.0.113.1:17008/update.html |\n| TV Speaker update does nothing | Drive too big, wrong format or file in a folder | 32 GB or smaller, FAT, file at top level; unplug power before inserting |\n| Bose Updater will not install or update | Security software, USB port or hub | Reinstall from btu.bose.com, restart the computer, use another USB port with no hub, pause security software, then re-enable it |\n| Updater blocked on a Mac | Gatekeeper | Control-click the app icon and choose **Open** |\n| No sound from bass module or surrounds after an update | Accessory software or link | Check software is current in the Bose app; unplug bar and accessories for 30 seconds |\n| Bar not working with a Roku TV | Older firmware | Bose says the Smart Ultra may need an update for Roku TV Ready |\n\nBose's owner's guide also lists placement among its first fixes: keep the bar **1 to 3 ft** away from other wireless equipment, and restart your phone and router before assuming the soundbar is faulty."
+    },
+    {
+      "heading": "What should you do after a Bose soundbar update?",
+      "body": "Most updates finish without you noticing. If something behaves differently afterwards, work through these in order:\n\n1. **Power-cycle first.** Unplug the bar and any bass module or surround speakers, wait **30 seconds**, and plug them back in. Bose lists this in almost every troubleshooting row, and it erases nothing.\n2. **Recheck the TV link.** If sound is missing after an update, Bose's guide says to reseat the HDMI cable in the TV's **eARC (or ARC)** port, confirm **CEC** is on in the TV menu, and check the bar's **Advanced CEC** setting in the Bose app (Settings menu). Our [how to connect soundbar to tv](/how-to-connect-soundbar-to-tv/) guide walks through the TV side.\n3. **Check Dolby Atmos.** On a Smart Soundbar, the Bose app's **Now Playing** screen shows whether audio is arriving in Dolby Atmos; if not, Bose points to the TV's advanced audio settings.\n4. **Rerun ADAPTiQ (Smart Ultra).** Only needed after a factory reset, which clears the calibration.\n5. **Factory reset as a last resort.** Bose's steps for the Smart Soundbar and Smart Ultra Soundbar:\n   - On the Smart Ultra, first **remove the soundbar from your Bose account** in the Bose app.\n   - On the remote, hold **Volume down and Play/Pause for 5 seconds** until the light bar pulses white twice and fades.\n   - The bar reboots; **solid amber** means the reset is done.\n   - Add it back in the Bose app (and rerun ADAPTiQ on the Smart Ultra).\n\nBose says a reset clears source, volume and network settings, plus ADAPTiQ calibration on the Smart Ultra. The bar keeps its updated firmware, and once it is back on Wi-Fi it resumes automatic updates. For every other symptom, from light bar colours to Bluetooth pairing, see our [bose soundbar not working](/bose-soundbar-not-working/) guide."
+    },
+    {
+      "heading": "Do Bose updates make a soundbar better, and is it worth keeping one?",
+      "body": "Updates are where new features arrive. Bose's app description for the Smart Soundbar says the app is how you \"get any future updates and new features made available by Bose,\" and the Smart Ultra's guide notes that support for **Roku TV Ready** may need a software update. Bose's version-history pages for each model list what every release changed, which is the honest way to see what an update did for your bar.\n\nWhat updates cannot add is hardware. The [Bose TV Speaker](/gear/bose-tv-speaker/) has no Wi-Fi, no Dolby Atmos and no surround option in our data, and no update changes that. If you are deciding whether to keep a Bose system or switch, read [is bose worth it](/is-bose-worth-it/) for how its five home theater products score in our data (the [Smart Ultra Soundbar](/gear/bose-smart-ultra-soundbar/) scores **83**, the [Smart Soundbar](/gear/bose-smart-soundbar/) **78**, the TV Speaker **72**), and compare the alternatives in our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Unplugging while the light bar slides",
+      "body": "A white light sliding right to left means the bar is downloading; left to right means it is installing. Bose's guide treats both as an update in progress. Wait until the light stops before unplugging or pressing buttons."
+    },
+    {
+      "title": "Never finishing setup in the Bose app",
+      "body": "A bar connected only by HDMI works as a TV speaker but never joins Wi-Fi, so it never updates. Bose's guide says automatic updates start after setup in the Bose app and a Wi-Fi connection."
+    },
+    {
+      "title": "Turning off Wi-Fi to stop dropouts",
+      "body": "Holding Mute and Bluetooth disables the bar's Wi-Fi, and with it every automatic update. Fix the network instead: same band for phone and bar, router restarted, bar 1 to 3 ft from other wireless gear."
+    },
+    {
+      "title": "Using btu.bose.com for a smart soundbar",
+      "body": "Bose's Wi-Fi soundbar articles do not use the Bose Updater. They use automatic updates, the remote shortcut, or Direct IP and USB service mode with the file from the model's own firmware page."
+    },
+    {
+      "title": "Downloading a firmware file for the wrong model",
+      "body": "Each Bose bar has its own firmware page (UltraSB_FW, bssb-fw, SB600FW, SB700FW). Check the model name on the label under the bar before you download, or the file will not install."
+    },
+    {
+      "title": "Factory resetting to force an update",
+      "body": "A reset erases Wi-Fi, account and calibration settings but does not install anything. Use the remote shortcut or the Direct IP method first; reset only if the bar misbehaves after updating."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I update my Bose soundbar?",
+      "a": "If it has Wi-Fi, it updates itself after setup in the Bose app, usually overnight. To force a check, hold Volume + and Music on the remote for 10 seconds (Smart Ultra, Smart Soundbar) or Music for 10 seconds (Smart Soundbar 700/900). The Bose TV Speaker updates from a USB drive instead."
+    },
+    {
+      "q": "Does my Bose soundbar update automatically?",
+      "a": "Yes, if it is a Wi-Fi model set up in the Bose app. Bose says it checks for updates every day and downloads and installs them automatically, typically overnight. The TV Speaker and Solo bars have no Wi-Fi and never update on their own."
+    },
+    {
+      "q": "How do I know if my Bose soundbar is updating?",
+      "a": "Watch the light bar. Bose's owner's guide says a white light sliding right to left means downloading and white sliding left to right means installing. If you force a check and the bar simply reboots with no sliding light, no update was available."
+    },
+    {
+      "q": "Is there a Bose app for PC or Windows 11?",
+      "a": "No. Bose offers the Bose app on the App Store and Google Play only. On Windows 11, 10 or macOS, Bose provides the Bose Updater at btu.bose.com, which installs firmware over USB on supported products but does not set up or control a soundbar."
+    },
+    {
+      "q": "What is the Bose Updater?",
+      "a": "A computer tool at btu.bose.com that updates Bose products connected by USB. The page prompts you to install the Updater application, then you connect the product and click Apply Changes. Bose lists Windows 11, Windows 10 and the latest two macOS versions as supported."
+    },
+    {
+      "q": "How do I update a Bose TV Speaker?",
+      "a": "Copy Bose's update file to the top level of a blank FAT-formatted USB drive of 32 GB or less. Unplug the speaker, insert the drive in the SERVICE jack, plug power back in, and wait about 10 minutes. The TV light blinks amber, then a tone plays when it is done."
+    },
+    {
+      "q": "Is the Bose Music app the same as the Bose app?",
+      "a": "Yes. Bose now calls it the Bose app, and some Bose product pages still say Bose Music app. It sets up, controls and updates Bose smart soundbars such as the Smart Soundbar and Smart Ultra Soundbar."
+    },
+    {
+      "q": "Why does my Bose soundbar flash red during an update?",
+      "a": "Red pulsing 4 times means the request is temporarily unavailable; Bose's guide says try again later, which usually points to the internet connection. Solid red is an error: unplug for 30 seconds, and contact Bose if it comes back."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "bose-soundbar-not-working",
+    "is-bose-worth-it",
+    "bose-home-theater-review",
+    "how-to-connect-soundbar-to-tv"
+  ],
+  "bottomLine": "A Bose soundbar update needs almost nothing from you on a Wi-Fi model: finish setup in the **Bose app**, keep the bar on Wi-Fi, and it updates itself overnight. To force it, hold **Volume + and Music for 10 seconds** (Music alone on the 700/900); if that fails, use Bose's **Direct IP** or **USB service mode** method with the file from your model's page. The **TV Speaker** updates from a FAT USB drive in its SERVICE jack, btu.bose.com is for USB updates of Bose Bluetooth gear, and there is **no Bose app for Windows**. Replacing an older bar instead? Start with our [best soundbar for home theater](/best-soundbar-for-home-theater/) picks.",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "note": "Published. Steps from Bose's Smart Soundbar and Smart Ultra Soundbar owner's guides (automatic updates, light bar status, factory reset, Wi-Fi troubleshooting) and Bose support articles: updating the Smart Soundbar, Smart Ultra Soundbar, Smart Soundbar 700/900 and TV Speaker; Bose Updater compatibility and install fixes (btu.bose.com); the Bose app page (bose.com/apps/bose-app); TV Speaker product page."
+    }
+  ]
+}
