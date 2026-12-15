@@ -1,6 +1,6 @@
 # What works on besthometheaterreview.com (rules for every new page)
 
-Last updated: 14 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
+Last updated: 15 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
 including the daily-publish skill's priority order.**
 
 ## Why these rules (the evidence)
@@ -149,6 +149,8 @@ Written 14 Dec 2026 (do not repeat): how to use Epson iProjection, how to update
 (web + desktop), how to test surround sound speakers, is an LG soundbar good. From the 14 Dec keyword refresh: JBL
 soundbar (~850) is the next brand-trust candidate; "how to measure tv size" and "speaker wire connectors" belong as
 H2s in the existing TV size and wire gauge charts, not new pages.
+Written 15 Dec 2026 (do not repeat): is a Samsung soundbar good, is a JBL soundbar good, Bose Solo Soundbar 2 setup,
+speaker stand height chart, best projector settings.
 
 Next, biggest measured demand first:
 
@@ -224,4 +226,5 @@ Write the date and the numbers next to every change.
 | 2026-12-12 | No rule changed: no format has 5+ pages at 14 days (re-check 18 Dec). Observed: Bing 518 impr / 17 clicks (30 d), 211 / 8 (7 d), best day yet 46 impr; Bing-family search visitors 94 (30 d), 44 (7 d). Guides moved from 3 to ~6 search visitors in 30 d but still have 0 Bing page impressions; roundups, brand reviews and gear pages hold every Bing impression. So today's new pages sit beside the earners (Sonos review #4.5, projector roundup #1 landing, receiver roundup) and two are cost pages built only from our priceBand data. The 18 Dec / 25 Dec guide checkpoints stand. |
 | 2026-12-13 | No rule changed: no format has 5+ pages at 14 days (re-check 18 Dec). Observed: Bing 566 impr / 17 clicks (30 d), 233 / 8 (7 d), best day yet 48 impr (11 Dec); Bing-family search visitors 102 (30 d), 46 (7 d). Early link signal: /best-surge-protector-for-home-theater/ became the top 7-day search landing (3) two days after it went from 9 to 23 exact-anchor linking articles; too small to call, judge 25 Dec. Five guides now have a search landing each in 7 days (were near zero), all cost/brand trust/fix/chart formats. Today's pages: two cost pages and a chart built only from our product data, a concept chart and a Denon how-to from the maker's manual, each beside an earning roundup. |
 | 2026-12-14 | No rule changed: no format has 5+ pages at 14 days (re-check 18 Dec). Observed: Bing 604 impr / 19 clicks (30 d), 236 / 9 (7 d); Bing-family search visitors 104 (30 d), 40 (7 d). Link signal getting stronger: /best-tower-speakers-for-home-theater/ went from 20 to 51 Bing impressions (4 clicks, pos 5) in the six days after its 8 Dec push from 4 to 15 exact-anchor linking articles, and /sonos-home-theater-review/ from 8 impr at #4.5 to 19 impr, 1 click at #3.6 after the 12 Dec fix. Still too early to call (judge 22 and 26 Dec), but it matches the THR finding that inbound links track wins, so this week's position fix is a link push (Denon X1800H vs Yamaha RX-V6A compare page, 1 -> 6 linking articles). Today's five pages come from new clusters in the Monday keyword refresh (Epson iProjection, Bose updater, Sonos web/desktop app, surround sound test, LG soundbar), each beside an earning page. |
+| 2026-12-15 | No rule changed: no format has 5+ pages at 14 days (re-check 18 Dec). Observed: Bing 645 impr / 20 clicks (30 d), 241 / 10 (7 d, CTR 4.1%, best 7-day CTR yet); Bing-family search visitors 110 (30 d), 43 (7 d). Bing page stats unchanged since 14 Dec (API lag), so the link-push results (tower roundup, Sonos review) keep their 22 and 26 Dec judge dates. Today's pages: two brand-trust pages (Samsung, JBL) built on our scores, a Bose how-to, a stand-height chart and a projector-settings lookup page, each beside an earner with 4 exact-anchor in-body links in. |
 | 2026-11-28 | Added the Honest Reviewers formula (Bing head-term titles, count + year H1, truth-first openings, list-first order, award in pick H3s) and its link structure (pillar, Before You Buy, Everything Else, 3+ in-body links, sitemap priority); applied site-wide. |
