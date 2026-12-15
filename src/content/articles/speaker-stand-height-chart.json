@@ -1,0 +1,140 @@
+{
+  "slug": "speaker-stand-height-chart",
+  "kind": "guide",
+  "title": "Speaker Stand Height Chart: Put the Tweeter at Ear Level",
+  "metaDescription": "For a 38-in seated ear height and a tweeter 10 in above the base, use a 28-in stand. Chart for 34-48 in ear heights, plus center, surround and Atmos heights.",
+  "h1": "Speaker Stand Height Chart",
+  "keyword": "speaker stand height chart",
+  "keywords": [
+    "speaker stand height chart",
+    "speaker stands",
+    "speaker stand height",
+    "how tall should speaker stands be",
+    "bookshelf speaker stand height",
+    "surround speaker height",
+    "center channel height",
+    "tweeter at ear level",
+    "speaker height for dolby atmos"
+  ],
+  "hub": "guides",
+  "intro": "A **speaker stand height chart** answers one sum: **stand height = your seated ear height − the height of the tweeter above the speaker's base**. Sit in your main seat, measure floor to ear (say **38 in**), measure the speaker from its base to the tweeter centre (say **10 in**), and buy a **28-inch** stand. The chart below does that sum for ear heights of 34 to 48 inches and tweeters 4 to 12 inches up, in inches and centimetres.\n\nThe ear-level rule comes from Dolby's home theater speaker guidance and from Klipsch, KEF, Polk and SVS, who all ask for the tweeter at seated ear height. Below that: center tilt angles, surround and Atmos heights from Dolby's installation guidelines, and desk heights. Every figure is quoted from those sources or worked out from the formula. For which speakers to put on the stands, see the [best bookshelf speakers for home theater](/best-bookshelf-speakers-for-home-theater/).",
+  "quickAnswer": "**Stand height = seated ear height − tweeter height above the speaker's base.** A 38-inch ear height and a tweeter 10 inches up need a **28-inch** stand; a 36-inch ear height and an 8-inch tweeter need **28 in** too. Measure both yourself: seats vary, and few makers publish tweeter position. Dolby puts all listener-level speakers at the same height (typically **1.2 m / 3.9 ft**, ear level for a seated listener), with rear surrounds no higher than **1.25x** the fronts if the room forces it, and the center just above or below the TV, tilted toward your ears.",
+  "sections": [
+    {
+      "heading": "How tall should speaker stands be? The chart in inches",
+      "body": "Find your seated ear height in the left column and your speaker's tweeter height (from the bottom of the cabinet to the centre of the tweeter) along the top. The cell is the stand height that puts the tweeter at ear level.\n\n| Seated ear height | Tweeter 4 in above base | 6 in | 8 in | 10 in | 12 in |\n|---|---|---|---|---|---|\n| **34 in** | 30 in | 28 in | 26 in | 24 in | 22 in |\n| **36 in** | 32 in | 30 in | 28 in | 26 in | 24 in |\n| **38 in** | 34 in | 32 in | 30 in | 28 in | 26 in |\n| **40 in** | 36 in | 34 in | 32 in | 30 in | 28 in |\n| **42 in** | 38 in | 36 in | 34 in | 32 in | 30 in |\n| **44 in** | 40 in | 38 in | 36 in | 34 in | 32 in |\n| **46 in** | 42 in | 40 in | 38 in | 36 in | 34 in |\n| **48 in** | 44 in | 42 in | 40 in | 38 in | 36 in |\n\n**Formula:** stand height = seated ear height − tweeter height above the speaker's base.\n\nIf your numbers fall between two columns, work the sum directly: a 39-inch ear height and a 7-inch tweeter need a **32-inch** stand. Stands come in fixed heights, so pick the closest and fine-tune with the speaker's feet or a slight tilt."
+    },
+    {
+      "heading": "What is the speaker stand height in centimeters?",
+      "body": "The same sum in metric, for stands sold in centimetres:\n\n| Seated ear height | Tweeter 10 cm above base | 15 cm | 20 cm | 25 cm | 30 cm |\n|---|---|---|---|---|---|\n| **85 cm** | 75 cm | 70 cm | 65 cm | 60 cm | 55 cm |\n| **90 cm** | 80 cm | 75 cm | 70 cm | 65 cm | 60 cm |\n| **95 cm** | 85 cm | 80 cm | 75 cm | 70 cm | 65 cm |\n| **100 cm** | 90 cm | 85 cm | 80 cm | 75 cm | 70 cm |\n| **105 cm** | 95 cm | 90 cm | 85 cm | 80 cm | 75 cm |\n| **110 cm** | 100 cm | 95 cm | 90 cm | 85 cm | 80 cm |\n| **115 cm** | 105 cm | 100 cm | 95 cm | 90 cm | 85 cm |\n| **120 cm** | 110 cm | 105 cm | 100 cm | 95 cm | 90 cm |\n\nDolby's Atmos installation guidelines give **1.2 m (3.9 ft)** as the typical ear level of a seated listener, the figure defined in the ITU-R BS.1116-1 listening standard. That is a reference-chair figure, not a sofa figure, so measure your own seat."
+    },
+    {
+      "heading": "How do you calculate speaker stand height? Formula and worked example",
+      "body": "The goal every source agrees on is simple: the tweeter, not the top of the cabinet, should be level with your ears. Dolby says the best height for your main speakers is \"about the level of your ears when you are seated\". Klipsch says the tweeters \"should be at ear height and aimed at the primary listening position\", and KEF and SVS say the same.\n\nSo the sum is:\n\n**Stand height = E − T**\n\n- **E** = seated ear height, floor to ear canal, in the main seat\n- **T** = tweeter height, from the bottom of the speaker (including any feet you will keep) to the centre of the tweeter dome or horn\n\n**Worked example:** you sit on a sofa and the tape reads **38 in** from the floor to your ear. Your bookshelf speaker's tweeter centre is **9 in** above the bottom of the cabinet. 38 − 9 = **29 in**, so a 29-inch stand, or a 28-inch stand plus a 1-inch isolation pad, lands the tweeter at ear level. In metric: 97 cm − 23 cm = **74 cm**.\n\nAt Dolby's 1.2 m (47 in) reference ear height, the same speaker would need a **38-inch** stand, which is why your own seat matters more than any single number."
+    },
+    {
+      "heading": "How do you measure seated ear height and tweeter height?",
+      "body": "**Seated ear height.** Sit in the main seat the way you actually watch, leaning back if you lean back. Have someone hold a tape measure from the floor to the opening of your ear. Use the real seat, not a dining chair. Dolby makes the same point for bedrooms: set the height to ear level in your normal viewing position, which may be lower if you watch lying down.\n\n**Tweeter height.** Stand the speaker on a flat floor with the feet or pads you plan to use. Measure from the floor to the centre of the tweeter. On a horn-loaded Klipsch such as the [Klipsch R-50M](/gear/klipsch-r-50m/), measure to the centre of the horn. On a KEF Uni-Q speaker such as the [KEF Q1 Meta](/gear/kef-q1-meta/) or [Q3 Meta](/gear/kef-q3-meta/), the tweeter sits at the centre of the bass/midrange cone, so measure to the centre of that driver. Few makers print this distance, so a tape measure is the reliable source. With several seats, set the stands for the main seat."
+    },
+    {
+      "heading": "What height should bookshelf speakers be for home theater?",
+      "body": "For front left and right bookshelf speakers, the answer is the chart: tweeter at seated ear height. SVS notes that a bookshelf monitor will need stands to get there, while tower speakers usually reach the right height on their own because the tweeter is built in near the top of a floor-standing cabinet.\n\nCabinet heights from the spec sheets of bookshelf speakers we track show why one stand size does not fit all:\n\n| Speaker | Cabinet height (maker spec) | Price band |\n|---|---|---|\n| [Edifier R1280T](/gear/edifier-r1280t/) | 9.2 in (234 mm) | $100–$150 per pair |\n| [Micca MB42X](/gear/micca-mb42x/) | 9.5 in (241 mm) | $80–$120 per pair |\n| [KEF Q1 Meta](/gear/kef-q1-meta/) | 11.9 in (302 mm) | $350–$450 per pair |\n| [Polk Monitor XT20](/gear/polk-monitor-xt20/) | 13.0 in (330 mm) | $150–$250 per pair |\n| [SVS Prime Bookshelf](/gear/svs-prime-bookshelf/) | 13.2 in (335 mm) | $450–$600 per pair |\n| [Klipsch R-50M](/gear/klipsch-r-50m/) | 13.9 in (354 mm) | $200–$300 per pair |\n| [KEF Q3 Meta](/gear/kef-q3-meta/) | 14.1 in (357 mm) | $600–$800 per pair |\n| [ELAC Debut B6.2](/gear/elac-debut-b62/) | 14.8 in (375 mm) | $250–$400 per pair |\n| [Klipsch RP-600M II](/gear/klipsch-rp-600m-ii/) | 15.8 in (400 mm) | $500–$650 per pair |\n\nThe tweeter is somewhere inside that cabinet height, and its exact position is not on these spec sheets, so measure it. Between the shortest and tallest speakers here the cabinets differ by more than 6 inches, which is a whole stand size. For which of these suit a home theater, see the [best bookshelf speakers for home theater](/best-bookshelf-speakers-for-home-theater/).\n\nKeep both front speakers at the same height and equally distant from the main seat. Polk's Atmos guide also asks for the front tweeters and the center tweeter to be lined up \"as evenly as possible, and at ear height\", so check the center before you buy stands for the fronts."
+    },
+    {
+      "heading": "How high should a center channel speaker be?",
+      "body": "Dolby says the center speaker should be **just below or above the TV** so that sound comes directly at you. Klipsch says the same (\"immediately above or below the screen, directly facing the listening area\"), and Polk adds that the center tweeter should be at ear level if possible, at the same height as the tweeters in the front left and right pair. In practice the screen is in the way, so a center under a TV usually ends up below ear level.\n\nSVS's fix: \"an upward tilt of the speaker is recommended to improve mid/high frequency response\" when the center sits below head level. The tilt that aims the tweeter at your ears is the angle whose tangent is the height gap divided by the seat distance:\n\n| Tweeter below ear level by | Seat 8 ft away | Seat 10 ft away | Seat 12 ft away |\n|---|---|---|---|\n| **6 in** | 3.6° | 2.9° | 2.4° |\n| **12 in** | 7.1° | 5.7° | 4.8° |\n| **18 in** | 10.6° | 8.5° | 7.1° |\n\n**Tilt angle = arctan(height gap ÷ seat distance).** Example: center tweeter at 26 in, ear height 38 in, seat 10 ft (120 in) away: arctan(12 ÷ 120) = **5.7°** up. If the center sits on a TV stand or shelf, Klipsch says to keep its front edge **flush with the front edge of the stand** to keep dialogue clear, rather than pushed back where the stand top reflects sound.\n\nFor a center mounted above a screen, the same table gives the downward tilt. For models that suit each layout, see the [best center channel speaker for home theater](/best-center-channel-speaker-for-home-theater/)."
+    },
+    {
+      "heading": "How high should surround speakers be?",
+      "body": "This is where the advice changed. Dolby's Atmos installation guidelines (April 2015), based on ITU-R BS.775-3, say **all listener-level speakers should be at the same height**, typically 1.2 m, ear level for a seated listener. If the room makes that impossible, rear speakers may be higher than the fronts, but Dolby suggests **no more than 1.25 times the height of the front speakers**. Polk's Dolby Atmos setup guide repeats both rules.\n\n| Front tweeter height (your seated ear height) | Rear speaker height, ideal | Rear speaker height, Dolby's maximum (1.25x) |\n|---|---|---|\n| **36 in** | 36 in | 45 in |\n| **38 in** | 38 in | 47.5 in |\n| **40 in** | 40 in | 50 in |\n| **42 in** | 42 in | 52.5 in |\n| **44 in** | 44 in | 55 in |\n| **46 in** | 46 in | 57.5 in |\n| **47 in (1.2 m, Dolby's typical figure)** | 47 in | 59 in (1.5 m) |\n\nSo with fronts at 40 in, Dolby's ceiling for the rears is 50 in, only 10 in higher. Subtract the surround speaker's tweeter height from those figures to get the stand height: a 40-inch target with a 7-inch tweeter needs a **33-inch** stand.\n\nOlder 5.1 and 7.1 advice from speaker makers sets surrounds higher. SVS's speaker placement guide puts side surround tweeters **about 2 feet above ear level** \"for the best sense of spaciousness\", and Klipsch's 7.1 guide puts surrounds **about three feet above (and behind)** the seated listeners' heads. Those guides predate height channels. If you have, or plan, Atmos speakers, follow Dolby and keep surrounds near ear level so overhead sound comes from the height speakers, not from raised surrounds. Then confirm each one with [how to test surround sound speakers](/how-to-test-surround-sound-speakers/)."
+    },
+    {
+      "heading": "What speaker height for 7.1 and Dolby Atmos layouts?",
+      "body": "Every speaker at listener level gets the same rule: front left, right, side and rear surrounds near ear height, rears no higher than 1.25x the fronts. The height layer is separate:\n\n| Speaker | Height guidance | Source |\n|---|---|---|\n| Front L / R | Tweeter at seated ear height | Dolby, Klipsch, KEF, SVS |\n| Center | Just above or below the screen, tilted toward ears | Dolby, Klipsch, SVS |\n| Side surrounds (5.1, 7.1) | Same height as fronts; max 1.25x if needed | Dolby |\n| Rear surrounds (7.1) | Same height as fronts; max 1.25x if needed | Dolby |\n| Overhead (ceiling) | At least **2x** your ear height | Dolby |\n| Atmos enabled (upfiring) | At or slightly above seated ear height, no higher than half the wall height | Dolby |\n\nWith a 40-inch ear height, overhead speakers need to be at least **80 in** (6 ft 8 in) up. Dolby also wants upfiring speakers at least 3 ft from the seats, ideally 5 ft or more, and says they work best with a flat ceiling of 7.5 to 12 ft. For the angles of each speaker and what 5.1.2, 7.1.4 and 9.1.4 mean, use the [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/). For towers instead of stands, the [best tower speakers for home theater](/best-tower-speakers-for-home-theater/) put the tweeter near ear height without stands."
+    },
+    {
+      "heading": "What speaker stand height do you need on a desk or shelf?",
+      "body": "On a desk, subtract the desk too: **stand height = seated ear height − desk height − tweeter height**. Example: ears at 46 in in a desk chair, a 29-inch desk and a 5-inch tweeter: 46 − 29 − 5 = **12 in** of desk stand. A short tilted desk stand or wedge pad works when the gap is only a few inches.\n\nKEF's bookshelf guide says stands are \"arguably the best upgrade you can make\", but when you must use a sideboard, desk or shelf, pull the speakers forward \"to the very edge of the surface\" and use small isolation feet or pads to decouple the speaker from the furniture and \"stop vibrations from rattling your furniture\". Klipsch gives the same front-edge advice for a center on a stand or shelf. Dolby adds that floor stands let you rearrange the room as your needs change."
+    },
+    {
+      "heading": "Do speaker stands improve sound?",
+      "body": "Yes, for two reasons the makers name. First, height: a bookshelf speaker on a low TV unit fires its tweeter at your chest, and a stand fixes that. Second, isolation: KEF says stands \"isolate them from the floor, which prevents vibrations from muddying the bass\".\n\nPractical checks before you buy:\n\n- **Top plate fits the speaker's footprint.** Compare the stand's plate with the width and depth on your speaker's spec sheet (the Klipsch RP-600M II, for example, is 8.0 in wide and 13.0 in deep).\n- **Stable base.** A tall, narrow stand with a heavy speaker on top is easy to knock over, so follow the stand maker's weight limit and fixing instructions, especially with children or pets in the room.\n\nOnce the speakers are at height, place the sub with the [subwoofer placement guide](/subwoofer-placement-guide/) and treat first reflections with the [acoustic panel placement guide](/acoustic-panel-placement-guide/), which centres panels on the same seated ear height. Then run your receiver's [room correction](/glossary/room-correction/) from the main seat."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Matching the top of the speaker to your ears",
+      "body": "The tweeter, not the cabinet top, belongs at ear level. On a 14-inch bookshelf speaker with a tweeter 10 inches up, aligning the top with your ears puts the tweeter 4 inches too low. Measure to the tweeter centre."
+    },
+    {
+      "title": "Using someone else's ear height",
+      "body": "There is no single sofa ear height. Dolby's 1.2 m is a reference-chair figure from ITU-R BS.1116-1, and a deep sofa can sit you well below it. Measure in your own seat, the way you actually watch."
+    },
+    {
+      "title": "Raising surrounds high in an Atmos room",
+      "body": "Old 5.1 advice put surrounds 2-3 ft above your head. Dolby's Atmos guidelines want them at the same height as the fronts, and no higher than 1.25x the front height, so height speakers carry the overhead sound."
+    },
+    {
+      "title": "Leaving the center aimed at your chest",
+      "body": "A center under the TV usually sits a foot or more below ear level. SVS recommends tilting it up; at 10 ft, a 12-inch gap needs about 5.7 degrees. Keep its front edge flush with the stand, as Klipsch advises."
+    },
+    {
+      "title": "Mismatched front heights",
+      "body": "Polk asks for the left, right and center tweeters to be lined up as evenly as possible at ear height. Put the fronts on matching stands and check the center before buying, so the front stage sounds like one line."
+    },
+    {
+      "title": "Pushing speakers back on a shelf or desk",
+      "body": "KEF says to pull a shelf or desk speaker to the very edge of the surface and use isolation pads. A speaker set back on a deep shelf reflects off the surface in front of it and rattles the furniture."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How tall should speaker stands be?",
+      "a": "Tall enough to put the tweeter at your seated ear height: stand height = ear height − tweeter height above the speaker's base. For a 38-inch ear height and a 10-inch tweeter that is 28 inches; for a 36-inch ear height and a 6-inch tweeter, 30 inches. Measure both in your own room."
+    },
+    {
+      "q": "What is the best speaker stand height for bookshelf speakers?",
+      "a": "There is no single best height, because bookshelf cabinets in our data range from 9.2 in (Edifier R1280T) to 15.8 in (Klipsch RP-600M II) tall. Measure your tweeter height and seated ear height and use the chart; the chart covers stands from 22 to 44 inches."
+    },
+    {
+      "q": "Should the tweeter be at ear level?",
+      "a": "Yes. Dolby, Klipsch, KEF, Polk and SVS all recommend the tweeter at or close to seated ear height for the front speakers. If it can't be, tilt the speaker so the tweeter points at your ears."
+    },
+    {
+      "q": "How high should surround speakers be?",
+      "a": "Dolby's Atmos guidelines say at the same height as the front speakers, typically ear level. If the room forces them higher, keep rear speakers at no more than 1.25 times the front height. Older SVS and Klipsch 5.1/7.1 guides put surrounds 2-3 ft above ear level, which suits rooms without height speakers."
+    },
+    {
+      "q": "How high should a center channel speaker be?",
+      "a": "Just above or below the TV, per Dolby and Klipsch, with the tweeter as close to ear height as possible and level with the front tweeters, per Polk. Below the screen, tilt it up: about 5.7 degrees for a 12-inch gap at 10 ft."
+    },
+    {
+      "q": "What is the average seated ear height?",
+      "a": "We don't quote a sofa average, because seats vary too much. The one standard figure is Dolby's 1.2 m (3.9 ft), the seated ear level defined in ITU-R BS.1116-1 for listening tests. Measure from the floor to your ear in your own main seat."
+    },
+    {
+      "q": "How high should Dolby Atmos speakers be?",
+      "a": "Ceiling (overhead) speakers at least two times your seated ear height, per Dolby. Upfiring Atmos enabled speakers at or slightly above seated ear height and no higher than half the wall height, at least 3 ft from the seats. See our Atmos layout chart for angles."
+    },
+    {
+      "q": "Do tower speakers need stands?",
+      "a": "Usually not. SVS notes that tower speakers generally reach the right height without stands, because the tweeter is built in near ear level on a floor-standing cabinet. Bookshelf monitors are the ones that need stands."
+    }
+  ],
+  "related": [
+    "best-bookshelf-speakers-for-home-theater",
+    "dolby-atmos-speaker-layout-chart",
+    "subwoofer-placement-guide",
+    "acoustic-panel-placement-guide",
+    "best-center-channel-speaker-for-home-theater"
+  ],
+  "bottomLine": "Speaker stand height is one subtraction: **seated ear height − tweeter height above the base**. Measure both, read the chart, and pick the nearest stand size; 38 in and 10 in means a **28-inch** stand. Keep every listener-level speaker near that height (Dolby allows rears up to 1.25x the fronts), tilt the center toward your ears, and put overheads at least twice your ear height. Then choose the speakers themselves from the [best bookshelf speakers for home theater](/best-bookshelf-speakers-for-home-theater/) and lay out the rest with the [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/).",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "note": "Published. Ear-level rule, 1.2 m reference ear height, rear 1.25x limit and overhead and Atmos enabled heights from Dolby's Atmos home theater installation guidelines (April 2015) and Dolby's Atmos speaker setup page; center placement and tilt from Dolby, Klipsch's setup and 7.1 guides and SVS's speaker placement guide; front and center tweeter alignment from Polk's Dolby Atmos setup guide; stand, shelf and isolation advice from KEF's bookshelf speaker guide. Cabinet heights from maker spec sheets in our product data. Stand heights and tilt angles calculated from the formulas shown."
+    }
+  ]
+}
