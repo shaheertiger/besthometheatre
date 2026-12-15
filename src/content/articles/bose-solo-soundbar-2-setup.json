@@ -1,0 +1,145 @@
+{
+  "slug": "bose-solo-soundbar-2-setup",
+  "kind": "guide",
+  "title": "Bose Solo Soundbar 2 Setup: TV, Remote, Bluetooth and 8 Fixes",
+  "metaDescription": "Bose Solo Soundbar 2 setup in 4 steps: optical cable from the TV's Audio OUT, power, TV speakers off, test with Mute. Plus remote, Bluetooth and fixes.",
+  "h1": "Bose Solo Soundbar 2 Setup and Troubleshooting",
+  "keyword": "bose solo soundbar 2",
+  "keywords": [
+    "bose solo soundbar 2",
+    "bose solo soundbar series ii setup",
+    "bose solo soundbar series ii",
+    "bose solo soundbar 2 remote",
+    "bose solo soundbar 2 bluetooth pairing",
+    "bose solo soundbar 2 not working",
+    "bose solo soundbar 2 optical",
+    "bose solo soundbar 2 hdmi",
+    "bose solo soundbar 2 vs bose tv speaker",
+    "bose solo soundbar reset"
+  ],
+  "hub": "guides",
+  "intro": "**The Bose Solo Soundbar 2 (Bose calls it the Solo Soundbar Series II) sets up with one cable: the optical cable in the box, from your TV's Audio OUT port to the bar's OPTICAL port.** Plug in the power supply, turn off the TV's own speakers, and you are done. It has **no HDMI port**, so there is no ARC or CEC to configure, and no Wi-Fi or app. Everything happens on the small remote: Power, Volume, Mute, **TV**, **Bluetooth**, a bass button and **Dialogue mode**.\n\nBelow: the inputs, each setup step, using your cable or TV remote, Bluetooth pairing, the lights, a symptom-to-fix table, the PCM setting, resets, and how it compares with the [Bose TV Speaker](/gear/bose-tv-speaker/). Every step comes from Bose's owner's guide and support articles. If you own a newer HDMI Bose bar instead, use our [Bose soundbar not working](/bose-soundbar-not-working/) guide.",
+  "quickAnswer": "**To set up the Bose Solo Soundbar 2:** (1) connect the supplied **optical cable** from the TV's Audio OUT (optical) port to the bar's **OPTICAL** port, caps off, Bose logo facing down, until it clicks; (2) plug in the power supply (the bar turns on with a tone); (3) **turn off the TV speakers** in the TV's audio menu; (4) press **Mute** on the Bose remote to check that the sound really comes from the bar. To pair a phone, **hold the Bluetooth button** until the Bluetooth light blinks blue and pick **Bose Solo** on the phone. No sound? Set the TV's digital audio format to **PCM** and unplug the bar for 1 minute.",
+  "sections": [
+    {
+      "heading": "How do you set up the Bose Solo Soundbar 2?",
+      "body": "1. **Place the bar.** Below the TV is Bose's preferred spot, grille facing the room, near the front edge of the shelf. Keep the back **at least 0.4 in (1 cm)** from any surface, other wireless gear **1-3 ft** away, and the bar out of enclosed cabinets.\n2. **Find the TV's Audio OUT port.** Use the port labelled Audio OUT (optical), not an input. Coaxial is option 2 (cable not included).\n3. **Connect the optical cable.** Remove the protective cap from **both** ends. Push one end into the TV's Optical OUT, then hold the other plug with the **Bose logo facing down** and push it into the bar's **OPTICAL** port until you hear or feel a click.\n4. **Connect power.** Power cord into the power supply, power supply into the bar's **Power** port, cord into the wall. The bar powers on by itself and you hear a tone. The first time, it starts on the **TV** source.\n5. **Turn off your TV speakers.** Bose says this avoids distorted sound; look in the TV's audio menu.\n\n**Check for sound:** with the TV (and cable box) on, press **Mute** on the Bose remote. If the room goes silent, the bar was playing; if you still hear the TV, its speakers are still on. Our [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/) guide shows the speaker setting by TV brand.\n\nWall mounting? After the bar is on the wall, **hold Dialogue mode for 5 seconds** until the status light blinks amber to switch to Bose's wall-mount audio. Repeat it if you take it down."
+    },
+    {
+      "heading": "Does the Bose Solo Soundbar 2 have HDMI? Inputs and what's in the box",
+      "body": "**No.** The port panel on the back reads **AUX, Optical, Coaxial, Power** plus a **Service** port, and nothing else. No HDMI means no ARC, eARC or CEC, so the TV remote will not run the bar's volume on its own. If you want HDMI ARC from a Bose bar, that is the [Bose TV Speaker](/gear/bose-tv-speaker/) or the [Bose Smart Soundbar](/gear/bose-smart-soundbar/) (see [what is HDMI ARC](/what-is-hdmi-arc/)).\n\n| Input | Cable | In the box? | Use it for |\n|---|---|---|---|\n| **Optical** | Optical (Toslink) | Yes | Your TV: Bose's preferred connection |\n| **Coaxial** | Coaxial digital (RCA) | No | A TV or box with no optical output |\n| **AUX** (3.5 mm) | 3.5 mm stereo, or 3.5 mm to RCA | No | A TV with only a headphone jack or red/white outputs |\n| **Bluetooth** | None | - | Phones, tablets, laptops (up to 8 remembered) |\n\n**What's in the box,** per Bose's owner's guide: the Bose Solo Soundbar Series II, a **power supply**, a **power cord**, an **optical cable** and the **remote** with its battery installed. The remote takes a **CR2032** coin cell."
+    },
+    {
+      "heading": "What if your TV has no optical port or won't pass sound from the cable box?",
+      "body": "From Bose's \"Alternate Setup\" section:\n\n- **TV only has red/white analog outputs:** use a **3.5 mm to RCA stereo cable** (not provided) from the TV's Audio OUT to the bar's **AUX** port.\n- **TV only has a headphone jack:** use a **3.5 mm stereo cable** (not provided) into **AUX**. Bose says to leave the TV speakers **on** in the menu, set the TV volume to **75%**, then use the Bose remote.\n- **The TV plays its own apps through the bar, but the cable box or game console is silent:** connect the source's own optical or coaxial output **straight to the bar**, and keep its HDMI to the TV for picture.\n\nYou can connect **two sources** (one digital, one on AUX), but **the unused one must be off**. If your TV's output is labelled **VARIABLE (VAR)**, turn off the TV speakers, set the TV volume to **75%** and unmute the TV."
+    },
+    {
+      "heading": "How do you use your TV or cable remote with the Bose Solo Soundbar 2?",
+      "body": "**The Bose Solo Soundbar 2 remote is not a universal remote.** Bose's guide says it controls \"the soundbar and Bluetooth connections\": Power, Volume up/down, Mute, the **TV** and **Bluetooth** source buttons, the **bass** button and **Dialogue mode**. It cannot turn on your TV or change channels.\n\nWith no HDMI CEC, the one-remote fix is to **program your cable/satellite or TV remote to control the bar** (power and volume), using that remote's own instructions. Bose's support article adds:\n\n1. Look up **Bose** in your remote maker's code list and **try every Bose code** it gives.\n2. Bose is **not given** remote makers' codes. If none are listed or none work, the remote is **incompatible**.\n3. Some Bose products share infrared commands, so a code for **another Bose product** may work.\n4. A **learning remote** can copy the Bose remote's buttons directly.\n\nOwn an older Bose universal remote (part number **714543-** in the battery compartment)? Bose's article says ending **20** means the 4-digit code booklet and **30** the 5-digit one, both on the product's Downloads tab at support.bose.com. For a one-remote setup across several devices, see our [best universal remote for home theater](/best-universal-remote-for-home-theater/) picks."
+    },
+    {
+      "heading": "How do you pair Bluetooth with the Bose Solo Soundbar 2?",
+      "body": "From the owner's guide:\n\n1. On the Bose remote, **press and hold the Bluetooth button** until the Bluetooth light on the bar **blinks blue**.\n2. Turn on Bluetooth on your phone, tablet or laptop.\n3. Select **Bose Solo** in the device list. You hear a tone and the Bluetooth light turns **solid white**.\n\n**To reconnect later,** just press (do not hold) the Bluetooth button: the bar tries the **two most recently connected** devices (within **30 ft / 9 m**). To get back to the TV, press the **TV** button.\n\n**Limits:** the bar remembers up to **eight** devices and can be connected to **two** at once, but plays from only one.\n\n**Clear the pairing list** when a phone refuses to pair: hold the Bluetooth button for **10 seconds** until the light blinks blue, then delete the Bose Solo from your phone's Bluetooth list and pair again. This erases every paired device."
+    },
+    {
+      "heading": "What do the Bose Solo Soundbar 2 buttons and lights mean?",
+      "body": "**Dialogue mode** makes voices clearer in movies, TV and podcasts. Press the button to toggle it; the status light glows **solid amber** while it is on. It is remembered **per source** (TV and Bluetooth separately).\n\n**Bass:** press the bass button (the status and Bluetooth lights blink white 3 times), use **Volume up/down** to move between **-2 and +2** (0 is the default), then press bass again to save. To return bass to the factory setting, **hold** the bass button until both lights blink 3 times.\n\n**Auto-wake:** hold **Power** until you hear **three tones** and the status light blinks 3 times. The bar then turns on whenever it receives a sound signal (status light **dim amber** while waiting). Repeat to turn it off. Without auto-wake, the bar **powers off after 60 minutes** with no audio.\n\n| Status light | Meaning |\n|---|---|\n| Off | Off (standby) |\n| Solid green | On |\n| Blinking green | Muted |\n| Dim amber | Standby, auto-wake on |\n| Solid amber | Dialogue mode on |\n| Blinking amber | Dialogue mode on and muted |\n| **Blinking red** | **Error: contact Bose customer service** |\n\n| Bluetooth light | Meaning |\n|---|---|\n| Blinking blue | Ready to pair |\n| Blinking white | Connecting |\n| Solid white | Connected |"
+    },
+    {
+      "heading": "Why is my Bose Solo Soundbar 2 not working?",
+      "body": "Bose's first steps: a **live outlet**, every cable seated, the bar **1-3 ft** from routers and microwaves, and **unplug it for at least 1 minute**. Then match your symptom:\n\n| Symptom | Likely cause | Fix (Bose owner's guide and support) |\n|---|---|---|\n| **No sound at all** | Cable in an input, muted, or TV output off | Use the TV port labelled **Audio OUT**, not Audio IN; unmute and raise volume; turn on the TV's audio output |\n| **Picture plays, bar silent** | TV sending a format the bar does not expect | Set the TV's digital audio format to **PCM** (next section) |\n| **Sound from the TV speakers** | TV speakers still on | Turn off the TV speakers; mute or lower the TV volume |\n| **Cable box or console silent, TV apps fine** | TV not passing source audio to optical | Connect the source's optical/coaxial output **directly** to the bar |\n| **Remote does nothing** | Battery, aim or a stuck bar | Check the CR2032 is flat side up (+ facing up) or replace it; point it straight at the bar; watch for the status light blinking on Volume or Mute; unplug the bar for 1 minute |\n| **Bluetooth won't pair or play** | Full or confused pairing list | Clear the list (hold Bluetooth 10 sec), forget Bose Solo on the phone, restart Bluetooth, unplug the bar for 30 sec, try another device |\n| **Sound cuts in and out** | Cable or connection | Reseat both ends; Bose's next step is to **swap the cable**: if a new one fixes it, the old one was the fault |\n| **Distorted sound** | VARIABLE TV output too high, or wall-mount EQ off | Lower the TV volume on a VAR output; connect the source directly; set the wall-mount audio if mounted |\n\nA **blinking red** status light that survives a power cycle is not a settings problem: Bose's guide says to contact customer service."
+    },
+    {
+      "heading": "Should the TV audio output be PCM or Dolby for the Bose Solo Soundbar 2?",
+      "body": "**Start with PCM.** Bose's \"no audio\" article for the Solo Soundbar 2 says to choose **PCM** from the TV's audio format options (typically AAC, Dolby and PCM). The owner's guide says to enable the TV's audio output and pick a setting \"such as Stereo or 5.1 Channel Audio\".\n\nOver optical the TV decides the format. If it sends one the bar does not decode, the picture plays and the bar stays silent: a one-setting fix, not a broken bar.\n\nBose also says to turn off the TV speakers and set the TV's output to **Fixed** or **External Speaker** (or, if there is no fixed option, raise the TV volume to maximum), and set any source device to **90-100%** volume, then control the level from the bar."
+    },
+    {
+      "heading": "How do you reset the Bose Solo Soundbar 2?",
+      "body": "**Bose documents no button-combination factory reset for this bar.** What Bose gives instead are three targeted resets:\n\n- **Power-cycle reset (fixes most glitches):** turn the bar off, **unplug it for 1 minute**, plug it back in. Bose says no settings are lost.\n- **Clear Bluetooth:** hold the **Bluetooth** button for **10 seconds** until the light blinks blue. All paired devices are erased.\n- **Reset bass:** hold the **bass** button until the status and Bluetooth lights blink 3 times; bass returns to its factory setting.\n\nDialogue mode, auto-wake and the wall-mount setting are toggles, so pressing (or holding) the same button again returns them to normal. Two-button resets you see online are for other models, such as the Smart Soundbar in our [Bose soundbar not working](/bose-soundbar-not-working/) guide.\n\n**Updates:** the Solo Soundbar 2 has no Wi-Fi or Ethernet, so it never updates itself like Bose's smart bars; see our [Bose soundbar update](/how-to-update-bose-soundbar/) guide."
+    },
+    {
+      "heading": "Bose Solo Soundbar 2 vs Bose TV Speaker: which should you buy?",
+      "body": "Both are small Bose bars with Dialogue mode and no Wi-Fi. The port panels decide it:\n\n| | Bose Solo Soundbar 2 | [Bose TV Speaker](/gear/bose-tv-speaker/) |\n|---|---|---|\n| HDMI ARC | **No** | **Yes** |\n| Optical / coaxial / AUX | Yes / Yes / Yes | Yes / No / Yes |\n| Bluetooth | Yes | Yes |\n| Dialogue mode | Yes | Yes |\n| Bass module option | Not in Bose's guide | Yes (Bose Bass Module, wired) |\n| Our score | Not rated | **72** |\n| Price band | Not tracked | **$200-$280** |\n\n**Pick the TV Speaker if your TV has HDMI ARC,** as most current TVs do. ARC lets the TV remote run the bar's volume and power without programming anything, and it leaves room for a bass module later.\n\n**The Solo Soundbar 2 makes sense** for an older TV with optical or coaxial only, a TV with just a headphone jack, or a second room where one optical cable is the whole install.\n\nIf you want Dolby Atmos, Wi-Fi streaming or room to add surrounds, neither fits: the [Bose Smart Soundbar](/gear/bose-smart-soundbar/) scores **78** in our data at **$350-$400**. For brand context, see [is Bose worth it](/is-bose-worth-it/) and our [Bose home theater review](/bose-home-theater-review/); for every brand, our [best soundbar for home theater](/best-soundbar-for-home-theater/) roundup and [how much a soundbar costs](/how-much-does-a-soundbar-cost/)."
+    },
+    {
+      "heading": "When should you contact Bose support about the Solo Soundbar 2?",
+      "body": "Contact Bose (worldwide.Bose.com/contact, or the product page at support.Bose.com/SBSoloii) when:\n\n- the status light **blinks red** after a 1-minute unplug (Bose's guide lists it as an error that needs customer service);\n- the bar does not power on, or makes no startup tone, on an outlet you know works;\n- there is no sound from **every** input (optical, AUX and Bluetooth) after you have tried PCM and a new cable.\n\nHave the serial number from the label ready. Warranty terms are at worldwide.Bose.com/Warranty."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Plugging the optical cable into an input",
+      "body": "The cable must go into the TV's **Audio OUT** (optical) port. A port labelled Audio IN gives silence; Bose lists this first under No sound."
+    },
+    {
+      "title": "Leaving the caps on the optical cable",
+      "body": "Both ends ship with protective caps. Forcing a capped plug, or inserting it the wrong way round, can damage the plug or the port. Bose logo down on the soundbar end, then push until it clicks."
+    },
+    {
+      "title": "Connecting optical and coaxial at the same time",
+      "body": "Bose says to use one digital cable only. For two sources, pair one digital cable with an AUX cable and power off whichever source you are not using."
+    },
+    {
+      "title": "Expecting the TV remote to work like HDMI ARC",
+      "body": "There is no HDMI, so no CEC. Program your cable or TV remote with a Bose code, use a learning remote, or keep the Bose remote. If one-remote control matters most, the [Bose TV Speaker](/gear/bose-tv-speaker/) has HDMI ARC."
+    },
+    {
+      "title": "Running the TV's variable output at full volume",
+      "body": "On a TV output labelled VARIABLE, Bose says to turn the TV speakers off and set the TV volume to 75%. Higher can distort; muted gives silence."
+    },
+    {
+      "title": "Holding random buttons to factory reset",
+      "body": "This bar has no documented factory reset. Holding Power toggles auto-wake, holding Dialogue mode toggles the wall-mount setting, and holding bass resets bass. Unplug for 1 minute instead."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the Bose Solo Soundbar 2 the same as the Solo Soundbar Series II?",
+      "a": "Yes. Bose's owner's guide and support site call it the Bose Solo Soundbar Series II. The model number in the guide is 418775."
+    },
+    {
+      "q": "Does the Bose Solo Soundbar 2 have HDMI?",
+      "a": "No. Its inputs are optical, coaxial, a 3.5 mm AUX port and Bluetooth, plus a service port. Use the supplied optical cable to the TV."
+    },
+    {
+      "q": "How do I connect my Bose Solo Soundbar 2 to my TV?",
+      "a": "Run the supplied optical cable from the TV's Audio OUT (optical) port to the bar's OPTICAL port with the caps removed, plug in the power supply, and turn off the TV speakers. No optical port? Use coaxial or AUX."
+    },
+    {
+      "q": "Why is my Bose Solo Soundbar 2 not working?",
+      "a": "Usually the TV setup. Check the cable is in an Audio OUT port and the TV speakers are off, then set the TV's audio format to PCM. Unplug the bar for 1 minute. A blinking red status light means contact Bose."
+    },
+    {
+      "q": "How do I pair my phone to the Bose Solo Soundbar 2?",
+      "a": "Hold the Bluetooth button on the Bose remote until the Bluetooth light blinks blue, then choose Bose Solo in your phone's Bluetooth menu. If it will not pair, hold Bluetooth for 10 seconds to clear the list and try again."
+    },
+    {
+      "q": "Can I use my TV remote with the Bose Solo Soundbar 2?",
+      "a": "Only if you program it. The bar has no HDMI CEC, so look up Bose in your TV or cable remote's code list and try each Bose code; codes for other Bose products may also work. Bose says remotes with no working Bose code are incompatible, and a learning remote is the alternative."
+    },
+    {
+      "q": "How do I turn on Dialogue mode on the Bose Solo Soundbar 2?",
+      "a": "Press the Dialogue mode button on the remote. The status light glows solid amber while it is on, and it stays on for that source until you press the button again."
+    },
+    {
+      "q": "Why does my Bose Solo Soundbar 2 turn off by itself?",
+      "a": "It powers off after 60 minutes with no audio. To have it wake with the TV, hold Power until you hear three tones and the status light blinks 3 times; that turns on auto-wake."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "bose-soundbar-not-working",
+    "how-to-update-bose-soundbar",
+    "is-bose-worth-it",
+    "bose-home-theater-review"
+  ],
+  "bottomLine": "The Bose Solo Soundbar 2 is a one-cable bar: optical from the TV's **Audio OUT**, power, TV speakers off, and a press of **Mute** to confirm. It has no HDMI, so set the TV to **PCM** when it is silent, program your cable or TV remote with a Bose code if you want one remote, and hold **Bluetooth** to pair a phone. A 1-minute unplug is the only reset most problems need; a blinking red light means a call to Bose. If your TV has HDMI ARC and you are buying, the [Bose TV Speaker](/gear/bose-tv-speaker/) (72, $200-$280) is the simpler daily setup, and our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide covers the rest.",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "note": "Published. Steps from Bose's Solo Soundbar Series II owner's guide (assets.bose.com, AM886068 Rev. 02, and the earlier 850858 edition) and Bose support articles for the Solo Soundbar 2 (no audio from product, intermittent audio, resetting your product, programming your remote, cannot control Bose system with remote from another brand). Bose TV Speaker and Smart Soundbar scores and price bands from our soundbar data."
+    }
+  ]
+}
