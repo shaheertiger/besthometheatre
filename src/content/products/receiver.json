@@ -1003,7 +1003,7 @@
       }
     ],
     "summary": "A 9.2-channel THX Certified Select receiver with Dirac Live included, the most affordable way here to get nine amplified channels and top-tier room correction in one box.",
-    "verdict": "The TX-RZ50 has **nine amplified channels**, so it can power **5.1.4** (five ear-level speakers and four heights) or **7.1.2** without an external amp. That is two more channels than any 7.2 receiver, and it is where Atmos starts to sound like sound is moving overhead instead of coming from two points above you.\n\nOnkyo rates it at **120 W/ch (8 Ω, 20 Hz–20 kHz, 0.08% THD, 2 ch driven)**. Against the 105 W [Denon AVR-X3800H](/gear/denon-avr-x3800h/), that is 10 × log10(120 ÷ 105) = **0.6 dB**. With nine speakers playing at once, every receiver delivers less than its two-channel rating, so the real gap is small either way.\n\nThe big advantage is **Dirac Live** [room correction](/glossary/room-correction/) included in the box. Dirac is widely regarded as one of the most capable correction systems for bass and timing. On the Denon, it costs extra.\n\nWhere the Denon wins: 11.4-channel processing and four independent sub outputs, which matter if you plan 7.1.4 or multiple subwoofers. The RZ50 has **two** sub outputs and processes nine channels. THX Certified Select means it targets rooms around 2,000 cu ft. For a 5.1.4 room that size, compare it with the Denon in our [best home theater receiver](/best-home-theater-receiver/) guide.",
+    "verdict": "The TX-RZ50 has **nine amplified channels**, so it can power **5.1.4** (five ear-level speakers and four heights) or **7.1.2** without an external amp. That is two more channels than any 7.2 receiver, and it is where Atmos starts to sound like sound is moving overhead instead of coming from two points above you.\n\nOnkyo rates it at **120 W/ch (8 Ω, 20 Hz–20 kHz, 0.08% THD, 2 ch driven)**. Against the 105 W [Denon AVR-X3800H](/gear/denon-avr-x3800h/), that is 10 × log10(120 ÷ 105) = **0.6 dB**. With nine speakers playing at once, every receiver delivers less than its two-channel rating, so the real gap is small either way.\n\nThe big advantage is **Dirac Live** [room correction](/glossary/room-correction/) included in the box. Dirac is widely regarded as one of the most capable correction systems for bass and timing. On the Denon, it costs extra.\n\nWhere the Denon wins: 11.4-channel processing and four independent sub outputs, which matter if you plan 7.1.4 or multiple subwoofers. The RZ50 has **two** sub outputs; Onkyo lists 11.2-channel processing with pre-outs for 7.2.4, but only nine built-in amplifiers, so 7.1.4 needs an external stereo amp. THX Certified Select means it targets rooms around 2,000 cu ft. For a 5.1.4 room that size, compare it with the Denon in our [best home theater receiver](/best-home-theater-receiver/) guide.",
     "bestFor": "5.1.4 rooms around 2,000 cubic feet that want Dirac Live included",
     "skipIf": "You plan to expand to 7.1.4 or run three or four subwoofers",
     "pros": [
@@ -1015,7 +1015,7 @@
     ],
     "cons": [
       "Only two subwoofer outputs",
-      "No 11-channel processing for 7.1.4",
+      "Nine built-in amps: 7.1.4 needs an external stereo amp",
       "Dirac setup takes more effort than one-click calibration"
     ],
     "specs": {

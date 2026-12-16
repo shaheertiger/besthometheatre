@@ -539,7 +539,7 @@
       }
     ],
     "summary": "Four slim wireless speakers and a control box that use Sony's 360 Spatial Sound Mapping to fill a room with Atmos sound, with no bar under the TV at all.",
-    "verdict": "The Bravia Theater Quad replaces the soundbar with **four slim wireless speakers** (two front, two rear) and a small control box that connects to your TV over HDMI [eARC](/glossary/earc/). Sony's **360 Spatial Sound Mapping** uses the four speakers to create \"phantom\" speakers around and above you, and it decodes [Dolby Atmos](/glossary/dolby-atmos/), [DTS:X](/glossary/dts-x/) and IMAX Enhanced.\n\n**What the layout means in practice.** There's **no physical center speaker**, so dialogue is a phantom image between the front pair. That works well when the front speakers sit either side of the screen at ear height, and Sony's **Sound Field Optimization** measures the room to place those phantom channels. It works less well if the speakers are far apart and you sit well off-axis.\n\n**Bass and budget.** No subwoofer is included. Sony's optional wireless subs (SA-SW3 or SA-SW5) are close to essential for movies, so add that to the cost. Also count outlets: four speakers, a control box and a sub need **six power points**, even though the audio is wireless.\n\nStreaming is strong, with Wi-Fi, Chromecast, AirPlay and Spotify Connect, and pairing with a recent Sony Bravia TV adds extra integration. For the money, a passive system and receiver would play louder, but nothing else here is this discreet. See the [best wireless home theater system](/best-wireless-home-theater-system/) roundup and the [Sony home theater review](/sony-home-theater-review/).",
+    "verdict": "The Bravia Theater Quad replaces the soundbar with **four slim wireless speakers** (two front, two rear) and a small control box that connects to your TV over HDMI [eARC](/glossary/earc/). Sony's **360 Spatial Sound Mapping** uses the four speakers to create \"phantom\" speakers around and above you, and it decodes [Dolby Atmos](/glossary/dolby-atmos/), [DTS:X](/glossary/dts-x/) and IMAX Enhanced.\n\n**What the layout means in practice.** There's **no physical center speaker**, so dialogue is a phantom image between the front pair. That works well when the front speakers sit either side of the screen at ear height, and Sony's **Sound Field Optimization** measures the room to place those phantom channels. It works less well if the speakers are far apart and you sit well off-axis.\n\n**Bass and budget.** No subwoofer is included. Sony's optional wireless subs (SA-SW3 or SA-SW5) are close to essential for movies, so add that to the cost. Also count outlets: four speakers, a control box and a sub need **six power points**, even though the audio is wireless.\n\nStreaming covers Wi-Fi with AirPlay 2 and Spotify Connect, and pairing with a recent Sony Bravia TV adds extra integration. For the money, a passive system and receiver would play louder, but nothing else here is this discreet. See the [best wireless home theater system](/best-wireless-home-theater-system/) roundup and the [Sony home theater review](/sony-home-theater-review/).",
     "bestFor": "Design-led living rooms that want Atmos surround without a bar or speaker cable runs",
     "skipIf": "You want deep bass included, or a dedicated center channel for dialogue",
     "pros": [
@@ -558,9 +558,9 @@
       "Atmos/DTS:X": "Dolby Atmos, DTS:X and IMAX Enhanced",
       "Subwoofer": "Optional (Sony SA-SW3 or SA-SW5)",
       "Surrounds": "Included (rear pair)",
-      "Inputs": "HDMI eARC on control box",
+      "Inputs": "1 HDMI input + HDMI eARC on control box",
       "Room correction": "Sound Field Optimization",
-      "Streaming": "Wi-Fi, Chromecast built-in, AirPlay, Spotify Connect, Bluetooth",
+      "Streaming": "Wi-Fi, AirPlay 2, Spotify Connect, Bluetooth",
       "Wireless": "Wireless speakers (each needs power)",
       "Amplification": "Built in (active system)"
     },
