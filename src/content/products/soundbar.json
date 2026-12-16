@@ -172,9 +172,9 @@
       }
     ],
     "summary": "Sony's flagship single bar uses 13 drivers and 360 Spatial Sound Mapping to create a wide, tall Atmos and DTS:X soundfield, with optional wireless subs and rears.",
-    "verdict": "The Bravia Theater Bar 9 is Sony's most capable single soundbar: **13 drivers**, including up-firing units, with Sony's **360 Spatial Sound Mapping** creating phantom speakers around and above you. Unlike the [Sonos Arc Ultra](/gear/sonos-arc-ultra/), it decodes both [Dolby Atmos](/glossary/dolby-atmos/) and [DTS:X](/glossary/dts-x/), plus IMAX Enhanced, which matters if you collect 4K Blu-rays.\n\n**No HDMI input, so check your TV.** The bar has a single HDMI [eARC](/glossary/earc/) port. All sources go into the TV, and the TV passes audio out. Here's the maths that matters: plain ARC only carries compressed Dolby Digital Plus (lossy Atmos), while eARC has the bandwidth for **lossless Dolby TrueHD and DTS-HD MA**. If your TV only has ARC, a disc player's lossless track gets downgraded before it reaches the bar.\n\n**Bar 9 vs Bar 8.** The [Bar 8](/gear/sony-bravia-theater-bar-8/) has **11 drivers** and a shorter cabinet. The two extra drivers and bigger body give the Bar 9 a wider, fuller presentation in larger rooms; in a small room the gap narrows.\n\n**Expansion.** Sony's optional SA-SW3 or SA-SW5 wireless subs and rear speakers turn it into a full system. Streaming includes Wi-Fi, Chromecast, AirPlay and Spotify Connect.\n\nOwners praise the spacious sound and dialogue clarity; the main complaints are the missing HDMI input and the cost of adding a sub. See the [best soundbar for home theater](/best-soundbar-for-home-theater/) roundup and the [Sony home theater review](/sony-home-theater-review/).",
+    "verdict": "The Bravia Theater Bar 9 is Sony's most capable single soundbar: **13 drivers**, including up-firing units, with Sony's **360 Spatial Sound Mapping** creating phantom speakers around and above you. Unlike the [Sonos Arc Ultra](/gear/sonos-arc-ultra/), it decodes both [Dolby Atmos](/glossary/dolby-atmos/) and [DTS:X](/glossary/dts-x/), plus IMAX Enhanced, which matters if you collect 4K Blu-rays.\n\n**One HDMI input plus eARC.** Sony's spec sheet lists one HDMI input with 8K, 4K120 and Dolby Vision passthrough alongside the HDMI [eARC](/glossary/earc/) port, so a disc player can feed the bar directly. Everything else plugs into the TV, which passes audio out. Here's the maths that matters: plain ARC only carries compressed Dolby Digital Plus (lossy Atmos), while eARC has the bandwidth for **lossless Dolby TrueHD and DTS-HD MA**. If your TV only has ARC, a disc player's lossless track gets downgraded before it reaches the bar.\n\n**Bar 9 vs Bar 8.** The [Bar 8](/gear/sony-bravia-theater-bar-8/) has **11 drivers** and a shorter cabinet. The two extra drivers and bigger body give the Bar 9 a wider, fuller presentation in larger rooms; in a small room the gap narrows.\n\n**Expansion.** Sony's optional SA-SW3 or SA-SW5 wireless subs and rear speakers turn it into a full system. Sony's spec sheet lists Wi-Fi with AirPlay 2 and Spotify Connect for streaming.\n\nOwners praise the spacious sound and dialogue clarity; the main complaint is the cost of adding a sub. See the [best soundbar for home theater](/best-soundbar-for-home-theater/) roundup and the [Sony home theater review](/sony-home-theater-review/).",
     "bestFor": "Larger living rooms and 4K Blu-ray fans who want Atmos and DTS:X from one bar",
-    "skipIf": "Your TV lacks eARC or you need HDMI inputs on the soundbar",
+    "skipIf": "Your TV lacks eARC and you want lossless audio from TV apps, or you need deep bass without buying a sub",
     "pros": [
       "13 drivers with up-firing units for strong height",
       "Decodes Dolby Atmos, DTS:X and IMAX Enhanced",
@@ -182,7 +182,7 @@
       "Good Wi-Fi streaming support"
     ],
     "cons": [
-      "No HDMI input; relies on the TV's eARC",
+      "Only one HDMI input; other sources rely on the TV's eARC",
       "Sub and rears are expensive extras",
       "Long cabinet needs a wide stand"
     ],
@@ -191,8 +191,8 @@
       "Atmos/DTS:X": "Dolby Atmos, DTS:X and IMAX Enhanced",
       "Subwoofer": "Built-in woofers; optional SA-SW3 or SA-SW5",
       "Surrounds": "Optional Sony wireless rears",
-      "Inputs": "HDMI eARC, Bluetooth",
-      "Streaming": "Wi-Fi, Chromecast built-in, AirPlay, Spotify Connect, Bluetooth",
+      "Inputs": "1 HDMI input (8K/4K120/Dolby Vision passthrough), HDMI eARC, Bluetooth",
+      "Streaming": "Wi-Fi, AirPlay 2, Spotify Connect, Bluetooth",
       "Wireless": "Wireless sub and rear expansion"
     },
     "keySpecs": [
@@ -203,8 +203,8 @@
     ],
     "faqs": [
       {
-        "q": "Does the Sony Bravia Theater Bar 9 have HDMI inputs?",
-        "a": "No. It has one HDMI eARC port, so you connect sources to your TV and the TV sends audio to the bar."
+        "q": "Does the Sony Bravia Theater Bar 9 have an HDMI input?",
+        "a": "Yes, one. Sony's spec sheet lists one HDMI input with 8K, 4K120 and Dolby Vision passthrough plus the HDMI eARC/ARC port to the TV, so a 4K Blu-ray player can plug straight into the bar."
       },
       {
         "q": "Is the Bar 9 worth it over the Bar 8?",
@@ -241,7 +241,7 @@
       }
     ],
     "summary": "A shorter, cheaper version of Sony's Bar 9 with 11 drivers, Atmos and DTS:X, suited to mid-size rooms and 55–65-inch TVs.",
-    "verdict": "The Bravia Theater Bar 8 uses **11 drivers**, including up-firing units, and the same 360 Spatial Sound Mapping as the [Bar 9](/gear/sony-bravia-theater-bar-9/). It decodes [Dolby Atmos](/glossary/dolby-atmos/), [DTS:X](/glossary/dts-x/) and IMAX Enhanced, so it handles every common 4K disc format, which several rivals at this price, including the Sonos bars, can't.\n\n**Match it to the room.** Bars with more drivers and wider cabinets throw a wider soundstage. The Bar 8's shorter cabinet is a better fit under 55- and 65-inch TVs (about 48 and 57 inches wide) and in rooms up to roughly 300 sq ft, where the Bar 9's extra width matters less. Owners report convincing height effects in rooms with flat, standard-height ceilings.\n\n**Connections.** Like the Bar 9, it has a single HDMI [eARC](/glossary/earc/) port and no HDMI inputs. Make sure your TV has eARC, not just ARC, or lossless Dolby TrueHD and DTS-HD MA from a disc player won't reach the bar intact.\n\n**Build it out.** On its own the bass is decent but limited. Adding Sony's SA-SW3 or SA-SW5 wireless sub is the biggest upgrade; wireless rears come next. Compare the total with a full system like the [Samsung HW-Q990F](/gear/samsung-hw-q990f/) before you commit.\n\nStreaming covers Wi-Fi, Chromecast, AirPlay and Spotify Connect. See the [best soundbar for home theater](/best-soundbar-for-home-theater/) roundup.",
+    "verdict": "The Bravia Theater Bar 8 uses **11 drivers**, including up-firing units, and the same 360 Spatial Sound Mapping as the [Bar 9](/gear/sony-bravia-theater-bar-9/). It decodes [Dolby Atmos](/glossary/dolby-atmos/), [DTS:X](/glossary/dts-x/) and IMAX Enhanced, so it handles every common 4K disc format, which several rivals at this price, including the Sonos bars, can't.\n\n**Match it to the room.** Bars with more drivers and wider cabinets throw a wider soundstage. The Bar 8's shorter cabinet is a better fit under 55- and 65-inch TVs (about 48 and 57 inches wide) and in rooms up to roughly 300 sq ft, where the Bar 9's extra width matters less. Owners report convincing height effects in rooms with flat, standard-height ceilings.\n\n**Connections.** Like the Bar 9, Sony's spec sheet lists one HDMI input (with 8K, 4K120 and Dolby Vision passthrough) plus an HDMI [eARC](/glossary/earc/) port. For sources plugged into the TV, make sure your TV has eARC, not just ARC, or lossless Dolby TrueHD and DTS-HD MA from a disc player won't reach the bar intact.\n\n**Build it out.** On its own the bass is decent but limited. Adding Sony's SA-SW3 or SA-SW5 wireless sub is the biggest upgrade; wireless rears come next. Compare the total with a full system like the [Samsung HW-Q990F](/gear/samsung-hw-q990f/) before you commit.\n\nStreaming covers Wi-Fi with AirPlay 2 and Spotify Connect, per Sony's spec sheet. See the [best soundbar for home theater](/best-soundbar-for-home-theater/) roundup.",
     "bestFor": "Mid-size rooms and 55–65-inch TVs that want Atmos and DTS:X from a compact bar",
     "skipIf": "Your TV has only ARC, or you want deep bass without buying a sub",
     "pros": [
@@ -251,7 +251,7 @@
       "Good Wi-Fi streaming support"
     ],
     "cons": [
-      "No HDMI inputs",
+      "Only one HDMI input",
       "Bass is limited without the optional sub",
       "Narrower soundstage than the Bar 9 in big rooms"
     ],
@@ -260,8 +260,8 @@
       "Atmos/DTS:X": "Dolby Atmos, DTS:X and IMAX Enhanced",
       "Subwoofer": "Built-in woofers; optional SA-SW3 or SA-SW5",
       "Surrounds": "Optional Sony wireless rears",
-      "Inputs": "HDMI eARC, Bluetooth",
-      "Streaming": "Wi-Fi, Chromecast built-in, AirPlay, Spotify Connect, Bluetooth",
+      "Inputs": "1 HDMI input (8K/4K120/Dolby Vision passthrough), HDMI eARC, Bluetooth",
+      "Streaming": "Wi-Fi, AirPlay 2, Spotify Connect, Bluetooth",
       "Wireless": "Wireless sub and rear expansion"
     },
     "keySpecs": [
