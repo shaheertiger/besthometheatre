@@ -69,6 +69,11 @@ export const PILLAR: Record<string, string> = {
   'is-sony-soundbar-good': 'best-soundbar-for-home-theater',
   'is-tcl-soundbar-good': 'best-sound-bars-for-tv',
   'is-xgimi-good': 'best-projector-for-home-theater',
+  'is-benq-good': 'best-projector-for-home-theater',
+  'is-optoma-good': 'best-projector-for-home-theater',
+  'is-hisense-soundbar-good': 'best-sound-bars-for-tv',
+  'what-is-an-av-receiver': 'best-home-theater-receiver',
+  'amplifier-types-chart': 'best-home-theater-amplifier',
   'is-onkyo-good': 'best-home-theater-receiver',
   'bose-solo-soundbar-2-setup': 'best-soundbar-for-home-theater',
   'speaker-stand-height-chart': 'best-bookshelf-speakers-for-home-theater',
@@ -93,7 +98,7 @@ export const PILLAR: Record<string, string> = {
 
 const PROJECTOR_Q = ['how-much-does-a-projector-cost', 'how-much-does-a-projector-screen-cost', 'projector-throw-distance-chart', 'projector-screen-size-chart', 'how-to-connect-projector-to-laptop', 'tv-size-viewing-distance-chart'];
 const SPEAKER_Q = ['speaker-stand-height-chart', 'acoustic-panel-placement-guide', 'dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'is-polk-audio-good', 'is-klipsch-good', 'home-theater-room-design'];
-const RECEIVER_Q = ['how-much-does-a-receiver-cost', 'how-to-set-up-a-denon-receiver', 'stereo-receiver-vs-av-receiver', 'receiver-power-speaker-impedance-chart', 'surround-sound-speakers-not-working', 'how-to-test-surround-sound-speakers', 'dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost', 'is-denon-good', 'is-yamaha-good'];
+const RECEIVER_Q = ['what-is-an-av-receiver', 'how-much-does-a-receiver-cost', 'how-to-set-up-a-denon-receiver', 'stereo-receiver-vs-av-receiver', 'receiver-power-speaker-impedance-chart', 'surround-sound-speakers-not-working', 'how-to-test-surround-sound-speakers', 'dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost', 'is-denon-good', 'is-yamaha-good'];
 const SYSTEM_Q = ['how-much-does-a-home-theater-cost', 'soundbar-vs-home-theater', 'home-theater-setup-guide', 'dolby-atmos-speaker-layout-chart'];
 
 export const QUESTIONS: Record<string, string[]> = {
@@ -103,16 +108,16 @@ export const QUESTIONS: Record<string, string[]> = {
   'best-wireless-home-theater-system': ['soundbar-vs-home-theater', 'home-theater-setup-guide', 'how-much-does-a-home-theater-cost'],
   'best-dolby-atmos-home-theater-system': ['dolby-atmos-speaker-layout-chart', 'home-theater-setup-guide', 'home-theater-room-design', 'how-much-does-a-home-theater-cost'],
   'best-soundbar-for-home-theater': ['how-to-connect-sonos-arc-to-tv', 'how-to-set-up-sonos-surround-sound', 'sonos-soundbar-not-working', 'soundbar-vs-home-theater', 'how-much-does-a-soundbar-cost', 'how-much-does-a-sonos-surround-system-cost', 'vizio-soundbar-not-working', 'bose-soundbar-not-working', 'samsung-soundbar-not-working', 'lg-soundbar-not-working', 'roku-soundbar-not-working', 'is-sonos-worth-it', 'is-lg-soundbar-good', 'is-samsung-soundbar-good', 'is-sony-soundbar-good', 'is-jbl-soundbar-good', 'how-to-update-bose-soundbar', 'bose-solo-soundbar-2-setup', 'sonos-app-for-pc', 'soundbar-size-chart', 'soundbar-no-sound-hdmi-arc-earc', 'what-is-hdmi-arc', 'dolby-atmos-speaker-layout-chart', 'cyber-monday-soundbar-deals', 'tv-size-viewing-distance-chart'],
-  'best-sound-bars-for-tv': ['how-to-connect-soundbar-to-tv', 'is-tcl-soundbar-good', 'best-buy-soundbar-guide', 'costco-soundbar-guide', 'walmart-soundbar-guide', 'soundbar-size-chart', 'how-much-does-a-soundbar-cost', 'soundbar-no-sound-hdmi-arc-earc', 'tv-size-viewing-distance-chart', 'soundbar-vs-home-theater', 'cyber-monday-soundbar-deals'],
-  'best-projector-for-home-theater': [...PROJECTOR_Q, 'best-projector-settings', 'is-xgimi-good', 'epson-projector-not-working', 'how-to-use-epson-iprojection'],
+  'best-sound-bars-for-tv': ['how-to-connect-soundbar-to-tv', 'is-tcl-soundbar-good', 'is-hisense-soundbar-good', 'best-buy-soundbar-guide', 'costco-soundbar-guide', 'walmart-soundbar-guide', 'soundbar-size-chart', 'how-much-does-a-soundbar-cost', 'soundbar-no-sound-hdmi-arc-earc', 'tv-size-viewing-distance-chart', 'soundbar-vs-home-theater', 'cyber-monday-soundbar-deals'],
+  'best-projector-for-home-theater': [...PROJECTOR_Q, 'best-projector-settings', 'is-xgimi-good', 'is-benq-good', 'is-optoma-good', 'epson-projector-not-working', 'how-to-use-epson-iprojection'],
   'best-4k-projector-for-home-theater': PROJECTOR_Q,
   'best-laser-projector-for-home-theater': PROJECTOR_Q,
   'best-budget-home-theater-projector': PROJECTOR_Q,
-  'best-mini-projector': [...PROJECTOR_Q, 'best-projector-settings', 'is-xgimi-good'],
+  'best-mini-projector': [...PROJECTOR_Q, 'best-projector-settings', 'is-xgimi-good', 'is-benq-good', 'is-optoma-good'],
   'best-projector-screen-for-home-theater': ['how-much-does-a-projector-screen-cost', 'projector-screen-size-chart', 'projector-throw-distance-chart', 'tv-size-viewing-distance-chart'],
   'best-home-theater-receiver': [...RECEIVER_Q, 'is-onkyo-good'],
   'best-budget-home-theater-receiver': RECEIVER_Q,
-  'best-home-theater-amplifier': ['how-to-set-up-sonos-amp', ...RECEIVER_Q],
+  'best-home-theater-amplifier': ['amplifier-types-chart', 'how-to-set-up-sonos-amp', ...RECEIVER_Q],
   'best-home-theater-speakers': SPEAKER_Q,
   'best-bookshelf-speakers-for-home-theater': SPEAKER_Q,
   'best-tower-speakers-for-home-theater': SPEAKER_Q,
