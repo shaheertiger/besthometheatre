@@ -1,0 +1,154 @@
+{
+  "slug": "is-rel-good",
+  "kind": "guide",
+  "title": "Is REL a Good Subwoofer Brand? T/5x Scores 79/100 vs SVS",
+  "metaDescription": "Yes for music, as REL's T/5x scores 79/100, 7th of 22 subs we track, with a 3-year warranty, but SVS gives more movie bass per dollar at a similar price.",
+  "h1": "Is REL a Good Subwoofer Brand?",
+  "keyword": "is rel a good subwoofer brand",
+  "keywords": [
+    "is rel a good subwoofer brand",
+    "rel subwoofer",
+    "rel subwoofers",
+    "is rel good",
+    "rel t5x",
+    "rel high level connection",
+    "rel subwoofer home theater",
+    "rel vs svs",
+    "rel subwoofer warranty",
+    "who owns rel acoustics"
+  ],
+  "hub": "guides",
+  "intro": "**Yes, REL is a good subwoofer brand, but it is built for music first.** The [REL T/5x](/gear/rel-t5x/) scores **79/100**, 7th of the 22 subwoofers we track and above the **76.6** average, with the joint second-highest build score (90) in the category. Its weak spot is output: on **output for the money** it scores **66**, with only 3 of 22 subs lower. REL backs its subs with a **3-year** parts and labor warranty, and its signature is the **high-level (Speakon) connection** that feeds the sub the same signal as your main speakers.\n\nThis verdict comes from REL's own specs, setup guides and terms on rel.net, our research scores and owner reports, not our own listening. Below: how REL scores, what the high-level connection does and how to wire it with a receiver's LFE output, which REL line fits which room, how it compares with SVS and Monolith at the same money, and the warranty and trial terms. For every sub ranked, see our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide; for the brand that tops our data, see [is SVS good](/is-svs-good/); and for what bass costs at each tier, [how much does a subwoofer cost](/how-much-does-a-subwoofer-cost/).",
+  "quickAnswer": "**Yes, for music-first systems and small rooms.** The **REL T/5x (79/100, $700-$900)** beats the **76.6** category average on build, setup and extension, but its single **8-inch** sealed driver and **125 W** amp put it near the bottom on output for the money (**66**). REL's edge is the **high-level input**, which takes signal from your amplifier's speaker terminals; for home theater REL says to add the receiver's **LFE** output to the sub's .1/LFE input as well. REL gives a **3-year** parts and labor warranty and a **60-day** trial on direct US and UK orders from rel.net (final-sale items excluded). For maximum movie bass per dollar, the [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) (84, $650-$800) is the stronger pick.",
+  "picksHeading": "The REL Subwoofer We Score",
+  "picks": [
+    {
+      "product": "rel-t5x",
+      "award": "Best REL for Most Systems",
+      "body": "The T/5x is the REL most buyers look at, and the only one in our data: **79/100** in the **$700-$900** band. On paper it is a compact **sealed** box (about **12 inches** on each side, **31.5 lb**) with a down-firing **8-inch** long-throw FibreAlloy driver and a **125 W RMS Class A/B** amplifier, rated to **32 Hz at -6 dB**. It has all three REL inputs: **high-level Neutrik Speakon**, low-level RCA and a separate **LFE** RCA, and REL lists it as compatible with its optional Arrow wireless system.\n\nIts research scores split sharply. **Build and features: 90**, tied with the SVS SB-2000 Pro and Sonos Sub 4 behind only the SVS SB-3000 (94). **Ease of setup: 84** (average 81.2). **Low-frequency extension: 76** (average 71.9). But **output for the money: 66**, against a **76.6** average. The reason is cone area: an 8-inch driver has about **0.44x** the area of a 12-inch, roughly 7 dB less output at the same cone travel. As a rough guide it suits rooms up to about **1,200 cu ft** on its own, or larger rooms as one of a pair.\n\nBuy it for a stereo or music-first system in a small room that also plays movies. If movies come first, the [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) scores 84 with a 12-inch driver for $650-$800."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. Is REL a good subwoofer brand? How the T/5x scores against 22 subs",
+      "body": "| Score | [REL T/5x](/gear/rel-t5x/) | Average of 22 subs | T/5x rank |\n|---|---|---|---|\n| **Overall** | **79** | 76.6 | 7th of 22 |\n| Output for the money | 66 | 76.6 | joint 18th (only 3 lower) |\n| Low-frequency extension | **76** | 71.9 | joint 7th |\n| Build & features | **90** | 78.6 | joint 2nd |\n| Ease of setup | **84** | 81.2 | 6th |\n\nThe pattern is clear: **REL scores above average on everything except how much bass you get per dollar.** It outranks 15 of the 22 subs we track, including the Klipsch SPL-120 (78), Polk Signature Elite ES12 (78), Sonos Sub 4 (76) and Bose Bass Module 700 (71), all sold in a similar price range. Only the five SVS subs and the [Monolith M-10 V2](/gear/monolith-m-10-v2/) (80) score higher.\n\nWe track one REL model, so this is a verdict on the T/5x plus what REL publishes for the rest of its range. Scores are research scores built from the spec sheet and owner reports; see [how we score](/how-we-test/). All REL models in our data are on the [REL brand page](/brands/rel/)."
+    },
+    {
+      "heading": "2. What does a REL subwoofer do differently? The high-level connection explained",
+      "body": "Most subwoofers take a **line-level** or **LFE** signal from an RCA cable. REL's signature is the **high-level input**: a cable with a Neutrik Speakon plug on the sub end and three bare wires that clamp onto your amplifier's **speaker terminals**, alongside your speaker cables.\n\nREL's argument, from its own setup guides:\n\n- **Same signal as your speakers.** REL says that with the High Level input, \"your REL is fed the same signal that your main speakers are receiving\", so the sub inherits the tonal balance and timing of your amplifier. REL calls High Level \"always the best option\".\n- **No load on the amp.** REL says your amplifier, integrated amp or receiver \"sees zero drain\" providing the signal.\n- **Receivers count too.** REL notes that even a receiver has a preamp stage \"buried inside\", so the connection still applies.\n- **Low level** is only for setups with no speaker outputs (a TV or computer) or a single REL with monoblock amplifiers.\n- **.1/LFE** is \"only used when connecting your REL to a surround sound system\", and can be used alongside High Level.\n\nThe wiring REL gives for a single sub: **red** to the amplifier's right positive speaker terminal, **yellow** to the left positive, **black** to a ground terminal, then the Speakon plug into the sub. One caution from REL: with a **Class D** amplifier, do not connect the black wire to the black amplifier terminal. Check your amp or receiver's manual for its amplifier class before you wire it.\n\nOn paper, this is a real advantage for stereo music. For movies, the [LFE](/glossary/lfe/) channel carries effects your main speakers never see, which is why REL tells home theater owners to use both.\n\nNew to the LFE channel and bass management? Start with [what is a subwoofer](/what-is-a-subwoofer/)."
+    },
+    {
+      "heading": "3. How do you connect a REL to a home theater receiver? 6 steps from REL",
+      "body": "REL's own guidance for an AV receiver uses **High Level plus .1/LFE**, which it says gives \"something very much like what Dolby wishes you to experience\". The steps, from REL's connection and recommended AVR settings pages:\n\n1. **Connect high-level first.** Clamp red, yellow and black to the receiver's front left and right speaker terminals (black off the black terminal on Class D amps), Speakon into the sub.\n2. **Add LFE.** Run an RCA cable from the receiver's **subwoofer/LFE output** to the REL's **.1/LFE input**. It has its own level control on the sub, so you can balance music and movie bass separately.\n3. **Set the front speakers to Large.** REL says the left and right must be **Large** or **Full Range** or the REL does not receive the bass signal through the high-level cable. Its AVR guide sets center and surrounds to Large too, with speaker [crossover](/glossary/crossover/) points \"as low as it allows\" (**40 Hz** on Denon and Marantz).\n4. **Raise the LFE low-pass** \"as high as you can set it\" (**250 Hz** on Denon and Marantz).\n5. **Choose LFE only** for the subwoofer mode when the high-level cable is connected (\"LFE + Main\" only if you use the LFE cable alone).\n6. **Disconnect the high-level cable before running auto setup.** REL calls this \"critical\" for [room correction](/glossary/room-correction/); reconnect it afterward and set levels with pink noise and an SPL meter.\n\nOne honest caveat: setting small bookshelf speakers to Large sends them bass they cannot play, so this method suits towers or full-range speakers best. With small speakers, a conventional LFE-only hookup with an 80 Hz crossover is simpler. Our [home theater setup guide](/home-theater-setup-guide/) covers the receiver side, and [stereo receiver vs AV receiver](/stereo-receiver-vs-av-receiver/) explains which amp types have speaker terminals for this."
+    },
+    {
+      "heading": "4. Which REL subwoofer line fits your room? Tzero, T/x, Serie S and Serie HT",
+      "body": "REL's current range, from the specs on rel.net (only the T/5x is in our price data):\n\n| REL model | Series | Driver(s) | Amp | -6 dB extension | High-level input | Weight |\n|---|---|---|---|---|---|---|\n| Tzero MKIII | Serie T | 6.5-inch, sealed, down-firing | 100 W Class D | 37 Hz | Yes | 15 lb |\n| [T/5x](/gear/rel-t5x/) | Serie T/x | 8-inch, sealed, down-firing | 125 W Class A/B | 32 Hz | Yes | 31.5 lb |\n| T/7x | Serie T/x | 8-inch active + 10-inch passive radiator | 200 W Class A/B | 30 Hz | Yes | 38.5 lb |\n| T/9x | Serie T/x | 10-inch active + 10-inch passive radiator | 300 W Class A/B | 27 Hz | Yes | 45.5 lb |\n| S/550 | Serie S | 10-inch active + 12-inch passive radiator | 550 W Class D | 19 Hz | Yes (plus LFE XLR) | 68 lb |\n| HT/1205 MKII | Serie HT | 12-inch, closed box, front-firing | 500 W Class D | 22 Hz | Not listed | 43.2 lb |\n\nREL also sells the Classic, Planar, Carbon Special, 212 Black Label and Reference (No.35, No.36) lines, and a **T/9x SE** with a carbon fibre cone.\n\nHow to read it: the **Tzero** is for desktops and very small rooms; the **T/x** line is REL's core music sub, with Class A/B amps REL says it has used in every generation of Serie T since 2006; **Serie S** is the step up in output; and **Serie HT** is REL's home theater line, which swaps the Speakon high-level input for RCA and LFE inputs and uses a larger 12-inch driver. If you want a REL mainly for movies, Serie HT is the line to look at. To compare cabinet sizes with other brands, see our [subwoofer size chart](/subwoofer-size-chart/)."
+    },
+    {
+      "heading": "5. Is a REL subwoofer good for home theater, or mainly for music?",
+      "body": "Mainly music, unless you buy bigger. The maths on the T/5x:\n\n- **Cone area:** (8 / 12)^2 = **0.44x** a 12-inch driver, about **7 dB** less output at the same cone travel.\n- **Room fit:** an 11 x 13 ft room with an 8 ft ceiling is **1,144 cu ft**, about the limit for one T/5x. A typical 14 x 18 ft living room with an 8 ft ceiling is **2,016 cu ft**, which is SVS SB-1000 Pro territory.\n- **Two subs:** two subs together can add up to about **6 dB**, and REL owners often run a pair for stereo bass, but that doubles the cost.\n\nWhat REL does well for movies is integration: the sealed box rolls off gently and owners report tight, quick bass that blends with the main speakers rather than booming. What it does not do is shake a large room with explosions for the money. Our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) ranks every sub on that output-per-dollar test, and [what is an AV receiver](/what-is-an-av-receiver/) explains the LFE output a home theater sub depends on."
+    },
+    {
+      "heading": "6. REL T/5x vs SVS SB-1000 Pro vs Monolith M-10 V2: which is better for the money?",
+      "body": "| | [REL T/5x](/gear/rel-t5x/) | [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) | [Monolith M-10 V2](/gear/monolith-m-10-v2/) |\n|---|---|---|---|\n| Our score | 79 | **84** | 80 |\n| Price band | $700-$900 | $650-$800 | $650-$750 |\n| Driver | 8-inch | 12-inch | 10-inch |\n| Amplifier | 125 W, Class A/B | 325 W RMS, Class D | 500 W RMS, Class D |\n| Enclosure | Sealed, down-firing | Sealed, front-firing | Vented (foam plug for sealed mode) |\n| Rated extension | 32 Hz (-6 dB) | 20-270 Hz (+/-3 dB) | Not in our data |\n| Inputs | Speakon high-level, RCA, LFE | RCA, speaker-level | XLR, RCA |\n| App / EQ | None | SVS app with parametric EQ | None |\n| Output for the money | 66 | **82** | **84** |\n| Warranty | 3 years | 5 years | Not in our data |\n\nFor home theater, the **SVS SB-1000 Pro** wins on paper: a bigger driver, more power, an EQ app and a longer warranty for a lower price band. The **Monolith** gives the most output per dollar of the three. The **REL** wins on finish, compact size and its dedicated high-level input for stereo. Both rival brands are covered on the [SVS](/brands/svs/) and [Monoprice](/brands/monoprice/) brand pages, and [is SVS good](/is-svs-good/) scores every SVS sub the same way."
+    },
+    {
+      "heading": "7. Where should you put a REL subwoofer?",
+      "body": "REL's own placement advice is corner-first: \"When possible, place your REL in a corner behind your main speakers.\" It says corner placement \"produces the most linear, efficient low bass below 40 Hz\", because the sub can use the room's corner-to-corner axis, and that the distance and angle to the wall \"can greatly impact\" how the bass travels. For two or more RELs, REL points owners to the room setup tool on its website.\n\nThat matches general subwoofer advice: start in a corner, then fine-tune by ear or with the subwoofer crawl. Our [subwoofer placement guide](/subwoofer-placement-guide/) walks through the crawl, phase and level, and our [subwoofer size chart](/subwoofer-size-chart/) helps you check that the cabinet fits the spot that sounds best."
+    },
+    {
+      "heading": "8. What warranty and trial does REL offer?",
+      "body": "From REL's own product pages:\n\n| Term | REL | SVS (for comparison) |\n|---|---|---|\n| Warranty | **3-year** parts and labor, on subs sold through rel.net or authorized dealers | 5-year unconditional |\n| Support | Lifetime customer support | - |\n| In-home trial | **60 days**: return for an upgrade or full refund | 45 days |\n| Who qualifies | Subs and accessories bought **directly from REL.net in the US and UK** | US direct orders |\n| Exclusions | Products marked **final sale** | - |\n\nCheck the product page before you order: when we checked in December 2026, rel.net listed several models, including the T/9x, Tzero MKIII and HT/1205 MKII, as **Final Sale**, which REL says the trial excludes. A dealer's own return policy applies when you buy elsewhere, though REL says the warranty covers authorized-dealer purchases too. SVS terms are from [is SVS good](/is-svs-good/)."
+    },
+    {
+      "heading": "9. Who owns REL Acoustics, and where did it start?",
+      "body": "REL Acoustics Ltd. dates itself to **1990**; its homepage traces the brand to Richard Edmund Lord's first design in **Wales**, and its 2025 timeline entry marks \"35 Years of Innovation\". REL's own history page notes a **change of ownership in 2005**, which it says brought \"fresh ideas, more efficient global sourcing of components, Silicon Valley engineering\", but does not name the owners; the same page refers to **CEO Alex Brody**. We found no primary source naming a parent company. REL sells direct through rel.net in the US and UK and through authorized dealers."
+    },
+    {
+      "heading": "10. Where does REL fall short? 5 weak spots",
+      "body": "- **Output per dollar:** the T/5x scores **66** for output for the money, joint 18th of 22. A 12-inch SVS or Monolith in the same price range moves far more air.\n- **No app or room EQ** on the T/5x; SVS includes a parametric EQ app, so with a REL you rely on the receiver's [room correction](/glossary/room-correction/).\n- **Setup is more involved:** the high-level plus LFE method means two cables, speakers set to Large, and unplugging the Speakon cable before auto setup.\n- **Class D caution:** the black ground wire must not go to the black terminal of a Class D amp, which catches people out.\n- **Shorter warranty than SVS:** 3 years against 5, and the 60-day trial only covers direct US and UK orders, not final-sale items.\n\nFor cheaper bass, see the Klipsch R-120SW (78, $300-$400) in our [best budget subwoofer for home theater](/best-budget-subwoofer-for-home-theater/) guide."
+    },
+    {
+      "heading": "11. Who should buy REL, and who should skip it?",
+      "body": "**Buy REL if** you have a stereo amp or a receiver driving good tower speakers, care most about music, have a small room (up to about **1,200 cu ft** for one T/5x), or want a compact, well-finished sub that disappears into the system. Plan on two if your room is bigger.\n\n**Skip REL if** movies come first and your budget is under $1,000: the [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) (84) or [Monolith M-10 V2](/gear/monolith-m-10-v2/) (80) give more output for less. Skip it too if you use a Sonos or Bose soundbar with no subwoofer output; only their own subs pair (see [is Sonos worth it](/is-sonos-worth-it/)). For every option ranked, see our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying a T/5x for a big living room",
+      "body": "One 8-inch sealed sub suits rooms up to about 1,200 cu ft. A 14 x 18 ft room with an 8 ft ceiling is about 2,000 cu ft; buy a 12-inch sub or plan for two RELs."
+    },
+    {
+      "title": "Using only the high-level cable in a home theater",
+      "body": "The LFE channel carries movie effects your main speakers never receive. REL says to use the .1/LFE input any time a REL is in a home theater, alongside the high-level connection."
+    },
+    {
+      "title": "Leaving the front speakers set to Small",
+      "body": "REL says the left and right speakers must be set to Large or Full Range on the receiver, or the sub does not get the bass signal through the high-level cable."
+    },
+    {
+      "title": "Connecting the black wire to a Class D amp",
+      "body": "REL warns not to connect its black ground wire to the black terminal of a Class D amplifier. Check your amp or receiver's amplifier class first."
+    },
+    {
+      "title": "Running room correction with the Speakon cable plugged in",
+      "body": "REL calls it critical to disconnect the high-level cable before running the receiver's auto setup. Reconnect it afterward and set levels by ear or with an SPL meter."
+    },
+    {
+      "title": "Expecting the 60-day trial from a dealer",
+      "body": "The trial applies to subs and accessories bought directly from REL.net in the US and UK, and excludes products marked final sale. Dealers set their own return terms."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is REL a good subwoofer brand?",
+      "a": "Yes, especially for music. The REL T/5x scores 79/100, 7th of the 22 subs we track and above the 76.6 average, with top-tier build (90). Its weak spot is output for the money (66), so SVS gives more movie bass at a similar price."
+    },
+    {
+      "q": "Is REL good for home theater?",
+      "a": "In a small room, yes, connected with both the high-level and LFE inputs as REL recommends. In a large room, an 8-inch T/5x runs out of output; look at REL's 12-inch Serie HT or a 12-inch sub like the SVS SB-1000 Pro."
+    },
+    {
+      "q": "What is a REL high-level connection?",
+      "a": "A Speakon cable whose red, yellow and black wires clamp to your amplifier's speaker terminals, so the sub receives the same signal as your main speakers. REL calls it always the best option and says it puts no load on the amp."
+    },
+    {
+      "q": "Should I use high-level or LFE on a REL?",
+      "a": "Both, in a home theater. REL says to connect high-level to the front speaker terminals for music and the receiver's subwoofer output to the .1/LFE input for movie effects; the LFE input has its own level control."
+    },
+    {
+      "q": "What warranty does REL offer?",
+      "a": "A 3-year parts and labor warranty on subwoofers sold through rel.net or authorized dealers, plus lifetime customer support, according to REL's product pages. SVS offers 5 years."
+    },
+    {
+      "q": "Can I return a REL subwoofer?",
+      "a": "Within 60 days, for an upgrade or full refund, if you bought it directly from REL.net in the US or UK. The offer excludes products marked final sale, which included several models when we checked in December 2026."
+    },
+    {
+      "q": "Is REL better than SVS?",
+      "a": "For build and stereo integration, REL is excellent; for home theater output per dollar, SVS wins on our scores. The SVS SB-1000 Pro scores 84 at $650-$800 against the REL T/5x at 79 and $700-$900."
+    },
+    {
+      "q": "Where is REL from?",
+      "a": "REL Acoustics dates itself to 1990 and traces its first design to Richard Edmund Lord in Wales. Its history page notes new ownership in 2005 and names Alex Brody as CEO."
+    }
+  ],
+  "related": [
+    "best-subwoofer-for-home-theater",
+    "is-svs-good",
+    "subwoofer-size-chart",
+    "subwoofer-placement-guide",
+    "how-much-does-a-subwoofer-cost",
+    "best-budget-subwoofer-for-home-theater"
+  ],
+  "bottomLine": "REL is a good subwoofer brand for music-first systems: the T/5x scores **79/100** (7th of 22, against a 76.6 average) with top-tier build and REL's **high-level** connection, a **3-year** warranty and a **60-day** trial on direct US and UK orders. For home theater, wire it with **high-level plus LFE** as REL recommends, and keep it to rooms up to about 1,200 cu ft. If movie bass per dollar matters most, the [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) (84, $650-$800) is the better buy. See every pick in our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide.",
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "note": "Published. Scores and prices from our product data; REL specs (Tzero MKIII, T/5x, T/7x, T/9x, S/550, HT/1205 MKII), warranty and 60-day trial terms from rel.net product pages; high-level, LFE, AVR settings and placement guidance from REL's Learn & Explore setup articles; history from rel.net (homepage and Our Story), all checked 18 Dec 2026."
+    }
+  ]
+}
