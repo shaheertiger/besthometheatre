@@ -763,14 +763,14 @@
     "cons": [
       "Sub and surrounds cost extra",
       "Streaming ecosystem less mature than Sonos",
-      "Single-input design means sources go through the TV"
+      "Only one HDMI passthrough input, so most sources still go through the TV"
     ],
     "specs": {
       "Channels": "5.1.2",
-      "Atmos/DTS:X": "Dolby Atmos",
+      "Atmos/DTS:X": "Dolby Atmos, DTS:X (onboard decoding)",
       "Subwoofer": "Optional Flexus wireless sub",
       "Surrounds": "Optional Flexus wireless surrounds",
-      "Inputs": "HDMI eARC, Bluetooth",
+      "Inputs": "HDMI eARC, HDMI 2.1 passthrough input, optical, USB-C, Bluetooth",
       "Room correction": "Dirac Live",
       "Streaming": "Wi-Fi, Bluetooth",
       "Wireless": "Wireless sub and surround expansion",
