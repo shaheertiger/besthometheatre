@@ -43,7 +43,7 @@
     },
     {
       "heading": "Sealed vs ported subwoofer: how much bigger is the box?",
-      "body": "SVS sells the same 12-inch driver and 325 W amplifier in two cabinets, so the trade is easy to see:\n\n| | [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) (sealed) | [SVS PB-1000 Pro](/gear/svs-pb-1000-pro/) (ported) |\n|---|---|---|\n| Rated response | 20-270 Hz ±3 dB | 17-260 Hz ±3 dB |\n| Dimensions | 13.5 × 13.0 × 14.8 in | 18.9 × 15.0 × 20.0 in |\n| Weight | 26.0 lb | 42.5 lb |\n| Price band | $650-$800 | $750-$950 |\n\nThe port buys **3 Hz** of deeper rated bass for a cabinet that is about twice the volume and 16.5 lb heavier. The same holds one step up: the sealed SB-2000 Pro (19 Hz, 14.6 × 14.2 × 15.6 in) against the ported PB-2000 Pro (16 Hz, 20.9 × 17.3 × 23.6 in). Sealed fits a living room; ported suits a room built around the screen."
+      "body": "SVS sells the same 12-inch driver and 325 W amplifier in two cabinets, so the trade is easy to see:\n\n| | [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) (sealed) | [SVS PB-1000 Pro](/gear/svs-pb-1000-pro/) (ported) |\n|---|---|---|\n| Rated response | 20-270 Hz ±3 dB | 17-260 Hz ±3 dB |\n| Dimensions | 13.5 × 13.0 × 14.8 in | 18.9 × 15.0 × 20.0 in |\n| Weight | 26.0 lb | 42.5 lb |\n| Price band | $650-$800 | $750-$950 |\n\nThe port buys **3 Hz** of deeper rated bass for a cabinet that is about twice the volume and 16.5 lb heavier. The same holds one step up: the sealed SB-2000 Pro (19 Hz, 14.6 × 14.2 × 15.6 in) against the ported PB-2000 Pro (16 Hz, 20.9 × 17.3 × 23.6 in). Sealed fits a living room; ported suits a room built around the screen. Every SVS sealed and ported pair, from 12 to 17 inches, is in our [SVS subwoofer comparison chart](/svs-subwoofer-comparison-chart/)."
     },
     {
       "heading": "What size subwoofer do you need for your room?",
@@ -108,7 +108,8 @@
     "how-much-does-a-subwoofer-cost",
     "subwoofer-placement-guide",
     "is-svs-good",
-    "speaker-wire-gauge-chart"
+    "speaker-wire-gauge-chart",
+    "svs-subwoofer-comparison-chart"
   ],
   "bottomLine": "In our data **8-inch** subs reach 32-35 Hz, **10-inch** 25-40 Hz, **12-inch** 16-29 Hz and the **13-inch** SVS SB-3000 18 Hz. A 12-inch sub suits most living rooms, but compare the rated ±3 dB figure, the RMS amplifier and the cabinet you can fit, because those split subs of the same size. See our ranked [best subwoofer for home theater](/best-subwoofer-for-home-theater/) picks.",
   "published": "2026-12-13",
