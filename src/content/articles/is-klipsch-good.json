@@ -53,7 +53,7 @@
     },
     {
       "heading": "Why do Klipsch speakers play so loud on a small receiver?",
-      "body": "Every Klipsch home theater speaker puts its tweeter in a **horn** (Klipsch calls it Tractrix). The horn acts like a megaphone, so more of the amplifier's power turns into sound. That shows up as [sensitivity](/glossary/speaker-sensitivity/): how loud a speaker plays from 2.83 volts at one metre.\n\n| Speaker | Sensitivity | Power for the same loudness as the 86 dB Polk ES20 |\n|---|---|---|\n| [Klipsch RP-8000F II](/gear/klipsch-rp-8000f-ii/) | 98 dB | about 1/16 |\n| [Klipsch R-600F](/gear/klipsch-r-600f/) | 96 dB (in-room) | about 1/10 |\n| [Klipsch RP-600M II](/gear/klipsch-rp-600m-ii/) | 94.5 dB (in-room) | about 1/7 |\n| [Klipsch R-50M](/gear/klipsch-r-50m/) | 92 dB (in-room) | about 1/4 |\n| [Polk Signature Elite ES20](/gear/polk-signature-elite-es20/) | 86 dB | baseline |\n\nEvery 3 dB of sensitivity halves the power you need for the same volume, so a 94.5 dB speaker needs about one seventh of the power of an 86 dB one. In practice, a 75-80 W budget receiver such as the [Denon AVR-S770H](/gear/denon-avr-s770h/) drives a Klipsch system to loud movie levels in a normal living room. Note that Klipsch quotes some figures \"in-room\", which reads a little higher than an anechoic rating, so compare like with like."
+      "body": "Every Klipsch home theater speaker puts its tweeter in a **horn** (Klipsch calls it Tractrix). The horn acts like a megaphone, so more of the amplifier's power turns into sound. That shows up as [sensitivity](/glossary/speaker-sensitivity/): how loud a speaker plays from 2.83 volts at one metre.\n\n| Speaker | Sensitivity | Power for the same loudness as the 86 dB Polk ES20 |\n|---|---|---|\n| [Klipsch RP-8000F II](/gear/klipsch-rp-8000f-ii/) | 98 dB | about 1/16 |\n| [Klipsch R-600F](/gear/klipsch-r-600f/) | 96 dB (in-room) | about 1/10 |\n| [Klipsch RP-600M II](/gear/klipsch-rp-600m-ii/) | 94.5 dB (in-room) | about 1/7 |\n| [Klipsch R-50M](/gear/klipsch-r-50m/) | 92 dB (in-room) | about 1/4 |\n| [Polk Signature Elite ES20](/gear/polk-signature-elite-es20/) | 86 dB | baseline |\n\nEvery 3 dB of sensitivity halves the power you need for the same volume, so a 94.5 dB speaker needs about one seventh of the power of an 86 dB one. In practice, a 75-80 W budget receiver such as the [Denon AVR-S770H](/gear/denon-avr-s770h/) drives a Klipsch system to loud movie levels in a normal living room. Note that Klipsch quotes some figures \"in-room\", which reads a little higher than an anechoic rating, so compare like with like. The rating for every Reference, Reference Premiere and Heritage model is listed in our [Klipsch speaker comparison chart](/klipsch-speaker-comparison-chart/)."
     },
     {
       "heading": "Who makes Klipsch, and who owns it now?",
@@ -137,7 +137,8 @@
     "klipsch-home-theater-review",
     "is-polk-audio-good",
     "is-denon-good",
-    "is-svs-good"
+    "is-svs-good",
+    "klipsch-speaker-comparison-chart"
   ],
   "bottomLine": "Klipsch is good, and **Reference Premiere is the line to buy**: the [RP-600M II](/gear/klipsch-rp-600m-ii/), [RP-8000F II](/gear/klipsch-rp-8000f-ii/) and [RP-504C II](/gear/klipsch-rp-504c-ii/) all score 85-86, well above our category averages, and their 94.5-98 dB sensitivity makes any receiver sound bigger. Tame the bright top end with a soft room and toe-in, add a proper sub, and compare the alternatives in our [best home theater speakers](/best-home-theater-speakers/) guide.",
   "published": "2026-12-04",

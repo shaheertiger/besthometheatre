@@ -383,7 +383,7 @@
       }
     ],
     "summary": "A full-size 7.2-channel Marantz rated at 100 W/ch with Audyssey MultEQ XT and HEOS, a good fit for a 5.1.2 system with mid-sensitivity speakers.",
-    "verdict": "The Cinema 60 is a **seven-channel** receiver, so the layout options are 5.1.2 Dolby Atmos or 7.1. What it adds over slimline and budget receivers is power.\n\nMarantz rates it at **100 W/ch (8 Ω, 20 Hz–20 kHz, 0.08% THD, 2 ch driven)**, double the 50 W/ch rating common on slimline models. Doubling power buys **3 dB** of headroom. In a room with 87 dB speakers and a 3 m seat, that moves peak level from about 94.5 dB to about 97.5 dB. Worth having, but remember the test is two channels driven: with seven speakers working at once, the shared supply gives each one less than the label suggests.\n\nAgainst the [Denon AVR-X2800H](/gear/denon-avr-x2800h/), the maths is close: 100 W vs 95 W is about 0.2 dB, and both use Audyssey MultEQ XT [room correction](/glossary/room-correction/). The choice comes down to Marantz's styling and voicing versus the Denon's lower price and dual HDMI outputs.\n\nYou get HEOS, AirPlay 2 and 8K-ready HDMI. What you do not get is a ninth channel: if you want 5.1.4, step up to the [Marantz Cinema 50](/gear/marantz-cinema-50/). For more options, see the [best home theater receiver](/best-home-theater-receiver/) roundup.",
+    "verdict": "The Cinema 60 is a **seven-channel** receiver, so the layout options are 5.1.2 Dolby Atmos or 7.1. What it adds over slimline and budget receivers is power.\n\nMarantz rates it at **100 W/ch (8 Ω, 20 Hz–20 kHz, 0.08% THD, 2 ch driven)**, double the 50 W/ch rating common on slimline models. Doubling power buys **3 dB** of headroom. In a room with 87 dB speakers and a 3 m seat, that moves peak level from about 94.5 dB to about 97.5 dB. Worth having, but remember the test is two channels driven: with seven speakers working at once, the shared supply gives each one less than the label suggests.\n\nAgainst the [Denon AVR-X2800H](/gear/denon-avr-x2800h/), the maths is close: 100 W vs 95 W is about 0.2 dB, and both use Audyssey MultEQ XT [room correction](/glossary/room-correction/). The choice comes down to Marantz's styling and voicing versus the Denon's lower price (both list two HDMI outputs).\n\nYou get HEOS, AirPlay 2 and 8K-ready HDMI. What you do not get is a ninth channel: if you want 5.1.4, step up to the [Marantz Cinema 50](/gear/marantz-cinema-50/). For more options, see the [best home theater receiver](/best-home-theater-receiver/) roundup.",
     "bestFor": "5.1.2 systems where you want Marantz styling with full-size power",
     "skipIf": "You want four height channels or the lowest price for the specs",
     "pros": [
@@ -395,7 +395,7 @@
     "cons": [
       "Seven channels only: no 5.1.4",
       "Costs more than the similar Denon AVR-X2800H",
-      "Basic sub outputs compared with the Cinema 50"
+      "Two sub outputs, against four independent ones on the Cinema 50"
     ],
     "specs": {
       "Channels": "7.2",
@@ -404,7 +404,7 @@
       "Room correction": "Audyssey MultEQ XT",
       "Atmos/DTS:X": "Dolby Atmos and DTS:X, up to 5.1.2",
       "Streaming": "HEOS, AirPlay 2, Bluetooth",
-      "Pre-outs": "2 subwoofer"
+      "Pre-outs": "7.2 multichannel (2 subwoofer)"
     },
     "keySpecs": [
       "Channels",
