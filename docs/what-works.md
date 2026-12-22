@@ -1,6 +1,6 @@
 # What works on besthometheaterreview.com (rules for every new page)
 
-Last updated: 21 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
+Last updated: 22 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
 including the daily-publish skill's priority order.**
 
 ## Why these rules (the evidence)
@@ -166,8 +166,12 @@ Yamaha receiver comparison chart (stereo receivers as a second chart), is a Klip
 Written 21 Dec 2026 (do not repeat): is Marantz good, Marantz receiver comparison chart (stereo models as a second chart), Klipsch speaker
 comparison chart (Reference, RP, Heritage incl. Rebellion, powered Fives/Sevens/Nines), Polk speaker comparison chart (Monitor XT, Signature Elite,
 Reserve, T-Series; RC80i 8 ohm vs 70V as an H2), SVS subwoofer comparison chart (Prime and Ultra Evolution speakers as a second chart).
-From the 21 Dec keyword refresh: wireless HDMI transmitter (~1,950) is a how-to candidate once maker specs are gathered; Hisense AX5140Q/AX700, "what is
+From the 21 Dec keyword refresh: Hisense AX5140Q/AX700, "what is
 arc", throw calculator and TV dimensions belong as H2s/FAQs in existing pages.
+Written 22 Dec 2026 (do not repeat): GE universal remote codes (CL3-CL6; Onn, Samsung TV and projector codes as H2s), RCA universal remote codes
+(4- and 5-digit), wireless HDMI transmitter and receiver (chart + setup), is Emotiva good (vs Outlaw/Monolith as an H2), is the Bose Lifestyle Ultra
+worth it (soundbar, speaker and sub on one page). Next candidates: projector ceiling mount how-to ("ceiling projector" 539; needs lens offsets from
+the makers' manuals), is Ultimea good (329). GE and RCA codes are two pages because the code libraries are separate; do not add one per TV brand.
 
 Next, biggest measured demand first:
 
@@ -229,6 +233,7 @@ Write the date and the numbers next to every change.
 
 | Date | Change |
 |---|---|
+| 2026-12-22 | No rule changed. Judged the 8 Dec link pushes: /best-tower-speakers-for-home-theater/ (4 -> 15 linking articles, now 19) went from 20 impr / 3 clicks / #5 to 62 / 4 / #5 in Bing 30 d; /best-projector-for-home-theater/ (12 -> 15, now 29) went from 6 to 13 search visitors in 30 d and stays the #1 landing. Reading: exact-anchor links came with 3x the impressions but no better position and one more click, on tiny numbers and while the whole site grew (333 -> 1,069 impr), so keep doing them but do not credit them with rankings yet; the other pushes keep their judge dates (25, 26, 28, 31 Dec, 1, 4, 5 Jan). Observed: Bing 1,069 impr / 35 clicks (30 d), 365 / 14 (7 d, CTR 3.8%), best day yet 74 impr (20 Dec); Bing-family search visitors 164 (30 d), 54 (7 d). Page stats unchanged since 21 Dec, so guides keep the 25/26 Dec checkpoints. New sub-format on trial: remote code lookup tables taken from the makers' own code lists. |
 | 2026-11-27 | Created from the portfolio playbook, the site's first Vercel/Bing numbers and the Bing keyword research. |
 | 2026-11-29 | Added the Bing Playbook rules (weekly 3-page fixes, literal match, question H2s, changed-URL IndexNow, no bulk submission, research/bing/ snapshots). |
 | 2026-11-29 | Removed the "Not tested hands-on." disclosure line at the owner's request; the existing disclosure text stays. |
