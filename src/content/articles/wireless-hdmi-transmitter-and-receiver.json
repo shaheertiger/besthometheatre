@@ -1,0 +1,133 @@
+{
+  "slug": "wireless-hdmi-transmitter-and-receiver",
+  "kind": "guide",
+  "title": "Wireless HDMI Transmitter and Receiver: Range, Lag, Setup",
+  "metaDescription": "A wireless HDMI transmitter and receiver sends 1080p or 4K up to 30-600 ft, but 4K kits add 60-250 ms of lag. 8 kits charted, plus setup for projectors.",
+  "h1": "Wireless HDMI Transmitter and Receiver: How They Work",
+  "keyword": "wireless hdmi transmitter and receiver",
+  "keywords": [
+    "wireless hdmi transmitter and receiver",
+    "hdmi wireless transmitter and receiver",
+    "hdmi transmitter and receiver",
+    "wireless hdmi",
+    "wireless hdmi for projector",
+    "wireless hdmi latency",
+    "wireless hdmi 4k",
+    "wireless hdmi through walls",
+    "how to connect a projector wirelessly"
+  ],
+  "hub": "guides",
+  "intro": "**A wireless HDMI transmitter and receiver replaces the cable between a source and a TV or projector: the transmitter plugs into the source, the receiver plugs into the screen, and the makers' stated range runs from 30 to 600 feet.** The number buyers miss is not range. It is **lag**. The older 1080p kits charted here are rated under **1 ms**, while the current 4K kits are rated at **60 to 250 ms**, which is fine for a movie and hopeless for a game.\n\nThe second surprise is sound. Several of these kits pass **stereo only**, so a surround system hung off the far end gets two channels. This guide charts eight kits from IOGEAR's and BenQ's own spec pages (read 22 December 2026), then covers setup, projectors, walls, gaming, surround sound and when a cable is still the better buy. It is a spec-sheet guide, not a bench test.",
+  "quickAnswer": "**Movies and TV to a projector in the same room:** a 4K60 kit such as the IOGEAR GW4K60KIT (80-140 ms, 164 ft line of sight) works, as long as your sound system sits at the source end. **Gaming:** use a cable; 80 ms is about five frames behind at 60 Hz. **Laptop or phone only:** a USB-C kit or a casting dongle is simpler. **Through walls:** choose a 5 GHz kit, never a 60 GHz one, and expect less than the stated range. **Surround sound:** check the spec sheet for \"PCM stereo\" before you buy, and put the [receiver](/best-home-theater-receiver/) next to the source.",
+  "sections": [
+    {
+      "heading": "1. Wireless HDMI transmitter and receiver chart: 8 kits compared",
+      "body": "| Kit | Best picture over the air | Stated lag | Stated range | Radio | Sound | Status |\n|---|---|---|---|---|---|---|\n| IOGEAR GW4K60KIT | 4K at 60 Hz | 80-140 ms | 164 ft, line of sight | 5 GHz | Not stated | Current |\n| IOGEAR GW4KHDCKIT (USB-C source) | 4K at 60 Hz | 100-250 ms | 65 ft, line of sight | 5 GHz | Not stated | Current |\n| IOGEAR GWLRSSKIT4K | 4K at 30 Hz | About 70 ms | 600 ft, one receiver | 5 GHz | PCM stereo | Current |\n| IOGEAR GWAVR4K (casting dongle) | 4K at 30 Hz | 60-100 ms | 30 ft, same room | 2.4/5 GHz | 2-channel AAC | Current |\n| IOGEAR GWKIT4K | 4K at 30 Hz | Not stated | 100 ft | 5 GHz | 2-channel AAC | End of life |\n| IOGEAR GW4K30GH60 | 4K at 30 Hz, uncompressed | \"Near-zero\" | 50 ft, same room only | 60 GHz | LPCM stereo in the spec table | End of life |\n| IOGEAR GWHD11 | 1080p | Under 1 ms | 30 ft, line of sight | 5 GHz | Dolby Digital, DTS | End of life |\n| BenQ WDP02 | 1080p, uncompressed | Under 1 ms | 100 ft, line of sight | 5 GHz | Dolby Digital (AC3), DTS | Projector accessory; check stock |\n\nEvery figure is the maker's own, and \"end of life\" is IOGEAR's wording on its product pages.\n\nRead the chart in pairs and the trade is clear. **The low-lag kits stop at 1080p; the 4K60 kits compress the picture and pay for it in delay.** None of the eight does 4K at 60 Hz, under 1 ms and with surround sound. If a listing promises all three, ask for the spec sheet."
+    },
+    {
+      "heading": "2. How does a wireless HDMI transmitter and receiver work?",
+      "body": "The transmitter acts like a screen to your source. It takes the HDMI signal, turns it into radio, and the receiver turns it back into HDMI for the TV or projector. The kits make their own private link, so **you do not need home Wi-Fi**.\n\nThere are two ways to do it:\n\n- **Uncompressed.** The kit sends every pixel as it arrives. Lag is close to zero, but the data rate limits it to 1080p, or to 4K at 30 Hz on a 60 GHz radio in one room.\n- **Compressed.** The kit encodes the video, sends a much smaller stream and decodes it at the far end. That is how 4K at 60 Hz fits on 5 GHz. Encoding and decoding take time, and that time is the lag.\n\nFor scale, HDMI needs a cable rated for **18 Gbps** to carry 4K60 HDR, which is why our [HDMI port not working](/hdmi-port-not-working/) guide suggests a certified Premium High Speed cable. A 5 GHz home radio link cannot carry that raw, so something has to be squeezed."
+    },
+    {
+      "heading": "3. How do you set up wireless HDMI?",
+      "body": "1. **Test the source with a cable first.** If it fails on a cable, wireless will not save it.\n2. Plug the **transmitter** into the HDMI output of the source (or the USB-C port, on a USB-C kit).\n3. Plug the **receiver** into an HDMI input on the TV or projector.\n4. Power both ends. Use the supplied adapters; a TV's USB port may not give enough current.\n5. Switch the screen to that HDMI input and wait for the link. Most kits come paired from the factory.\n6. Set the source to a resolution the kit supports. On a 30 Hz kit, choose 4K at 24 or 30 Hz, or 1080p at 60 Hz.\n7. Place both ends high, in view of each other, and away from metal shelves.\n8. Fix lip sync last (section 7).\n\n**Black screen on streaming apps?** Look at **HDCP**, the copy protection on HDMI. The GWLRSSKIT4K lists HDCP 1.4, while the GW4KHDCKIT and GW4K30GH60 list HDCP 2.2, the version that protected 4K sources normally ask for. With an HDCP 1.4 kit, expect protected 4K to fall back to 1080p or fail."
+    },
+    {
+      "heading": "4. Is wireless HDMI good for a projector?",
+      "body": "It is the best reason to buy one. A ceiling projector often sits 12 to 20 feet from the gear, and running a cable through a finished ceiling costs time and drywall.\n\nMatch the kit to the projector:\n\n- **1080p projector:** you do not need a 4K kit. A 1080p link is a full match, and those kits have the lowest lag.\n- **4K projector for films:** 4K at 30 Hz is enough for movies, which run at 24 frames per second. It is not enough for sport or menus at 60.\n- **4K projector for everything:** choose a 4K60 kit and accept the lag.\n\nYou still need **power at the projector** for the receiver box; a projector with a powered USB port may do it if the port meets the kit's rating (the IOGEAR receivers above want between 0.5 A and 2 A at 5 V, or a 12 V adapter).\n\nUse our [projector throw distance chart](/projector-throw-distance-chart/) to fix the mounting spot first, then measure the gap the link has to cover. Projectors we rank are in the [best projector for home theater](/best-projector-for-home-theater/) guide.\n\n**You may not need a kit at all.** Many projectors run streaming apps or accept casting. For a laptop, start with the built-in wireless options in [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/); on Epson, that includes [Epson iProjection](/how-to-use-epson-iprojection/)."
+    },
+    {
+      "heading": "5. Does wireless HDMI work through walls?",
+      "body": "Sometimes, and the radio band decides it.\n\n| Radio | Through a wall? | Why |\n|---|---|---|\n| 60 GHz | No | IOGEAR says its 60 GHz kit is line of sight only and \"will not go through walls or any obstructions\" |\n| 5 GHz | Often, at reduced range | BenQ says its WDP02 streams through cabinet doors and from one room to the next |\n| 2.4 GHz | Yes, but slow and crowded | Used by casting dongles; shares space with Wi-Fi and Bluetooth |\n\nStated ranges are for **open line of sight** in good conditions. Brick, foil-backed insulation, mirrors and metal ducts take the most. A sensible plan is to buy for at least double the distance you need when one interior wall is in the way, and to keep the box so you can return it.\n\nExtra receivers also cost range. IOGEAR says each added receiver on the GWLRSSKIT4K halves it, from about 600 feet with one to about **75 feet with four**."
+    },
+    {
+      "heading": "6. How much lag does wireless HDMI add, and can you game on it?",
+      "body": "At 60 frames per second each frame lasts **16.7 ms**. Divide the kit's lag by that and you get frames behind:\n\n| Kit type | Stated lag | Frames behind at 60 Hz | With a 16 ms projector |\n|---|---|---|---|\n| 1080p uncompressed (GWHD11, WDP02) | Under 1 ms | Less than 0.1 | About 17 ms |\n| Long-range 4K30 (GWLRSSKIT4K) | About 70 ms | 4 | About 86 ms |\n| 4K60 (GW4K60KIT) | 80-140 ms | 5 to 8 | About 96-156 ms |\n| USB-C 4K60 (GW4KHDCKIT) | 100-250 ms | 6 to 15 | About 116-266 ms |\n\nThe last column adds the lag of a fast home projector; BenQ rates the [TK710](/gear/benq-tk710/) at 16 ms for 4K60 and Optoma quotes about the same for the [UHD38x](/gear/optoma-uhd38x/).\n\nSo a 4K kit undoes the reason you bought a gaming projector. **For consoles, run a cable**, or use an under-1 ms 1080p kit and set the console to 1080p. Turn-based games and media menus are fine on any of them, though the pointer will feel loose."
+    },
+    {
+      "heading": "7. Does wireless HDMI carry Dolby Atmos or surround sound?",
+      "body": "Do not assume so. The spec tables say **PCM stereo, LPCM stereo or 2-channel AAC** for four of the IOGEAR kits, and nothing at all for two. Only the two 1080p kits list Dolby Digital and DTS, and none lists Dolby Atmos or an [ARC/eARC](/what-is-hdmi-arc/) return channel. (The GW4K30GH60's feature text mentions Dolby TrueHD and DTS-HD while its spec table says stereo; we go with the table.)\n\nThe fix is layout, not a better kit:\n\n1. Put the **AV receiver or soundbar at the source end**, wired to the player or console.\n2. Send only the **picture** over the wireless link, from the receiver's HDMI output to the transmitter.\n3. Speakers stay wired to the receiver, so sound is full quality and never leaves the rack.\n4. The picture now arrives late, so raise the **audio delay or lip sync** setting on the receiver until mouths match. Start near the kit's stated lag, for example 80 to 140 ms.\n\nThat also avoids the return-channel problem: a soundbar on a projector's ARC port cannot send anything back through a one-way link. New to receivers? Start with [what is an AV receiver](/what-is-an-av-receiver/)."
+    },
+    {
+      "heading": "8. What causes wireless HDMI dropouts, and how do you fix them?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Picture freezes or breaks into blocks | Weak link or busy channel | Raise both ends, clear the path, change the kit's channel |\n| Fine by day, bad in the evening | Neighbors' Wi-Fi on the same band | Move your router to a higher 5 GHz channel |\n| Black screen on Netflix or a 4K disc | HDCP mismatch | Drop to 1080p, or use a kit that lists HDCP 2.2 |\n| \"No signal\" at the screen | Wrong input, or resolution too high | Check the input; set the source to 1080p at 60 Hz |\n| Drops when people walk past | 60 GHz link blocked | Mount both ends above head height |\n| Receiver box restarts | Not enough USB power | Use the supplied adapter |\n| Sound but no picture, or the reverse | Handshake failed | Power off all three devices, then start screen, kit, source in order |\n\nThe channel tip is worth a minute. IOGEAR's 4K60 kits use **5.18 to 5.24 GHz**, which is the same air as Wi-Fi channels **36 to 48**. Setting your router to 149 or above gets it out of the way."
+    },
+    {
+      "heading": "9. Wireless HDMI vs HDMI cable vs casting: which should you use?",
+      "body": "| | Wireless HDMI kit | Long HDMI cable | Casting or built-in apps |\n|---|---|---|---|\n| Picture | 1080p, or compressed 4K | Full 4K HDR | Depends on the app and Wi-Fi |\n| Lag | Under 1 ms to 250 ms | None worth counting | Not for games |\n| Sound | Often stereo | Full Atmos and DTS:X | App dependent |\n| Works with a console or disc player | Yes | Yes | No |\n| Install effort | Minutes | A cable run, maybe through a wall | None |\n| Best for | Renters, finished ceilings, one-off events | Gaming and a permanent theater | Streaming only |\n\nFor a permanent room, **the cable wins**. Past about 25 feet use an active or fiber HDMI cable. If a wall or ceiling is open for any other job, pull one then, even if you go wireless for now.\n\nDo not mix this up with **wireless speakers**. A kit here moves the picture; sending sound to the back of the room without speaker wire is a separate product, covered in [best wireless home theater system](/best-wireless-home-theater-system/) and [best wireless speakers for home theater](/best-wireless-speakers-for-home-theater/)."
+    },
+    {
+      "heading": "10. What should you check before you buy a wireless HDMI kit?",
+      "body": "Run through this list on the maker's spec page, not the store listing:\n\n1. **Lag in milliseconds.** \"Low latency\" or \"near-zero\" with no number tells you nothing.\n2. **Resolution and refresh rate over the air.** Some kits quote 4K60 only for the wired pass-through port; the GWLRSSKIT4K is 4K60 on its local port and 4K30 through the air.\n3. **Audio line.** Look for Dolby Digital or DTS, or plan the layout in section 7.\n4. **HDCP version.** You want 2.2 for protected 4K.\n5. **Radio band.** 5 GHz for walls, 60 GHz for one clear room.\n6. **Connector.** The GW4KHDCKIT transmitter is USB-C and needs a port with DisplayPort Alt Mode; a Blu-ray player cannot use it.\n7. **Status.** Three of the seven IOGEAR kits we checked are marked end of life but still turn up for sale.\n8. **HDR.** None of the spec tables we read promises HDR over the air. If HDR matters to you, use a cable."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying on range alone",
+      "body": "A 600-foot kit can still be 4K30 with stereo sound. Check lag, refresh rate and audio before distance."
+    },
+    {
+      "title": "Putting the soundbar on the far end",
+      "body": "Most 4K kits send stereo and none here lists ARC. Keep the sound system wired at the source and send only the picture."
+    },
+    {
+      "title": "Gaming over a 4K wireless link",
+      "body": "80-140 ms is five to eight frames behind at 60 Hz. Use a cable or an under-1 ms 1080p kit."
+    },
+    {
+      "title": "Expecting a 60 GHz kit to pass a wall",
+      "body": "The maker says it will not go through any obstruction. Use 5 GHz if anything solid is in the way."
+    },
+    {
+      "title": "Forgetting power at the projector",
+      "body": "The receiver box needs its own supply. Plan an outlet, or check that the USB port meets the rating."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does wireless HDMI really work?",
+      "a": "Yes, for movies, TV and presentations within the stated range. The limits are lag of 60-250 ms on current 4K kits, stereo-only sound on many of them, and shorter range through walls."
+    },
+    {
+      "q": "Is there a wireless HDMI transmitter with no lag?",
+      "a": "The closest are uncompressed 1080p kits rated under 1 ms, such as the BenQ WDP02 and the now end-of-life IOGEAR GWHD11. The 4K60 kits we charted start at 80 ms."
+    },
+    {
+      "q": "Can wireless HDMI do 4K at 60 Hz?",
+      "a": "Yes. The IOGEAR GW4K60KIT and GW4KHDCKIT are both rated for 3840 x 2160 at 60 Hz, using compression that adds 80-250 ms of lag."
+    },
+    {
+      "q": "Do I need Wi-Fi for wireless HDMI?",
+      "a": "No. The transmitter and receiver make their own link. A busy 5 GHz Wi-Fi network nearby can still interfere with it."
+    },
+    {
+      "q": "How far can wireless HDMI reach?",
+      "a": "Makers state 30 to 600 feet with a clear line of sight. Walls cut that, and 60 GHz kits only work inside one room."
+    },
+    {
+      "q": "Can I use wireless HDMI with a soundbar?",
+      "a": "Yes, if the soundbar is wired at the source end. The kits charted here list no ARC or eARC, so a soundbar plugged into the far screen will not get sound back through the link."
+    },
+    {
+      "q": "Is wireless HDMI the same as screen mirroring?",
+      "a": "No. Mirroring sends your phone or laptop screen over Wi-Fi to an app or dongle. A wireless HDMI kit works with anything that has an HDMI output, including disc players and consoles."
+    }
+  ],
+  "related": [
+    "best-projector-for-home-theater",
+    "how-to-connect-projector-to-laptop",
+    "projector-throw-distance-chart",
+    "what-is-hdmi-arc",
+    "hdmi-port-not-working",
+    "best-wireless-home-theater-system"
+  ],
+  "bottomLine": "A wireless HDMI transmitter and receiver is a good answer to one problem: getting a movie picture to a projector or TV you cannot easily wire. Keep the sound system at the source, pick 5 GHz if there is a wall, and read the lag figure before the range. For gaming, HDR or a permanent theater, run a cable. Then choose the screen end from our [best projector for home theater](/best-projector-for-home-theater/) guide.",
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "note": "Published. Specs from the iogear.com product pages for GW4K60KIT, GW4KHDCKIT, GWLRSSKIT4K, GWAVR4K, GWKIT4K, GW4K30GH60 and GWHD11, and the benq.eu page for the WDP02 Wireless FHD Kit, all read 22 December 2026. Projector lag figures are the BenQ and Optoma specs in our product data. Frame and range arithmetic is ours. No kit is scored on this site."
+    }
+  ],
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+}
