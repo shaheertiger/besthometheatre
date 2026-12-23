@@ -1,0 +1,133 @@
+{
+  "slug": "dolby-atmos-for-pc",
+  "title": "Dolby Atmos for PC: Setup in 7 Steps, Free vs Paid, Fixes",
+  "metaDescription": "Dolby Atmos for PC takes 7 steps and is free over HDMI to an Atmos receiver, soundbar or TV. Only the headphone version is paid. Fixes for a missing option.",
+  "h1": "Dolby Atmos for PC: How to Set It Up on Windows",
+  "keyword": "dolby atmos for pc",
+  "keywords": [
+    "dolby atmos for pc",
+    "dolby atmos app",
+    "dolby atmos windows 11",
+    "dolby access",
+    "dolby atmos for home theater windows",
+    "dolby atmos for home theater not showing",
+    "dolby atmos test",
+    "microsoft audio home theater effects",
+    "pc to receiver dolby atmos"
+  ],
+  "intro": "**Dolby Atmos for PC comes in two versions, and most people set up the wrong one. \"Dolby Atmos for home theater\" is free and sends sound over HDMI to an Atmos receiver, soundbar or TV. \"Dolby Atmos for Headphones\" is the paid one.** Both are switched on through the same free Dolby Access app.\n\nThe usual complaint is that the home theater option is missing. That is rarely a fault in Windows. Microsoft's moderators say it appears only when Windows detects an HDMI device that **reports Atmos support**. This guide uses Microsoft's and Netflix's own help pages, read 23 December 2026, plus answers from Microsoft staff and moderators on Microsoft Q&A. We say where a tip comes from an owner instead.",
+  "quickAnswer": "**1.** Connect the PC by **HDMI** to an Atmos receiver, soundbar or TV. **2.** Install **Dolby Access** from the Microsoft Store. **3.** In **Settings > System > Sound**, pick the HDMI device as output. **4.** Open its properties and set **Spatial sound** to **Dolby Atmos for home theater**. **5.** Play a title with Atmos and check that the receiver or soundbar shows **Dolby Atmos**. No such option? The device or the path is not reporting Atmos: use HDMI, not optical, and plug the PC **straight into the receiver or soundbar** instead of the TV.",
+  "sections": [
+    {
+      "heading": "1. Dolby Atmos for PC: home theater vs headphones vs Windows Sonic",
+      "body": "| Option in Windows | Where the sound goes | Cost | Needs |\n|---|---|---|---|\n| **Dolby Atmos for home theater** | Receiver, soundbar or TV | Free | HDMI and a device that reports Atmos |\n| **Dolby Atmos for Headphones** | Any headphones | Paid, through Dolby Access | Nothing special |\n| **Windows Sonic for Headphones** | Any headphones | Free, built in | Nothing special |\n| **DTS Sound Unbound** | Headphones or a DTS:X system | Free app; check the Store for what is paid | DTS:X hardware for speakers |\n\nMicrosoft's launch post for the feature says you can use an Atmos home theater system, soundbar or TV \"for free\". The headphone version is the one with a price, which the Microsoft Store shows inside the app.\n\n**So a receiver owner should not have to pay.** If the app asks for money, you are on the headphones page."
+    },
+    {
+      "heading": "2. How do you set up Dolby Atmos on a Windows PC? 7 steps",
+      "body": "1. **Connect HDMI.** Best path: PC graphics card to a **receiver or soundbar HDMI input**, then that device's output to the TV.\n2. **Turn everything on**, and set the receiver to that input. Windows reads the device while it is awake.\n3. **Install Dolby Access** from the Microsoft Store.\n4. **Choose the output.** Go to **Start > Settings > System > Sound** and select the HDMI device under Output.\n5. **Open the device's properties** and find **Spatial sound**.\n6. **Pick \"Dolby Atmos for home theater\"** and select Apply if Windows shows it. Then open Dolby Access and finish any setup it asks for on the same device.\n7. **Play something with Atmos** and read the display on the receiver or the soundbar app.\n\nUpdate Windows and the graphics driver first. HDMI audio comes from the graphics driver, so an old one can hide formats your receiver supports."
+    },
+    {
+      "heading": "3. Why is \"Dolby Atmos for home theater\" not showing in Windows?",
+      "body": "Because Windows does not see an Atmos device at the end of the cable. A Microsoft Q&A moderator puts it this way: the option shows only when Windows detects an output that \"explicitly advertises Dolby Atmos capability at the hardware level\".\n\n| Cause | How to tell | Fix |\n|---|---|---|\n| Connected by optical | Cable is square-ended, not HDMI | Switch to HDMI; the moderator says optical does not support Atmos |\n| Analog speakers on the sound card | Output is named Realtek | No fix; use Atmos for Headphones or a receiver |\n| Soundbar or receiver is 5.1 only | No Atmos logo on it | Use normal 5.1 output (section 5) |\n| Path runs through the TV | PC > TV > soundbar by ARC | Plug the PC into the soundbar or receiver |\n| Option flashes up, then vanishes | Happens after the TV and soundbar connect | Same fix; the TV is passing on fewer formats |\n| Wrong output selected | TV speakers or monitor chosen | Pick the receiver in Sound settings |\n| Old driver | Formats missing after an update | Install the current NVIDIA, AMD or Intel driver |\n\nSome owners get around a stubborn TV by editing the display's data with a third-party tool. One reported success with it in a 2026 thread, and the moderator called it a workaround that **does not fully copy a real Atmos connection**. Try the cable route first."
+    },
+    {
+      "heading": "4. Should the PC plug into the TV or the receiver?",
+      "body": "**The receiver or soundbar, if it has an HDMI input.**\n\n| Path | Atmos? | Watch for |\n|---|---|---|\n| PC > Atmos receiver > TV | Yes, best | The receiver must pass your video mode |\n| PC > Atmos soundbar with HDMI in > TV | Yes | Many bars have no spare input |\n| PC > TV > eARC > soundbar | Often | The TV must report and pass Atmos |\n| PC > TV > ARC > soundbar | Streaming Atmos only | No lossless formats |\n| PC > optical > anything | No | 5.1 at most |\n\n**Gamers have one conflict.** A receiver or bar may not pass 4K at 120 Hz or variable refresh. In that case run **two cables**: one from the graphics card to the TV or monitor for the picture, a second to the receiver for sound. Windows then treats the receiver as an extra display, which you can park at a low resolution.\n\nARC and eARC limits are charted in [what is HDMI ARC](/what-is-hdmi-arc/). Receivers with the most modern inputs are in [best home theater receiver](/best-home-theater-receiver/)."
+    },
+    {
+      "heading": "5. Can you use Dolby Atmos on a PC with 5.1 speakers?",
+      "body": "Not the home theater version, unless the 5.1 system itself reports Atmos. A Microsoft support specialist gave that answer about a Sony HT-S20R: it is a 5.1 system with Dolby Digital, so the option normally stays hidden.\n\nWhat you can do instead:\n\n1. Open the classic sound panel (**Windows + R**, then **mmsys.cpl**).\n2. Select the device, choose **Configure**, and set **5.1 Surround**.\n3. Tick the speakers you own and finish.\n\nGames and films with a 5.1 track then use every speaker. Stereo music still plays from two unless the receiver upmixes it. Check each channel with our [surround sound test](/how-to-test-surround-sound-speakers/).\n\nTo get height sound you need more hardware: a receiver with Atmos decoding and at least two height speakers. The [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/) shows where they go."
+    },
+    {
+      "heading": "6. How do you test Dolby Atmos on a PC?",
+      "body": "Do not trust the Windows setting alone. It proves the option is on, not that Atmos is arriving.\n\n1. **Play a demo inside Dolby Access**, or a film you know has Atmos.\n2. **Read the display** on the receiver, or the format line in the soundbar's app.\n3. Compare it with this table.\n\n| Display says | Meaning |\n|---|---|\n| Dolby Atmos | Working |\n| Dolby Digital Plus or TrueHD | Surround arrives, but not Atmos; check the title |\n| Multichannel PCM 5.1 or 7.1 | Windows is sending plain channels; check spatial sound |\n| PCM 2.0 | Stereo; wrong output or a stereo source |\n\n**One thing surprises people:** with home theater mode on, the display can say Atmos all the time, even for a stereo video. Windows is wrapping the sound, and the source is still stereo. Judge with a title you know, not the desktop."
+    },
+    {
+      "heading": "7. Does Netflix play Dolby Atmos on a PC?",
+      "body": "Yes. Netflix's help page says select shows and films play in Atmos on **Atmos-capable Windows computers**, using the **Edge browser or the Netflix app for Windows**. Chrome and Firefox are not on that line.\n\nNetflix's surround help also tells you to install Dolby Access and pick a Dolby option in the Windows sound settings, so do section 2 first.\n\nThen check:\n\n- the title shows an **Atmos badge** on its page\n- your plan includes it; Netflix ties Atmos to its top plan\n- Edge and Windows are up to date\n\nMicrosoft's support staff add that browser playback is more limited than an app on a TV. If Atmos is only for films, the app built into your TV or a streaming box is the simpler route, with the soundbar on eARC."
+    },
+    {
+      "heading": "8. Is Dolby Atmos good for PC games?",
+      "body": "It helps most in games with their own Atmos mix. Those send each sound with a position, and the receiver places it, overhead included. Look for a Dolby Atmos setting in the game's audio menu.\n\n- **Game has Atmos:** turn on home theater mode in Windows, then Atmos in the game.\n- **Game has 5.1 or 7.1 only:** you get those channels. The receiver can add height by upmixing.\n- **Competitive shooters:** headphones usually give clearer left-right cues than a room full of speakers. Try Windows Sonic, which is free, before you buy Atmos for Headphones.\n\nIf sound lags the picture, turn on the game mode of the soundbar or receiver and avoid sending audio through the TV."
+    },
+    {
+      "heading": "9. What hardware do you need for Atmos from a PC?",
+      "body": "| Part | Minimum | Better |\n|---|---|---|\n| PC | Windows 10 or 11 with HDMI out | Graphics card with a spare HDMI port |\n| Cable | HDMI, certified High Speed | Ultra High Speed for 4K at 120 Hz |\n| Sound system | Soundbar that decodes Atmos | Receiver with 5.1.2 speakers or more |\n| Example, soundbar | [Hisense AX5120G](/gear/hisense-ax5120g/), 5.1.2 | [Sonos Arc Ultra](/gear/sonos-arc-ultra/), 9.1.4 |\n| Example, receiver | [Denon AVR-S770H](/gear/denon-avr-s770h/) | [Denon AVR-X3800H](/gear/denon-avr-x3800h/) |\n\nCheck for an **HDMI input** before you buy a soundbar for a PC. The Sonos Arc Ultra has only one HDMI port, for the TV, so a PC has to reach it through the TV and eARC. A receiver has several inputs and avoids the whole problem.\n\nA laptop with USB-C needs a USB-C to HDMI adapter that carries audio. Systems we rank are in [best Dolby Atmos home theater system](/best-dolby-atmos-home-theater-system/)."
+    },
+    {
+      "heading": "10. How do you turn Dolby Atmos off, and when should you?",
+      "body": "Go back to the same **Spatial sound** menu and choose **Off**.\n\nTurn it off when:\n\n- **music sounds thin or echoey**; stereo tracks are often better untouched\n- **the receiver should do the decoding** of a film from a player app that sends the original track (bitstream)\n- **there is a short dropout** each time a sound starts, as the receiver switches format\n- **you are finding a fault**; plain stereo tells you whether the cable and speakers work\n\nTurning off Windows spatial sound does not remove Atmos from your receiver. A disc player or streaming box on another input keeps working as before."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Paying for the headphone version to use a soundbar",
+      "body": "The home theater version is the free one. The paid license does nothing for a receiver."
+    },
+    {
+      "title": "Using optical",
+      "body": "Microsoft's moderator says the option will not appear over optical. Use HDMI."
+    },
+    {
+      "title": "Setting spatial sound on the wrong output",
+      "body": "Each device has its own setting. Select the receiver first, then open its properties."
+    },
+    {
+      "title": "Expecting height sound from a 2-channel clip",
+      "body": "Atmos needs an Atmos source. Most web video is stereo."
+    },
+    {
+      "title": "Buying a soundbar with no HDMI input for a PC",
+      "body": "The sound then depends on what the TV passes on."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Dolby Atmos free on PC?",
+      "a": "For a home theater system, soundbar or TV over HDMI, yes. Dolby Atmos for Headphones is a paid add-on in the Dolby Access app; the Microsoft Store shows the current price and any trial."
+    },
+    {
+      "q": "What is the Dolby Atmos app for Windows called?",
+      "a": "Dolby Access. It is a free download in the Microsoft Store and sets up both the home theater and the headphone version."
+    },
+    {
+      "q": "Does Dolby Atmos work over DisplayPort?",
+      "a": "The home theater option is built around HDMI audio devices, and receivers and soundbars use HDMI. Use an HDMI port on the graphics card."
+    },
+    {
+      "q": "Can a Mac send Dolby Atmos to a receiver?",
+      "a": "This guide covers Windows only. Support on a Mac depends on the app and the macOS version, so check Apple's help page for yours."
+    },
+    {
+      "q": "Does Windows 10 support Dolby Atmos?",
+      "a": "Yes. Microsoft introduced it with a Windows 10 update in 2017. The menus differ slightly from Windows 11."
+    },
+    {
+      "q": "Why does my receiver say PCM instead of Atmos?",
+      "a": "Windows is decoding the sound or the source is not Atmos. Turn on Dolby Atmos for home theater for that output and try a title you know has an Atmos track."
+    },
+    {
+      "q": "Is Windows Sonic as good as Dolby Atmos for headphones?",
+      "a": "It is free and does the same basic job, so try it first. Which one sounds better is personal, and Dolby has offered a trial."
+    }
+  ],
+  "related": [
+    "best-dolby-atmos-home-theater-system",
+    "dolby-atmos-speaker-layout-chart",
+    "what-is-hdmi-arc",
+    "how-to-test-surround-sound-speakers",
+    "best-home-theater-receiver",
+    "soundbar-no-sound-hdmi-arc-earc"
+  ],
+  "bottomLine": "Getting Dolby Atmos from a PC is mostly about the cable. Go HDMI, straight into a receiver or soundbar that decodes Atmos, install the free Dolby Access app and set spatial sound on that output. If the option stays hidden, the device is not reporting Atmos, and no setting will change that. When you are ready for real height speakers, start with our [best Dolby Atmos home theater system](/best-dolby-atmos-home-theater-system/) guide.",
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "note": "Published. Setup path from Microsoft Support (How to turn on spatial sound in Windows); free home theater use and the paid headphone version from Microsoft's Windows Experience Blog post of 13 November 2017; detection rules, optical and ARC limits from Microsoft Q&A answers by Microsoft moderators and support staff (2024-2026); Netflix playback from help.netflix.com, all read 23 December 2026. Product details are from our own data."
+    }
+  ],
+  "kind": "guide",
+  "hub": "guides",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+}

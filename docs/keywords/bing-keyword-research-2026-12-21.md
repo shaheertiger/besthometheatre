@@ -20,7 +20,7 @@ DuckDuckGo, Yahoo, Ecosia). 3,336 raw rows, 2,913 unique; 639 on-topic after rem
 | what is arc 410 / what does arc stand for 321 / what is an arc 252 | ~980 | Concept | belongs in `/what-is-hdmi-arc/` as FAQ wording |
 | projector central throw calculator 416 / projector calculator 254 | 670 | Chart | belongs in `/projector-throw-distance-chart/` |
 | tv dimensions 504 / tv size calculator 233 / 50 tv dimensions 199 | ~940 | Chart | belongs in `/tv-size-chart/` |
-| hsu 212 / rsl 209 / rythmik 205 subwoofer | ~630 | Brand trust (later) | candidate "subwoofer brands" page once product data covers them |
+| hsu 212 / rsl 209 / rythmik 205 subwoofer | ~630 | Brand trust (later) | `/hsu-rsl-rythmik-subwoofer-comparison-chart/` (23 Dec) |
 
 Still the biggest on-topic terms (already covered): bose 45,127, atmos 41,804, connect to a projector or pc 20,560,
 video projector 15,785, speaker test 12,627, sonos app 10,902, sonos black friday 2026 3,307 (season ending).

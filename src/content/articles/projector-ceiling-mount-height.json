@@ -1,0 +1,133 @@
+{
+  "slug": "projector-ceiling-mount-height",
+  "title": "Projector Ceiling Mount: Drop Height, Offset and Screws Chart",
+  "metaDescription": "A projector ceiling mount puts the lens 0-15% of the picture height above the top of the screen. Charts for drop length, throw distance and M4 screws.",
+  "h1": "Projector Ceiling Mount: How High, How Far, Which Screws",
+  "keyword": "projector ceiling mount",
+  "keywords": [
+    "projector ceiling mount",
+    "ceiling projector",
+    "projector ceiling mount height",
+    "how to mount a projector on the ceiling",
+    "how far should a projector be from the ceiling",
+    "projector mount drop length",
+    "projector lens offset chart",
+    "projector mount screw size",
+    "ceiling mount projector distance"
+  ],
+  "intro": "**A projector ceiling mount has to hit two numbers: the throw distance back from the screen, and a lens height set by the projector's offset, usually 0 to 15% of the picture height above the top of the image.** Buyers pick a mount by length first. That is backwards. The projector's offset decides the drop, and the mount only has to match it.\n\nOn an 8-foot ceiling the sum can come out impossible: a 120-inch picture that starts 6 inches below the ceiling leaves about **3 inches** for a lens with a 5% offset, less than the projector body and the air gap it needs. This guide gives the offset chart, the drop chart, the throw distances and the steps. The figures come from the BenQ, Epson, Optoma and ViewSonic pages and guides listed at the end (read 23 December 2026), and the arithmetic is ours. We have not installed these projectors.",
+  "quickAnswer": "**1. Distance:** screen width x throw ratio. A 120-inch 16:9 screen is 104.6 inches wide, so a 1.5 ratio needs **13.1 feet**. **2. Height:** with the projector upside down, a 105% offset puts the lens 5% of the picture height above the top of the image, or **2.9 inches** at 120 inches. **3. Drop:** gap from ceiling to image top, minus that figure. **4. Air:** ViewSonic asks for at least **3.9 inches (10 cm)** between the ceiling and the projector. **5. Screws:** many home projectors take **M4**, with a maximum depth of 8 to 9 mm in the guides we read. Check yours before you drive one in.",
+  "sections": [
+    {
+      "heading": "1. Projector ceiling mount chart: offset by projector",
+      "body": "| Projector | Throw ratio | Offset / lens shift (maker) | Lens above image top, 100-inch | 120-inch |\n|---|---|---|---|---|\n| [Optoma UHD38x](/gear/optoma-uhd38x/) | 1.5-1.66 | 105%, no shift | 2.5 in | 2.9 in |\n| [BenQ TK710](/gear/benq-tk710/) | 1.15-1.5 | 105%, shift +10% | 2.5-7.4 in | 2.9-8.8 in |\n| BenQ HT2060 | 1.15-1.5 | 105%, shift +10% | 2.5-7.4 in | 2.9-8.8 in |\n| BenQ HT3560 | 1.13-1.47 | 100%, shift +10% | 0-4.9 in | 0-5.9 in |\n| [BenQ TK710STi](/gear/benq-tk710sti/) | 0.69-0.83 | 102.5% | 1.2 in | 1.5 in |\n| ViewSonic LX700-4K | 1.06-1.45 | Manual's own table | 0-9.1 in | 0-10.9 in |\n| [Epson Home Cinema 3800](/gear/epson-home-cinema-3800/) | 1.32-2.15 | Vertical shift ±60% | Up to 4.9 in | Up to 5.9 in |\n| [Epson Home Cinema 5050UB](/gear/epson-home-cinema-5050ub/) | 1.35-2.84 | Vertical shift ±96.3% | Up to 22.7 in | Up to 27.2 in |\n\n**How to read it.** Offset is where the lens sits against the picture. At 100% the lens is level with the edge of the image. At 105% it is 5% of the picture height beyond the edge. We read BenQ's \"+10%\" as another 10% of picture height.\n\nEpson counts from the **center** of the picture instead. A ±60% shift reaches 10% past the edge, and ±96.3% reaches 46.3% past it. The Epson lens can also sit anywhere lower, down to the middle of the screen, which is why these models fit awkward ceilings.\n\nThe two BenQ 4LED models, the [HT4550i](/gear/benq-ht4550i/) and [W4100i](/gear/benq-w4100i/), list a 0-60% vertical shift plus ±15% sideways; use BenQ's calculator for those."
+    },
+    {
+      "heading": "2. How far down should a projector hang from the ceiling?",
+      "body": "Measure the gap from the ceiling to the **top of the picture area** (not the frame). Then subtract the lens figure from section 1. The answer is the lens-to-ceiling distance.\n\n| Gap above picture | Screen | Lens drop, 0% beyond edge | 5% | 10% | 15% |\n|---|---|---|---|---|---|\n| 6 in | 100-inch | 6.0 in | 3.5 in | 1.1 in | Will not fit |\n| 6 in | 120-inch | 6.0 in | 3.1 in | 0.1 in | Will not fit |\n| 12 in | 100-inch | 12.0 in | 9.5 in | 7.1 in | 4.6 in |\n| 12 in | 120-inch | 12.0 in | 9.1 in | 6.1 in | 3.2 in |\n| 18 in | 100-inch | 18.0 in | 15.5 in | 13.1 in | 10.6 in |\n| 18 in | 120-inch | 18.0 in | 15.1 in | 12.1 in | 9.2 in |\n| 24 in | 100-inch | 24.0 in | 21.5 in | 19.1 in | 16.6 in |\n| 24 in | 120-inch | 24.0 in | 21.1 in | 18.1 in | 15.2 in |\n\nThe drop is measured to the **center of the lens**, not to the mount plate. A projector that hangs from its base has the lens a few inches below the plate, so take that off the pole length you buy. The maker's dimension drawing shows the figure.\n\nAn adjustable pole is worth having. It lets you miss by an inch and still square the picture without keystone."
+    },
+    {
+      "heading": "3. How far from the screen should a ceiling projector be?",
+      "body": "Multiply the **width** of the screen by the throw ratio.\n\n| Throw ratio | 100-inch (87.2 in wide) | 120-inch (104.6 in wide) |\n|---|---|---|\n| 0.69 | 5.0 ft | 6.0 ft |\n| 0.83 | 6.0 ft | 7.2 ft |\n| 1.15 | 8.4 ft | 10.0 ft |\n| 1.32 | 9.6 ft | 11.5 ft |\n| 1.5 | 10.9 ft | 13.1 ft |\n| 1.66 | 12.1 ft | 14.5 ft |\n| 2.15 | 15.6 ft | 18.7 ft |\n| 2.84 | 20.6 ft | 24.8 ft |\n\nThe distance runs from the **front of the lens** to the screen. Aim for the middle of your zoom range, so a joist or a light fitting that forces you a few inches either way does not matter. Every screen size from 80 to 150 inches is in our [projector throw distance chart](/projector-throw-distance-chart/), and the [throw calculator](/tools/projector-throw-calculator/) does it for one room."
+    },
+    {
+      "heading": "4. How do you mount a projector on the ceiling? 9 steps",
+      "body": "1. **Test it on a table first.** Run the picture at full size from the planned distance before you make a hole.\n2. **Mark the screen center line** on the ceiling. The lens goes on that line, and on many projectors the lens is not in the middle of the case.\n3. **Mark the throw distance** along that line, from the screen face to the lens.\n4. **Find a joist.** Fix the plate to wood or a rated anchor for your ceiling type. Drywall alone does not hold a hanging load.\n5. **Work out the drop** from section 2 and set the pole.\n6. **Run power and HDMI** to the spot before the projector goes up.\n7. **Fit the bracket to the projector** on a soft surface, with the screws from section 5.\n8. **Hang it, then switch the image** to the ceiling front setting so the picture is the right way up.\n9. **Square it in this order:** level the mount, center the lens, use lens shift, zoom, focus. Leave keystone at zero.\n\nGet a second pair of hands for step 8. If you are not sure what is above the drywall, or the outlet has to be added, hire that part out."
+    },
+    {
+      "heading": "5. What size screws does a projector mount use?",
+      "body": "The screws into the projector are the ones people get wrong. Too long and they reach the electronics.\n\n| Guide we read | Screw | Maximum depth |\n|---|---|---|\n| ViewSonic LX700-4K user guide | M4 x 8 | 8 mm |\n| Epson setup guide (100 x 100 mm VESA pattern) | M4 | 9 mm (0.35 in) |\n\n**That is thread inside the projector, not total length.** Add the thickness of the bracket. ViewSonic says the same thing: the size can change with the mounting plate.\n\nUniversal mounts ship a bag of screws in several sizes. Try each hole by hand first. If a screw binds in the first two turns, it is the wrong thread. Your model's manual has the final word, because big projectors can use a different size."
+    },
+    {
+      "heading": "6. How much space does a ceiling projector need for air?",
+      "body": "ViewSonic asks for **at least 10 cm (3.9 inches)** between the ceiling and the bottom of the projector, which faces up once it hangs. Epson asks for about 20 cm around the vents on the Home Cinema 2350.\n\nKeep it away from a heating vent, because warm air collects at the ceiling. A projector that runs hot turns its fan up, dims or shuts down; overheating leads the list in our [Epson projector not working](/epson-projector-not-working/) guide.\n\nAvoid sealed boxes too. If you want to hide the projector, leave both ends open and check that the exhaust side is not the closed one."
+    },
+    {
+      "heading": "7. Why does a projector on an 8-foot ceiling often not fit?",
+      "body": "Take a 120-inch screen, 58.8 inches tall, on a 96-inch ceiling.\n\n| Bottom of picture above floor | Gap above picture | Lens drop at 5% offset | Verdict |\n|---|---|---|---|\n| 24 in | 13.2 in | 10.3 in | Fits |\n| 28 in | 9.2 in | 6.3 in | Tight; short mount only |\n| 31 in | 6.2 in | 3.3 in | No room for the air gap |\n\nFour ways out, best first:\n\n- **Lower the picture.** A 24-inch start height also puts the image closer to eye level.\n- **Go down a size.** A 100-inch picture is 49 inches tall and gives back almost 10 inches.\n- **Choose a projector with real lens shift.** An Epson 5050UB can sit well above or level with the picture.\n- **Skip the ceiling.** A short throw on a low table or an ultra short throw on a cabinet avoids the problem. See the [best laser projector for home theater](/best-laser-projector-for-home-theater/) guide."
+    },
+    {
+      "heading": "8. Can you use keystone instead of the right height?",
+      "body": "You can, and you pay for it in sharpness. Keystone shrinks part of the image to make it look square, so fewer of the chip's pixels show the picture. Tilting the projector causes the problem; mounting at the right height avoids it.\n\n**Lens shift** moves the picture with glass and costs no pixels. Use all of it before you touch keystone. The order to adjust everything is in our [best projector settings](/best-projector-settings/) guide."
+    },
+    {
+      "heading": "9. How do you get HDMI and power to a ceiling projector?",
+      "body": "Plan both before the mount goes up.\n\n- **Power:** you need an outlet at the projector. An extension cord run inside a wall or ceiling is not a safe substitute; have an electrician add the outlet.\n- **HDMI:** past about 25 feet use an active or fiber HDMI cable, and pull it while the ceiling is open.\n- **No route for a cable?** A [wireless HDMI transmitter and receiver](/wireless-hdmi-transmitter-and-receiver/) does the job for films, with 60-250 ms of lag on 4K kits.\n- **Sound:** keep the receiver or soundbar at the screen end. The projector only needs the picture.\n\nBudget for the extras as well. Mount, cable and screen are itemized in [how much does a projector cost](/how-much-does-a-projector-cost/)."
+    },
+    {
+      "heading": "10. Ceiling mount, shelf or table: which is better?",
+      "body": "| | Ceiling | Rear shelf | Table |\n|---|---|---|---|\n| People walking through the beam | No | Rarely | Yes |\n| Offset helps you? | Yes, upside down | Only with lens shift | Yes, right way up |\n| Fan noise | Overhead | Behind you | Beside you |\n| Cable run | Hardest | Medium | Easiest |\n| Moves if you change projector | New drop and distance | Slide it | Slide it |\n\nA shelf suits a projector with **at least 60% vertical shift**, because the lens usually ends up level with the picture rather than above it. A fixed-offset model like the UHD38x wants a ceiling or a low table.\n\nStill choosing the projector? Pick it before the mount. Our [best projector for home theater](/best-projector-for-home-theater/) guide ranks them, and the [Epson projector comparison chart](/epson-projector-comparison-chart/) lists the lens range of each Epson."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying the pole before doing the offset sum",
+      "body": "The offset sets the drop. A 12-inch pole is right for one projector and 6 inches wrong for another in the same room."
+    },
+    {
+      "title": "Centering the case instead of the lens",
+      "body": "Many projectors have the lens to one side. Line up the glass with the center of the screen."
+    },
+    {
+      "title": "Using a long screw",
+      "body": "The guides we read stop at 8 and 9 mm of thread inside the projector. Count the bracket thickness, then stop."
+    },
+    {
+      "title": "Hanging from drywall",
+      "body": "Fix to a joist or a rated anchor. A plain plug in drywall can let go months later."
+    },
+    {
+      "title": "Fixing a bad height with keystone",
+      "body": "It throws away pixels. Move the mount or use lens shift."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How high should a projector be mounted on the ceiling?",
+      "a": "High enough that the lens sits 0 to 15% of the picture height above the top of the image, depending on the model. For a 120-inch screen with a 105% offset, that is 2.9 inches above the picture."
+    },
+    {
+      "q": "Does a ceiling projector have to be centered on the screen?",
+      "a": "The lens should be, unless the projector has horizontal lens shift. The Epson Home Cinema 3800 lists ±24% sideways shift and the 5050UB ±47.1%."
+    },
+    {
+      "q": "Can any projector be mounted on the ceiling?",
+      "a": "Most home projectors can: look for threaded holes in the base and a ceiling setting in the menu. Ultra short throw models need their own approach, because small height errors distort the picture."
+    },
+    {
+      "q": "How far should a projector be from the ceiling?",
+      "a": "Leave at least 3.9 inches (10 cm), the figure in ViewSonic's LX700-4K guide. The offset sum usually asks for more."
+    },
+    {
+      "q": "Are projector ceiling mounts universal?",
+      "a": "Many are, with sliding arms that reach different hole patterns. Check the weight rating, the arm reach and whether your projector uses M4 screws."
+    },
+    {
+      "q": "Do I need to flip the picture?",
+      "a": "Yes. Choose the front ceiling option in the projection menu. Some models also turn the image on their own."
+    },
+    {
+      "q": "Is it cheaper to put a projector on a shelf?",
+      "a": "Often, since you skip the mount and the ceiling cable. It only works well with enough lens shift to bring the picture down to the screen."
+    }
+  ],
+  "related": [
+    "best-projector-for-home-theater",
+    "projector-throw-distance-chart",
+    "projector-screen-size-chart",
+    "best-projector-settings",
+    "wireless-hdmi-transmitter-and-receiver",
+    "epson-projector-comparison-chart"
+  ],
+  "bottomLine": "Work in this order: screen size, throw distance, offset, then the mount. For most fixed-offset projectors the lens lands 2 to 3 inches above the picture, and the ceiling needs to give you that plus about 4 inches of air. If the sum does not work on your ceiling, lower the picture or buy lens shift instead of a different pole. Our [best projector for home theater](/best-projector-for-home-theater/) guide is the place to pick the projector.",
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "note": "Published. Offset, throw ratio and lens shift from the benq.com US spec pages (HT2060, HT3560, HT4550i, W4100i, TK710, TK710STi), optomausa.com (UHD38x) and epson.com (Home Cinema 3800, 5050UB); offset table, screw and clearance figures from the ViewSonic LX700-4K user guide; M4 depth and VESA pattern from an Epson setup guide on files.support.epson.com, all read 23 December 2026. Drop and throw arithmetic is ours."
+    }
+  ],
+  "kind": "guide",
+  "hub": "guides",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+}
