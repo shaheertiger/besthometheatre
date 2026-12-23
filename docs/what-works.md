@@ -1,6 +1,6 @@
 # What works on besthometheaterreview.com (rules for every new page)
 
-Last updated: 22 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
+Last updated: 23 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
 including the daily-publish skill's priority order.**
 
 ## Why these rules (the evidence)
@@ -172,6 +172,9 @@ Written 22 Dec 2026 (do not repeat): GE universal remote codes (CL3-CL6; Onn, Sa
 (4- and 5-digit), wireless HDMI transmitter and receiver (chart + setup), is Emotiva good (vs Outlaw/Monolith as an H2), is the Bose Lifestyle Ultra
 worth it (soundbar, speaker and sub on one page). Next candidates: projector ceiling mount how-to ("ceiling projector" 539; needs lens offsets from
 the makers' manuals), is Ultimea good (329). GE and RCA codes are two pages because the code libraries are separate; do not add one per TV brand.
+Written 23 Dec 2026 (do not repeat): projector ceiling mount height (offset, drop and screw charts), Hsu vs RSL vs Rythmik subwoofer chart (one page for
+the three brands; no single-brand pages), is Ultimea good, Dolby Atmos for PC (setup, missing option, test), is a ViewSonic projector good. Next candidates:
+McIntosh amplifier (361), Vankyo projector (501, only once a maker spec page can be read). Sonos S1/S2 stays inside the Sonos app and speaker chart pages.
 
 Next, biggest measured demand first:
 
@@ -233,6 +236,7 @@ Write the date and the numbers next to every change.
 
 | Date | Change |
 |---|---|
+| 2026-12-23 | No rule changed; one reading corrected. **/best-projector-for-home-theater/ is not a Bing winner:** all 13 of its search visitors in 30 d came from google.com and none from Bing, DuckDuckGo, Yahoo or Ecosia (Bing itself shows 5 impr, #4, 0 clicks). Earlier rows called it the #1 landing because Google visits were counted, and the "6 -> 13 visitors" result of its 8 Dec link push was Google too. From now on rank landings by Bing-family referrers only. On that count the earners are /best-tower-speakers-for-home-theater/ (8), then /best-budget-subwoofer-for-home-theater/, /best-surge-protector-for-home-theater/, /bose-home-theater-review/, /gear/dayton-classic-cs1200/ and /gear/vizio-soundbar-se-sv210y/ (6 each), so favour speakers, subwoofers, power and soundbars over more projector pages. 9 Dec Sonos cluster at 14 days: still too thin to judge (1 Bing-family visitor in 30 d, on the Arc-to-TV page; no Bing page rows). Bing reported no new day since 20 Dec, so guides keep the 25/26 Dec checkpoints. |
 | 2026-12-22 | No rule changed. Judged the 8 Dec link pushes: /best-tower-speakers-for-home-theater/ (4 -> 15 linking articles, now 19) went from 20 impr / 3 clicks / #5 to 62 / 4 / #5 in Bing 30 d; /best-projector-for-home-theater/ (12 -> 15, now 29) went from 6 to 13 search visitors in 30 d and stays the #1 landing. Reading: exact-anchor links came with 3x the impressions but no better position and one more click, on tiny numbers and while the whole site grew (333 -> 1,069 impr), so keep doing them but do not credit them with rankings yet; the other pushes keep their judge dates (25, 26, 28, 31 Dec, 1, 4, 5 Jan). Observed: Bing 1,069 impr / 35 clicks (30 d), 365 / 14 (7 d, CTR 3.8%), best day yet 74 impr (20 Dec); Bing-family search visitors 164 (30 d), 54 (7 d). Page stats unchanged since 21 Dec, so guides keep the 25/26 Dec checkpoints. New sub-format on trial: remote code lookup tables taken from the makers' own code lists. |
 | 2026-11-27 | Created from the portfolio playbook, the site's first Vercel/Bing numbers and the Bing keyword research. |
 | 2026-11-29 | Added the Bing Playbook rules (weekly 3-page fixes, literal match, question H2s, changed-URL IndexNow, no bulk submission, research/bing/ snapshots). |
