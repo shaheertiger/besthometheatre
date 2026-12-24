@@ -1,6 +1,6 @@
 # What works on besthometheaterreview.com (rules for every new page)
 
-Last updated: 23 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
+Last updated: 24 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
 including the daily-publish skill's priority order.**
 
 ## Why these rules (the evidence)
@@ -175,6 +175,12 @@ the makers' manuals), is Ultimea good (329). GE and RCA codes are two pages beca
 Written 23 Dec 2026 (do not repeat): projector ceiling mount height (offset, drop and screw charts), Hsu vs RSL vs Rythmik subwoofer chart (one page for
 the three brands; no single-brand pages), is Ultimea good, Dolby Atmos for PC (setup, missing option, test), is a ViewSonic projector good. Next candidates:
 McIntosh amplifier (361), Vankyo projector (501, only once a maker spec page can be read). Sonos S1/S2 stays inside the Sonos app and speaker chart pages.
+Written 24 Dec 2026 (do not repeat): is KEF good, KEF speaker comparison chart (Q, R, LS50, powered, XIO, subs), is Edifier good (R1280 letter codes, TV and
+T5s sub as H2s), is Dayton Audio good (CS800/1000/1200, B65, T65), whole house surge protector vs power strip (Type 1/2/3, VPR vs joules, power conditioner and
+UPS as H2s; no separate power-conditioner page). Brand seeds missed by the 21 Dec refresh and found today; add them to the Monday seed list: kef, edifier,
+paradigm speakers (1,295), focal speakers (985), definitive technology (949), bowers and wilkins (3,297, partly headphones), furman (1,352), sofabaton x2 (580).
+Next candidates: is Paradigm good, is Definitive Technology good, is Focal good, is Bowers & Wilkins good, is Furman good.
+**Do not type numbers into section headings:** the template already numbers every H2, so "1. ..." shows as "2. 1. ..." on the page.
 
 Next, biggest measured demand first:
 
@@ -236,6 +242,7 @@ Write the date and the numbers next to every change.
 
 | Date | Change |
 |---|---|
+| 2026-12-24 | No rule changed. Judged the 10 Dec link push: /best-budget-home-theater-system/ (3 -> 12 linking articles) is at 9 impr, #4.4, 0 clicks in Bing 30 d (baseline #5, 0 clicks; 8 impr at #4.9 on 17 Dec) with 4 Bing-family visitors in 30 d. Reading: position slightly better, still no Bing-reported click, too thin to call a win. Bing page stats unchanged since 21 Dec (123 pages). Observed: Bing 1,133 impr / 38 clicks (30 d); newest day 21 Dec 73 impr / 3 clicks; Bing-family search visitors 178 (30 d), 57 (7 d). Demand finding: speaker brands were missing from the weekly seed list (KEF 2,331 + 1,803, Edifier 2,121 + 1,334), although KEF and Dayton gear pages already earn landings, so today's pages sit on them. Formatting finding: numbered section headings double up with the template's own H2 numbers; today's pages leave them out, older guides still show it. |
 | 2026-12-23 | No rule changed; one reading corrected. **/best-projector-for-home-theater/ is not a Bing winner:** all 13 of its search visitors in 30 d came from google.com and none from Bing, DuckDuckGo, Yahoo or Ecosia (Bing itself shows 5 impr, #4, 0 clicks). Earlier rows called it the #1 landing because Google visits were counted, and the "6 -> 13 visitors" result of its 8 Dec link push was Google too. From now on rank landings by Bing-family referrers only. On that count the earners are /best-tower-speakers-for-home-theater/ (8), then /best-budget-subwoofer-for-home-theater/, /best-surge-protector-for-home-theater/, /bose-home-theater-review/, /gear/dayton-classic-cs1200/ and /gear/vizio-soundbar-se-sv210y/ (6 each), so favour speakers, subwoofers, power and soundbars over more projector pages. 9 Dec Sonos cluster at 14 days: still too thin to judge (1 Bing-family visitor in 30 d, on the Arc-to-TV page; no Bing page rows). Bing reported no new day since 20 Dec, so guides keep the 25/26 Dec checkpoints. |
 | 2026-12-22 | No rule changed. Judged the 8 Dec link pushes: /best-tower-speakers-for-home-theater/ (4 -> 15 linking articles, now 19) went from 20 impr / 3 clicks / #5 to 62 / 4 / #5 in Bing 30 d; /best-projector-for-home-theater/ (12 -> 15, now 29) went from 6 to 13 search visitors in 30 d and stays the #1 landing. Reading: exact-anchor links came with 3x the impressions but no better position and one more click, on tiny numbers and while the whole site grew (333 -> 1,069 impr), so keep doing them but do not credit them with rankings yet; the other pushes keep their judge dates (25, 26, 28, 31 Dec, 1, 4, 5 Jan). Observed: Bing 1,069 impr / 35 clicks (30 d), 365 / 14 (7 d, CTR 3.8%), best day yet 74 impr (20 Dec); Bing-family search visitors 164 (30 d), 54 (7 d). Page stats unchanged since 21 Dec, so guides keep the 25/26 Dec checkpoints. New sub-format on trial: remote code lookup tables taken from the makers' own code lists. |
 | 2026-11-27 | Created from the portfolio playbook, the site's first Vercel/Bing numbers and the Bing keyword research. |
