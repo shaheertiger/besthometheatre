@@ -1,0 +1,131 @@
+{
+  "slug": "whole-house-surge-protector-vs-power-strip",
+  "kind": "guide",
+  "title": "Whole House Surge Protector: Do You Still Need a Strip?",
+  "metaDescription": "Yes, use 2 layers: a Type 1 or 2 whole house surge protector at the panel, plus a Type 3 strip at the TV. What each stops, with VPR and joules explained.",
+  "h1": "Whole House Surge Protector: Do You Still Need a Strip at the TV?",
+  "keyword": "whole house surge protector",
+  "keywords": [
+    "whole house surge protector",
+    "whole house surge protector vs power strip",
+    "power strips surge protector",
+    "surge protector power strip",
+    "what is a surge protector",
+    "power conditioner",
+    "surge protector vs power conditioner",
+    "type 1 vs type 2 surge protector",
+    "surge suppressor",
+    "do i need a whole house surge protector",
+    "surge protection device"
+  ],
+  "hub": "guides",
+  "intro": "**Yes, you still need a strip: a whole house surge protector (Type 1 or Type 2) at the panel takes the big hits, and a plug-in one (Type 3) at the TV catches what is left plus surges that start inside your home.** The surge protection institute run by NEMA, the electrical makers' trade group, says a panel device alone is usually not enough and recommends this layered approach.\n\nThe number shoppers get wrong is joules. NEMA's own FAQ calls joule comparisons \"misleading\". The figure to compare is the **voltage protection rating (VPR)**, where lower is better. Below: every surge device in one chart, Type 1 vs 2 vs 3, surge protector vs plain strip vs power conditioner vs UPS, and what a home theater needs. For ranked picks, see our [best surge protector for home theater](/best-surge-protector-for-home-theater/) guide.",
+  "quickAnswer": "**Best protection:** a **Type 1 or Type 2** device fitted by an electrician at the panel, **and** a UL 1449 **Type 3** protector with a low VPR (**330 V** is the lowest standard step) at the theater. **If you can only do one,** renters should buy the plug-in unit, and owners in lightning country should start at the panel. **A plain power strip protects nothing.** A **power conditioner** adds noise filtering, and some models add voltage shutoff. **Nothing here is a promise against a direct lightning strike,** so unplug in a severe storm.",
+  "sections": [
+    {
+      "heading": "Whole house surge protector vs power strip: every option in one chart",
+      "body": "| Device | Where it goes | Stops outside surges | Stops surges from inside the home | Filters noise | Cuts off long over-voltage | Keeps power on |\n|---|---|---|---|---|---|---|\n| Plain power strip | Outlet | No | No | No | No | No |\n| **Whole house, Type 1 or 2** | Panel | **Yes, first layer** | Partly | No | No | No |\n| **Surge protector strip, Type 3** | Outlet | Second layer | **Yes, at that outlet** | Some models | Some models | No |\n| **Power conditioner** | Outlet or rack | Second layer | Yes, at that outlet | **Yes** | **Some models** | No |\n| **UPS (battery backup)** | Outlet | Depends on model | Depends on model | Some models | Yes, switches to battery | **Yes, for minutes** |\n\nThe two columns people forget are the third and fourth. Lightning and utility switching come from **outside**. Motors in your own fridge, air conditioner and vacuum make smaller surges **inside**, on the far side of the panel device.\n\nNEMA's guidance for any building is the same: protect **at the source and close to the sensitive gear**."
+    },
+    {
+      "heading": "What is a whole house surge protector, and what do Type 1, 2 and 3 mean?",
+      "body": "A surge protective device (SPD) sits across the wiring and does nothing until the voltage jumps. Then it diverts the extra current away from your equipment. NEMA compares it to a **pressure relief valve** on a water pipe. Most use metal oxide varistors (MOVs).\n\nThe type tells you **where it may be installed**, not how good it is:\n\n| Type | Installed | Who fits it | Main job |\n|---|---|---|---|\n| **Type 1** | Permanently, between the utility transformer and the main breaker, or after it | Electrician | Outside surges from lightning and utility switching |\n| **Type 2** | Permanently, on the load side of the main breaker, including branch panels | Electrician | What is left of outside surges, plus motor-made ones |\n| **Type 3** | At the point of use: plug-in strips, wall taps, receptacles | You | The equipment plugged into it |\n\nA Type 3 device is meant to sit **at least 30 feet (10 m) of wire** from the panel, according to the same UL 1449 definitions. If your theater is right beside the breaker box, read the strip's instructions before you buy.\n\nFor a typical house, either Type 1 or Type 2 is a sound first layer. Type 1 is the more flexible, because it is allowed on both sides of the main breaker."
+    },
+    {
+      "heading": "Do you need a whole house surge protector for a home theater?",
+      "body": "It makes the most sense if you own the house and any of these is true:\n\n- You live where thunderstorms are common.\n- You have expensive gear in **several rooms**: a theater, a kitchen of smart appliances, a heat pump, an EV charger.\n- Your theater is **hard-wired**: motorized screens, in-ceiling amps, a ceiling-mounted projector on its own outlet. A strip under the TV cannot help those.\n- Your electrical panel is being replaced anyway.\n\n**The code may decide for you.** Section 230.67 of the National Electrical Code has required a Type 1 or Type 2 SPD on dwelling services **since the 2020 edition**, including when an existing service is **replaced**. States adopt the code on their own schedules, so ask your electrician which edition applies.\n\n**You can skip it** if you rent, or if the theater is a TV and a soundbar on one good strip.\n\nWe do not quote an installed price: it depends on your panel, your breaker spaces and local labor. Ask for the device model and its **VPR and nominal discharge current** in the written quote. The code minimum for the discharge rating is **10 kA**."
+    },
+    {
+      "heading": "Is a power strip the same as a surge protector?",
+      "body": "No. They look alike, and that is the problem.\n\n| | Plain power strip | Surge protector strip |\n|---|---|---|\n| Adds outlets | Yes | Yes |\n| Has a breaker | Usually | Usually |\n| **Limits a voltage surge** | **No** | **Yes** |\n| UL standard on the label | UL 1363 (relocatable power tap) | **UL 1449** (surge protective device), often with UL 1363 |\n| Prints a VPR | No | **Yes** |\n| Protection light | No | Usually |\n| Wears out | Not in the same way | **Yes** |\n\n**The 10-second test:** turn it over and look for **UL 1449** and a **VPR in volts**. If neither is there, treat it as an extension cord with extra sockets.\n\nA strip's breaker does not count. It trips on **too many amps** for too long. A surge is **too many volts** for a few millionths of a second, and it is gone before a breaker moves."
+    },
+    {
+      "heading": "Joules or VPR: which surge protector rating matters?",
+      "body": "**Compare VPR first.** It is measured the same way for every product: a 6,000 V, 3,000 A test surge goes in, and the voltage that gets past is rounded up to a standard step.\n\n| VPR step | What it means |\n|---|---|\n| **330 V** | Lowest let-through step. Choose this for a theater |\n| 400 V | Good |\n| 500 V | Acceptable for lamps and appliances |\n| 600 V and up | Skip for electronics |\n\nA normal 120 V outlet already peaks near **170 V**, so 330 V is about twice the everyday peak.\n\n**Then look at joules, with care.** NEMA's FAQ says energy ratings can be misleading, that there is **no clear standard** for measuring them, and that some makers use long test pulses to inflate them. Joules are still a rough guide to **how much wear** a unit can take. Compare them only between products from the same brand.\n\nJoule ratings in our data, for scale:\n\n| Protector | Joules | Outlets | Our score |\n|---|---|---|---|\n| [Tripp Lite TLP118DBNET](/gear/tripp-lite-tlp118dbnet/) | 4,200 J | 11 | 80 |\n| [Austere VII 6-Outlet](/gear/austere-vii-6-outlet/) | 4,000 J | 6 | 75 |\n| [Tripp Lite Isobar 8](/gear/tripp-lite-isobar-8/) | 3,840 J | 8 | **84** |\n| [Furman PST-8D](/gear/furman-pst-8d/) | Not in our data | 8 | 80 |\n| [Panamax M5300-PM](/gear/panamax-m5300-pm/) | Not in our data | 11 | **88** |\n\nThe top-scoring unit does not lead on joules at all, which is the point."
+    },
+    {
+      "heading": "Surge protector vs power conditioner: which does a theater need?",
+      "body": "A surge protector limits spikes. A **power conditioner** is a surge protector with **noise filtering**, and the better ones also watch the voltage and disconnect.\n\n| | Surge strip | Furman PST-8D | Panamax M5300-PM |\n|---|---|---|---|\n| Limits surges | Yes | Yes, 188 V peak initial clamping per Furman | Yes |\n| Noise filter | Some | Yes | Yes |\n| **Cuts off on long over-voltage** | Rarely | **Yes, at about 135-137 V** | **Yes** |\n| **Cuts off on under-voltage** | Rarely | No | **Yes** |\n| Shape | Strip | Large strip | Rack component |\n| Our score | 75-84 | 80 | **88** |\n| Price band | $40-$140 | $80-$130 | $250-$400 |\n\n**The shutoff is worth paying for, not the filtering.** NEMA calls long over-voltages, or swells, \"very damaging\". An ordinary surge protector is not built for them: it handles microseconds, not minutes. A loose neutral in the street can send high voltage for much longer.\n\nDo not expect a better picture or cleaner sound on normal household power. And a conditioner does not cure hum, which is usually a **ground loop** through the cable TV line. Brand details are in [is Panamax good](/is-panamax-good/)."
+    },
+    {
+      "heading": "What should you plug in where? A home theater plan",
+      "body": "| Gear | Surge protector | Notes |\n|---|---|---|\n| TV or projector | **Yes** | A ceiling projector needs its own small protector or a protected outlet |\n| AV receiver | **Yes** | Straight into the protector, never a second strip |\n| Streamer, console, Blu-ray | **Yes** | |\n| Powered subwoofer | **Yes** | Often across the room, so it needs its own unit |\n| Router and modem | **Yes** | A small UPS also keeps Wi-Fi alive in a flicker |\n| **Cable, antenna and Ethernet lines** | **Yes, through the same unit** | Surges arrive on these too |\n| Space heater, popcorn machine, vacuum | **No** | High load, and motors make their own surges |\n\n**Do the watts add up?** A 15-amp, 120 V circuit carries 1,800 W, or about **1,440 W** for long loads. The strip does not raise that.\n\n**Mind the cable line.** NEMA's FAQ warns that gear joined to **two services**, such as power and a phone or cable line, is a common casualty when the two grounds shift apart. The fix is a protector that takes **both** lines, so they share one reference. The Tripp Lite TLP118DBNET and both conditioners have coax jacks.\n\n**Never daisy-chain** one strip into another. The [home theater setup guide](/home-theater-setup-guide/) shows cable order."
+    },
+    {
+      "heading": "How long does a surge protector last, and when should you replace it?",
+      "body": "There is no fixed date. MOVs wear with every surge they absorb, and you cannot see how much is left.\n\nReplace the strip when:\n\n1. The **\"protected\" light** goes out. The outlets may still work, with no protection behind them.\n2. There has been a **nearby lightning strike** or a major power event, even if the light is on.\n3. The case is **discolored, warm or smells burnt**. Unplug it first.\n4. You cannot remember buying it. Several years of duty is a fair run for a cheap part.\n\nCheck a **panel device** the same way: most have an indicator light, so look at it when you change the smoke alarm batteries.\n\n**Some designs do not wear in the same way.** Furman describes the PST-8D's circuit as protecting without sacrificing itself.\n\n**Keep the receipt.** Connected-equipment policies need proof of purchase, and many brands exclude surge damage from their own warranties. KEF, for one, lists power surges among the things its speaker warranty does not cover."
+    },
+    {
+      "heading": "Which surge protection should you choose? Three quick plans",
+      "body": "| You | Layer 1 | Layer 2 |\n|---|---|---|\n| **Renter, TV and soundbar** | Not possible | Tripp Lite TLP118DBNET, $40-$55 |\n| **Owner, mid-size theater** | Type 1 or 2 at the panel | [Tripp Lite Isobar 8](/gear/tripp-lite-isobar-8/) or [Furman PST-8D](/gear/furman-pst-8d/) |\n| **Owner, high-end rack or unstable power** | Type 1 or 2 at the panel | [Panamax M5300-PM](/gear/panamax-m5300-pm/), $250-$400 |\n\nWhichever you choose, **grounding comes first**. A protector can only divert a surge if the outlet is properly grounded. If your home has two-prong outlets or an \"open ground\" on a cheap outlet tester, call an electrician before you spend on anything above.\n\nOur ranked list, with the reasons, is in [best surge protector for home theater](/best-surge-protector-for-home-theater/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Trusting the panel device alone",
+      "body": "NEMA says primary protection is usually not enough. Surges also start inside the house, after the panel."
+    },
+    {
+      "title": "Buying by joules",
+      "body": "There is no clear standard for the number. Look for UL 1449 and a 330 V VPR."
+    },
+    {
+      "title": "Protecting the power but not the coax",
+      "body": "A surge on the cable line reaches the TV by the other door. Run it through the same unit."
+    },
+    {
+      "title": "Using a strip with a dead indicator light",
+      "body": "Many keep passing power after the protection has gone."
+    },
+    {
+      "title": "Installing a panel unit yourself",
+      "body": "Parts of a panel stay live with the main breaker off. This is an electrician's job."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a surge protector if I have a whole house surge protector?",
+      "a": "Yes. The panel device handles large outside surges. A plug-in Type 3 unit deals with what gets through and with surges made by motors inside the home."
+    },
+    {
+      "q": "What is a surge protector?",
+      "a": "A device that limits short voltage spikes by diverting the extra current away from your equipment. In the US it should be listed to UL 1449 and show a voltage protection rating."
+    },
+    {
+      "q": "Is a whole house surge protector required by code?",
+      "a": "The National Electrical Code has required one on new and replaced dwelling services since the 2020 edition, section 230.67. Whether that applies to you depends on which edition your state has adopted."
+    },
+    {
+      "q": "What is the difference between Type 1 and Type 2 surge protectors?",
+      "a": "Type 1 can go on either side of the main breaker. Type 2 goes only on the load side. Both are permanent and both work as a whole house first layer."
+    },
+    {
+      "q": "Is a power conditioner better than a surge protector?",
+      "a": "Only if you need noise filtering or automatic shutoff. For steady power and a mid-price system, a good UL 1449 strip is enough."
+    },
+    {
+      "q": "Will a surge protector stop lightning?",
+      "a": "It can limit the surges a nearby strike sends down the wires. No consumer device is a guarantee against a direct hit, so unplug during severe storms."
+    },
+    {
+      "q": "How many joules do I need for a home theater?",
+      "a": "Use joules only as a rough guide to lifespan. The strips we score run from 3,840 to 4,200 J. Put the VPR first and choose 330 V."
+    }
+  ],
+  "related": [
+    "best-surge-protector-for-home-theater",
+    "is-panamax-good",
+    "home-theater-setup-guide",
+    "how-much-does-a-home-theater-cost",
+    "home-theater-room-design",
+    "best-home-theater-receiver"
+  ],
+  "bottomLine": "A whole house surge protector and a good strip are partners, not rivals. Have an electrician fit a **Type 1 or Type 2** device at the panel, then put a UL 1449 strip with a **330 V** VPR at the theater, with the coax line running through it. Ignore the joule race. Pay for a conditioner such as the [Panamax M5300-PM](/gear/panamax-m5300-pm/) (88) when you need automatic voltage shutoff. All five units are ranked in our [best surge protector for home theater](/best-surge-protector-for-home-theater/) guide.",
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "note": "Published. SPD types, layered protection, VPR test and steps, joule guidance and grounding from the NEMA Surge Protection Institute (nemasurge.org: What Are SPDs, How SPDs Work, SPD Location, Specification Basics, FAQs, Are All Power Quality Problems Surges); PST-8D clamping and shutoff from furmanpower.com; both read 24 December 2026; NEC 230.67 scope from Leviton, Schneider Electric and NFPA pages as quoted in search results. Scores, joules, outlets and price bands from our product data. No installed price is given because we have no citable source."
+    }
+  ],
+  "published": "2026-12-24",
+  "updated": "2026-12-24"
+}

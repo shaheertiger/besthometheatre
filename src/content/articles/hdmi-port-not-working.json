@@ -41,7 +41,7 @@
     },
     {
       "heading": "6. How do you know if an HDMI port is actually broken?",
-      "body": "Treat a port as faulty only after a **known-good cable and a known-good source** fail on that port while working on the TV's other ports, and after a power-cycle and the format setting have been tried both ways. Other signs: the plug feels loose in that port only, or visible bent pins or debris inside it. Samsung TVs show the incoming signal under **Signal Information** in Self-Diagnosis; if that port never registers a signal from a device that works elsewhere, contact the manufacturer. A port failure on a TV in warranty is a repair claim; do not open the TV yourself."
+      "body": "Treat a port as faulty only after a **known-good cable and a known-good source** fail on that port while working on the TV's other ports, and after a power-cycle and the format setting have been tried both ways. Other signs: the plug feels loose in that port only, or visible bent pins or debris inside it. Samsung TVs show the incoming signal under **Signal Information** in Self-Diagnosis; if that port never registers a signal from a device that works elsewhere, contact the manufacturer. A port failure on a TV in warranty is a repair claim; do not open the TV yourself.\n\nSurges are one way ports die; a [whole house surge protector](/whole-house-surge-protector-vs-power-strip/) plus a strip is the layered fix."
     },
     {
       "heading": "7. How do you fix HDMI on a projector?",
