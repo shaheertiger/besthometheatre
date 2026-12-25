@@ -1,0 +1,157 @@
+# Bing search report for https://besthometheaterreview.com/, last 7 days (since 2026-12-18)
+
+## Daily totals (last 14 days)
+2026-12-10  impressions    46  clicks 2
+2026-12-11  impressions    48  clicks 0
+2026-12-12  impressions    38  clicks 2
+2026-12-13  impressions    41  clicks 1
+2026-12-14  impressions    59  clicks 1
+2026-12-15  impressions    56  clicks 3
+2026-12-16  impressions    44  clicks 1
+2026-12-17  impressions    71  clicks 2
+2026-12-18  impressions    58  clicks 3
+2026-12-19  impressions    62  clicks 1
+2026-12-20  impressions    74  clicks 4
+2026-12-21  impressions    73  clicks 3
+2026-12-22  impressions    83  clicks 0
+2026-12-23  impressions    74  clicks 2
+Total 7 d: 424 impressions, 13 clicks (CTR 3.1%)
+
+## Top queries (100 on-topic)   impr  clk    ctr   pos
+    2    2 100.0%     2  polk xt20 ranking
+    1    1 100.0%     3  is the classic b65 bookshelf speaker any good
+    1    1 100.0%     4  what is the best klipsch home theater seaker
+    1    1 100.0%     8  polk xt35 measurements
+    1    1 100.0%     6  connect jvc soundbar to braun tv
+    1    1 100.0%     4  outlaw audio 7000x review
+    1    1 100.0%     4  best wireless rear speakers for home theater 2026
+    1    1 100.0%     5  bose wireless home theater system reviews consumer reports
+    1    1 100.0%     2  best budget home theater subwoofer
+    3    0   0.0%     5  does polk es35 suffer for off axis
+    3    0   0.0%     2  polk xt60 vs monitor 60
+    3    0   0.0%     4  denon x3800h vs marantz cinema 60
+    2    0   0.0%     6  highest rated home theater receivers
+    2    0   0.0%     6  dangbei n2 gimbal co to gimbal?
+    2    0   0.0%    10  looking for good tower speakers
+    2    0   0.0%     3  best wireless speakers for home theater
+    2    0   0.0%     1  best wireless home theater speakers for projection tv
+    2    0   0.0%     7  svs sb-1000 pro vrs svs pb1000 comparison
+    2    0   0.0%     4  the best home theater popcorn machine
+    2    0   0.0%     2  best projector screen for home theatre
+    2    0   0.0%     3  polk audio are they good
+    2    0   0.0%     6  denon avr-x1800h vs yamaha rx-v6a
+    2    0   0.0%     1  hisense u7sg mini-led3 specs
+    2    0   0.0%     7  polk xt35 measurements specifications
+    2    0   0.0%     5  polk xt60 review
+    2    0   0.0%     5  62inch  tv height and width
+    2    0   0.0%    10  outlaw audio model 7000x
+    2    0   0.0%     5  polk audio monitor xt60 200-watt tower speakers review
+    2    0   0.0%     6  kef q6 meta review
+    2    0   0.0%     3  best wireless surround speakers for home theater 2026
+    2    0   0.0%     5  svs pb-2000 pro vs svs pb-2000drivers pictures
+    2    0   0.0%     6  elac debut 2.0 b6.2 vs klipsch rp-600m
+    2    0   0.0%     2  best wireless home theater speaker system 2026
+    2    0   0.0%     5  sony theater quad vs samsung 990h
+    1    0   0.0%     8  the best seat-to-projector screen distance for 3d viewing
+    1    0   0.0%    10  soundbar vs home theater
+    1    0   0.0%     5  polk es20, an honest review, no bs, dig deep please, sound character and quality, specs, e...
+    1    0   0.0%     7  dayton b65 review
+    1    0   0.0%     6  denon avr-x3800h vs avr-x4800h differences
+    1    0   0.0%     5  what percentage power used on x4800h at -20 volume?
+    1    0   0.0%     4  hk -ve painful arc +ve fc +ve ec -ve
+    1    0   0.0%    10  best klipsch speakers
+    1    0   0.0%     1  theater matrix tower speakers
+    1    0   0.0%     3  set up sonos amps
+    1    0   0.0%     8  test klipsch r-600f
+    1    0   0.0%     4  sony theater quad vs samsung 990
+    1    0   0.0%     7  vergelijk denon x2800h dab met de 3800
+    1    0   0.0%     4  denon avr denon avc-x2800h ou x3900h
+    1    0   0.0%     6  polk monitor xt90 atmos height speakers
+    1    0   0.0%     7  how loud is the yamaha ns sw 100 subwoofer
+
+## Top pages (60)                impr  clk    ctr   pos
+    4    2  50.0%     6  https://www.besthometheaterreview.com/gear/polk-monitor-xt20/
+    9    1  11.1%     8  https://www.besthometheaterreview.com/klipsch-home-theater-review/
+    8    1  12.5%     6  https://www.besthometheaterreview.com/gear/polk-monitor-xt35/
+    7    1  14.3%     3  https://www.besthometheaterreview.com/best-wireless-speakers-for-home-theater/
+    5    1  20.0%     5  https://www.besthometheaterreview.com/gear/dayton-classic-b65/
+    2    1  50.0%     4  https://www.besthometheaterreview.com/best-budget-subwoofer-for-home-theater/
+    2    1  50.0%     5  https://www.besthometheaterreview.com/gear/outlaw-audio-7000x/
+    2    1  50.0%     6  https://www.besthometheaterreview.com/bose-home-theater-review/
+    1    1 100.0%     6  https://www.besthometheaterreview.com/how-to-connect-soundbar-to-tv/
+   17    0   0.0%     5  https://www.besthometheaterreview.com/gear/polk-monitor-xt60/
+   11    0   0.0%     5  https://www.besthometheaterreview.com/best-tower-speakers-for-home-theater/
+    6    0   0.0%     4  https://www.besthometheaterreview.com/best-wireless-home-theater-system/
+    6    0   0.0%     7  https://www.besthometheaterreview.com/best-movies-for-home-theater/
+    5    0   0.0%     5  https://www.besthometheaterreview.com/compare/denon-avr-x3800h-vs-denon-avr-x4800h/
+    5    0   0.0%     4  https://www.besthometheaterreview.com/compare/denon-avr-x2800h-vs-denon-avr-x3800h/
+    4    0   0.0%     4  https://www.besthometheaterreview.com/gear/hisense-u7sg/
+    4    0   0.0%     6  https://www.besthometheaterreview.com/gear/dangbei-n2-mini/
+    4    0   0.0%     4  https://www.besthometheaterreview.com/compare/denon-avr-x3800h-vs-marantz-cinema-60/
+    4    0   0.0%     5  https://www.besthometheaterreview.com/what-is-hdmi-arc/
+    4    0   0.0%     3  https://www.besthometheaterreview.com/how-much-does-a-home-theater-cost/
+    3    0   0.0%     4  https://www.besthometheaterreview.com/sonos-home-theater-review/
+    3    0   0.0%     6  https://www.besthometheaterreview.com/gear/polk-monitor-xt90/
+    3    0   0.0%     2  https://www.besthometheaterreview.com/gear/klipsch-reference-theater-pack/
+    3    0   0.0%     4  https://www.besthometheaterreview.com/gear/dayton-classic-t65/
+    3    0   0.0%     5  https://www.besthometheaterreview.com/gear/epson-home-cinema-880/
+    2    0   0.0%     4  https://www.besthometheaterreview.com/best-popcorn-machine-for-home-theater/
+    2    0   0.0%     6  https://www.besthometheaterreview.com/gear/kef-q6-meta/
+    2    0   0.0%     6  https://www.besthometheaterreview.com/gear/polk-signature-elite-es20/
+    2    0   0.0%     2  https://www.besthometheaterreview.com/best-projector-screen-for-home-theater/
+    2    0   0.0%     6  https://www.besthometheaterreview.com/best-home-theater-receiver/
+    2    0   0.0%     8  https://www.besthometheaterreview.com/gear/klipsch-r-600f/
+    2    0   0.0%     5  https://www.besthometheaterreview.com/gear/benq-th575/
+    2    0   0.0%     6  https://www.besthometheaterreview.com/compare/denon-avr-x1800h-vs-yamaha-rx-v6a/
+    2    0   0.0%     4  https://www.besthometheaterreview.com/gear/epson-ls11000/
+    2    0   0.0%     7  https://www.besthometheaterreview.com/compare/svs-pb-1000-pro-vs-svs-sb-1000-pro/
+    2    0   0.0%     6  https://www.besthometheaterreview.com/gear/polk-monitor-xt12/
+    2    0   0.0%     8  https://www.besthometheaterreview.com/gear/svs-prime-satellite-51/
+    2    0   0.0%     6  https://www.besthometheaterreview.com/soundbar-size-chart/
+    2    0   0.0%     3  https://www.besthometheaterreview.com/is-polk-audio-good/
+    1    0   0.0%     8  https://www.besthometheaterreview.com/gear/benq-v5010i/
+
+## SNIPPET REWRITES: pages with impressions and CTR under 2% (0)
+(none with 20+ impressions)
+
+## NEW-PAGE CANDIDATES: on-topic queries with no matching page (71)
+    3    0   0.0%     5  does polk es35 suffer for off axis
+    2    2 100.0%     2  polk xt20 ranking
+    2    0   0.0%     6  dangbei n2 gimbal co to gimbal?
+    2    0   0.0%    10  looking for good tower speakers
+    2    0   0.0%     1  best wireless home theater speakers for projection tv
+    2    0   0.0%     7  svs sb-1000 pro vrs svs pb1000 comparison
+    2    0   0.0%     2  best projector screen for home theatre
+    2    0   0.0%     3  polk audio are they good
+    2    0   0.0%     1  hisense u7sg mini-led3 specs
+    2    0   0.0%     7  polk xt35 measurements specifications
+    2    0   0.0%     5  62inch  tv height and width
+    2    0   0.0%    10  outlaw audio model 7000x
+    2    0   0.0%     5  polk audio monitor xt60 200-watt tower speakers review
+    2    0   0.0%     5  svs pb-2000 pro vs svs pb-2000drivers pictures
+    2    0   0.0%     6  elac debut 2.0 b6.2 vs klipsch rp-600m
+    2    0   0.0%     5  sony theater quad vs samsung 990h
+    1    1 100.0%     4  what is the best klipsch home theater seaker
+    1    1 100.0%     6  connect jvc soundbar to braun tv
+    1    1 100.0%     4  outlaw audio 7000x review
+    1    1 100.0%     5  bose wireless home theater system reviews consumer reports
+    1    0   0.0%     8  the best seat-to-projector screen distance for 3d viewing
+    1    0   0.0%     5  polk es20, an honest review, no bs, dig deep please, sound character and quality, specs, e...
+    1    0   0.0%     6  denon avr-x3800h vs avr-x4800h differences
+    1    0   0.0%     5  what percentage power used on x4800h at -20 volume?
+    1    0   0.0%     4  hk -ve painful arc +ve fc +ve ec -ve
+    1    0   0.0%     1  theater matrix tower speakers
+    1    0   0.0%     3  set up sonos amps
+    1    0   0.0%     8  test klipsch r-600f
+    1    0   0.0%     4  sony theater quad vs samsung 990
+    1    0   0.0%     7  vergelijk denon x2800h dab met de 3800
+    1    0   0.0%     4  denon avr denon avc-x2800h ou x3900h
+    1    0   0.0%     6  polk monitor xt90 atmos height speakers
+    1    0   0.0%     7  how loud is the yamaha ns sw 100 subwoofer
+    1    0   0.0%     8  벤큐 v5010i
+    1    0   0.0%     6  dangbei n2 mini review brightness dlp lcd
+    1    0   0.0%     7  test et avis  klipsch r-600f
+    1    0   0.0%     3  denon avc-x3800h vs avr-x2800h heat fan
+    1    0   0.0%     8  polk audio monitor xt20 pros cons review
+    1    0   0.0%     5  is outlaw 5000x a good amplifier
+    1    0   0.0%     7  best dolby atmos 4k hdr demo scenes streaming netflix disney+ apple tv

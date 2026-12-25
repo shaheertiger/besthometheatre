@@ -1,0 +1,126 @@
+{
+  "slug": "is-paradigm-good",
+  "kind": "guide",
+  "title": "Is Paradigm a Good Speaker Brand? The Bass Spec to Check",
+  "metaDescription": "Yes: Paradigm makes speakers near Toronto with a 5-year warranty. But its 21 Hz bass figure is not the same as 52 Hz at ±3 dB. How to read each model.",
+  "h1": "Is Paradigm a Good Speaker Brand?",
+  "keyword": "is paradigm a good speaker brand",
+  "keywords": [
+    "is paradigm a good speaker brand",
+    "are paradigm speakers good",
+    "paradigm speakers",
+    "paradigm monitor se",
+    "paradigm premier v2",
+    "paradigm founder",
+    "paradigm vs klipsch",
+    "paradigm vs svs",
+    "paradigm warranty",
+    "where are paradigm speakers made"
+  ],
+  "hub": "guides",
+  "intro": "**Yes, Paradigm is a good speaker brand: it has built speakers in Canada since 1982, rates every tower and bookshelf we checked for 8-ohm receivers, and gives them a 5-year warranty.** The thing buyers get wrong is the bass figure. Paradigm prints two. The Premier 820F v2 tower is listed at **21 Hz** on one line and **52 Hz** on another. Both can be true, and only the second compares fairly with most rivals.\n\nWe have **not scored** a Paradigm speaker, so this page gives no rating out of 100 and no price bands. It explains the specs on Paradigm's own pages, read on 25 December 2026, and sets them beside speakers we do score.",
+  "quickAnswer": "**Yes, and they are easier to drive than many rivals.** Paradigm lists **86 to 92 dB** anechoic [sensitivity](/glossary/speaker-sensitivity/) and \"compatible with 8 ohms\" across its main ranges. **Monitor SE** is the entry line, **Premier v2** the middle, **Founder** the high end and **Persona** the flagship. Add a subwoofer whatever the \"DIN\" bass figure says: only one of the ten models below reaches under 40 Hz at its stated tolerance. If you want a brand with scores here, start with [is KEF good](/is-kef-good/) or [is Klipsch good](/is-klipsch-good/).",
+  "sections": [
+    {
+      "heading": "Are Paradigm speakers good? The spec chart",
+      "body": "| Model | Type | Response on-axis | \"DIN\" bass | Sensitivity, room / anechoic | Amp range |\n|---|---|---|---|---|---|\n| Monitor SE Atom | Bookshelf | 61 Hz-21 kHz ±3 dB | 45 Hz | 89 / 86 dB | 15-100 W |\n| Monitor SE 3000F | Tower | 55 Hz-21 kHz ±3 dB | 44 Hz | 91 / 88 dB | 15-130 W |\n| Monitor SE 6000F | Tower | 53 Hz-21 kHz ±3 dB | 43 Hz | 93 / 90 dB | 15-130 W |\n| Monitor SE 8000F | Tower | 45 Hz-21 kHz ±3 dB | 35 Hz | 95 / 92 dB | 15-150 W |\n| Premier 120B v2 | Bookshelf | 62 Hz-23 kHz ±3 dB | 39 Hz | 90 / 87 dB | 15-130 W |\n| Premier 220B v2 | Bookshelf | 58 Hz-23 kHz ±3 dB | 36 Hz | 91 / 88 dB | 15-130 W |\n| Premier 720F v2 | Tower | 55 Hz-23 kHz ±3 dB | 27 Hz | 92 / 89 dB | 15-220 W |\n| Premier 820F v2 | Tower | 52 Hz-23 kHz ±3 dB | 21 Hz | 93 / 90 dB | 15-250 W |\n| Founder 100F | Tower | 42 Hz-23 kHz **±2 dB** | 26 Hz | 93 / 90 dB | 15-350 W |\n| Founder 120H | Tower, powered bass | **22 Hz**-23 kHz ±2 dB | 18 Hz | 95 / 92 dB | 15-400 W |\n\nWhat the chart shows:\n\n- **Clear, complete specs.** Paradigm states a tolerance for every response figure and gives both sensitivity numbers. Plenty of brands do neither.\n- **Founder is held to a tighter ±2 dB.** That is a stricter claim than ±3 dB, so its figures look a little worse than they are.\n- **Entry towers are efficient.** The Monitor SE 8000F is as sensitive as the flagship-priced Founder 120H."
+    },
+    {
+      "heading": "Paradigm bass specs: why 21 Hz and 52 Hz are both printed",
+      "body": "**Frequency response on-axis** says how low the speaker plays while staying within 3 dB of its normal level. **Low-frequency extension (DIN)** is a second, lower figure. Paradigm's product pages do not explain how it is measured or how far the level has dropped by that point, so treat it as the edge of useful output, not as flat bass.\n\nHere is the gap, model by model:\n\n| Model | At its stated tolerance | DIN figure | Gap |\n|---|---|---|---|\n| Monitor SE Atom | 61 Hz | 45 Hz | 16 Hz |\n| Premier 220B v2 | 58 Hz | 36 Hz | 22 Hz |\n| Premier 720F v2 | 55 Hz | 27 Hz | 28 Hz |\n| Premier 820F v2 | 52 Hz | 21 Hz | **31 Hz** |\n| Founder 100F | 42 Hz | 26 Hz | 16 Hz |\n\n**Compare like with like.** The [SVS Prime Tower](/gear/svs-prime-tower/) is listed at 30 Hz ±3 dB and the [Klipsch RP-8000F II](/gear/klipsch-rp-8000f-ii/) at 35 Hz ±3 dB. Set those against Paradigm's 52 Hz line, not its 21 Hz line.\n\nFor movies the answer is the same for every one of them except the powered Founder 120H: cross over to a [subwoofer](/best-subwoofer-for-home-theater/) at 80 Hz. The effects channel goes down to 20 Hz, and none of the passive models here is rated flat to that."
+    },
+    {
+      "heading": "Are Paradigm speakers hard to drive?",
+      "body": "No. This is their quiet advantage. Paradigm quotes **room** and **anechoic** sensitivity. The room figure is 3 dB higher because walls add output. Use the **anechoic** number against brands that quote one figure, unless that brand says \"in-room\", as Klipsch often does.\n\nPower one speaker needs for a **95 dB peak at 3 m (10 ft)**, from the anechoic figure at 8 ohms and with no help from the room:\n\n| Sensitivity (anechoic) | Paradigm models | Watts needed |\n|---|---|---|\n| 86 dB | Monitor SE Atom | 72 W |\n| 87 dB | Premier 120B v2 | 57 W |\n| 88 dB | Monitor SE 3000F, Premier 220B v2 | 45 W |\n| 89 dB | Premier 720F v2 | 36 W |\n| 90 dB | Monitor SE 6000F, Premier 820F v2, Founder 100F | 28 W |\n| 92 dB | Monitor SE 8000F, Founder 120H | 18 W |\n\nA mid-range receiver covers all of them. One caution: \"compatible with 8 ohms\" tells you a normal receiver is fine. It is **not** a minimum impedance, and Paradigm's spec tables do not give one. If you plan long, loud sessions, use a receiver rated for 4 or 6 ohms too. The [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/) lists them."
+    },
+    {
+      "heading": "Which Paradigm series should you buy?",
+      "body": "| Series | Place in the range | Models | Buy it for |\n|---|---|---|---|\n| **Monitor SE** | Entry | Atom, 3000F, 6000F, 8000F, 2000C center | A first proper 5.1 system |\n| **Premier v2** | Middle | 120B, 220B, 720F, 820F, 520LCR, 620C | A main living-room theater |\n| **Founder** | High end | 40B, 80F, 100F, 120H, 70LCR, 90C | A dedicated room |\n| **Persona** | Flagship | B, 3F, 5F, 7F, 9H, C, SUB | Cost-no-object stereo |\n\n**Older stock:** Paradigm's site marks the first Premier series (100B, 200B, 500C, 600C, 700F, 800F) as **discontinued**. A dealer clearing them can be a good deal, but buy the matching center at the same time, because it will not get easier to find.\n\n**Pick the center first.** Paradigm makes three kinds of center, and the difference shows at the ends of the sofa:\n\n- **2000C (Monitor SE):** 2-way with two woofers. The simplest design, best with a narrow sofa.\n- **520LCR v2 and 70LCR:** 3-way, sealed. A separate midrange driver carries the voices, which usually helps the seats at the ends.\n- **620C v2 and 90C:** 3-way with passive radiators for more bass. The 620C is **41 inches wide**, so measure your stand.\n\nOur [center channel guide](/best-center-channel-speaker-for-home-theater/) explains why the layout matters."
+    },
+    {
+      "heading": "Paradigm vs Klipsch, SVS, KEF and Polk",
+      "body": "Towers, using each maker's figures as our data or Paradigm's page lists them:\n\n| Tower | Our score | Bass | Sensitivity | Impedance |\n|---|---|---|---|---|\n| Paradigm Premier 720F v2 | Not scored | 55 Hz ±3 dB | 89 dB anechoic, 92 room | Compatible with 8 ohms |\n| Paradigm Monitor SE 6000F | Not scored | 53 Hz ±3 dB | 90 dB anechoic, 93 room | Compatible with 8 ohms |\n| [KEF Q7 Meta](/gear/kef-q7-meta/) | **88** | 46 Hz ±3 dB | 87 dB | 4 ohms |\n| [Klipsch RP-8000F II](/gear/klipsch-rp-8000f-ii/) | **86** | 35 Hz ±3 dB | 98 dB | 8 ohms |\n| [SVS Prime Tower](/gear/svs-prime-tower/) | **85** | 30 Hz ±3 dB | 87 dB | 8 ohms |\n| [Polk Monitor XT60](/gear/polk-monitor-xt60/) | **77** | 43 Hz (-3 dB) | 86 dB | 4- and 8-ohm outputs |\n\n- **Klipsch** plays loudest per watt. Choose it for a big room with a modest receiver.\n- **SVS** reaches lowest on paper without a sub.\n- **KEF** has the best scores here and needs a stronger amplifier. The [KEF comparison chart](/kef-speaker-comparison-chart/) has the details.\n- **Polk** is the budget choice. See [is Polk Audio good](/is-polk-audio-good/).\n- **Paradigm** sits between them: more efficient than SVS or KEF, an easy 8-ohm match, and lighter in the bass at the same tolerance. With a subwoofer, that last point stops mattering."
+    },
+    {
+      "heading": "Where are Paradigm speakers made?",
+      "body": "Paradigm's history page says its loudspeakers are \"designed, engineered, and crafted\" at its headquarters **just outside Toronto, Canada**, and have been since **1982**. The company opened a **225,000-square-foot** factory in 2001, with a large anechoic chamber.\n\nThe Founder page is explicit: the series is completely designed, engineered and **built** there. The Persona page says \"Crafted in Canada\". The Monitor SE and Premier v2 pages we read did **not** state a country, so if that matters to you, ask the dealer or read the carton.\n\nTwo names come up when you shop:\n\n- **Anthem** is the sister brand for receivers and amplifiers. Paradigm's manual names the same company as the maker of both, and Anthem Room Correction (ARC) is used in Paradigm's app-controlled subwoofers.\n- **NRC** is Canada's National Research Council, whose listening research shaped Paradigm's early designs."
+    },
+    {
+      "heading": "How good is the Paradigm warranty?",
+      "body": "Good on speakers, average on anything with a plug:\n\n| Product | Cover |\n|---|---|\n| Bookshelf, floorstanding, in-wall and in-ceiling speakers | **5 years** |\n| Outdoor rock speakers | 5 years |\n| Powered subwoofers | **3 years** |\n| Stylus outdoor speakers | 2 years |\n| Powered speakers, SHIFT products | 1 year |\n| Refurbished products | 1 year (SHIFT: 90 days) |\n\nThe conditions that catch people: it runs from purchase at an **authorized dealer** in the US or Canada, it is **not transferable**, and **you pay the freight** to the service center. For a 65-pound tower that is a real cost, which is a reason to buy from a dealer near you."
+    },
+    {
+      "heading": "Who should not buy Paradigm?",
+      "body": "- **Buyers who want a score to compare.** We have not rated a Paradigm yet. KEF, Klipsch, SVS and Polk all have several scored models here.\n- **Anyone who will not use a subwoofer.** Rivals reach lower at the same tolerance.\n- **Bargain hunters buying used.** The warranty stays with the first owner.\n- **People who need a wireless system.** See our [wireless speakers guide](/best-wireless-speakers-for-home-theater/).\n\nIf you can hear a pair at a local dealer, do. Listening in person beats any spec chart, this one included."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Comparing the DIN figure with another brand's ±3 dB figure",
+      "body": "That makes a Paradigm look 20 to 30 Hz deeper than it is. Use the on-axis line."
+    },
+    {
+      "title": "Using room sensitivity against anechoic numbers",
+      "body": "Take 3 dB off before comparing with SVS or KEF."
+    },
+    {
+      "title": "Mixing series across the front",
+      "body": "Keep the left, center and right speakers in one series so voices match as they pan."
+    },
+    {
+      "title": "Ordering the 620C v2 without measuring",
+      "body": "It is 41 inches wide and weighs 48 pounds."
+    },
+    {
+      "title": "Buying discontinued towers without the center",
+      "body": "The first Premier series is ending. Get the matching center at the same time."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Paradigm a good speaker brand?",
+      "a": "Yes. It has made speakers in Canada since 1982, publishes complete specs, and covers passive speakers for 5 years. We have not scored a Paradigm model, so we cannot rank it against the brands we rate."
+    },
+    {
+      "q": "Are Paradigm speakers made in Canada?",
+      "a": "Paradigm says its speakers are designed, engineered and crafted at its headquarters just outside Toronto. The Founder page says that series is built there. The Monitor SE and Premier v2 pages do not state a country."
+    },
+    {
+      "q": "What is the difference between Paradigm Monitor SE and Premier?",
+      "a": "Monitor SE is the entry line and Premier v2 the step up. Premier v2 adds a ceramic tweeter with a waveguide, three-way centers and towers that accept more power."
+    },
+    {
+      "q": "Do Paradigm speakers need a powerful amp?",
+      "a": "No. At 86 to 92 dB anechoic, one speaker needs roughly 18 to 72 watts for 95 dB peaks at 10 feet. A mid-range receiver is enough."
+    },
+    {
+      "q": "Is Paradigm better than Klipsch?",
+      "a": "They suit different rooms. Klipsch is louder per watt, with 98 dB listed for the RP-8000F II. Paradigm needs a little more power, but still suits a normal 8-ohm receiver."
+    },
+    {
+      "q": "How long is the Paradigm warranty?",
+      "a": "5 years on passive speakers, 3 years on powered subwoofers and 1 year on powered speakers, for the first owner from an authorized dealer."
+    },
+    {
+      "q": "What does DIN mean in Paradigm specs?",
+      "a": "It is the standard Paradigm uses for its low-frequency extension figure. It reads much lower than the ±3 dB response: 21 Hz against 52 Hz for the Premier 820F v2."
+    }
+  ],
+  "related": [
+    "best-home-theater-speakers",
+    "best-tower-speakers-for-home-theater",
+    "is-kef-good",
+    "is-klipsch-good",
+    "is-svs-good",
+    "receiver-power-speaker-impedance-chart"
+  ],
+  "bottomLine": "Paradigm is a good brand with honest spec sheets, a long record in Canada and speakers that a normal receiver can drive. Read the **±3 dB** line rather than the DIN line, plan on a subwoofer, and buy from a dealer who can handle a warranty return. If you would rather choose from speakers we have scored, start with the [best tower speakers](/best-tower-speakers-for-home-theater/) or the wider [best home theater speakers](/best-home-theater-speakers/) guide.",
+  "updates": [
+    {
+      "date": "2026-12-25",
+      "note": "Published. Specs, series lists, discontinued models, history and warranty from paradigm.com, read 25 December 2026. Rival specs and scores from our product data. Paradigm is not scored and no prices are given. Power figures are our arithmetic from the published anechoic sensitivity."
+    }
+  ],
+  "published": "2026-12-25",
+  "updated": "2026-12-25"
+}

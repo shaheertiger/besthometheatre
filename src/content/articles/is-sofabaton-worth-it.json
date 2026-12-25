@@ -1,0 +1,127 @@
+{
+  "slug": "is-sofabaton-worth-it",
+  "kind": "guide",
+  "title": "Is SofaBaton Worth It? X2 vs X1S vs U3 for a Home Theater",
+  "metaDescription": "Yes, if you run 3 or more devices. The SofaBaton X1S scores 80 and suits most rooms; the X2 scores 84 and adds Matter plus Denon and Yamaha Wi-Fi control.",
+  "h1": "Is SofaBaton Worth It?",
+  "keyword": "is sofabaton worth it",
+  "keywords": [
+    "is sofabaton worth it",
+    "sofabaton",
+    "sofabaton x2",
+    "sofabaton x1s",
+    "sofabaton u3",
+    "sofabaton x2 vs x1s",
+    "sofabaton x2 specifications",
+    "sofabaton x1s specs",
+    "does sofabaton x2 have learning capability",
+    "sofabaton warranty",
+    "logitech harmony replacement"
+  ],
+  "hub": "guides",
+  "intro": "**Yes, a SofaBaton is worth it if you run 3 or more devices with separate remotes: the X1S scores 80 out of 100 in our data and the X2 scores 84.** For a TV, a soundbar and one streamer, it is not. HDMI-CEC already lets one remote do that job for nothing. What buyers get wrong is paying for the X2 by default. The cheaper X1S has the same hub idea, and by SofaBaton's own table it lasts **longer** on a charge.\n\nThe specs come from SofaBaton's comparison, compatibility, setup and warranty pages, read on 25 December 2026. This is a paper comparison, not a hands-on review.",
+  "quickAnswer": "**Yes for a real home theater, no for a simple TV setup.** Buy the [SofaBaton X1S](/gear/sofabaton-x1s/) (**80**, $130-$180) if you have a TV, receiver, streamer and disc player. Buy the [SofaBaton X2](/gear/sofabaton-x2/) (**84**, $280-$380) if you want Wi-Fi control of a **Denon, Marantz or Yamaha** receiver, **Matter**, or three Bluetooth devices connected at once. The hub-free U3 suits gear in plain sight. The warranty is **12 months**.",
+  "sections": [
+    {
+      "heading": "Is a SofaBaton remote worth it for your setup?",
+      "body": "Count devices, then look at where they sit.\n\n| Your setup | Worth it? | Buy |\n|---|---|---|\n| TV + soundbar + one streamer | **No** | Turn on HDMI-CEC |\n| 3 or 4 devices on an open shelf | Maybe | U3, or the older [U2](/gear/sofabaton-u2/) (**68**, $40-$60) |\n| 3 or more devices in a cabinet | **Yes** | X1S |\n| Projector, receiver, streamer, disc player, console | **Yes** | X1S or X2 |\n| All of that plus lights, shades or Home Assistant | **Yes** | X2 |\n| One lost TV remote | **No** | A basic code remote |\n\nThe payoff is the **activity**. \"Watch a movie\" turns on the projector and receiver, picks the input and hands the volume keys to the receiver. By hand that is about 6 to 8 button presses over three or four remotes.\n\nIf a code remote is all you need, our lists of [GE universal remote codes](/ge-universal-remote-codes/) and [RCA universal remote codes](/rca-universal-remote-codes/) will get it working."
+    },
+    {
+      "heading": "SofaBaton X2 vs X1S vs U3: the spec chart",
+      "body": "| Spec (SofaBaton) | X2 | X1S | U3 |\n|---|---|---|---|\n| Our score | **84** | **80** | Not scored |\n| Hub | Yes | Yes | **No** |\n| Display | 2.4-in color touchscreen | 2.0-in LCD | 2.4-in LCD |\n| Bluetooth | Up to 3 BLE at once | Pairs several, 1 active | Up to 3 BLE at once |\n| Stored devices | No limit listed | Up to 50 | Up to 30 |\n| Control mode | Activities | Activities | **Macros only** |\n| Battery | 1,200 mAh | 1,050 mAh | 1,200 mAh |\n| Battery life | About 30 days | **Up to 45 days** | Up to 3 weeks |\n| Weight | 6.3 oz | 4.4 oz | 5 oz |\n\nAnd what each one can talk to:\n\n| Control | X2 | X1S | U3 |\n|---|---|---|---|\n| Infrared, Bluetooth | Yes | Yes | Yes |\n| RF 433 / 315 MHz (fixed code) | Yes | Yes | Yes |\n| Wi-Fi: Roku, Sonos, Philips Hue | Yes | Yes | No |\n| Wi-Fi: Denon, Marantz, Yamaha MusicCast, LIFX, Govee | **Yes** | No | No |\n| Home Assistant, Alexa, Google Assistant | Yes | Yes | No |\n| Matter | **Yes** | No | No |\n\n**Activities vs macros** is the line that matters. A U3 macro fires a list of commands, but SofaBaton says it does not track whether a device is already on. If one box misses the signal, the next press can turn it on and the rest off."
+    },
+    {
+      "heading": "Is the SofaBaton X2 worth the extra money over the X1S?",
+      "body": "Only for one of these reasons:\n\n1. **You own a Denon, Marantz or Yamaha receiver** and want control over the network instead of infrared. The X1S lists Wi-Fi control for Roku, Philips Hue and Sonos only.\n2. **You use Matter** with Apple Home, Google Home, Alexa or SmartThings. You need a Matter hub from that platform as well.\n3. **You switch between Bluetooth boxes**, such as an Apple TV and a PlayStation. The X2 holds up to 3 low-energy links at once; the X1S has one active at a time.\n4. **You want the touchscreen**, for example for favorite channels or a number pad.\n\nIf none applies, keep the difference. The X2's band is $280-$380 against $130-$180 for the X1S, so you pay about twice as much. Our scores rate the X1S higher for value, **82 to 76**. The [X2 vs X1S comparison](/compare/sofabaton-x1s-vs-sofabaton-x2/) lists every sub-score."
+    },
+    {
+      "heading": "Will a SofaBaton work with my TV, receiver and streamer?",
+      "body": "Very likely, since the infrared library is large and it can learn from an old remote. What varies is **how** it connects:\n\n| Your device | Best link, per SofaBaton |\n|---|---|\n| Denon or Marantz receiver | Infrared; HEOS over Wi-Fi on the X2 |\n| Yamaha receiver | Infrared; MusicCast over Wi-Fi on the X2 |\n| LG TV | Infrared |\n| Samsung TV | Infrared and Bluetooth |\n| Sony Bravia TV | Infrared and Bluetooth |\n| Apple TV | Bluetooth, or infrared |\n| Fire TV, PlayStation | Bluetooth |\n| Roku | Wi-Fi on the X1S and X2 |\n| Sonos soundbar | Wi-Fi on the X1S and X2 |\n| Bose soundbar | Infrared, or volume through the TV's HDMI ARC |\n\n**What will not work:** RF remotes with encrypted or rolling codes. That can rule out motorized shades, garage doors and some projector screens. Check yours before you plan a \"lights down, screen down\" button.\n\nSofaBaton's setup page also carries a notice about a **Roku update** that affected its remotes. If Roku is your main box, read that notice first."
+    },
+    {
+      "heading": "Can the SofaBaton X2 learn commands from another remote?",
+      "body": "Yes. SofaBaton gives two ways to add an infrared device: search its code database, or **learn from the original remote**. Its advice is to use the database for a whole device, and learning for one or two missing commands such as Power.\n\nTo learn an infrared key, press it briefly and let go. For a fixed-code RF device, hold the key longer so the full signal is captured, and stay away from your router while you do it."
+    },
+    {
+      "heading": "How hard is a SofaBaton to set up?",
+      "body": "Plan an evening, not five minutes. Ease of setup is the weak spot in our scores: **76 for the X1S and 78 for the X2**.\n\n1. **Place the hub** where its infrared can reach the gear. For a closed cabinet, use the infrared extension cable. SofaBaton lists two in the X2 box: one 2 m with two emitters and one 3 m with a single emitter.\n2. **Join 2.4 GHz Wi-Fi.** The hub does not use 5 GHz. Keep your phone on the same network and turn off any VPN.\n3. **Add devices** in the app, by database first.\n4. **Set the inputs.** Tell the app which HDMI input each activity needs.\n5. **Check power behavior.** Confirm that each device has separate on and off commands where possible.\n6. **Build one activity per source**, such as \"Apple TV\" and \"Blu-ray\".\n\nTwo small traps from the setup page: a new X2 remote may arrive in **shipping mode** and needs a charger to wake, and it charges from a **USB-A to USB-C** cable. USB-C to USB-C is not supported."
+    },
+    {
+      "heading": "Is there a SofaBaton subscription, and what does the warranty cover?",
+      "body": "We found **no subscription fee** on the product, comparison or policy pages we read. You do need the phone app for setup, so the remote depends on SofaBaton keeping that app running. The same was true of Harmony.\n\n| Term (policy updated 3 August 2026) | What it says |\n|---|---|\n| Returns | **30 days** from delivery, only for orders from SofaBaton's own store |\n| Warranty | **12 months**, limited |\n| Bought on Amazon or elsewhere | That seller's return policy comes first |\n| Battery wear | Not a defect |\n| Not compatible with a device SofaBaton does not list | Not a defect |\n\nThat last line is the one to act on. **Test every device in the first 30 days**, while you can still send it back."
+    },
+    {
+      "heading": "Is SofaBaton a good Logitech Harmony replacement?",
+      "body": "It is the closest thing on sale. Logitech stopped making Harmony remotes in 2021.\n\n| | [SofaBaton X2](/gear/sofabaton-x2/) | [SofaBaton X1S](/gear/sofabaton-x1s/) | [Harmony 665](/gear/logitech-harmony-665/) |\n|---|---|---|---|\n| Score | **84** | 80 | 58 |\n| Still made | Yes | Yes | **No** |\n| Hub for closed cabinets | Yes | Yes | No |\n| Bluetooth devices | Yes | Yes | No |\n\nFormer Harmony Hub owners will recognize the idea: activities, a hub and an app. If your Harmony still works, there is no hurry. Save its setup, keep using it, and switch when a new device will not add. Every remote we rate is in the [best universal remote for home theater](/best-universal-remote-for-home-theater/) guide."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying a remote before trying HDMI-CEC",
+      "body": "For a TV and a soundbar, CEC is free. Turn it on first."
+    },
+    {
+      "title": "Choosing the U3 for gear behind doors",
+      "body": "It has no hub, so infrared has to reach each device from your hand."
+    },
+    {
+      "title": "Paying for the X2 to control a Sonos or Roku",
+      "body": "The X1S already does both over Wi-Fi."
+    },
+    {
+      "title": "Putting the hub on 5 GHz Wi-Fi",
+      "body": "It connects to 2.4 GHz only."
+    },
+    {
+      "title": "Testing one device and calling it done",
+      "body": "Try every device inside the 30-day return window."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the SofaBaton X2 worth it?",
+      "a": "Yes if you want Wi-Fi control of a Denon, Marantz or Yamaha receiver, Matter support or a touchscreen. Otherwise the X1S does most of the same work and scores higher for value, 82 to 76."
+    },
+    {
+      "q": "What is the difference between the SofaBaton X1S and X2?",
+      "a": "Both have a hub and activities. The X2 adds a color touchscreen, up to 3 Bluetooth links at once, Matter, and Wi-Fi control of more brands. The X1S is lighter and lasts up to 45 days on a charge against about 30."
+    },
+    {
+      "q": "Does SofaBaton require a subscription?",
+      "a": "We found no subscription fee on SofaBaton's product, comparison or policy pages on 25 December 2026. Setup needs its free phone app."
+    },
+    {
+      "q": "Does the SofaBaton X2 have a learning function?",
+      "a": "Yes. It can learn infrared keys from your old remote, and fixed-code 433 or 315 MHz RF keys. Rolling-code and encrypted RF remotes are not supported."
+    },
+    {
+      "q": "Does SofaBaton work with Roku?",
+      "a": "Yes. The X1S and X2 control Roku over Wi-Fi. SofaBaton has posted a notice about a Roku update that affected its remotes, so check it before buying."
+    },
+    {
+      "q": "Does the SofaBaton need line of sight?",
+      "a": "The X1S and X2 remotes do not. Their hub does need to reach infrared gear, directly or with the wired blaster. The U3 has no hub, so aim it at infrared devices."
+    },
+    {
+      "q": "How long is the SofaBaton warranty?",
+      "a": "12 months, plus a 30-day return period for orders placed on SofaBaton's own store."
+    }
+  ],
+  "related": [
+    "best-universal-remote-for-home-theater",
+    "ge-universal-remote-codes",
+    "rca-universal-remote-codes",
+    "how-to-set-up-a-denon-receiver",
+    "home-theater-setup-guide",
+    "is-denon-good"
+  ],
+  "bottomLine": "A SofaBaton is worth it once your theater has three or more remotes. For most rooms the [X1S](/gear/sofabaton-x1s/) at $130-$180 is the one to buy. Step up to the [X2](/gear/sofabaton-x2/) for Matter, the touchscreen, or network control of a Denon, Marantz or Yamaha receiver. Set it up in the first week and test everything before the 30 days run out. To compare it with cheaper options, see our [best universal remote for home theater](/best-universal-remote-for-home-theater/) guide.",
+  "updates": [
+    {
+      "date": "2026-12-25",
+      "note": "Published. Specs, compatibility, box contents, return and warranty terms from sofabaton.com, read 25 December 2026. Scores and price bands from our product data; the X2 price band was corrected the same day to match SofaBaton's own listing."
+    }
+  ],
+  "published": "2026-12-25",
+  "updated": "2026-12-25"
+}
