@@ -41,7 +41,7 @@
     },
     {
       "heading": "6. Is the 2.83 V sensitivity rating the same as 1 W / 1 m?",
-      "body": "Only for an 8-ohm speaker. **2.83 volts into 8 ohms is 1 watt**, but 2.83 V into 4 ohms is **2 watts**, so a 4-ohm speaker rated at 2.83 V / 1 m looks **3 dB** more sensitive than its 1-watt figure. Most of our speaker data uses 2.83 V: the [Klipsch R-600F](/gear/klipsch-r-600f/) is listed at **96 dB in-room**, the [Polk Monitor XT60](/gear/polk-monitor-xt60/) **86 dB**, the [KEF Q7 Meta](/gear/kef-q7-meta/) **87 dB** at 4 ohms nominal (about 84 dB per watt). Klipsch's \"in-room\" figure also includes room gain, so compare it with other brands' anechoic numbers with care."
+      "body": "Only for an 8-ohm speaker. **2.83 volts into 8 ohms is 1 watt**, but 2.83 V into 4 ohms is **2 watts**, so a 4-ohm speaker rated at 2.83 V / 1 m looks **3 dB** more sensitive than its 1-watt figure. Most of our speaker data uses 2.83 V: the [Klipsch R-600F](/gear/klipsch-r-600f/) is listed at **96 dB in-room**, the [Polk Monitor XT60](/gear/polk-monitor-xt60/) **86 dB**, the [KEF Q7 Meta](/gear/kef-q7-meta/) **87 dB** at 4 ohms nominal (about 84 dB per watt). Klipsch's \"in-room\" figure also includes room gain, so compare it with other brands' anechoic numbers with care.\n\nParadigm lists room and anechoic sensitivity; [is Paradigm a good speaker brand](/is-paradigm-good/) shows which number to use."
     },
     {
       "heading": "7. Does speaker wire change with impedance?",
