@@ -17,7 +17,7 @@ const tested = products.filter((p) => p.tested);
     <li><strong>Value.</strong> Every product is scored against its price band, so a great budget sub can outrank an expensive mediocre one.</li>
   </ol>
   <h2>Category Weightings</h2>
-  <table>
+  <div class="table-scroll" tabindex="0"><table>
     <thead><tr><th>Category</th><th>What we weight most</th></tr></thead>
     <tbody>
       <tr><td>Projectors</td><td>Contrast and black level, brightness (ISO/ANSI), HDR tone mapping, lens flexibility (zoom/shift), input lag, value</td></tr>
@@ -26,7 +26,7 @@ const tested = products.filter((p) => p.tested);
       <tr><td>Subwoofers</td><td>Low-frequency extension and output for room size, distortion at volume, EQ/app control, size</td></tr>
       <tr><td>Soundbars and systems</td><td>True channel count vs virtualization, Atmos and DTS:X support, expandability, eARC, room correction</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <h2>Who Writes the Guides</h2>
   <p>Guides are written by <a href={AUTHOR.url}>{AUTHOR.name}</a>.</p>
   <h2>Score Bands</h2>

@@ -6,7 +6,10 @@ marked.setOptions({ gfm: true, breaks: false });
 export function md(src: string | undefined): string {
   if (!src) return '';
   const html = marked.parse(src, { async: false }) as string;
-  return html.replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener"');
+  return html
+    .replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener"')
+    // Wide tables scroll inside their own box instead of pushing the page past a phone's screen edge.
+    .replace(/<table>[\s\S]*?<\/table>/g, '<div class="table-scroll" tabindex="0">$&</div>');
 }
 
 /** Render inline markdown (no wrapping <p>). */

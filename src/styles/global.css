@@ -123,11 +123,11 @@ td .tag { display: block; width: max-content; margin-bottom: .35rem; }
 
 /* ---------- Tables ---------- */
 .table-wrap { overflow-x: auto; margin: 1.25rem 0 1.75rem; border: 1px solid var(--rule); -webkit-overflow-scrolling: touch; }
-.table-wrap table, .body > table { width: 100%; border-collapse: collapse; font: 400 .9rem/1.45 var(--sans); }
-.body > table { margin: 1.25rem 0; border: 1px solid var(--rule); }
-.table-wrap th, .body > table th { background: var(--ink); color: #fff; font: 700 .78rem/1.25 var(--head); letter-spacing: .06em; text-transform: uppercase; text-align: left; padding: .7rem .8rem; vertical-align: bottom; }
-.table-wrap td, .body > table td { padding: .7rem .8rem; border-top: 1px solid var(--rule-2); vertical-align: top; }
-.table-wrap tr:nth-child(even) td, .body > table tr:nth-child(even) td { background: var(--paper-2); }
+.table-wrap table, .table-scroll > table { width: 100%; border-collapse: collapse; font: 400 .9rem/1.45 var(--sans); }
+.table-scroll { overflow-x: auto; margin: 1.25rem 0; border: 1px solid var(--rule); }
+.table-wrap th, .table-scroll > table th { background: var(--ink); color: #fff; font: 700 .78rem/1.25 var(--head); letter-spacing: .06em; text-transform: uppercase; text-align: left; padding: .7rem .8rem; vertical-align: bottom; }
+.table-wrap td, .table-scroll > table td { padding: .7rem .8rem; border-top: 1px solid var(--rule-2); vertical-align: top; }
+.table-wrap tr:nth-child(even) td, .table-scroll > table tr:nth-child(even) td { background: var(--paper-2); }
 .table-wrap td:first-child { font-weight: 600; color: var(--ink); }
 .table-wrap caption { caption-side: bottom; text-align: left; font-size: .78rem; color: var(--muted-2); padding: .5rem .8rem; }
 .table-wrap td a { color: var(--ink); }
@@ -425,6 +425,7 @@ td.with-thumb .cat-icon { display: none; }
 .not-found .chips { justify-content: center; }
 .logo-text { white-space: nowrap; }
 @media (max-width: 420px) { .logo-text { font-size: 1.08rem; } .logo-mark { width: 1.8rem; height: 1.8rem; } }
+@media (max-width: 370px) { .site-header .logo-mark { display: none; } .site-header .logo-text { font-size: 1rem; } }
 
 /* Before You Buy, pillar box and cluster grid (link structure copied from thehonestreviewers.com) */
 .before-buy { border: 1px solid var(--rule-2); border-radius: 14px; padding: 1.25rem 1.4rem; margin: 2rem 0; }
