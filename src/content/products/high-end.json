@@ -359,7 +359,7 @@
     "category": "high-end",
     "amazonQuery": "Bowers Wilkins 603 S3 floorstanding speaker",
     "released": "2023",
-    "priceBand": "$2,000–$2,600 per pair",
+    "priceBand": "$2,000–$2,700 per pair",
     "priceTier": 4,
     "score": 87,
     "scores": [
@@ -381,13 +381,13 @@
       }
     ],
     "summary": "B&W's entry-level 3-way tower adds a titanium dome tweeter and Continuum midrange from the pricier lines, offering refined, detailed sound at the lower end of high-end.",
-    "verdict": "The 603 S3 is the floorstander in the latest (S3) generation of Bowers & Wilkins's 600 Series: a **3-way** design with a **25 mm (1-inch) decoupled titanium dome tweeter**, a **150 mm (6-inch) Continuum cone midrange** and **two 165 mm (6.5-inch) bass drivers**, rated at **8 ohms**. The titanium tweeter is the headline upgrade for this generation.\n\n**Show the maths.** Setup matters as much as the spec sheet. B&W towers sound their best when the tweeters aim near the listener. With speakers 2.5 m (8.2 ft) apart and the seat 3 m (10 ft) back, each speaker sits 1.25 m to the side of your line of sight, so toe it in about **23 degrees** (atan 1.25 ÷ 3) to point directly at you. Many owners prefer slightly less, aiming just behind the head, for a wider soundstage.\n\nThe Continuum midrange matters for dialogue. In a 3-way, voices stay in the midrange driver, and Continuum is B&W's cone material designed to avoid the ringing of stiffer cones, which keeps speech clear. Two 6.5-inch bass drivers equal one driver about 6.5 × √2 ≈ **9.2 inches** across, enough to fill a medium room.\n\nThe 8-ohm rating is friendly to AV receivers ([impedance explained](/glossary/impedance/)). Pair with a subwoofer at 80 Hz for movies ([crossover basics](/glossary/crossover/)).\n\nThe trade-off: it's less efficient than horns and leaner than warmer rivals in bright rooms. B&W's own 600 Series center matches the tweeter if you want seamless pans. See our [best high-end home theater speakers](/best-high-end-home-theater-speakers/), and compare with the [Focal Aria Evo X No2](/gear/focal-aria-evo-x-no2/).",
+    "verdict": "The 603 S3 is the floorstander in the latest (S3) generation of Bowers & Wilkins's 600 Series: a **3-way** design with a **25 mm (1-inch) decoupled titanium dome tweeter**, a **150 mm (6-inch) Continuum cone midrange** and **two 165 mm (6.5-inch) bass drivers**, rated at **8 ohms**. The titanium tweeter is the headline upgrade for this generation.\n\n**Show the maths.** Setup matters as much as the spec sheet. B&W towers sound their best when the tweeters aim near the listener. With speakers 2.5 m (8.2 ft) apart and the seat 3 m (10 ft) back, each speaker sits 1.25 m to the side of your line of sight, so toe it in about **23 degrees** (atan 1.25 ÷ 3) to point directly at you. Many owners prefer slightly less, aiming just behind the head, for a wider soundstage.\n\nThe Continuum midrange matters for dialogue. In a 3-way, voices stay in the midrange driver, and Continuum is B&W's cone material designed to avoid the ringing of stiffer cones, which keeps speech clear. Two 6.5-inch bass drivers equal one driver about 6.5 × √2 ≈ **9.2 inches** across, enough to fill a medium room.\n\nB&W rates it at 8 ohms nominal but lists a **3.0-ohm minimum**, so use a receiver that accepts 4-ohm speakers ([impedance explained](/glossary/impedance/)). Pair with a subwoofer at 80 Hz for movies ([crossover basics](/glossary/crossover/)).\n\nThe trade-off: it's less efficient than horns and leaner than warmer rivals in bright rooms. B&W's own 600 Series center matches the tweeter if you want seamless pans. See our [best high-end home theater speakers](/best-high-end-home-theater-speakers/), and compare with the [Focal Aria Evo X No2](/gear/focal-aria-evo-x-no2/).",
     "bestFor": "Medium rooms wanting refined, detailed sound from a known brand",
     "skipIf": "You prefer a warm sound or need maximum volume per watt",
     "pros": [
       "Titanium dome tweeter brought down from pricier B&W lines",
       "Continuum midrange for clear dialogue",
-      "Easy 8-ohm load for AV receivers",
+      "90 dB sensitivity keeps power needs modest",
       "Elegant, compact tower design"
     ],
     "cons": [
@@ -400,7 +400,7 @@
       "Drivers": "25 mm decoupled titanium dome tweeter; 150 mm Continuum cone midrange; dual 165 mm bass drivers",
       "Frequency response": "46 Hz–28 kHz ±3 dB",
       "Sensitivity": "90 dB (2.83 V / 1 m)",
-      "Impedance": "8 ohms",
+      "Impedance": "8 ohms nominal (3.0-ohm minimum)",
       "Finish": "Black, white or oak",
       "Dimensions": "40.2 × 10.2 × 15.8 in (1020 × 260 × 402 mm)",
       "Weight": "60.6 lb (27.5 kg) each"
@@ -414,7 +414,7 @@
     "faqs": [
       {
         "q": "Is the B&W 603 S3 good for home theater?",
-        "a": "Yes. Its 3-way design keeps dialogue clear, and the 8-ohm load is easy on AV receivers. Add B&W's matching 600 Series center for seamless pans, and a subwoofer at 80 Hz for movie bass."
+        "a": "Yes. Its 3-way design keeps dialogue clear, but the 8-ohm rating dips to a 3.0-ohm minimum, so use a receiver that accepts 4-ohm speakers. Add B&W's matching 600 Series center for seamless pans, and a subwoofer at 80 Hz for movie bass."
       },
       {
         "q": "How should I set up the B&W 603 S3?",
