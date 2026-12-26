@@ -1,0 +1,122 @@
+{
+  "slug": "vesa-mount-size-chart",
+  "kind": "guide",
+  "title": "VESA Mount Size Chart: TV Pattern, Screw Size and Height",
+  "metaDescription": "200 x 200 mm suits most 30-43 inch TVs and 400 x 400 mm most 46-75 inch TVs. But one brand uses 4 patterns at 65 inches. See the charts by size.",
+  "h1": "VESA Mount Size Chart for TVs",
+  "keyword": "vesa mount size chart",
+  "keywords": [
+    "vesa mount size chart",
+    "vesa mount",
+    "vesa mount sizes",
+    "tv wall mount",
+    "tv mount",
+    "vesa size chart",
+    "what is a vesa mount",
+    "tv wall mount screw size",
+    "how high to mount a tv",
+    "how to mount a tv"
+  ],
+  "hub": "guides",
+  "intro": "**A VESA mount size is the distance in millimeters between the screw holes on the back of a TV, width first: 200 x 200 suits most 30-43 inch sets, 400 x 400 most 46-75 inch sets, and 600 x 400 most sets of 75 inches and up.** Those are Samsung's guide figures, and they are only a guide. In TCL's own list, 65-inch TVs come in **four different patterns**.\n\nSo use the charts below to narrow it down, then measure your TV or check its manual. Three numbers must match: **pattern, screw and weight**.",
+  "quickAnswer": "**Measure center to center between the holes, across then down, in millimeters.** That is the VESA size. Buy a mount that lists your exact pattern, is rated above your TV's weight without its stand, and use the screws that came with the TV. Most TVs over 43 inches take **M6 or M8** screws. Mount the center of the screen at seated eye level, about **42 inches** from the floor.",
+  "sections": [
+    {
+      "heading": "VESA size chart by TV size",
+      "body": "| Screen size | Usual pattern (mm) | In inches | Usual screw |\n|---|---|---|---|\n| 19-22 in | 100 x 100 | 3.9 x 3.9 | M4 |\n| 23-29 in | 200 x 100 | 7.9 x 3.9 | Check the manual |\n| 30-43 in | 200 x 200 | 7.9 x 7.9 | M6 at 30-40 in, M8 at 43 in |\n| 46-75 in | 400 x 400 | 15.7 x 15.7 | M8 |\n| 75 in and larger | 600 x 400 | 23.6 x 15.7 | M8 |\n\nThe pattern and screw columns come from Samsung's support pages for its own TVs. Other brands differ, often a lot, as the next chart shows. TCL uses M6 on nearly every set from 49 inches up in its list.\n\n**To convert:** divide millimeters by 25.4. A 300 x 200 pattern is 11.8 x 7.9 inches."
+    },
+    {
+      "heading": "VESA pattern by TV brand and model",
+      "body": "From the makers' own specifications:\n\n| TV | Size | Pattern (mm) |\n|---|---|---|\n| [LG C5 OLED](/gear/lg-c5-oled/) | 42, 48, 55, 65, 77 in | **300 x 200** |\n| LG C5 OLED | 83 in | 400 x 400 |\n| [Samsung S90F](/gear/samsung-s90f/) | 42 in | 200 x 200 |\n| Samsung S90F | 48, 55, 65 in | **300 x 200** |\n| Samsung S90F | 77, 83 in | 400 x 300 |\n| Sony Bravia 9 II | 65, 75 in | 300 x 300 |\n| Sony Bravia 9 II | 85 in | 400 x 400 |\n| Sony Bravia 7 II | 98 in | 600 x 400 |\n| TCL 43S525 | 43 in | 100 x 100 |\n| TCL 55R625 | 55 in | 200 x 200 |\n| TCL 65S425 | 65 in | 400 x 200 |\n| TCL 65R625 | 65 in | 300 x 300 |\n| TCL 65C807 | 65 in | 400 x 300 |\n| TCL 65S525 | 65 in | 600 x 200 |\n| TCL 75R615 | 75 in | 300 x 300 |\n| TCL 75C807 | 75 in | 600 x 300 |\n\nThe Samsung rows are from its Australian spec sheet, the Sony rows from its 2026 bracket list. US versions normally match, but check yours.\n\n**The lesson:** none of the 65-inch sets above uses the 400 x 400 pattern the general chart suggests. Do not order a mount by screen size alone."
+    },
+    {
+      "heading": "How do you measure a TV's VESA size?",
+      "body": "1. Lay the TV face down on a blanket, or reach behind it if it is on a stand.\n2. Find the **four threaded holes**. They may have plastic caps or short screws in them.\n3. Measure **across**, from the center of one hole to the center of the next. That is the first number.\n4. Measure **down** the same way. That is the second number.\n5. Round to the nearest 100 mm, or to 75 or 100 mm on a small set.\n\nNo ruler in millimeters? Use this:\n\n| You measure | VESA number |\n|---|---|\n| 3.9 in | 100 |\n| 7.9 in | 200 |\n| 11.8 in | 300 |\n| 15.7 in | 400 |\n| 19.7 in | 500 |\n| 23.6 in | 600 |\n| 31.5 in | 800 |\n\n\"Up to 600 x 400\" on a mount's box means it reaches that far. Read the list of patterns as well, because a few mounts skip the narrow ones such as 300 x 200."
+    },
+    {
+      "heading": "What size screws does a VESA mount use?",
+      "body": "The VESA standard sets the thread by class. This is the table as Wikipedia summarizes it:\n\n| VESA class | Pattern (mm) | Screw | Weight limit |\n|---|---|---|---|\n| MIS-B | 50 x 20 | M4 | 4.4 lb |\n| MIS-C | 75 x 35 | M4 | 10 lb |\n| MIS-D | 75 x 75 | M4 | 17.5 lb |\n| MIS-D | 100 x 100 | M4 | 30.8 lb |\n| MIS-E | 200 x 100 | M4 | 50 lb |\n| MIS-F | 200 x 200 and up | **M6** | 110 lb |\n| MIS-F | 200 x 200 and up | **M8** | 250 lb |\n\n**Length matters as much as thread.** Too short and the screw holds by a few turns. Too long and it can press into the panel. TCL's list shows how much it varies: M6 screws from **12 mm to 30 mm** long, depending on the model.\n\nThe safe order is: the screws supplied with the TV, then the size in its manual, then the mount's kit. The number after the \"x\" is the length, so M6 x 16 is 6 mm thick and 16 mm long. If a screw does not turn easily by hand, stop."
+    },
+    {
+      "heading": "How much weight must a TV mount hold?",
+      "body": "Use the weight **without the stand**. TVs are lighter than people expect, until you go past 65 inches:\n\n| TV | Weight without stand |\n|---|---|\n| LG C5 42 in | 9.8 kg (21.6 lb) |\n| Samsung S90F 55 in | 16 kg (35.3 lb) |\n| Samsung S90F 65 in | 19.1 kg (42.1 lb) |\n| Samsung S90F 77 in | 32.4 kg (71.4 lb) |\n| Samsung S90F 83 in | 37.6 kg (82.9 lb) |\n\nChoose a mount rated well above that number. Add the soundbar's weight if it hangs from the same bracket.\n\nThe wall is the other half. Screw into **studs, brick or concrete**, not drywall alone. A full-motion arm pulls much harder on the wall when it is extended, so it needs the strongest fixing."
+    },
+    {
+      "heading": "How high should you mount a TV?",
+      "body": "Put the **center of the screen at seated eye level**. Samsung suggests 42 inches from the floor to the center for someone 5 ft 6 in tall on a standard couch. With that center height:\n\n| TV size | Screen height | Bottom edge | Top edge |\n|---|---|---|---|\n| 43-inch | 21.1 in | 31.5 in | 52.5 in |\n| 55-inch | 27.0 in | 28.5 in | 55.5 in |\n| 65-inch | 31.9 in | 26.1 in | 57.9 in |\n| 75-inch | 36.8 in | 23.6 in | 60.4 in |\n| 85-inch | 41.7 in | 21.2 in | 62.8 in |\n\nThese use the screen itself, so allow about half an inch for the frame. The bracket holes are often **not** at the middle of the TV. Measure from the holes to the TV's bottom edge before you drill.\n\nOver a fireplace, the center usually ends up far above 42 inches. If you must, use a mount that tilts down, and check the wall stays within the temperature limit in the TV's manual. The [TV size and viewing distance chart](/tv-size-viewing-distance-chart/) covers how far back to sit, and the [TV size chart](/tv-size-chart/) has full dimensions."
+    },
+    {
+      "heading": "Fixed, tilting or full-motion: which mount type?",
+      "body": "| Type | Best for | Watch out for |\n|---|---|---|\n| **Fixed** | A TV at eye level; the slimmest look | Hard to reach the ports |\n| **Tilting** | A TV mounted a little high | Tilts, but does not turn |\n| **Full motion** | Corners, kitchens, reaching the ports | Heaviest load on the wall; sticks out more |\n\nOLED buyers should check depth too. LG makes its own slim bracket for the C5: the OLW480 for the 42 to 77-inch sizes and a different one for the 83-inch.\n\nLeave room behind the TV for an HDMI plug. A right-angle adapter helps on a fixed mount; the [HDMI cable types chart](/hdmi-cable-types-chart/) explains which are safe for 4K."
+    },
+    {
+      "heading": "Where does the soundbar go with a wall-mounted TV?",
+      "body": "Below the screen, with a gap so it does not block the picture or the remote sensor. Three ways:\n\n- **On a cabinet** under the TV. The simplest, and nothing extra to drill.\n- **On its own wall bracket.** Match the holes in the bar, which do **not** follow VESA.\n- **Hung from the TV's VESA holes** with an adapter. It moves with a full-motion arm, but adds weight and shares the screws.\n\nPick a bar no wider than the TV using the [soundbar size chart](/soundbar-size-chart/), and run one HDMI cable from the eARC port as shown in [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying by screen size alone",
+      "body": "Four 65-inch TCL sets use four different patterns. Check the model."
+    },
+    {
+      "title": "Swapping the two numbers",
+      "body": "Width comes first. 300 x 200 and 200 x 300 are not the same."
+    },
+    {
+      "title": "Using whatever screw fits",
+      "body": "A screw that is too long can damage the panel."
+    },
+    {
+      "title": "Mounting into drywall only",
+      "body": "Find the studs, or use fixings made for your wall."
+    },
+    {
+      "title": "Mounting too high",
+      "body": "A center far above 42 inches means looking up for a whole movie."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What VESA size is a 65-inch TV?",
+      "a": "It varies. LG's C5 and Samsung's S90F use 300 x 200, Sony's Bravia 9 II uses 300 x 300, and TCL uses four patterns at that size. Measure yours before buying."
+    },
+    {
+      "q": "What is a VESA mount?",
+      "a": "A bracket that follows the hole patterns set by the Video Electronics Standards Association. If the TV and the mount share the same pattern, they fit, whatever the brands."
+    },
+    {
+      "q": "What is the VESA size of a 55-inch TV?",
+      "a": "Often 300 x 200 or 200 x 200. The 55-inch LG C5 and Samsung S90F are 300 x 200, while many 55-inch TCL sets are 200 x 200."
+    },
+    {
+      "q": "Are TV mount screws M6 or M8?",
+      "a": "Both are used from 200 x 200 up. Samsung lists M8 for its 43 to 88-inch TVs. TCL lists M6 for nearly all its sets from 49 inches up. Your manual has the exact size and length."
+    },
+    {
+      "q": "Is a VESA mount universal?",
+      "a": "No. The standard covers many patterns. A mount fits only the ones on its list, up to its weight limit."
+    },
+    {
+      "q": "How high should a 65-inch TV be mounted?",
+      "a": "With the center at 42 inches, the bottom of a 65-inch screen is about 26 inches from the floor. Go lower if your sofa is low."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "tv-size-chart",
+    "tv-size-viewing-distance-chart",
+    "soundbar-size-chart",
+    "how-to-connect-soundbar-to-tv",
+    "hdmi-cable-types-chart"
+  ],
+  "bottomLine": "Match three things: the **hole pattern** in millimeters, the **screw** thread and length, and the **weight** without the stand. Treat any chart by screen size as a first guess, including ours, and measure the TV. Still choosing the screen? Start with the [best TV for home theater](/best-tv-for-home-theater/).",
+  "updates": [
+    {
+      "date": "2026-12-26",
+      "note": "Published. Size guide, screw and height advice from Samsung support; patterns and weights from LG's and Samsung's spec pages, Sony's 2026 bracket list and TCL's mounting table; class limits from Wikipedia's summary of the VESA standard, read 26 December 2026. Heights are our arithmetic for 16:9 screens."
+    }
+  ],
+  "published": "2026-12-26",
+  "updated": "2026-12-26"
+}

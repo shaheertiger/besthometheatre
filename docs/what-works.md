@@ -1,6 +1,6 @@
 # What works on besthometheaterreview.com (rules for every new page)
 
-Last updated: 25 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
+Last updated: 26 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
 including the daily-publish skill's priority order.**
 
 ## Why these rules (the evidence)
@@ -183,6 +183,11 @@ Written 25 Dec 2026 (do not repeat): is Hisense a good TV brand, is TCL a good T
 adapters as H2s; no separate "best HDMI cable" or USB-C to HDMI page), is SofaBaton worth it (X2 vs X1S vs U3 on one page), is Paradigm good (no score). TV brand
 questions were missing from the weekly seed list; add to the Monday seeds: hisense tv, tcl tv, is <brand> a good tv, hdmi cable, sofabaton.
 Next candidates: is Definitive Technology good, is Focal good, is Bowers & Wilkins good, is Wharfedale good (712), is Furman good, is ELAC good (702).
+Written 26 Dec 2026 (do not repeat): is ELAC good (Debut 2.0 vs 3.0 as an H2), is Bowers & Wilkins good (600/700/800 on one page), is Definitive Technology good
+(Dymension and Descend on one page), is the Nakamichi Dragon worth it (Shockwafe as an H2), VESA mount size chart (TV wall mount height, screws and mount types as H2s; no
+separate TV mounting page). Still unwritten and now paused with the format (see STOP): is Focal good (985), is Wharfedale good (712 + 579; its site blocks reading), is Furman good (401).
+**From 27 Dec, pick brand fix and how-to pages first** (the only guide format earning Bing-family visitors), from live queries such as "the bass box on my lg soundbar is not working",
+"connect jvc soundbar to braun tv", "roku soundbar interrupt isn't available", then position work on the earning roundups and gear pages.
 **Do not type numbers into section headings:** the template already numbers every H2, so "1. ..." shows as "2. 1. ..." on the page.
 
 Next, biggest measured demand first:
@@ -195,6 +200,11 @@ Next, biggest measured demand first:
 6. **Deals:** Sonos and Bose Black Friday / Cyber Monday (seasonal; retire after December).
 
 ## STOP (do not write, whatever the data step suggests)
+
+- **PAUSED from 27 Dec 2026 (site data): new brand-trust pages ("is <brand> good", "is <product> worth it") and new reference charts.** Pages live 14+ days, Bing-family
+  visitors since 27 Nov: brand trust **0 on 9 pages** (2 Bing impressions, 0 clicks), charts **0 on 11 pages** (7 impressions, 0 clicks); site average 0.34 per page. Fix and
+  how-to pages of the same age got 6 on 16, so age alone does not explain it. Keep and link the live ones. Lift the pause if a re-check on **9 Jan 2027** shows them at half the
+  site average or better, or if the owner says so.
 
 - **No combinatorial "best X for Y" floods** (enthusiast "best GPU for <CPU>": 31 pages, 2 visitors; protein's
   1,800 templated pages tanked Google). An attribute roundup needs the exact attribute in Bing queries.
@@ -245,6 +255,7 @@ Write the date and the numbers next to every change.
 
 | Date | Change |
 |---|---|
+| 2026-12-26 | **Rule change, from the scheduled re-check.** Guides live 14+ days, Bing-family visitors since 27 Nov (Vercel) and Bing page stats: fix/how-to 16 pages, 6 visitors (0.38 a page), 1 click; brand trust 9 pages, 0 visitors, 2 impr; charts 11 pages, 0 visitors, 7 impr; cost 5 pages, 0 visitors, 4 impr (its landings all came from Google). Site average 181 / 535 = 0.34. By "Updating this file": **fix/how-to is at the site average, so it leads the list**; brand trust and charts are under half with impressions, so new ones are **paused from 27 Dec** (see STOP). Caveats: the counts are tiny and Bing page stats have not moved since 21 Dec, so this is a pause with a re-check on 9 Jan, not a verdict. Today's five were picked and written before this check and are in the two paused formats; they are the last until the re-check. Cost stays (5 pages, re-check 9 Jan). Judged the 12 Dec Sonos fix: /sonos-home-theater-review/ went from 8 impr at #4.5 with 0 clicks to 22 impr, 1 click at #3.7, with 6 Bing-family visitors in 30 d: a small gain, keep. Observed: Bing 1,285 impr / 39 clicks (30 d), 418 / 10 (7 d); newest day 24 Dec 52 / 0; Bing-family visitors 181 (30 d), 50 (7 d). |
 | 2026-12-25 | 25 Dec guide checkpoint: **no rule changed.** The trigger to stop new guides was "still no Bing impressions"; nine guides now have some (25 impr, 1 click together, page stats of 21 Dec), so it is not met. That is still only 5% of the 510 page impressions, from most of the site's articles, so roundups, brand reviews and gear pages remain the earners. Judged the 11 Dec link push: /best-surge-protector-for-home-theater/ (9 -> 23, now 29 linking articles) went from 3 to 6 search visitors in 30 d, but Bing still shows it at #7 with 2 impr and 0 clicks, and it had no Bing-family landing in the last 7 d. Reading: no ranking gain after 14 days, the same as the other pushes judged so far. Observed: Bing 1,258 impr / 39 clicks (30 d), 424 / 13 (7 d); 22 Dec was the best impressions day yet (83) but had 0 clicks; Bing-family search visitors 176 (30 d), 48 (7 d, was 57 yesterday; the holiday week). Charts and brand trust keep the 26 Dec re-check. |
 | 2026-12-24 | No rule changed. Judged the 10 Dec link push: /best-budget-home-theater-system/ (3 -> 12 linking articles) is at 9 impr, #4.4, 0 clicks in Bing 30 d (baseline #5, 0 clicks; 8 impr at #4.9 on 17 Dec) with 4 Bing-family visitors in 30 d. Reading: position slightly better, still no Bing-reported click, too thin to call a win. Bing page stats unchanged since 21 Dec (123 pages). Observed: Bing 1,133 impr / 38 clicks (30 d); newest day 21 Dec 73 impr / 3 clicks; Bing-family search visitors 178 (30 d), 57 (7 d). Demand finding: speaker brands were missing from the weekly seed list (KEF 2,331 + 1,803, Edifier 2,121 + 1,334), although KEF and Dayton gear pages already earn landings, so today's pages sit on them. Formatting finding: numbered section headings double up with the template's own H2 numbers; today's pages leave them out, older guides still show it. |
 | 2026-12-23 | No rule changed; one reading corrected. **/best-projector-for-home-theater/ is not a Bing winner:** all 13 of its search visitors in 30 d came from google.com and none from Bing, DuckDuckGo, Yahoo or Ecosia (Bing itself shows 5 impr, #4, 0 clicks). Earlier rows called it the #1 landing because Google visits were counted, and the "6 -> 13 visitors" result of its 8 Dec link push was Google too. From now on rank landings by Bing-family referrers only. On that count the earners are /best-tower-speakers-for-home-theater/ (8), then /best-budget-subwoofer-for-home-theater/, /best-surge-protector-for-home-theater/, /bose-home-theater-review/, /gear/dayton-classic-cs1200/ and /gear/vizio-soundbar-se-sv210y/ (6 each), so favour speakers, subwoofers, power and soundbars over more projector pages. 9 Dec Sonos cluster at 14 days: still too thin to judge (1 Bing-family visitor in 30 d, on the Arc-to-TV page; no Bing page rows). Bing reported no new day since 20 Dec, so guides keep the 25/26 Dec checkpoints. |
