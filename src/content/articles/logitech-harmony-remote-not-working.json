@@ -1,0 +1,119 @@
+{
+  "slug": "logitech-harmony-remote-not-working",
+  "kind": "guide",
+  "title": "Logitech Harmony Remote Not Working? 8 Fixes That Still Work",
+  "metaDescription": "8 fixes for a Logitech Harmony remote not working: reboot it, enter sync recovery, re-teach a dead button, and check which models lost support in May 2025.",
+  "h1": "Logitech Harmony Remote Not Working? How to Fix It",
+  "keyword": "harmony remote not working",
+  "keywords": [
+    "logitech harmony remote not working",
+    "harmony remote not working",
+    "harmony remote setup",
+    "logitech harmony software",
+    "my harmony desktop software",
+    "harmony remote software",
+    "harmony 650 not working",
+    "harmony 665 not responding",
+    "harmony remote won't sync",
+    "harmony remote reset",
+    "harmony hub not working",
+    "logitech harmony"
+  ],
+  "hub": "guides",
+  "intro": "**A Logitech Harmony remote that stops responding usually needs a reboot, not a replacement.** Pull the batteries on a Harmony 600, 650, 665 or 700, or hold **Off** for about **15 seconds** on a touchscreen model, and Logitech says you lose no device information. The harder question is whether you can still **change** the setup. Logitech stopped making Harmony remotes in 2021, and on **28 May 2025** it shut down the old Harmony Remote Software. Remotes that use the newer **MyHarmony** software or the Harmony app can still be edited. The oldest ones cannot.\n\nBelow are 8 fixes in order, a table of which models can still be programmed, the reset for each family, how to re-teach a button that has stopped working, and what to buy if yours is out of support. Steps come from Logitech's Harmony support site.",
+  "quickAnswer": "**Try these in order:** (1) fit fresh batteries, or charge the remote; (2) turn your TV and receiver off, then reboot the remote: pull the batteries on a Harmony **200 to 700**, or hold **Off** for **15 seconds** on a touchscreen Harmony; (3) for a hub model, unplug the hub for **10 seconds**; (4) clear anything blocking the line of sight to an infrared model; (5) turn off HDMI-CEC power features if devices switch off by themselves; (6) sync the remote again from **MyHarmony** or the Harmony app; (7) if sync fails on an infrared model, hold **All Off** while you put a battery back in; (8) re-teach dead buttons from the original remote. The **MyHarmony website login is gone**: use the desktop software or the phone app.",
+  "sections": [
+    {
+      "heading": "How do you fix a Logitech Harmony remote that is not working? 8 fixes in order",
+      "body": "1. **Change the batteries or charge it.** The [Harmony 665](/gear/logitech-harmony-665/) uses two AA cells. Weak cells can still light the screen while the infrared signal is too faint to reach the TV.\n2. **Turn your devices off, then reboot the remote.** On a remote with no hub, Logitech says to switch off the TV, receiver and players first. After a reboot the remote assumes everything is off, so if your gear is on, the first activity can switch it off.\n   - **Harmony 200, 300, 350, 600, 650, 665, 700:** take the batteries out and put them back.\n   - **Pro, Elite, Ultimate, Ultimate One, Touch:** hold **Off** at the top for about **15 seconds**.\n3. **Reboot the hub.** Unplug it, wait **10 seconds**, plug it back in and give it 30 seconds. The front light should turn **green**. Rebooting your router helps with Wi-Fi faults.\n4. **Clear the line of sight.** Infrared models need to see the equipment. A new soundbar or picture frame in front of the TV's sensor is enough to stop them.\n5. **Stop HDMI-CEC from fighting the remote.** If the TV or receiver switches off again seconds after an activity starts, two controllers are sending power commands. See the CEC section below.\n6. **Sync the remote again.** Logitech says a fresh sync restores a damaged configuration or firmware.\n7. **Use sync recovery.** For an infrared model that will not sync, take out one battery, hold **All Off** and put the battery back in. The screen shows a safe mode message. Try the sync again.\n8. **Fix the single dead command.** If one button fails and the rest work, re-teach it from the original remote. Steps are below."
+    },
+    {
+      "heading": "Does Logitech still support Harmony remotes? Which models you can still program",
+      "body": "Your remote keeps sending the commands it already knows, whatever its age. What ended for some models is the ability to change them.\n\n| Harmony group | Programmed with | Can you still edit it? |\n|---|---|---|\n| **Elite, Ultimate, Ultimate Home, Companion, Smart Control, Hub, Pro** | Harmony phone app (hub models), or MyHarmony | **Yes** |\n| **600, 650, 665, 700, 200, 300, 350, Touch, Ultimate One** | MyHarmony desktop software | **Yes** |\n| **One, 880, 900, 1000, 1100** | Harmony Remote Software 7.x | **No.** Logitech's download page says that software was shut down on 28 May 2025 |\n| **670, 720, 880 Pro, 1100i, Harmony for Xbox 360** and other first-generation models | Harmony Remote Software | **No.** PCWorld listed these in its March 2025 report on the cut-off |\n\n**The Harmony One is the confusing case.** PCWorld noted that it was not on the discontinued list. Logitech's own download page, though, names the Harmony One among the remotes that used the software it has since shut down. If you own a One, treat your current setup as final until you have proved you can still sync it.\n\n**How long will the rest last?** In its October 2021 notice Logitech said its goal was to keep the service running \"as long as customers are using it\" and to keep maintaining the device database. We found no newer promise with a date. The compatibility page still claims **over 270,000 devices from 6,000+ brands**.\n\n**If you still have a working setup, write it down now.** Note each device's exact model number and what every activity does. That list is what you will need to rebuild the system on another remote."
+    },
+    {
+      "heading": "Where do you download the Harmony software, and why does the MyHarmony login not work?",
+      "body": "Logitech closed the website version. Its support page says Harmony \"has moved away from a website application\" and that the **website login has been phased out**. If you have an old bookmark, it will not take you to your remotes.\n\n| You have | Use |\n|---|---|\n| A hub model (Elite, Companion, Ultimate Home, Smart Control, Hub) | **Harmony app** for iOS or Android |\n| A remote with no hub, Windows PC | **MyHarmony desktop software** from support.myharmony.com |\n| A remote with no hub, Mac on macOS 10.15 or newer | The newer **Harmony desktop app** from the same page. The old 32-bit MyHarmony will not open |\n\n**Windows will not install it?** Logitech says to right-click the installer and choose **Run as administrator**, and to check that antivirus software is not blocking it.\n\n**Mac blocks it?** Open the security settings and choose **Open Anyway**.\n\n**Remote not detected over USB?** Work through Logitech's list: another USB port (USB 2.0 if you have one), another cable, restart the software, restart the computer. Many spare micro and mini USB cables carry power only, so try one you know moves data.\n\n**Watch out for lookalikes.** A search for \"Harmony portal\" or \"Harmony login\" also brings up school and work sites with the same name. The remote's software lives only at Logitech's **support.myharmony.com**."
+    },
+    {
+      "heading": "Why won't my Harmony remote sync?",
+      "body": "The color of the **Sync** button in MyHarmony tells you where the fault is.\n\n| Sync button | Meaning | Next step |\n|---|---|---|\n| **Grey** | Nothing has changed | Make an edit first |\n| **Yellow** | Changes waiting, remote not connected | Fix the USB cable or port |\n| **Blue** | Changes waiting, remote connected | Press it |\n\n**Sync stops at a percentage.** Move the cable to another USB port, sign out and back in, then try another computer.\n\n**Phone app will not sync a hub.** Put the phone and the hub on the same Wi-Fi network, turn Wi-Fi and Bluetooth off and on, reboot the hub, then force the app closed and open it again.\n\n**Firmware message on the remote.** Logitech says Harmony remotes cannot take firmware over Wi-Fi. Connect the USB cable and press **Sync** in the desktop software. On a Smart Control, connect the **hub** instead of the remote.\n\n**Hub smart-home features stopped working.** Logitech's download page says the hub needs firmware **4.15.600**, and older versions no longer update themselves. You have to use its **Remote Recovery Tool**, which opens from inside the desktop software."
+    },
+    {
+      "heading": "How do you reset a Harmony remote? Steps by model",
+      "body": "A reset clears the remote, not your account. Your devices and activities come back when you sync.\n\n| Model | Reset |\n|---|---|\n| **600, 650, 665, 700** | None. Logitech says these have \"no need to factory reset\" and cannot do it. Reboot and sync instead |\n| **200, 300, 350** | Take out one battery, hold **Power** and put it back. The device buttons blink |\n| **Pro, Elite, Ultimate, Ultimate One, Touch** | Hold **Menu** (above Channel Up) and **Off** together for **20 seconds** |\n| **Hub** | Unplug it, hold **Pair/Reset** on the back and plug it in. The light flickers red for about 30 seconds |\n| **Smart Control, Smart Keyboard** | The remote has no reset. Reset the hub |\n\n**Do not reset a model that can no longer sync.** If your remote depends on the software that closed in May 2025, there may be no way to put the setup back.\n\n**Stuck in safe mode?** You held Off or OK while it restarted. Pull the batteries, put them back and keep your fingers off every button."
+    },
+    {
+      "heading": "How do you fix one Harmony button or device that stopped working?",
+      "body": "Logitech says missing or wrong commands usually come from a **wrong model number** at setup. Check that first, on the label of the device rather than the box.\n\nIf the model is right, teach the remote the command:\n\n1. Open MyHarmony, choose your remote, then **Devices**.\n2. Pick the device and choose **Add or Fix a Command**, then **Fix a command that doesn't work**.\n3. Connect the Harmony by USB.\n4. Point the **original remote** at the Harmony's infrared sensor from about **3 inches (8 cm)**. On the 300, 350, 600, 650, 665 and 700 the sensor is at the **top**. On the Touch and Ultimate it is on the **back**.\n5. Press and hold the original button for **1 to 2 seconds** until the software confirms it.\n6. **Sync.** The new command does nothing until you do.\n\n**No original remote?** Look for a cheap replacement for that device. Any remote that works the TV can teach the Harmony.\n\n**What cannot be taught.** The 600 series is infrared only. A Fire TV Stick or a PlayStation uses Bluetooth, so no amount of learning will add it."
+    },
+    {
+      "heading": "Why does my Harmony turn devices off or switch to the wrong input?",
+      "body": "Two causes cover nearly all of it.\n\n**1. The remote and the gear disagree about what is on.** An infrared Harmony cannot see your equipment. It only remembers what it last sent. If somebody used the TV's own remote, the Harmony is out of step. Turn everything off by hand, reboot the remote and start the activity again.\n\n**2. HDMI-CEC is sending its own power commands.** Logitech says CEC's automatic power and input features can conflict with a Harmony and can be safely turned off. Turn off the **auto power** options in the TV's CEC menu, not CEC itself.\n\nThe difference matters. Logitech warns that disabling CEC completely on some TVs stops sound from reaching other devices over HDMI, which is how most soundbars get their audio. On a Roku TV, for example, it says to uncheck **1-touch play** and **system standby** only.\n\nOur [HDMI-CEC menu paths by TV brand](/how-to-turn-on-hdmi-cec/) show where those options sit."
+    },
+    {
+      "heading": "What should you replace a Logitech Harmony with?",
+      "body": "If your model can no longer be edited and you have bought a new TV or receiver, it is time to move on. Count your devices first.\n\n| You need | Buy | Our score | Price band |\n|---|---|---|---|\n| Whole-room activities, gear in a cabinet | [SofaBaton X1S](/gear/sofabaton-x1s/), with hub | **80** | $130-$180 |\n| The same plus a color touchscreen | [SofaBaton X2](/gear/sofabaton-x2/), with hub | **84** | $280-$380 |\n| Three or more devices on an open shelf | [SofaBaton U2](/gear/sofabaton-u2/), no hub | **68** | $40-$60 |\n| TV and soundbar basics | [GE 4-Device](/gear/ge-universal-remote/) | **50** | $10-$20 |\n\nA used Harmony 665 scores **58** in our data. It is only sensible if you already know the MyHarmony software and your devices are all infrared.\n\nWe compare the SofaBaton models with Harmony in [is SofaBaton worth it](/is-sofabaton-worth-it/), and the full list is in the [best universal remote for home theater](/best-universal-remote-for-home-theater/) guide. For a cheap code-entry remote, start with our [GE universal remote codes](/ge-universal-remote-codes/).\n\n**You may not need one.** With one TV, one soundbar and one streaming box, HDMI-CEC lets the streamer's own remote run all three."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Rebooting with everything switched on",
+      "body": "A Harmony with no hub assumes all devices are off after a reboot. Turn your gear off first, or the first activity will switch off what is already on."
+    },
+    {
+      "title": "Resetting a remote you can no longer sync",
+      "body": "If your model relied on the Harmony Remote Software that closed in May 2025, a reset may be permanent. Leave the setup alone."
+    },
+    {
+      "title": "Looking for the MyHarmony website login",
+      "body": "Logitech phased it out. Use the desktop software for remotes without a hub, and the phone app for hub models."
+    },
+    {
+      "title": "Turning HDMI-CEC off completely",
+      "body": "That can cut sound to a soundbar on some TVs. Turn off the auto power options and leave CEC itself on."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do Logitech Harmony remotes still work in 2026?",
+      "a": "Yes. All of them keep sending the commands they already know. Models that use MyHarmony or the Harmony app can still be edited. Models that needed the older Harmony Remote Software cannot, because Logitech shut it down on 28 May 2025."
+    },
+    {
+      "q": "Why is my Harmony remote not responding?",
+      "a": "Usually weak batteries or a frozen remote. Pull and refit the batteries on a Harmony 200 to 700, or hold Off for about 15 seconds on a touchscreen model. Logitech says you do not lose any device information."
+    },
+    {
+      "q": "How do I reset my Harmony 650 or 665?",
+      "a": "You cannot. Logitech says the 600, 650, 665 and 700 do not have a factory reset. Remove and refit the batteries, then connect the USB cable and sync from MyHarmony to restore the setup."
+    },
+    {
+      "q": "Can I still download the MyHarmony software?",
+      "a": "Yes, from Logitech's support.myharmony.com download page. Windows users get MyHarmony. Mac users on macOS 10.15 or newer need the newer Harmony desktop app, because the old 32-bit version will not open."
+    },
+    {
+      "q": "Why won't my Harmony Hub connect?",
+      "a": "Unplug the hub for 10 seconds, plug it back in and wait for a green light. Then check that your phone is on the same Wi-Fi network. If smart-home features have stopped, the hub may need firmware 4.15.600 through Logitech's Remote Recovery Tool."
+    },
+    {
+      "q": "What is the best replacement for a Logitech Harmony?",
+      "a": "The SofaBaton X1S (80/100, $130-$180) is the closest match for a hub Harmony, with activities, a hub and Bluetooth. The SofaBaton U2 (68, $40-$60) replaces a Harmony 650 or 665 if your gear is on an open shelf."
+    }
+  ],
+  "related": [
+    "best-universal-remote-for-home-theater",
+    "is-sofabaton-worth-it",
+    "ge-universal-remote-codes",
+    "rca-universal-remote-codes",
+    "how-to-turn-on-hdmi-cec"
+  ],
+  "bottomLine": "Reboot first: batteries out on a Harmony **200 to 700**, or **Off** for 15 seconds on a touchscreen model, with your other gear switched off. Then sync from **MyHarmony** or the phone app, and re-teach any single button that fails. If your remote needed the software Logitech closed on **28 May 2025**, keep the setup you have and never reset it. When your equipment changes, the [best universal remote for home theater](/best-universal-remote-for-home-theater/) guide has the replacements, led by the [SofaBaton X2](/gear/sofabaton-x2/) and [X1S](/gear/sofabaton-x1s/).",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "updates": [
+    {
+      "date": "2026-12-27",
+      "note": "Published. Steps from Logitech's Harmony support site (download page, October 2021 manufacturing notice, remote not responding, sync issues, factory reset, fix a command, HDMI and CEC, device compatibility) and PCWorld's 27 March 2025 report on the first-generation cut-off, all read 27 Dec 2026."
+    }
+  ]
+}

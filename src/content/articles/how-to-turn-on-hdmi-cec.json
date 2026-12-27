@@ -1,0 +1,115 @@
+{
+  "slug": "how-to-turn-on-hdmi-cec",
+  "kind": "guide",
+  "title": "How to Turn On HDMI-CEC: Menu Paths for 9 TV Brands",
+  "metaDescription": "9 TV brands, 9 names for HDMI-CEC: Anynet+ on Samsung, SIMPLINK on LG, BRAVIA Sync on Sony. The menu path for each, what it does and how to fix it.",
+  "h1": "How to Turn On HDMI-CEC on Any TV",
+  "keyword": "how to turn on hdmi cec",
+  "keywords": [
+    "hdmi cec",
+    "what is hdmi cec",
+    "how to turn on hdmi cec",
+    "anynet+",
+    "simplink",
+    "bravia sync",
+    "hdmi cec not working",
+    "turn off hdmi cec",
+    "hdmi cec samsung tv",
+    "hdmi cec roku tv",
+    "hdmi cec vizio",
+    "hdmi cec soundbar"
+  ],
+  "hub": "guides",
+  "intro": "**To turn on HDMI-CEC, open your TV's settings and look for the brand's own name for it:** **Anynet+** on Samsung, **SIMPLINK** on LG, **BRAVIA Sync** on Sony, **CEC** on Vizio and **Control other devices (CEC)** on Roku TV. Switch it on there, then switch on the matching setting on the soundbar, receiver or player. Both ends have to be on, and the two have to be joined by an HDMI cable.\n\nHDMI-CEC (Consumer Electronics Control) is the part of HDMI that lets one remote run several devices. It is why the TV remote can change a soundbar's volume, and why the TV can jump to the right input when you press play. Below are the menu paths by brand and model year, what CEC can and cannot do, how to fix it when it stops working, and which parts to turn off when your gear starts waking itself up.",
+  "quickAnswer": "**HDMI-CEC paths by TV:** **Samsung (2025-2026):** Settings > All Settings > General & Privacy > External Device Manager > **Anynet+**. **LG:** Settings > All Settings > General > External Devices > HDMI Settings > **SIMPLINK**. **Sony:** Settings > Channels & Inputs > External inputs > BRAVIA Sync settings > **BRAVIA Sync control**. **Vizio:** Menu > System > **CEC** > Enable. **Roku TV:** Settings > System > **Control other devices (CEC)**. **Fire TV:** Settings > Display & Sound > **HDMI-CEC Devices**. Then turn on HDMI control on the soundbar or player. If devices still ignore each other, unplug everything for **1 minute** and plug the TV in first.",
+  "sections": [
+    {
+      "heading": "Where is HDMI-CEC on my TV? Menu paths by brand",
+      "body": "Brands rarely print \"HDMI-CEC\" as the main label. Find your row, then follow the path.\n\n| TV | What it is called | Menu path |\n|---|---|---|\n| **Samsung** 2025-2026 | Anynet+ (HDMI-CEC) | Settings > All Settings > General & Privacy > External Device Manager |\n| **Samsung** 2023-2024 | Anynet+ (HDMI-CEC) | Settings > All Settings > Connection > External Device Manager |\n| **Samsung** 2022 | Anynet+ (HDMI-CEC) | Settings > General & Privacy > External Device Manager |\n| **Samsung** 2017-2021 | Anynet+ | Settings > General > External Device Manager |\n| **Samsung** 2016 | Anynet+ | Settings > System > Expert Settings |\n| **Samsung** 2014-2015 | Anynet+ | Menu > System |\n| **LG** webOS | SIMPLINK (HDMI-CEC) | Settings > All Settings > General > External Devices > HDMI Settings |\n| **Sony** Google TV | BRAVIA Sync control | Settings > Channels & Inputs > External inputs > BRAVIA Sync settings |\n| **Sony** older Android TV | BRAVIA Sync control | Settings > Watching TV > External inputs > BRAVIA Sync settings |\n| **Vizio** | CEC | Menu > System > CEC > Enable |\n| **Roku TV** (TCL, Hisense, onn and others) | Control other devices (CEC) | Settings > System > check **1-touch play** |\n| **Fire TV** (built in) | HDMI-CEC Devices | Settings > Display & Sound |\n| **Google TV** (TCL, Hisense and others) | Control other devices (CEC) | Settings > Inputs, or External devices control |\n| **Sharp** | AQUOS Link Control | Menu > System Options > AQUOS Link Setup |\n\n**Going by the software, not the badge.** TCL and Hisense both sell Roku TV and Google TV sets, and Hisense and others sell Fire TV sets. Use the row for the home screen you see, not the logo on the frame.\n\n**Other brand names to look for:** Philips calls it **EasyLink**, Panasonic **VIERA Link**, and Toshiba **CE-Link** or **Regza Link**.\n\nSamsung's years come from its support page. Menus move with software updates, so if a path does not match, search the settings for \"CEC\"."
+    },
+    {
+      "heading": "What is HDMI-CEC, and what does it do?",
+      "body": "CEC sends small commands between HDMI devices over the same cable that carries picture and sound. There is no quality cost to turning it on.\n\n| With CEC on | Example |\n|---|---|\n| One-touch play | Press play on a disc player and the TV turns on and changes input |\n| System standby | Turn the TV off and the player and soundbar turn off too |\n| Volume pass-through | The TV remote changes the soundbar or receiver volume |\n| Device control | The TV remote's arrows work the player's menus |\n\n**What CEC does not do:**\n\n- It does not carry sound. That is **ARC** or **eARC**. The two are often needed together, though. Roku's support page says many TVs need CEC **on** before ARC works. Our [HDMI ARC vs eARC guide](/what-is-hdmi-arc/) covers the sound side.\n- It does not work over optical, Bluetooth or Wi-Fi.\n- It does not control gear that lacks CEC, such as many older cable boxes. For those you need a [universal remote](/best-universal-remote-for-home-theater/).\n\n**There are limits on how many devices it can handle.** Sony's HT-A3000 guide sets out the CEC rules: up to **3 recorders, 3 playback devices, 4 tuners and 1 audio system**. Samsung says Anynet+ handles up to **12 devices**, with no more than 3 of one type and only **one home theater**."
+    },
+    {
+      "heading": "How do you set up HDMI-CEC with a soundbar or receiver?",
+      "body": "1. **Plug the HDMI cable into the TV port marked ARC or eARC.** CEC works on the other ports, but sound only comes back on this one. On many Vizio sets it is HDMI-1.\n2. **Turn on CEC on the TV** with the path in the table.\n3. **Turn on HDMI control on the audio device.** It is on by default on Sony's Bravia Theater bars. On a Denon receiver, look in the HDMI setup menu. We walk through it in [how to set up a Denon receiver](/how-to-set-up-a-denon-receiver/).\n4. **Choose the soundbar or receiver as the TV's sound output.**\n5. **Turn everything off with the TV remote, then on again.** The soundbar should follow, and the TV remote should move its volume.\n\n**Volume still will not move?** Some TVs only pass volume commands when the external speaker is the chosen output. Go back to step 4.\n\n**Vizio owners get an extra tool.** Under **Menu > System > CEC**, choose **Device Discovery** to see whether the TV can find the bar. VIZIO's manual says a Vizio sound bar that connects this way also gets its own settings page in the TV's Audio menu.\n\nNew to all this? [How to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/) starts one step earlier, with the cables."
+    },
+    {
+      "heading": "Why is HDMI-CEC not working? 8 checks",
+      "body": "1. **Both ends are not on.** Players and soundbars have their own CEC switch, often called HDMI Control, Control for HDMI or the brand name.\n2. **Do the one-minute restart.** Roku's support page gives this order: unplug the TV and every HDMI device for about **1 minute**, plug in only the TV and turn it on, then add the audio device, then everything else. This clears most cases.\n3. **The chain is too long.** With a receiver between the TV and the player, Roku suggests connecting the player straight to the TV as a test.\n4. **You have too many devices.** Three playback devices is the limit, and streaming sticks, disc players and consoles all count. Some soundbars take a slot as well. Unplug one and try again.\n5. **The cable.** Samsung says some HDMI cables do not support Anynet+. Try the one that came with the soundbar.\n6. **A universal remote is set up for the same device.** Samsung says a device set up both ways listens only to the universal remote control.\n7. **You did not wait.** Sony says to give the soundbar at least **15 seconds** after plugging it in before testing HDMI control.\n8. **Software.** Update the TV. Roku notes that some CEC faults are fixed that way.\n\n**Mixed brands are the common sticking point.** Sony, JBL and Roku all warn that not every CEC device works with every other. Basic power and volume usually pass between brands. Menu control often does not.\n\nIf the port gives no picture at all, that is a different fault. See [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "Should HDMI-CEC be on or off? When to turn parts of it off",
+      "body": "**Leave it on** if you use a soundbar or receiver over ARC. **Turn off only the automatic power options** if devices wake each other up.\n\n| Problem | Turn off | Leave on |\n|---|---|---|\n| The TV turns on when a console or streamer wakes | TV auto power on, or 1-touch play | CEC itself |\n| The soundbar turns off when you switch the TV off to play music | The bar's \"standby linked to TV\" option | CEC itself |\n| A universal remote's activities misfire | Device auto power, TV auto power | CEC itself |\n| The TV jumps to another input | One-touch play on the device that causes it | CEC on the rest |\n\n**Why not switch it all off?** Samsung says that with Anynet+ off, a soundbar on the eARC port no longer turns on and off with the TV. Logitech's Harmony support goes further and warns that disabling CEC completely on some TVs stops sound going out over HDMI.\n\n**To find the device that keeps waking the TV:** turn everything off, unplug all HDMI devices but one, and wait. Add the rest back one at a time. When you find the culprit, turn off HDMI control in **that device's** settings and leave the others alone. Samsung's support page recommends the same approach."
+    },
+    {
+      "heading": "Which soundbar problems does HDMI-CEC fix?",
+      "body": "Turn CEC on **before** you reset a soundbar. It is one of the first checks in every brand's own no-sound list.\n\n| Soundbar | What the maker calls it | Our fix guide |\n|---|---|---|\n| Samsung | Anynet+ | [Samsung soundbar not working](/samsung-soundbar-not-working/) |\n| LG | SIMPLINK | [LG soundbar not working](/lg-soundbar-not-working/) |\n| Sony | Control for HDMI, BRAVIA Sync | [Sony soundbar not working](/sony-soundbar-not-working/) |\n| JBL | HDMI-CEC | [JBL soundbar not working](/jbl-soundbar-not-working/) |\n| Vizio | CEC | [Vizio soundbar not working](/vizio-soundbar-not-working/) |\n| Bose | HDMI-CEC | [Bose soundbar not working](/bose-soundbar-not-working/) |\n| Roku | CEC | [Roku soundbar not working](/roku-soundbar-not-working/) |\n| Sonos | HDMI-CEC | [Sonos soundbar not working](/sonos-soundbar-not-working/) |\n\nA bar on an **optical** cable gets none of this, because optical carries sound only. To control it from the TV remote you need a bar that can learn infrared codes, as many JBL models can."
+    },
+    {
+      "heading": "Do streaming sticks, consoles and disc players need HDMI-CEC?",
+      "body": "They work without it. CEC just saves you a remote.\n\n- **Roku players and Streambars** can wake the TV and switch it to the Roku input when you press a button on the Roku remote. The TV's own CEC has to be on.\n- **Fire TV** needs CEC for some of its TV control features, according to Amazon's help page, which lists the TV settings by brand.\n- **Consoles and Blu-ray players** have a switch in their HDMI settings. On PlayStation it has been called Control for HDMI and HDMI Device Link.\n- **Projectors** may have it too. Look for CEC or HDMI Link in the menu. Check whether yours has an ARC port before you count on it for sound.\n\n**A tidy setup for one remote:** streamer into the TV, soundbar on the ARC port, CEC on for all three. The streamer's remote then turns on the TV, wakes the bar and sets the volume. That is enough control for most living rooms, and it costs nothing."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Turning it on at only one end",
+      "body": "CEC needs both devices switched on. The TV setting alone will not make a soundbar follow if the bar's own HDMI control is off."
+    },
+    {
+      "title": "Confusing CEC with ARC",
+      "body": "CEC carries commands and ARC carries sound. A soundbar on the TV's remote needs both, plus the right HDMI port."
+    },
+    {
+      "title": "Switching CEC off to stop one device waking the TV",
+      "body": "Turn off HDMI control on the device that causes it. Switching it off at the TV also breaks soundbar power and volume control."
+    },
+    {
+      "title": "Following the brand on the frame",
+      "body": "A TCL or Hisense TV may run Roku, Google TV or Fire TV. The menu depends on the software, so match the home screen."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if my TV has HDMI-CEC?",
+      "a": "Search the settings for CEC or for the brand's name: Anynet+, SIMPLINK, BRAVIA Sync, EasyLink or VIERA Link. Samsung says most of its TVs made after 2008 have it. The TV's manual lists it with the HDMI features."
+    },
+    {
+      "q": "What is Anynet+ on a Samsung TV?",
+      "a": "Anynet+ is Samsung's name for HDMI-CEC. It lets the Samsung remote control a soundbar, receiver or player on HDMI. On 2025-2026 TVs it is under Settings > All Settings > General & Privacy > External Device Manager."
+    },
+    {
+      "q": "Do I need HDMI-CEC for a soundbar?",
+      "a": "For volume and power control from the TV remote, yes. For sound, often yes too: Roku's support page says many TVs need CEC on before ARC works. Turn it on at both the TV and the soundbar."
+    },
+    {
+      "q": "Does HDMI-CEC need a special cable?",
+      "a": "No special type is sold for it. Samsung does say that some HDMI cables may not support Anynet+, so if everything is switched on and nothing responds, try the cable that came with your soundbar."
+    },
+    {
+      "q": "Why does my TV turn on by itself?",
+      "a": "A CEC device is probably waking it. Consoles and streamers do this when they update or leave sleep mode. Turn off HDMI control or one-touch play on that device, and leave CEC on at the TV."
+    },
+    {
+      "q": "Does HDMI-CEC work on all HDMI ports?",
+      "a": "Usually, but sound to a soundbar only works on the port marked ARC or eARC. Use that port for the soundbar and any other for players and streamers."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "what-is-hdmi-arc",
+    "how-to-connect-soundbar-to-tv",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "sony-soundbar-not-working"
+  ],
+  "bottomLine": "HDMI-CEC hides behind brand names: **Anynet+**, **SIMPLINK**, **BRAVIA Sync**, plain **CEC** on Vizio and **Control other devices** on Roku TV. Turn it on at the TV **and** at the soundbar or player, use the **ARC/eARC** port for sound, and if it still fails, unplug everything for a minute and start with the TV. When it causes trouble, switch off the auto power options instead of CEC itself. If you are choosing a new set, our [best TV for home theater](/best-tv-for-home-theater/) guide lists which ones have eARC.",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "updates": [
+    {
+      "date": "2026-12-27",
+      "note": "Published. Menu paths from Samsung's Anynet+ support page (paths by model year, updated 22 Oct 2026; the Australian edition), Sony's Bravia TV help guides, VIZIO's 2022 V5-Series manual, Roku's CEC and ARC support page (updated 12 Oct 2026), Amazon's TV settings help page, and Logitech's Harmony CEC page, all read 27 Dec 2026. LG's path is from LG's US help library, read 11 Dec 2026. Device limits from Sony's HT-A3000 help guide."
+    }
+  ]
+}

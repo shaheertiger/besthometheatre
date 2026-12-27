@@ -1,0 +1,117 @@
+{
+  "slug": "how-to-connect-bluetooth-speaker-to-tv",
+  "kind": "guide",
+  "title": "How to Connect a Bluetooth Speaker to a TV: 7 Brands' Steps",
+  "metaDescription": "7 TV brands' steps to connect a Bluetooth speaker: pairing mode, then Samsung's Speaker List, LG's Sound Out or Google TV's Accessories. Plus delay fixes.",
+  "h1": "How to Connect a Bluetooth Speaker to a TV",
+  "keyword": "how to connect bluetooth speaker to tv",
+  "keywords": [
+    "how to connect bluetooth speaker to tv",
+    "connect bluetooth speaker to tv",
+    "bluetooth speaker for tv",
+    "connect bluetooth speaker to samsung tv",
+    "connect bluetooth speaker to lg tv",
+    "connect bluetooth speaker to roku tv",
+    "connect bluetooth speaker to vizio tv",
+    "bluetooth speaker delay tv",
+    "tv without bluetooth speaker",
+    "connect two bluetooth speakers to tv"
+  ],
+  "hub": "guides",
+  "intro": "**To connect a Bluetooth speaker to a TV, put the speaker in pairing mode, open the TV's sound or accessories menu and pick the speaker from the list.** On a Samsung TV that is **Sound Output > Bluetooth Speaker List**. On an LG TV it is **Sound Out > Use Wireless Speaker**. On Sony and other Google TV sets it is **Remotes & Accessories > Pair accessory**. It takes about two minutes if your TV can send Bluetooth audio, and **not every TV can**. Most Roku TVs cannot.\n\nBelow are the steps for 7 TV platforms, how to check whether your TV supports it, what to do when it does not, and how to fix the two complaints everyone has: the speaker does not appear, and the voices do not match the lips.",
+  "quickAnswer": "**1.** Turn the speaker on and hold its **Bluetooth** button until the light blinks. **2.** On the TV, open: **Samsung:** Settings > All Settings > Sound > Sound Output > **Bluetooth Speaker List**. **LG (2021-2025):** Settings > All Settings > Sound > Sound Out > Use Wireless Speaker > **Bluetooth Devices**. **Sony, TCL and Hisense with Google TV:** Settings > Remotes & Accessories > **Pair accessory**. **Fire TV:** Settings > Controllers & Bluetooth Devices > **Other Bluetooth Devices**. **3.** Select the speaker. **4.** If sound lags, use the TV's **A/V sync** setting. **No Bluetooth in the TV?** Use a Bluetooth transmitter on the headphone or optical output, or a cable to the speaker's **AUX** input.",
+  "sections": [
+    {
+      "heading": "How do you connect a Bluetooth speaker to a TV? Steps by brand",
+      "body": "Start the same way on every TV:\n\n1. Turn the speaker on and place it within a few feet of the TV.\n2. **Turn off Bluetooth on your phone.** LG says a speaker often reconnects to the last phone it knew, and then it never shows on the TV.\n3. Hold the speaker's Bluetooth button until its light blinks.\n4. Open the menu for your TV:\n\n| TV | Menu path |\n|---|---|\n| **Samsung** | Settings > All Settings > Sound > Sound Output > **Bluetooth Speaker List** |\n| **LG** 2026 (webOS 26) | Settings > All Settings > Sound > Sound Out > **Bluetooth Devices** > Connectable Devices |\n| **LG** 2021-2025 (webOS 6 to 25) | Settings > All Settings > Sound > Sound Out > Use Wireless Speaker > **Bluetooth Devices** > Connectable Devices |\n| **LG** 2020 and older | Settings > All Settings > Sound > Sound Out > **Bluetooth** > Connectable Devices |\n| **Sony** Google TV | Quick Settings > Settings > Remotes & Accessories > **Pair accessory** |\n| **TCL, Hisense** and others with Google TV | Profile icon > Settings > Remote & Accessories > **Pair remote or accessory** |\n| **Fire TV** (TV or stick) | Settings > Controllers & Bluetooth Devices > **Other Bluetooth Devices** |\n| **Vizio** with Bluetooth headphone support | Menu > **Bluetooth Headphones** > Other Devices |\n\n5. Choose the speaker. If the TV asks for a code, look in the speaker's manual.\n6. Play something. If you still hear the TV's own speakers, go back to the sound output menu and select the Bluetooth device there.\n\n**On a Sony TV you can choose both.** Its help guide says to open **Audio output**, set **Speakers** to **TV speakers** and **Bluetooth device** to your speaker, and both will play."
+    },
+    {
+      "heading": "Does my TV have Bluetooth for a speaker? How to check",
+      "body": "Having Bluetooth in the remote is not the same as sending sound over it. Here is what each maker says.\n\n| TV platform | Bluetooth audio out? |\n|---|---|\n| **Samsung** | Most smart TVs. No Bluetooth Speaker List in the menu means no |\n| **LG webOS** | Yes, under Sound Out |\n| **Sony Google TV, Android TV** | Yes. Sony says TVs from **2016 and earlier** do not support Bluetooth audio devices |\n| **Google TV** (TCL, Hisense, others) | Yes, one audio device at a time |\n| **Fire TV** | Yes |\n| **Vizio** | **Some models.** VIZIO's 2022 V5 manual describes headphones, and does not mention speakers |\n| **Roku TV** | **Mostly no.** See the Roku section below |\n\n**The two-minute test:** search the TV's settings for \"Bluetooth\". If the only result is the remote, it cannot send sound. If you see a speaker list, headphones or \"pair accessory\", it can.\n\n**Old TV?** The workarounds below cost little and work on any set with a headphone or optical output."
+    },
+    {
+      "heading": "Can you connect a Bluetooth speaker to a Roku TV?",
+      "body": "In most cases, no. This one catches people out, because Roku's menus do mention Bluetooth.\n\nRoku's support pages say a Bluetooth device can connect directly to a **Roku Plus Series TV**. On any other Roku TV you first need **Roku Wireless Speakers** or a **Roku TV Wireless Soundbar** to add Bluetooth.\n\nEven then, the pairing Roku describes runs **the other way**: a phone, tablet or laptop sends music **to** the Roku. It is not a way to send TV sound to your portable speaker.\n\n**What works instead on a Roku TV:**\n\n- A Bluetooth transmitter on the TV's headphone or optical output.\n- A cable from the TV's headphone output to the speaker's **AUX** input.\n- A soundbar on the HDMI ARC port. Steps are in [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/)."
+    },
+    {
+      "heading": "How do you connect a Bluetooth speaker to a TV without Bluetooth?",
+      "body": "Add a **Bluetooth transmitter**, a small box that plugs into the TV's audio output and pairs with the speaker.\n\n| TV output | What you need | Good to know |\n|---|---|---|\n| **Optical (Digital Audio Out)** | Transmitter with an optical input | Set the TV's digital audio format to **PCM**. Most transmitters cannot decode Dolby |\n| **3.5 mm headphone** | Transmitter with a 3.5 mm input | Works on almost any TV. May mute the TV speakers |\n| **Red and white RCA** | Transmitter plus an RCA cable | Check the jacks are an **output**, not an input |\n\n**Pairing without a screen.** Most transmitters have no display, so put the transmitter and the speaker in pairing mode at the same time, close together, and wait for both lights to go steady. Turn off every other Bluetooth device in the room first.\n\n**Skip the wireless part if you can.** If the speaker has an **AUX** input, a single cable from the TV's headphone jack has no pairing, no delay and no dropouts. That is the better answer when the speaker sits next to the TV.\n\n**Buying one for a movie room?** Look for a low-latency codec, and check that the **speaker** supports the same one. Both ends need it, or the link falls back to standard Bluetooth."
+    },
+    {
+      "heading": "Why is my Bluetooth speaker delayed on the TV, and how do you fix it?",
+      "body": "Bluetooth packs the sound, sends it and unpacks it, which takes time. Sony's help guide says a delay between picture and sound is a property of Bluetooth itself. You correct it by shifting the TV's timing.\n\n1. **Turn on A/V sync.** On a Sony TV: **Settings > Display & Sound > Audio output > Bluetooth device settings > A/V sync**, then **Auto** or **On**. Vizio has **Lip Sync** in the Audio menu. Other brands call it audio delay.\n2. **Leave Game mode.** Sony says A/V sync is fixed to **Off** when the content type is **Game** or **PC**. For gaming, use a cable.\n3. **Move the speaker closer.** Weak signal adds dropouts on top of delay.\n4. **Do not run HDMI and Bluetooth to the same soundbar.** Sony says using both can cause an echo.\n5. **Try the app's own setting.** Some streaming apps have an audio sync control.\n\nWatch a news presenter, not a film, when you adjust it. Lips and speech are easy to judge there.\n\nSome speakers will never line up, because the TV can only delay the picture so far. If voices still trail after step 1, use the AUX cable. The [best wireless speakers for home theater](/best-wireless-speakers-for-home-theater/) guide explains which wireless links do keep time with a film."
+    },
+    {
+      "heading": "Why won't my TV find my Bluetooth speaker?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Speaker never appears | It joined a phone or tablet | Turn off Bluetooth on that device, then pair again |\n| Appears, will not connect | Stale pairing | Forget it on the TV, restart both, pair again |\n| Pairs, but the TV speakers still play | Sound output not changed | Pick the speaker in the sound output menu |\n| Connects, then drops | Distance or interference | Move it closer, and away from the router and microwave |\n| Worked before, not now | TV needs a restart | Unplug the TV for **10 seconds**, then pair again |\n| Soundbar will not pair | An HDMI cable is also connected | Unplug HDMI, or use HDMI and skip Bluetooth |\n| Second speaker will not join | One audio device limit | See the next section |\n\nGoogle's support page adds a useful test: pair the speaker with a phone. If that works, the fault is at the TV. If it does not, the speaker needs a reset or an update.\n\nSamsung also lists its limits. You cannot use Bluetooth audio at the same time as its **Wi-Fi surround** setup or **TV SoundConnect**, and some Bluetooth headphones made only for phones will not pair with a TV."
+    },
+    {
+      "heading": "Can you connect two Bluetooth speakers to a TV for stereo or surround?",
+      "body": "Usually not from the TV. Samsung, Sony and Google TV allow **one** Bluetooth audio device at a time. LG says its TVs can play to **two** compatible headphones or earbuds at once, but both get the same sound.\n\n**Ways to get two speakers:**\n\n- **Pair the speakers with each other.** Many portable speakers have a stereo or party mode. Link the two first, then connect the main one to the TV, which sees a single device.\n- **Use a powered stereo pair.** One Bluetooth link feeds both. The [Edifier S3000MKII](/gear/edifier-s3000mkii/) (79/100, $950-$1,050) and [KEF LS50 Wireless II](/gear/kef-ls50-wireless-ii/) (88, $2,300-$2,800) work this way. [Is Edifier good](/is-edifier-good/) covers the cheaper R1280 models.\n\n**Do not build surround sound this way.** Two Bluetooth speakers behind the sofa will play the same stereo track as the front, slightly late. Real wireless rears use the maker's own link to stay in time. See the [best wireless home theater system](/best-wireless-home-theater-system/) picks."
+    },
+    {
+      "heading": "Is a Bluetooth speaker good enough for a TV, or should you buy a soundbar?",
+      "body": "Samsung's own support page calls Bluetooth audio \"usually a last resort\" and says HDMI ARC, optical or Wi-Fi is often better. We agree for a main TV.\n\n| | Bluetooth speaker | Soundbar on HDMI ARC |\n|---|---|---|\n| Delay | Yes, needs correcting | None in normal use |\n| Turns on with the TV | No | Yes, with [HDMI-CEC on](/how-to-turn-on-hdmi-cec/) |\n| TV remote changes volume | Sometimes | Yes |\n| Surround or Dolby Atmos | No | Yes, on bars that support it |\n| Good for | Bedroom, kitchen, patio, late-night listening | The main TV |\n\n**Dolby Atmos is out.** JBL's soundbar manuals say it is not supported over Bluetooth, even on a bar that plays Atmos over HDMI.\n\n**Use what you own first.** For a kitchen or patio TV, a portable speaker you already have is a free upgrade on the TV's own sound. If you were about to buy one for the living room, put the money toward a bar. Prices by tier are in [how much does a soundbar cost](/how-much-does-a-soundbar-cost/), and [best sound bars for TV](/best-sound-bars-for-tv/) matches them to TV brands."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Leaving the phone's Bluetooth on",
+      "body": "The speaker reconnects to the phone and never reaches the TV. Turn the phone's Bluetooth off until the TV has paired."
+    },
+    {
+      "title": "Assuming every smart TV can do it",
+      "body": "Many TVs have Bluetooth for the remote only, and most Roku TVs cannot send sound to a speaker. Check the sound output menu before you buy anything."
+    },
+    {
+      "title": "Sending Dolby to an optical transmitter",
+      "body": "Most Bluetooth transmitters read plain stereo only. Set the TV's digital audio output to PCM or you may hear nothing."
+    },
+    {
+      "title": "Using Bluetooth speakers as rear surrounds",
+      "body": "They get the same stereo sound as the front and arrive late. Use a system whose rears are designed for it."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I connect a Bluetooth speaker to any TV?",
+      "a": "Yes, with help. TVs with Bluetooth audio connect directly. On the rest, plug a Bluetooth transmitter into the headphone or optical output, or run a cable from the TV's headphone jack to the speaker's AUX input."
+    },
+    {
+      "q": "How do I connect a Bluetooth speaker to a Samsung TV?",
+      "a": "Put the speaker in pairing mode, then go to Settings > All Settings > Sound > Sound Output > Bluetooth Speaker List and select it. Samsung allows one Bluetooth audio device at a time. If the list is missing, that TV does not support it."
+    },
+    {
+      "q": "Why is there a delay between my TV and Bluetooth speaker?",
+      "a": "Bluetooth compresses and sends the sound, which takes time. Turn on A/V sync or Lip Sync in the TV's audio settings. If voices still trail the picture, use an AUX cable or a soundbar on HDMI ARC."
+    },
+    {
+      "q": "Can a Roku TV connect to a Bluetooth speaker?",
+      "a": "Mostly no. Roku says only Roku Plus Series TVs connect to a Bluetooth device directly, and its pairing is for sending phone audio to the Roku. Use a Bluetooth transmitter or a cable instead."
+    },
+    {
+      "q": "Can I use the TV speakers and a Bluetooth speaker together?",
+      "a": "On some TVs. Sony's help guide says you can set Speakers to TV speakers and choose the Bluetooth device in the same Audio output menu, and both play. The Bluetooth speaker may be slightly behind."
+    },
+    {
+      "q": "Can I connect two Bluetooth speakers to my TV?",
+      "a": "Not directly on most TVs, which allow one audio device. If your two speakers have a stereo or party mode, link them to each other first, then pair the main one with the TV."
+    }
+  ],
+  "related": [
+    "best-wireless-speakers-for-home-theater",
+    "how-to-connect-soundbar-to-tv",
+    "how-to-turn-on-hdmi-cec",
+    "best-sound-bars-for-tv",
+    "is-edifier-good"
+  ],
+  "bottomLine": "Put the speaker in pairing mode, switch off your phone's Bluetooth, and choose the speaker in the TV's **Sound Output**, **Sound Out** or **Remotes & Accessories** menu. Fix late sound with **A/V sync**. If your TV has no Bluetooth audio, and most Roku TVs do not, use a transmitter set to **PCM** or a plain AUX cable. For a bedroom or patio that is all you need. For the main TV, a bar on HDMI ARC from our [best sound bars for TV](/best-sound-bars-for-tv/) guide, or a pair from the [best wireless speakers for home theater](/best-wireless-speakers-for-home-theater/) list, will do the job better.",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "updates": [
+    {
+      "date": "2026-12-27",
+      "note": "Published. Menu paths and limits from Samsung US support, LG Canada's help library, a Sony Bravia help guide, Google TV Help, TCL support (Google TV and Fire TV), Roku's Bluetooth support pages, VIZIO's 2022 V5-Series manual and JBL's Bar 1000 manual, all read 27 Dec 2026. Sony's 2016 cut-off and its echo note, and Amazon's Fire TV speaker steps, were read through search results because those pages block automated reading."
+    }
+  ]
+}
