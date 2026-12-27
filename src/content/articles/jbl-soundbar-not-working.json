@@ -1,0 +1,121 @@
+{
+  "slug": "jbl-soundbar-not-working",
+  "kind": "guide",
+  "title": "JBL Soundbar Not Working? 9 Fixes, Reset and Sub Pairing",
+  "metaDescription": "9 fixes for a JBL soundbar not working: press TV on the remote, use HDMI ARC, turn on CEC, re-pair the sub, then hold Source, + and - for 5 seconds to reset.",
+  "h1": "JBL Soundbar Not Working? How to Fix It",
+  "keyword": "jbl soundbar not working",
+  "keywords": [
+    "jbl soundbar not working",
+    "jbl soundbar no sound",
+    "how to reset jbl soundbar",
+    "jbl soundbar subwoofer not working",
+    "jbl bar 1000 not working",
+    "jbl bar 500 no sound",
+    "jbl soundbar not connecting to tv",
+    "jbl soundbar bluetooth not pairing",
+    "jbl soundbar turns off by itself",
+    "jbl soundbar"
+  ],
+  "hub": "guides",
+  "intro": "**A JBL soundbar not working is most often on the wrong source, muted, or fed by a TV that is still using its own speakers.** JBL's own no-sound list is short: check it is not muted, pick the right source, check the cable, then restore factory settings. On the current Bar series that reset is **Source, volume + and volume -** held together for more than **5 seconds**, until the display shows **RESET**.\n\nBelow are 9 fixes in order, a table of what JBL's display messages mean, the reset for each Bar generation (older bars use different buttons), and how to re-pair a silent subwoofer or the detachable rear speakers. Steps come from JBL's owner's manuals for the [Bar 1000](/gear/jbl-bar-1000/), Bar 300MK2, Bar 5.1 Surround, Bar 2.1 Deep Bass and Bar 2.1.",
+  "quickAnswer": "**Try these in order:** (1) press **TV** on the remote so the display shows **TV**; (2) press volume +, because both volume buttons pressed together mute the bar; (3) check the HDMI cable runs from the bar's **HDMI OUT (TV ARC/eARC)** to the TV's **ARC/eARC** port; (4) turn on **HDMI-CEC** and ARC on the TV and switch its speakers off; (5) unplug the bar and the sub, then plug them back in; (6) test with a phone over Bluetooth; (7) if only the bass is missing, re-pair the subwoofer; (8) factory reset. **Bar 300 to 1300 and MK2 models:** hold **Source, + and -** for more than **5 seconds**. **Bar 5.1 Surround and Bar 2.1 Deep Bass:** hold **Power and Source** for more than **10 seconds**.",
+  "sections": [
+    {
+      "heading": "How do you fix a JBL soundbar that is not working? 9 fixes in order",
+      "body": "Stop as soon as you hear sound. Nothing before step 9 erases your settings.\n\n1. **Press TV on the remote.** The display should show **TV**. If it shows HDMI, BT or USB, the bar is waiting for a different device.\n2. **Unmute it.** On the Bar 1000, pressing the two volume buttons on the bar together mutes and unmutes it.\n3. **Check both ends of the HDMI cable.** It goes from **HDMI OUT (TV ARC/TV eARC)** on the bar to the TV input marked **ARC** or **eARC**. The bar's **HDMI IN** ports are for players and consoles.\n4. **Turn on HDMI-CEC and ARC on the TV.** JBL's manual asks for both. The menu names for each TV are in [how to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/).\n5. **Switch the TV's own speakers off.** JBL says the TV must be set to support external speakers with its built-in speakers muted. JBL also lists that as the cause of an echo.\n6. **Power-cycle the bar and the sub.** Unplug both, wait a minute, plug both in and press any button on the bar.\n7. **Prove the bar works.** Pair a phone over Bluetooth and play a song. If that is loud and clear, look at the TV and the cable, not the bar.\n8. **Update the software.** Bars with Wi-Fi update themselves once they are on your home network. The Bar 1000 also takes an update from a USB stick (FAT32, 64 GB at most).\n9. **Restore factory settings.** Use the buttons for your model in the reset table below."
+    },
+    {
+      "heading": "What do the messages on a JBL soundbar display mean?",
+      "body": "JBL bars tell you more than most, because they have a text display. These come from the owner's manuals.\n\n| Display or light | Meaning | What to do |\n|---|---|---|\n| **TV** | TV source selected | Normal for TV sound |\n| **STDBY** | Asleep after 10 minutes with no activity | Press any button |\n| **BT PAIRING** | Ready to pair | Pick the bar on your phone within 3 minutes |\n| **SUB PAIRING** | Looking for the subwoofer | Put the sub in pairing mode |\n| **SUB PAIRED** or **SUBWOOFER CONNECTED** | Sub linked | Done |\n| **REAR SPKR LOW BATT** | Detachable rears nearly empty | Dock them, or charge by USB-C |\n| **DOCK REAR SPKR** | Rears are out of power | Dock them |\n| **SETUP WIFI** | Waiting for the app | Finish setup in JBL One |\n| **LEARNING** | Learning your TV remote | Follow the prompts, or wait 30 seconds |\n| **WAIT**, then **DONE** | Updating | Do not unplug it |\n| Sub light solid white | Linked | Normal |\n| Sub light solid amber | Standby | Normal when the bar is off |\n\nOn the Bar 1000 a yellow status light means weak Wi-Fi, and slow white breathing means it has lost the network. Neither one stops TV sound over HDMI."
+    },
+    {
+      "heading": "How do you reset a JBL soundbar? Buttons by model",
+      "body": "All these buttons are on the **soundbar**, not the remote.\n\n| JBL model | Hold on the bar | Time | You should see |\n|---|---|---|---|\n| **Bar 300MK2** | **Source, + and -** | More than 5 seconds | **RESET**, then it restarts |\n| **Bar 1000** | **Source, + and -** | More than 5 seconds | **RESET**, then it restarts |\n| **Bar 300, 500, 700, 800, 1300 and MK2 versions** | **Source, + and -** | More than 5 seconds | JBL's support page gives one method for the family |\n| **Bar 5.1 Surround** | **Power and Source** | More than 10 seconds | **RESET**, **LOAD**, **READY**, then standby |\n| **Bar 2.1 Deep Bass** | **Power and Source** | More than 10 seconds | **RESET**, then standby |\n| **Bar 2.1** (first version) | **Volume -, volume + and Source** | Until the display changes | **RESET**, then it restarts |\n\n**What you lose.** JBL says a reset removes all your personalized settings. Expect to join Wi-Fi again in the JBL One app, pair your phone again and repeat the sound calibration if your bar has detachable rears.\n\n**Bar ignores every button?** That is one case where JBL sends you straight to the reset. If the buttons do nothing because the whole bar is frozen, unplug it first, wait a minute and try the hold right after it powers up."
+    },
+    {
+      "heading": "Why is my JBL soundbar subwoofer not working?",
+      "body": "The sub is paired at the factory and should connect by itself each time the bar turns on. When it does not, pair it by hand.\n\n**Bar 1000:**\n\n1. Plug in both units and turn the bar on.\n2. On the back of the subwoofer, hold the **pairing button** for about 5 seconds until its light **flashes fast white**.\n3. On the remote, hold **BASS** for more than **3 seconds**, then press **-**.\n4. The display shows **SUB PAIRING**, then **SUB PAIRED**.\n\n**Bar 2.1 Deep Bass:** the same idea, but hold **BASS** until the display shows **SUBWOOFER SPK**, then press **-**. **SUBWOOFER CONNECTED** means it worked.\n\nYou have **3 minutes**. After that the sub leaves pairing mode and you start again.\n\n**Before you blame the link, check these:**\n\n- **Is the light on the sub lit at all?** No light means no power. Try the outlet with a lamp.\n- **Is the bass turned down?** Press **BASS** and raise the level.\n- **Is it amber?** On the Bar 1000 solid amber is standby. Wake the bar first.\n- **Is the sub far away or behind furniture?** Bring it within a few feet of the bar to pair, then move it back.\n\nOnce it works, placement matters more than level. Our [subwoofer placement guide](/subwoofer-placement-guide/) shows where to try it. Note that the [Bar 300MK2 has no subwoofer in the box](/is-jbl-soundbar-good/), so a silent sub is not the fault there."
+    },
+    {
+      "heading": "Why are my JBL detachable rear speakers not working?",
+      "body": "The Bar 800, 1000 and 1300 families have battery-powered ends that lift off and become rear speakers. Three things silence them.\n\n**1. The battery is flat.** JBL says the wireless link drops when they run out. An empty pair takes about **3.5 hours** to charge on the bar, and playtime is **up to 10 hours**. JBL asks for more than 3 hours on the first charge.\n\n**2. They are switched off.** On the Bar 1000, holding the button on a rear speaker for more than 3 seconds turns it off. Press it again to reconnect. A solid white light means linked.\n\n**3. They were never calibrated.** Sound calibration needs a quiet room, a clear line of sight from the bar to both rears, and the **L** speaker on your left and the **R** speaker on your right. Swapped rears still play, but effects move the wrong way.\n\n**Nothing from the rears with normal TV?** Stereo shows carry no rear channel. Test with a film that has a surround track, or use the clips in [how to test surround sound speakers](/how-to-test-surround-sound-speakers/)."
+    },
+    {
+      "heading": "Why is there no Dolby Atmos, or an echo, from my JBL soundbar?",
+      "body": "**No height effects.** If your TV has **ARC but not eARC**, JBL says to plug the player or console into the bar's **HDMI IN** instead of the TV. Otherwise the Atmos track cannot get through the TV to the bar. On the source, set audio output to **Bitstream**.\n\n**Atmos over Bluetooth or casting.** It does not happen. JBL's manual says Dolby Atmos is not supported for Bluetooth or casting apps, only for the TV and HDMI sources.\n\n**Echo or doubled voices.** The TV speakers are still on. Mute them or turn them off in the TV's sound menu.\n\n**Sound behind the picture.** On the remote, hold **TV** for more than 3 seconds, then press **+**. When **SYNC** appears, use **+** and **-** within 5 seconds to set the delay. The JBL One app has the same control on Wi-Fi models.\n\n**Only news and sport sound odd.** Smart mode adds surround processing. On the Bar 1000, hold **mute** on the remote for more than 3 seconds, then press **+** to switch to standard mode. It returns to smart mode the next time you turn the bar on.\n\nThe [HDMI ARC vs eARC chart](/what-is-hdmi-arc/) shows which formats each port can carry."
+    },
+    {
+      "heading": "Why does my JBL soundbar turn off by itself, or ignore the TV remote?",
+      "body": "**It sleeps after 10 minutes.** JBL's bars go to standby when nothing plays and no button is pressed for more than 10 minutes. That is normal. Over HDMI ARC the bar wakes when the TV turns on.\n\n**It does not wake with the TV.** Auto wake-up depends on HDMI ARC and CEC. On an optical cable there is no CEC signal, so turn the bar on with its own remote.\n\n**The TV remote does not change the volume.** You have two options:\n\n1. **Turn on HDMI-CEC** on the TV. The remote then controls volume, mute and power. JBL does not promise full compatibility with every CEC device.\n2. **Teach the bar your remote.** Many JBL bars have infrared learning. Hold the two buttons your manual shows until the display says **LEARNING** (on the first Bar 2.1 they are **volume + and Source**), then press the button each prompt asks for. It only works with an **infrared** remote. JBL says a Bluetooth TV remote cannot be learned.\n\nA [universal remote](/best-universal-remote-for-home-theater/) is the third route when CEC keeps misbehaving."
+    },
+    {
+      "heading": "Why won't my JBL soundbar pair with Bluetooth?",
+      "body": "1. Press the **Bluetooth** button on the remote until the display shows **BT PAIRING**.\n2. On the phone, choose **JBL Bar** and the model number within **3 minutes**.\n3. Still not listed? The bar remembers the last phone and reconnects to it. In the Bluetooth source, hold the **Source** or **Bluetooth** button for about 3 seconds to free it for a new device.\n4. If this phone paired with the bar in the past, forget the bar on the phone too, then pair again.\n\nJBL gives a range of **33 feet (10 m)**. Dropouts almost always mean distance or something solid in the way.\n\nTo send **TV** sound over Bluetooth instead, see [how to connect a Bluetooth speaker to a TV](/how-to-connect-bluetooth-speaker-to-tv/). For a soundbar, HDMI ARC is the better link every time you can use it."
+    },
+    {
+      "heading": "When should you call JBL, and what should you replace it with?",
+      "body": "Contact JBL when the bar has no lights on a tested outlet, stays silent on every source after a reset, or the sub will not pair from a few feet away. JBL's US limited warranty on powered speakers, soundbars included, is **1 year** from purchase, as we cover in [is a JBL soundbar good](/is-jbl-soundbar-good/). JBL also asks you not to open the unit.\n\nIf it is out of warranty, compare the repair price with these:\n\n| Soundbar | Our score | Price band | In the box |\n|---|---|---|---|\n| [JBL Bar 1300MK2](/gear/jbl-bar-1300mk2/) | **87** | $1,400-$1,800 | Bar, wireless sub, detachable rears |\n| [JBL Bar 1000](/gear/jbl-bar-1000/) | **85** | $800-$1,000 | Bar, 10-inch wireless sub, detachable rears |\n| [Sony Bravia Theater Bar 9](/gear/sony-bravia-theater-bar-9/) | **85** | $1,000-$1,400 | Bar only |\n\nAll 17 bars we score are in the [best soundbar for home theater](/best-soundbar-for-home-theater/) guide. For other brands' fixes, see [Sony soundbar not working](/sony-soundbar-not-working/), [Samsung soundbar not working](/samsung-soundbar-not-working/) and [Bose soundbar not working](/bose-soundbar-not-working/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Holding the reset buttons on the remote",
+      "body": "JBL's factory reset uses the buttons on top of the soundbar. Use the bar's own buttons, not the ones on the remote."
+    },
+    {
+      "title": "Plugging the TV into HDMI IN",
+      "body": "HDMI IN is for a player or console. TV sound comes back through HDMI OUT (TV ARC/eARC), so that is the jack for the TV cable."
+    },
+    {
+      "title": "Pairing the sub too slowly",
+      "body": "The subwoofer leaves pairing mode after 3 minutes. Put the sub in pairing mode, then go straight to the remote."
+    },
+    {
+      "title": "Expecting Atmos over Bluetooth",
+      "body": "JBL supports Dolby Atmos from the TV and HDMI sources only. A phone or a cast from an app will play, but not in Atmos."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my JBL soundbar on but no sound?",
+      "a": "It is usually on the wrong source or muted. Press TV on the remote so the display shows TV, raise the volume, check the cable is in the TV's ARC or eARC port, and make sure the TV is set to external speakers."
+    },
+    {
+      "q": "How do I reset my JBL soundbar?",
+      "a": "On the Bar 300 to 1300 and MK2 models, hold Source, volume + and volume - on the soundbar for more than 5 seconds until RESET appears. On the Bar 5.1 Surround and Bar 2.1 Deep Bass, hold Power and Source for more than 10 seconds."
+    },
+    {
+      "q": "How do I reconnect my JBL subwoofer?",
+      "a": "On a Bar 1000, hold the pairing button on the back of the sub until its light flashes fast, then hold BASS on the remote for more than 3 seconds and press minus. The display shows SUB PAIRED when it is linked. You have 3 minutes."
+    },
+    {
+      "q": "Why does my JBL soundbar keep turning off?",
+      "a": "It goes to standby after 10 minutes without sound or a button press. Connected by HDMI ARC, it wakes with the TV. If it shuts off while sound is playing, check the HDMI cable and the power cable, then reset it."
+    },
+    {
+      "q": "Can I use a JBL soundbar with any TV?",
+      "a": "Yes. HDMI ARC is the best link, and JBL's bars also have an optical input for older TVs. With optical you lose Dolby Atmos and control from the TV remote, unless the bar can learn the remote's infrared codes."
+    },
+    {
+      "q": "Why is there no sound from my JBL rear speakers?",
+      "a": "Check the battery first: DOCK REAR SPKR on the display means they are empty. Charging takes about 3.5 hours on the bar. If they are charged, hold or press the button on each rear until its light turns solid white, and test with a surround track."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "is-jbl-soundbar-good",
+    "sony-soundbar-not-working",
+    "how-to-turn-on-hdmi-cec",
+    "how-to-connect-soundbar-to-tv"
+  ],
+  "bottomLine": "Most JBL soundbar faults end with four checks: **TV** on the display, not muted, cable in the TV's **ARC/eARC** port, and the TV's own speakers off. A missing sub needs hand pairing within 3 minutes, and silent rears usually need charging. If the bar still will not play, hold **Source, + and -** for more than 5 seconds (or **Power and Source** for more than 10 seconds on the Bar 5.1 Surround and Bar 2.1 Deep Bass). If a reset changes nothing, call JBL, or compare the options in our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide.",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "updates": [
+    {
+      "date": "2026-12-27",
+      "note": "Published. Steps from JBL's owner's manuals for the Bar 1000, Bar 300MK2, Bar 5.1 Surround, Bar 2.1 Deep Bass and Bar 2.1, all read 27 Dec 2026. JBL's support page that groups the Bar 300 to 1300 and MK2 resets blocks automated reading and was read through search results; it matches the two manuals we checked."
+    }
+  ]
+}

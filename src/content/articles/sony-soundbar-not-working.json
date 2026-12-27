@@ -1,0 +1,117 @@
+{
+  "slug": "sony-soundbar-not-working",
+  "kind": "guide",
+  "title": "Sony Soundbar Not Working? 9 Fixes, Resets and Sub Pairing",
+  "metaDescription": "9 fixes for a Sony soundbar not working: use the TV's eARC/ARC port, turn on BRAVIA Sync, set Speakers to Audio system, then hold Power 5 or 10 seconds.",
+  "h1": "Sony Soundbar Not Working? How to Fix It",
+  "keyword": "sony soundbar not working",
+  "keywords": [
+    "sony soundbar not working",
+    "sony soundbar no sound",
+    "how to reset sony soundbar",
+    "sony soundbar subwoofer not working",
+    "sony ht-s350 no sound",
+    "sony soundbar not connecting to tv",
+    "sony soundbar bluetooth not connecting",
+    "sony soundbar turns off by itself",
+    "sony soundbar not working with vizio tv",
+    "sony soundbar"
+  ],
+  "hub": "guides",
+  "intro": "**A Sony soundbar not working is usually a TV setting or the wrong HDMI port, not a dead bar.** Sony's guides ask for four things before anything else: the cable in the TV port labeled **eARC** or **ARC**, HDMI control (Sony calls it **BRAVIA Sync** or **Control for HDMI**) switched on at the TV, the TV's speaker setting on **Audio system**, and the bar on its **TV** input. If all four are right and the bar is still silent, unplug the TV and the bar, then turn the TV on first.\n\nBelow are 9 fixes in order, a symptom table, the reset for each recent Sony model (the buttons differ), how to re-link a silent subwoofer, and what to do when the bar sits under a Vizio, Samsung or LG TV. Steps come from Sony's help guides for the Bravia Theater Bar 6, Bar 8 and Bar 9 and the HT-A3000 and HT-A5000, plus Sony's support articles for the older HT-S350 and HT-S400.",
+  "quickAnswer": "**Try these in order:** (1) press **TV** or **Input** until the bar is on its TV input and turn the volume up; (2) check the HDMI cable is in the TV port marked **eARC** or **ARC**; (3) turn on HDMI-CEC on the TV (**BRAVIA Sync control** on a Sony TV); (4) set the TV's speakers to **Audio system**; (5) unplug the TV and the bar, wait **2 minutes**, then turn the TV on first and the bar second; (6) if the TV has ARC but not eARC, turn **eARC off** on the bar; (7) reset. **Bar 6, 8 and 9:** hold **Power** for more than **10 seconds**. **HT-A3000, HT-A5000 and HT-S350:** hold **Power and volume -** for more than **5 seconds**. A reset can break the subwoofer link, so be ready to pair it again.",
+  "sections": [
+    {
+      "heading": "How do you fix a Sony soundbar that is not working? 9 fixes in order",
+      "body": "Test for sound after each step. The first five fix most no-sound cases and erase nothing.\n\n1. **Pick the TV input and raise the volume.** On the Bar 8 and Bar 9 remote, each press of **Input** moves through TV, HDMI, Bluetooth and Spotify. Press **Muting** once in case the bar is muted.\n2. **Check the port.** The cable runs from the bar's **HDMI OUT (TV eARC/ARC)** jack to the TV input labeled **eARC** or **ARC**. Sony says TV sound cannot reach the bar through any other HDMI input.\n3. **Turn on HDMI control at the TV.** On a recent Sony TV: **Settings > Channels & Inputs > External inputs > BRAVIA Sync settings > BRAVIA Sync control**. For other brands, use our [HDMI-CEC menu paths by TV brand](/how-to-turn-on-hdmi-cec/).\n4. **Send TV sound to the bar.** On a Sony TV: **Settings > Display & Sound > Audio output > Speakers > Audio system**.\n5. **Power-cycle in the right order.** Sony's support article says to unplug both for **2 minutes**, turn the TV on first and the bar second. The HT-A3000 guide explains the order: if the bar wakes first it can come up muted, with **MUTING** on its display.\n6. **Match eARC to your TV.** With an eARC TV, set the TV's **eARC setting** to **Auto**. If the TV has ARC only, the HT-A3000 guide says to turn the bar's **eARC** setting **off**.\n7. **Swap the cable.** Sony recommends an authorized Premium High Speed HDMI cable, and its support article says to remove adapters and extenders. See our [HDMI cable types chart](/hdmi-cable-types-chart/) if you need one.\n8. **Update the bar and the TV.** Use the **BRAVIA Connect** app on a Bravia Theater bar, or **Setup > Advanced Settings > Software Update** on an HT-A model.\n9. **Reset the bar.** The buttons depend on the model. The table further down lists them."
+    },
+    {
+      "heading": "Why does my Sony soundbar have no sound from the TV?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Sound still comes from the TV | TV speakers selected | Set **Speakers** to **Audio system** on the TV |\n| Bar shows **MUTING** | Bar powered up before the TV | Turn the TV on first, then the bar |\n| Nothing over HDMI, Bluetooth works | Wrong HDMI port, or CEC off | Use the **eARC/ARC** port and turn on HDMI control |\n| Works with cable TV, silent in one app | Audio format mismatch | Change the TV's digital audio output, try **PCM** |\n| TV has no ARC port | HDMI cannot return sound | Use an optical cable, if your bar has the input |\n| **BT TX** on an HT-A display | Bluetooth mode is Transmitter | Set **Bluetooth Mode** to **Receiver** |\n| **PRTCT** flashes, bar shuts off | Protection mode | Unplug it and clear the ventilation holes |\n| **HIGH TEMP ERROR**, then standby | Overheating | Let it cool, then press **Power** |\n| Main light flashes red (Bar 8, Bar 9) | Fault detected | Unplug for several minutes, then reset |\n\n**A quick way to split the problem in half:** play music from your phone over Bluetooth. If that works, the bar is fine and the fault is the cable, the port or a TV setting.\n\n**One point on optical.** The HT-A3000 has an optical input as a fallback. The [Bravia Theater Bar 8](/gear/sony-bravia-theater-bar-8/) and [Bar 9](/gear/sony-bravia-theater-bar-9/) do not, so they need a TV with ARC or eARC. If you are not sure what your port does, [what is HDMI ARC](/what-is-hdmi-arc/) explains the labels."
+    },
+    {
+      "heading": "How do you reset a Sony soundbar? Buttons by model",
+      "body": "Sony changed the reset between generations, so match your model first. The name is on the label on the back or underside of the bar.\n\n| Sony model | Reset | What you see |\n|---|---|---|\n| **Bravia Theater Bar 9, Bar 8** | Hold **Power** on the bar for more than **10 seconds** | Light flashes white and blue; when the light goes off, unplug the bar and plug it back in |\n| **Bravia Theater Bar 6** | Hold **Power** on the bar for more than **10 seconds** | Light flashes white and blue, then the bar restarts. The linked subwoofer resets too |\n| **HT-A5000, HT-A3000** | **Home > Setup > Advanced Settings > Resetting**, or hold **Power and volume -** for more than **5 seconds** | Settings return to factory state |\n| **HT-S350** | Hold **Power and volume -** for more than **5 seconds**, then unplug and replug | Sony's support article adds the replug step |\n| Older HT-CT, HT-ST, HT-Z9F | Differs by model | Sony's reset article says to follow the manual |\n\n**Before you reset a Bar 8 or Bar 9,** check whether **External Control** is on in the app. If it is, Sony says the normal reset leaves some settings behind. Hold **Night** on the remote for 5 seconds, then press **Volume +**, **Volume -** and **Muting** in that order, and then reset.\n\n**After any reset:**\n\n- Delete the soundbar from your phone's Bluetooth list. Sony says old pairing data has to go before you pair again.\n- Run the first-time setup again in the BRAVIA Connect app.\n- Re-link the subwoofer and rear speakers if they are silent.\n\n**Bar will not turn off?** The HT-A guides say it may be in store **demo mode**. The same Power and volume - hold cancels it."
+    },
+    {
+      "heading": "Why is my Sony soundbar subwoofer not working?",
+      "body": "If the bar plays but there is no bass, the wireless link has usually dropped. Start with the light on the subwoofer.\n\n**1. Restart the subwoofer.** Sony's support article says to unplug it, wait **one minute**, plug it in and set up the link again right after it turns on.\n\n**2. Turn it up.** Press **Bass +** on a Bravia Theater remote, or **SW +** on an HT-A remote. Turn **Night mode** off, because Sony lists it as a cause of a very quiet sub.\n\n**3. Link it by hand.** The method depends on the model:\n\n| Model | Manual link |\n|---|---|\n| **Bar 8, Bar 9** with a Sony sub | BRAVIA Connect app: **Wireless Speaker Settings**, then the manual link option |\n| **Bar 6** | Press **LINK** on the back of the subwoofer |\n| **HT-S400** | Hold **Bluetooth and volume +** on the bar for more than 5 seconds, then press **LINK** on the sub. **DONE** and an amber light mean it worked |\n| **HT-S350** | Press **LINK** on the sub, then within 2 minutes hold **SECURE LINK** on the remote for 5 seconds. A steady orange light means it worked |\n\n**4. Move it away from the router.** The HT-A3000 guide asks for at least **5 feet (1.5 m)** between the speakers and a Wi-Fi router, and no metal, walls or furniture in between.\n\n**5. Reset the subwoofer.** On the Bar 6 sub and the Theater Sub 8 and Sub 9, hold **LINK** for more than **10 seconds** with the power on.\n\nIf you own an HT-A bar with an optional sub, two menu changes are worth trying: set **Wireless Playback Quality** to **Connection**, and switch **RF Channel** off and on again. Sony says sound can take a minute to return."
+    },
+    {
+      "heading": "Why won't a Sony soundbar work with a Vizio, Samsung or LG TV?",
+      "body": "Sony bars work with other brands of TV over ARC or eARC. The names of the settings change, and that is where most people get stuck.\n\n| TV | Turn on HDMI-CEC | Then check |\n|---|---|---|\n| **Vizio** | **Menu > System > CEC > Enable** | Bar in the **HDMI ARC** port (HDMI-1 on the V5 series); **Digital Audio Out** under **Menu > Audio** |\n| **Samsung** (2025-2026) | **Settings > All Settings > General & Privacy > External Device Manager > Anynet+** | **Sound Output** set to the soundbar |\n| **LG** | **Settings > All Settings > General > External Devices > HDMI Settings > SIMPLINK** | **Sound Out** set to HDMI ARC |\n| **Roku TV** | **Settings > System > Control other devices (CEC)** | **Audio Output** set to ARC or eARC |\n\n**HT-S350 on a Vizio TV with eARC.** This pairing comes up a lot, so here is the order to work in:\n\n1. Move the cable to the Vizio port marked **ARC** or **eARC**.\n2. Turn **CEC** on, then run **Device Discovery** in the same Vizio menu to see whether the TV finds the bar.\n3. Set **Digital Audio Out** to **PCM** as a test. PCM is plain stereo, so if sound appears, the fault is the audio format, not the bar.\n4. Check HDMI control on the bar. Sony's support article says the HT-S350's **Bluetooth light flashes twice** when it is on and **once** when it is off.\n5. Still silent? The HT-S350 also accepts an optical cable. Sony says to set the TV's digital output to **PCM** for optical.\n\nSome extras do need a Sony TV: Voice Zoom, Acoustic Center Sync and the on-screen sound menu. We list them in [is a Sony soundbar good](/is-sony-soundbar-good/)."
+    },
+    {
+      "heading": "Why does my Sony soundbar turn on or off by itself?",
+      "body": "HDMI control does this on purpose. When the TV goes to standby, it tells the bar to do the same.\n\n- **Bar turns off with the TV and you do not want it to.** On a Bravia Theater bar, change **TV Power Off Link** in the app's HDMI settings. On an HT-A bar, change **Setup > Advanced Settings > HDMI Settings > Standby Linked to TV**.\n- **Bar does not wake with the TV.** Check that **Control for HDMI** is on at both ends. Sony adds that some TVs only wake the bar if the bar was the active speaker the last time the TV was on, so select **Audio system** and then turn the TV off.\n- **Bar does not turn off with the TV.** Set **Standby Linked to TV** to **On** instead of **Auto**.\n- **HDMI control stopped after you unplugged something.** The HT-A3000 guide says to wait at least **15 seconds** after plugging the bar back in.\n\nThere is also a hard limit. HDMI-CEC allows **one audio system** and **three playback devices** at a time, and the HT-A3000 uses one of those playback slots itself. If you own two streaming boxes, a disc player and a console, unplug one and test again."
+    },
+    {
+      "heading": "Why won't my Sony soundbar connect to Bluetooth?",
+      "body": "**To a phone:** press **Input** or the Bluetooth button until the bar is on Bluetooth, then choose it in the phone's Bluetooth list. If the phone paired with the bar before a reset, delete the old entry first.\n\n**To a TV:** Bluetooth is the wrong link if an HDMI cable is also connected. The HT-A3000 guide says connecting the bar and TV over HDMI **cancels the Bluetooth connection**. Unplug HDMI, or use HDMI and forget Bluetooth. For a TV with no ARC port at all, see [how to connect a Bluetooth speaker to a TV](/how-to-connect-bluetooth-speaker-to-tv/).\n\n**Voices behind the picture?** On a Sony TV, open **Settings > Display & Sound > Audio output > Bluetooth device settings > A/V sync** and choose **Auto** or **On**. Sony says A/V sync is locked off when the content type is Game or PC.\n\n**HDMI lip sync.** On an HT-A bar, set the picture and sound delay back to **0 msec**. A leftover value from an earlier TV makes sound lag."
+    },
+    {
+      "heading": "When should you call Sony, and is the bar worth replacing?",
+      "body": "Contact Sony support when:\n\n- The bar stays silent on **every** input, Bluetooth included, after a reset.\n- The light keeps flashing red, or **PRTCT** returns after you clear the vents.\n- The bar has no light on an outlet you have tested with something else.\n- The subwoofer will not link after a sub reset with the two units in the same room.\n\nHave the model number, serial number and purchase date ready.\n\n**Repair or replace?** If the bar is out of warranty, get the repair price first. In our data the [Bravia Theater Bar 9](/gear/sony-bravia-theater-bar-9/) scores **85/100** ($1,000-$1,400) and the [Bar 8](/gear/sony-bravia-theater-bar-8/) scores **81** ($800-$1,000). The [best soundbar for home theater](/best-soundbar-for-home-theater/) guide compares them with Sonos, Samsung and JBL.\n\nDifferent brand on the shelf? The same checks for other bars are in [Samsung soundbar not working](/samsung-soundbar-not-working/), [LG soundbar not working](/lg-soundbar-not-working/), [Vizio soundbar not working](/vizio-soundbar-not-working/) and [JBL soundbar not working](/jbl-soundbar-not-working/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using any free HDMI port",
+      "body": "Only the port labeled ARC or eARC sends sound back to the bar. Every other HDMI port on the TV is an input, and the bar stays silent on it."
+    },
+    {
+      "title": "Copying a reset from another Sony model",
+      "body": "Power alone for 10 seconds resets the Bar 6, 8 and 9. The HT-A and HT-S350 need Power and volume - for 5 seconds. Check the model label first."
+    },
+    {
+      "title": "Resetting before power-cycling",
+      "body": "A reset can drop the subwoofer and rear speakers and forces you through setup again. Two minutes unplugged costs nothing and fixes the muted start-up fault."
+    },
+    {
+      "title": "Leaving HDMI and Bluetooth both connected",
+      "body": "On the HT-A3000 an HDMI link to the TV cancels Bluetooth to that TV. Pick one, and pick HDMI if you can."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my Sony soundbar on but no sound?",
+      "a": "The TV is probably still using its own speakers, or the cable is in a normal HDMI input. Set the TV's Speakers option to Audio system, move the cable to the eARC/ARC port, turn on HDMI control (BRAVIA Sync), and put the bar on its TV input."
+    },
+    {
+      "q": "How do I reset my Sony soundbar?",
+      "a": "On a Bravia Theater Bar 6, 8 or 9, hold Power on the bar for more than 10 seconds. On an HT-A3000, HT-A5000 or HT-S350, hold Power and volume - for more than 5 seconds. You will need to run setup again, and the subwoofer link may be lost."
+    },
+    {
+      "q": "How do I reconnect my Sony soundbar subwoofer?",
+      "a": "Unplug the sub for one minute, plug it back in and link it again. On a Bar 6, press LINK on the back of the sub. On a Bar 8 or 9, use Wireless Speaker Settings in the BRAVIA Connect app. On an HT-S350, press LINK, then hold SECURE LINK on the remote for 5 seconds."
+    },
+    {
+      "q": "Does a Sony soundbar work with a Vizio TV?",
+      "a": "Yes, over HDMI ARC. Use the Vizio port marked ARC or eARC, turn on CEC under Menu > System > CEC, and set the TV's Digital Audio Out to PCM as a test if you hear nothing."
+    },
+    {
+      "q": "Why does my Sony soundbar say MUTING when I turn on the TV?",
+      "a": "Sony says the bar can mute itself when it powers up before the TV. Turn the TV on first, then the soundbar, or press volume + on the bar's remote."
+    },
+    {
+      "q": "Can I use a Sony soundbar without HDMI ARC?",
+      "a": "Only if the bar has an optical input, as the HT-S350 and HT-A3000 do. The Bravia Theater Bar 8 and Bar 9 have no optical input, so they need a TV with ARC or eARC."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "is-sony-soundbar-good",
+    "how-to-turn-on-hdmi-cec",
+    "jbl-soundbar-not-working",
+    "soundbar-no-sound-hdmi-arc-earc"
+  ],
+  "bottomLine": "A Sony soundbar that stops working is usually set wrong, not broken. Use the TV's **eARC/ARC** port, turn on HDMI control, set the TV to **Audio system**, and power up the TV before the bar. If that fails, reset it with the buttons for your model: **Power for 10 seconds** on a Bar 6, 8 or 9, or **Power and volume - for 5 seconds** on an HT-A3000, HT-A5000 or HT-S350. Then re-link the subwoofer. If the bar is silent on every input after that, call Sony or compare replacements in our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide.",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "updates": [
+    {
+      "date": "2026-12-27",
+      "note": "Published. Steps from Sony's online help guides for the Bravia Theater Bar 6, Bar 8/Bar 9, Sub 8/Sub 9, HT-A3000 and HT-A5000 and a Bravia TV help guide, and VIZIO's 2022 V5-Series user manual, all read 27 Dec 2026. Sony's US support articles and the HT-S350 and HT-S400 manuals block automated reading, so steps credited to them were read through search results; check your own manual if a button does not match."
+    }
+  ]
+}
