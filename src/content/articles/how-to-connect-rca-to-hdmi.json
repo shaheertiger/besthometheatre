@@ -1,0 +1,117 @@
+{
+  "slug": "how-to-connect-rca-to-hdmi",
+  "kind": "guide",
+  "title": "How to Connect RCA to HDMI: VCR, DVD Player or Old Console",
+  "metaDescription": "Connect RCA to HDMI in 5 steps with a powered converter: yellow to video, white and red to audio, HDMI to the TV, 5 V power in, then pick the TV input.",
+  "h1": "How to Connect RCA to HDMI",
+  "keyword": "rca to hdmi",
+  "keywords": [
+    "rca to hdmi",
+    "rca to hdmi converter",
+    "rca to hdmi adapter",
+    "av to hdmi converter",
+    "av to hdmi adapter",
+    "how to connect rca to hdmi",
+    "how to connect vcr to smart tv",
+    "connect dvd player to tv without hdmi",
+    "composite to hdmi",
+    "hdmi to rca"
+  ],
+  "hub": "guides",
+  "intro": "**To connect RCA to HDMI you need a powered converter box, not a plain cable.** RCA plugs carry an analog signal and HDMI is digital, so something has to translate. Plug the yellow, white and red cables into the converter, run an HDMI cable to the TV, give the box **5-volt** power, and pick that HDMI input.\n\nBefore you buy one, **check the back of your TV**. Some sets still take the old plugs, often with the yellow one going into a **green** socket, and that costs nothing. Below are both methods, a table of which plug goes where, fixes for no picture or black and white, and the reverse job: HDMI into an old TV or receiver.",
+  "quickAnswer": "**1.** Turn everything off. **2.** Plug the player's **yellow** (video), **white** (left) and **red** (right) cables into the same colors on an **RCA to HDMI converter**. **3.** Run an HDMI cable from the converter to the TV. **4.** Plug in the converter's **5 V** power, from its adapter or a USB port. **5.** Select that HDMI input on the TV and press play. **Which way round matters:** RCA to HDMI is for an old player on a new TV. HDMI to RCA is for a new player on an old TV. One box does not do both.",
+  "sections": [
+    {
+      "heading": "Do you need a converter, or does your TV take RCA already?",
+      "body": "Look at the sockets on the TV first.\n\n| What you see on the TV | What to do | Converter needed? |\n|---|---|---|\n| Yellow, white and red sockets | Plug in, match the colors | No |\n| **Green** (or green and yellow), blue, red, plus white and red | Yellow plug into **green**, white and red into the **audio** pair | No |\n| A small round **AV IN** jack | Use the maker's 3.5 mm to RCA adapter | No, but the adapter must be the right one |\n| HDMI and USB only | Use an RCA to HDMI converter | **Yes** |\n\n**The green socket trick.** Panasonic's support page spells it out for its Viera TVs: the yellow plug goes into the **green (Y)** terminal, and the red audio plug must **not** go into the red video socket next to it. Then pick **AV** or **Composite** in the input menu. Many TVs that share the socket mark it with a yellow ring or the word **VIDEO**.\n\n**Newer sets often have none of these.** TCL says most TVs made now have no composite or component ports, and LG says it dropped them to make room for HDMI and USB. TCL suggests a converter.\n\n**USB will not help.** A TV's USB port plays files from a drive. It does not take video from a VCR."
+    },
+    {
+      "heading": "How do you connect RCA to HDMI with a converter? Step by step",
+      "body": "1. **Turn off** the player and the TV.\n2. **Yellow, white and red** from the player's **OUT** sockets to the converter's **IN** sockets. Match the colors.\n3. **HDMI cable** from the converter to any HDMI port on the TV. You do not need the ARC port or a premium cable.\n4. **Power.** Plug the converter's lead into its adapter, or into a USB port on the TV. Most need **5 volts**.\n5. **Set the output switch,** if there is one. Start with **720p**, then try **1080p**.\n6. Turn on the TV, choose that HDMI input, then turn on the player and press play.\n\n**Test with a disc or tape, not a menu.** Some old players show nothing until something is playing.\n\n**S-Video?** If your player has the round 4-pin S-Video socket, use it in place of the yellow plug. It carries a slightly cleaner picture. You need a converter with an S-Video input, such as StarTech's VID2HDCON, and you still need the white and red cables for sound."
+    },
+    {
+      "heading": "Which RCA cable goes where? The color chart",
+      "body": "| Plug color | Carries | Goes to |\n|---|---|---|\n| **Yellow** | Composite video, the whole picture on one wire | Yellow, or the green/yellow shared socket |\n| **White** (sometimes black) | Left sound | White |\n| **Red**, in a set with yellow and white | Right sound | Red **audio** socket |\n| **Green, blue, red** | Component video, three wires | A component input or a **component** to HDMI converter |\n| **Orange or black**, on its own | Digital audio (coaxial) | A coaxial digital input |\n\n**Count the plugs.** Three (yellow, white, red) is **composite**. Five (green, blue, red, white, red) is **component**, a sharper connection found on later DVD players and consoles. They need **different converters**, and most cheap boxes are composite only.\n\nIf your DVD player has both, use component. Better still, look for an HDMI socket on it, since many later players have one."
+    },
+    {
+      "heading": "Why is my RCA to HDMI converter not working?",
+      "body": "| What you see | Cause | Fix |\n|---|---|---|\n| **No signal**, no light on the box | No power | Use a wall adapter, not the TV's USB port |\n| **No signal**, light is on | Wrong TV input, or IN and OUT mixed up | Try each HDMI input. Check you are using the player's **OUT** |\n| **Blue or black screen** | Nothing is playing, or the TV rejects the setting | Press play. Flip the 720p/1080p switch |\n| **Black and white picture** | Yellow is in a component socket set to component, or the wrong video standard | Choose **AV/Composite** in the TV menu. Set the box to **NTSC** for US gear |\n| **Picture, no sound** | White and red are loose, or in the wrong pair | Reseat them. Check the TV is not muted |\n| **Sound, no picture** | Yellow is loose or in the wrong socket | Reseat yellow, try another cable |\n| **Rolling or torn picture** | A worn tape, or a weak signal from the VCR | Try another tape, then adjust tracking |\n| **Store-bought tape goes bright and dim** | Copy protection on the tape | Not a fault in the box |\n\n**Still nothing?** Take the converter out and try the player on any older TV. If it works there, the converter is bad. If you suspect the TV's socket, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "Why does the picture look stretched or blurry?",
+      "body": "**Stretched faces.** Old video has a **4:3** shape, close to square. A modern TV is 16:9. The converter often fills the whole frame, so people look wide. Set the TV's picture size to **4:3**. You will have black bars at the sides, and that is correct.\n\n**Blurry.** That is the source. TCL puts a VCR at **480p** at best, and says a converter will not make a tape look like 4K. LG calls the resolution limit of composite video severe. The converter's 1080p setting enlarges the picture. It adds no detail.\n\nThree things help a little:\n\n- Turn **sharpness** down. High sharpness draws outlines around noise.\n- Switch off motion smoothing.\n- Sit further back. A [TV size and viewing distance chart](/tv-size-viewing-distance-chart/) gives the right seat for HD and 4K. For tapes, go beyond it.\n\n**A blurry edge all round?** The TV may be cropping the image. Look for **Just Scan**, **Screen Fit** or **Original** in the picture size menu."
+    },
+    {
+      "heading": "How do you get the sound to a soundbar or receiver?",
+      "body": "**Easy way:** let the TV handle it. The converter puts sound on the HDMI cable, the TV plays it, and your soundbar gets it over ARC as usual. If the bar stays quiet, see [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/).\n\n**Better way with a receiver:** plug the player's **white and red** cables straight into a stereo input on the receiver. Most AV receivers still have several, and some also take the yellow plug. The sound is then right even if the picture box is fussy.\n\n**Will it be surround?** RCA carries **two channels**. A receiver can spread that around the room with Dolby Surround or a similar mode. For real 5.1 from a DVD player, use its **optical or coaxial** digital output instead.\n\nSetting up a stereo for the first time? [What is an AV receiver](/what-is-an-av-receiver/) explains the back panel."
+    },
+    {
+      "heading": "How do you connect HDMI to RCA for an old TV?",
+      "body": "This is the opposite job, for a streaming stick or new player on a tube TV or an old receiver.\n\n1. Buy a box sold as **HDMI to RCA** or **HDMI to AV**. An RCA to HDMI box will not work backwards.\n2. Player into the box by HDMI.\n3. Yellow, white and red from the box to the TV.\n4. Power the box over USB.\n5. Choose the **AV** or **Video** input on the TV.\n\n**Expect small text.** The picture drops to standard definition, so app menus can be hard to read.\n\n**Some apps refuse to play.** Streaming services use HDCP copy protection. If a cheap box cannot answer the check, you get a black screen or an error.\n\n**Only need the sound?** For an old stereo, an **HDMI audio extractor** is the cleaner tool, because the picture stays digital. Our [HDMI splitter vs switch](/hdmi-splitter-vs-switch/) guide shows how to hook one up."
+    },
+    {
+      "heading": "What should you look for in an RCA to HDMI converter?",
+      "body": "- **The right input.** Composite for yellow, white and red. Component for the five-plug set. S-Video if you have it.\n- **External power.** A wall adapter beats the TV's USB port, which may switch off or run weak.\n- **A 720p/1080p switch.** If the TV rejects one, you can try the other.\n- **NTSC and PAL** if you own tapes or consoles from outside North America.\n- **A 4:3 option.** Rare on cheap boxes, but it saves changing the TV's setting each time.\n\n**A plain RCA to HDMI cable with no box and no power lead will not do it.** There is nothing inside to convert the signal.\n\n**Think about how often you will use it.** For one box of family tapes, having them copied to digital files may make more sense than keeping an old VCR alive. Tapes and players both wear out."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying the converter that goes the wrong way",
+      "body": "RCA to HDMI and HDMI to RCA are different boxes. Read the arrow on the case."
+    },
+    {
+      "title": "Using a cable with no power",
+      "body": "An unpowered RCA to HDMI lead cannot convert analog to digital."
+    },
+    {
+      "title": "Plugging red audio into red video",
+      "body": "On a component panel there are two red sockets. Sound goes in the one beside white."
+    },
+    {
+      "title": "Expecting an upgrade",
+      "body": "A converter changes the format, not the detail. A tape still looks like a tape."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you connect RCA directly to HDMI?",
+      "a": "No. RCA is analog and HDMI is digital, so a plain cable does nothing. You need a powered RCA to HDMI converter between the player and the TV."
+    },
+    {
+      "q": "How do I connect my VCR to a smart TV without RCA sockets?",
+      "a": "Use an RCA to HDMI converter. Plug the VCR's yellow, white and red outputs into the box, connect HDMI to the TV, power the box, and choose that HDMI input. Press play on a tape to test it."
+    },
+    {
+      "q": "Where does the yellow cable go if my TV has no yellow socket?",
+      "a": "Often into the green component socket, if it is marked Video or has a yellow ring. White and red go to the audio pair. Then choose AV or Composite in the TV's input menu."
+    },
+    {
+      "q": "Why is my RCA to HDMI picture black and white?",
+      "a": "Usually the yellow plug is in a component socket that is not set to composite, or the converter is set to PAL with US equipment. Choose AV or Composite on the TV and NTSC on the box."
+    },
+    {
+      "q": "Does an RCA to HDMI converter need power?",
+      "a": "Yes. The box has a chip that turns analog into digital, and it runs on power from an adapter or a USB port. Weak power is a common cause of no signal."
+    },
+    {
+      "q": "Will a converter make VHS look better on a 4K TV?",
+      "a": "No. A tape holds standard definition at most. The converter and TV enlarge the picture but cannot add detail. Setting the TV to 4:3 and turning sharpness down helps it look natural."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "hdmi-splitter-vs-switch",
+    "hdmi-port-not-working",
+    "hdmi-cable-types-chart",
+    "how-to-connect-soundbar-to-tv"
+  ],
+  "bottomLine": "Check the TV for a yellow or green socket first. If there is none, buy a **powered RCA to HDMI converter**, match the colors, plug in the **5 V** lead and choose the HDMI input. Set the TV to 4:3 and turn sharpness down. No picture usually means no power or the wrong input. If the TV itself is due for a change, our [best TV for home theater](/best-tv-for-home-theater/) guide is the next stop, but no TV will make a tape sharp.",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "updates": [
+    {
+      "date": "2026-12-28",
+      "note": "Published. Connection advice from Panasonic, TCL and LG support pages and StarTech's VID2HDCON manual, read 28 Dec 2026. Typical converter power and resolution options come from current retailer listings, read the same day through search results."
+    }
+  ]
+}

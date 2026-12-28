@@ -1,0 +1,121 @@
+{
+  "slug": "subwoofer-not-working",
+  "kind": "guide",
+  "title": "Subwoofer Not Working? 9 Fixes for No Sound, Hum or No Power",
+  "metaDescription": "9 fixes for a subwoofer not working: switch Auto to On, set the volume to 50%, turn the receiver's sub to Yes, then plug in a phone to find the dead part.",
+  "h1": "Subwoofer Not Working? How to Fix It",
+  "keyword": "subwoofer not working",
+  "keywords": [
+    "subwoofer not working",
+    "subwoofer no sound",
+    "subwoofer humming",
+    "why is my subwoofer not working",
+    "subwoofer has power but no sound",
+    "subwoofer won't turn on",
+    "subwoofer buzzing",
+    "subwoofer auto on not working",
+    "powered subwoofer not working",
+    "how to test a subwoofer"
+  ],
+  "hub": "guides",
+  "intro": "**A subwoofer not working is most often asleep, turned down, or switched off in the receiver's menu, not broken.** You can prove it in two minutes: switch the sub from **Auto** to **On**, set its volume to about **50%**, and feed it music straight from a phone. If it plays, the sub is fine and the fault is in the cable or the receiver.\n\nBelow are 9 fixes in order, a symptom table, the phone test, the receiver settings that silence a sub, and how to track down a hum. The steps come from manuals and support pages by SVS, Yamaha, Polk, Denon and MartinLogan. For a wireless soundbar sub, jump to the pairing section.",
+  "quickAnswer": "**Try these in order:** (1) check that the power light is on, using a different outlet; (2) switch **Auto** to **On**; (3) turn the sub's volume to about halfway; (4) reseat the cable, from the receiver's **SUBWOOFER** or **PRE OUT** jack to the sub's **LFE** or line input; (5) set the receiver's subwoofer to **Yes**; (6) set the front speakers to **Small**, not Full Range; (7) play something with real bass; (8) plug a phone into the sub to test it alone; (9) with the sub unplugged, check the fuse. **A hum** is usually a ground loop: disconnect the cable-TV line first. **A buzz only when it plays** points to a damaged driver.",
+  "sections": [
+    {
+      "heading": "How do you fix a subwoofer that is not working? 9 fixes in order",
+      "body": "1. **Look for a power light.** No light means no power. Plug the sub straight into a wall outlet you know works.\n2. **Switch Auto to On.** Auto waits for a signal, and a quiet one may not wake it. SVS's PB-2000 Pro sleeps after **10 minutes** without a signal, and Polk's PSW series after **15 minutes**.\n3. **Raise the volume on the sub.** Polk says to start at **50%**. Yamaha suggests about the middle for a home theater.\n4. **Reseat the cable.** It runs from the receiver's **SUBWOOFER** or **PRE OUT** jack to the sub's **LFE** or line input. Check it is not in the sub's line **output**.\n5. **Turn the sub on in the receiver.** On a Denon that is **Speaker Layout > Subwoofer > Yes**.\n6. **Set the front speakers to Small.** If they are on Large or Full Range, the receiver may send the sub nothing.\n7. **Play something with bass.** Yamaha lists a source with little bass as a normal cause of low sub sound.\n8. **Test the sub with a phone,** as shown below.\n9. **Check the fuse,** with the sub unplugged. Polk lists this for a sub with no power. Use the exact type and rating in your manual.\n\nIf other speakers are quiet too, start with [surround sound speakers not working](/surround-sound-speakers-not-working/) instead."
+    },
+    {
+      "heading": "What does each subwoofer symptom mean?",
+      "body": "| Symptom | Most likely cause | First thing to try |\n|---|---|---|\n| No light at all | No power, cord or fuse | Another outlet, another cord, then the fuse |\n| Light on, no sound | Volume at minimum, wrong jack, receiver set to no sub | Volume to 50%, check the jack and the menu |\n| Light red or dim | Often standby. Colors vary by brand | Switch Auto to On, play loud bass |\n| Works on test tones, silent on TV | The show has little bass, or no LFE channel | Try an action film, or the LFE + Main setting |\n| Drops out in quiet scenes | Auto mode went to sleep | Leave it on **On** |\n| Constant hum, even when paused | Ground loop | Disconnect the cable-TV line, then the rest one by one |\n| Buzz only when it plays | Damaged voice coil or a loose part | Push the cone gently and feel for scraping |\n| Cuts out when loud | Too much output | Yamaha's fix: turn the volume down |\n| Weak bass at your seat only | Room position, not a fault | Move the sub |\n\nThat last row catches many people. If the bass is strong by the wall and gone at the sofa, nothing is broken. Use the crawl test in our [subwoofer placement guide](/subwoofer-placement-guide/)."
+    },
+    {
+      "heading": "How do you test a subwoofer with a phone?",
+      "body": "This is the test that saves the most time. A support page for SVS subwoofers suggests it, and it works on any sub with RCA inputs.\n\n1. Turn the sub's volume to **minimum**.\n2. Unplug the receiver's cable from the sub.\n3. Connect a phone to the sub's RCA input with a **3.5 mm to RCA** cable. Use a headphone adapter if your phone needs one.\n4. Switch the sub to **On**.\n5. Play music with strong bass and raise the volume slowly.\n\n**It plays:** the sub is healthy. The fault is the cable, the receiver's menu or the source.\n\n**It stays silent:** the fault is in the sub. SVS's distributor says the sub may need a new amplifier module, a part SVS makes for several of its models.\n\n**No adapter cable?** Sony's version of the test is to plug a cable into the sub's input and lightly tap the center pin at the loose end. A thump means the sub's amplifier is alive. Keep the volume low."
+    },
+    {
+      "heading": "Which receiver settings stop a subwoofer from working?",
+      "body": "Room calibration can change these without telling you, so look again after every run.\n\n| Setting | Should be | Why |\n|---|---|---|\n| **Subwoofer** | **Yes** or **On** | On No, the sub jack gets nothing |\n| **Front speakers** | **Small**, about 80 Hz crossover | On Large or Full Range the bass stays in the front speakers |\n| **Subwoofer Output** (Denon) | **LFE + Main** if you want bass from everything | On LFE alone, sources with no LFE track may leave the sub quiet |\n| **Subwoofer level** | Near 0 dB | A calibration with the sub's own knob too high can cut this far down |\n| **Sound mode** | Not **Direct** or **Pure** while testing | These modes can bypass bass management |\n\n**Use the receiver's test tone.** Step through the speakers until it reaches the subwoofer. Tone but no movie bass means the wiring is fine, and the settings or source are at fault. Our guide on [how to test surround sound speakers](/how-to-test-surround-sound-speakers/) shows where the tones are.\n\nDenon owners can find the exact menu names in [Denon receiver not working](/denon-receiver-not-working/). For what the \".1\" channel carries, see the [LFE](/glossary/lfe/) entry."
+    },
+    {
+      "heading": "Why is my subwoofer humming, and how do you stop it?",
+      "body": "A steady hum that never changes with the volume is usually a **ground loop**: two pieces of gear are grounded through different paths, and the sub plays the difference. MartinLogan's support page gives the method.\n\n1. **Unplug the audio cable from the sub.** If it still hums with nothing connected, the sub itself or its power is the problem. Contact the maker.\n2. **Hum gone?** Plug the cable back in and disconnect things from the receiver **one at a time**.\n3. **Start with the cable-TV or satellite line.** It is the classic cause, above all when the noise is more of a buzz. If the noise stops, an isolator on that line fixes it. MartinLogan suggests asking the cable company or a home theater store.\n4. **When you find the culprit, move its plug** to a different outlet. Putting the sub and the receiver on the **same outlet or strip** also gives them a common ground.\n5. **Use balanced XLR** if both your processor and your sub have it.\n\n**Never cut off or bypass the ground pin.** SVS's manual warns that the third prong is there for your safety.\n\nRunning everything from one good strip is easier with enough outlets. Our [best surge protector for home theater](/best-surge-protector-for-home-theater/) guide lists the outlet count of each pick."
+    },
+    {
+      "heading": "Why does my subwoofer have power but no sound?",
+      "body": "Power tells you only that the plug works. Four things can still be wrong.\n\n- **It is in standby.** On SVS's PB-2000 Pro, the rear panel shows **three center lights** in On and only the **two outer lights** in Auto. Polk's Auto switch turns the sub off when no signal is present.\n- **The cable is in the wrong jack.** Many subs have line **outputs** next to the inputs. The PB-2000 Pro does.\n- **The low-pass knob is all the way down.** With a receiver, turn it fully up or to **LFE**, so the receiver does the filtering.\n- **The amplifier inside has failed.** If the phone test is silent with the switch on On and the volume up, this is it.\n\n**Wired with speaker cable?** On a sub fed from speaker terminals, Polk says to check that **+ and -** are the right way round. Our [what is a subwoofer](/what-is-a-subwoofer/) guide has a table of every hookup type."
+    },
+    {
+      "heading": "Why is my wireless soundbar subwoofer not connecting?",
+      "body": "A soundbar sub has no audio cable, so the fault is power or pairing.\n\n1. Unplug **both** the bar and the sub for **60 seconds**, then plug both in and turn on the bar.\n2. Move the sub within about **10 feet** of the bar.\n3. Keep both away from the Wi-Fi router and the microwave.\n4. Watch the light on the sub. On most brands, blinking means searching and solid means linked.\n5. Still blinking? Press the **pair** button on the back of the sub, then follow the steps for your brand.\n\nThe buttons differ by maker, so use the right page: [TCL](/tcl-soundbar-not-working/), [Samsung](/samsung-soundbar-not-working/), [Vizio](/vizio-soundbar-not-working/), [LG](/lg-soundbar-not-working/), [JBL](/jbl-soundbar-not-working/), [Sony](/sony-soundbar-not-working/) or [Bose](/bose-soundbar-not-working/).\n\n**A sub from another set will not pair.** Wireless subs talk only to their own family."
+    },
+    {
+      "heading": "Is my subwoofer blown? How to tell",
+      "body": "Unplug the sub, take off the grille, and check by hand.\n\n- **Scraping.** Push the cone straight back, lightly and evenly. MartinLogan says scraping means the voice coil has likely burned out.\n- **A cone that will not move at all,** or a torn surround, points to the same end.\n- **Buzzing only when music plays** fits a damaged driver. First rule out a loose grille, a coin on top or a rattling shelf.\n- **A hard clack on deep notes** is the driver reaching its limit. Turn it down. If it goes away, nothing is damaged yet.\n\nAsk the maker for a repair price before you buy parts. On a budget sub it can come close to the price of a new one."
+    },
+    {
+      "heading": "Should you repair or replace a subwoofer?",
+      "body": "Check the warranty first. SVS covers its subs for **5 years**, and Dayton Audio's powered subs carry **5 years** too, as we cover in [is SVS a good brand](/is-svs-good/) and [is Dayton Audio good](/is-dayton-audio-good/).\n\nOut of warranty, these are the budget subs worth setting against a repair quote:\n\n| Subwoofer | Our score | Price band |\n|---|---|---|\n| [Dayton Audio Classic CS1200](/gear/dayton-classic-cs1200/) | 72 | $200-$275 |\n| [Polk Monitor XT12](/gear/polk-monitor-xt12/) | 73 | $200-$300 |\n| [Klipsch R-12SW](/gear/klipsch-r-12sw/) | 76 | $250-$300 |\n| [Klipsch R-120SW](/gear/klipsch-r-120sw/) | 78 | $300-$400 |\n| [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) | 84 | $650-$800 |\n\nSee the [best budget subwoofer for home theater](/best-budget-subwoofer-for-home-theater/) for all our picks, or [how much a subwoofer costs](/how-much-does-a-subwoofer-cost/) by room size."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Turning everything up at once",
+      "body": "If the sub wakes with the volume at full, it can hit its limit in one scene. Start at 50% and raise it slowly."
+    },
+    {
+      "title": "Testing with a talk show",
+      "body": "News and sitcoms have little bass. Use a film with an effects track, or a music track with a strong bass line."
+    },
+    {
+      "title": "Cutting the ground pin to cure hum",
+      "body": "It removes a safety path from a mains-powered amplifier. Find the loop, or isolate the cable-TV line."
+    },
+    {
+      "title": "Filtering twice",
+      "body": "If the receiver sets the crossover, turn the sub's low-pass knob fully up or to LFE. Two filters make the bass thin."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my subwoofer not working all of a sudden?",
+      "a": "Usually it is in standby or a setting changed. Switch Auto to On, check the volume knob, then confirm the receiver still lists a subwoofer. Running room calibration again can change the sub level or speaker size."
+    },
+    {
+      "q": "How do I know if my subwoofer is dead?",
+      "a": "Feed it music directly from a phone through its RCA input, with the switch on On and the volume at half. If it has power and stays silent, the internal amplifier or the driver has failed."
+    },
+    {
+      "q": "Why is my subwoofer humming with no sound playing?",
+      "a": "That is usually a ground loop. Unplug the audio cable from the sub. If the hum stops, disconnect the receiver's other cables one by one, starting with cable TV. If it carries on with nothing connected, the sub has a fault."
+    },
+    {
+      "q": "Should a subwoofer be on Auto or On?",
+      "a": "Auto saves power and suits most people. Use On if the sub misses quiet scenes or wakes late. SVS's PB-2000 Pro goes to standby after 10 minutes without a signal in Auto."
+    },
+    {
+      "q": "Why does my subwoofer light stay red?",
+      "a": "On many subs red means standby or no signal, but colors differ by brand. Play loud bass and switch to On. If the light never changes, check the cable and the receiver's subwoofer setting."
+    },
+    {
+      "q": "Can a blown fuse stop a subwoofer working?",
+      "a": "Yes. Polk tells owners to check the outlet, then the fuse, when a sub has no power. Unplug the sub first and match the type and rating in the manual. If a new fuse blows as well, stop and call the maker."
+    }
+  ],
+  "related": [
+    "best-budget-subwoofer-for-home-theater",
+    "best-subwoofer-for-home-theater",
+    "subwoofer-placement-guide",
+    "what-is-a-subwoofer",
+    "surround-sound-speakers-not-working"
+  ],
+  "bottomLine": "Most silent subs come back with three moves: **Auto to On, volume to 50%, receiver subwoofer to Yes**. The phone test settles the rest. If the sub plays from a phone, fix the cable or the menu. If it does not, the sub needs a repair. For a hum, disconnect the cable-TV line before anything else. If it is time to replace it, start with the [best budget subwoofer for home theater](/best-budget-subwoofer-for-home-theater/).",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "updates": [
+    {
+      "date": "2026-12-28",
+      "note": "Published. Steps from the SVS PB-2000 Pro manual, the Yamaha NS-SW100/NS-SW050 manual, a Polk PSW-series manual, Denon's AVR-X1800H online manual, MartinLogan's subwoofer support page and SVS's distributor support page, all read 28 Dec 2026. Sony's tap test was read through search results because Sony's support page blocks automated reading."
+    }
+  ]
+}

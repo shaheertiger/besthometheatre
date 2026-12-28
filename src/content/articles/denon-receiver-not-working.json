@@ -1,0 +1,125 @@
+{
+  "slug": "denon-receiver-not-working",
+  "kind": "guide",
+  "title": "Denon Receiver Not Working? 9 Fixes, Red Light and Reset",
+  "metaDescription": "9 fixes for a Denon receiver not working: a red light every 2 seconds means heat, every 0.5 seconds a wire short. Restart steps, no sound and full reset.",
+  "h1": "Denon Receiver Not Working? How to Fix It",
+  "keyword": "denon receiver not working",
+  "keywords": [
+    "denon receiver not working",
+    "denon receiver no sound",
+    "denon receiver blinking red light",
+    "denon receiver keeps shutting off",
+    "how to reset denon receiver",
+    "denon receiver no picture on tv",
+    "denon receiver won't turn on",
+    "denon receiver protection mode",
+    "denon remote not working",
+    "denon receiver"
+  ],
+  "hub": "guides",
+  "intro": "**A Denon receiver not working usually has one of three causes: a speaker wire short, heat, or a setting that sends the sound somewhere else.** The power light tells you which. If it flashes red about every **2 seconds**, Denon says the unit overheated. If it flashes about every **0.5 seconds**, Denon tells you to check the speaker wires first.\n\nBelow are 9 fixes in order, the red-light table, no-sound and no-picture checks, and how to restart or fully reset the receiver. The steps come from Denon's online manual for the [AVR-X1800H](/gear/denon-avr-x1800h/). We checked that the manuals for the [AVR-S770H](/gear/denon-avr-s770h/) and [AVR-X3800H](/gear/denon-avr-x3800h/) give the same red-light and factory-reset instructions. Older or stereo models can differ, so check your own manual before a reset.",
+  "quickAnswer": "**Try these in order:** (1) look at the power light; (2) if it flashes red, unplug the receiver and check every speaker wire for stray strands; (3) if it ran hot, leave it off for about **an hour**; (4) **restart** it: keep holding the power button until **Restart** shows, or pull the power cord and plug it back in; (5) check the input source, volume and mute; (6) unplug any headphones and check that Bluetooth output is not set to **Bluetooth Only**; (7) set **HDMI Audio Out** to **AVR**; (8) reseat the HDMI cables; (9) factory reset with **both TUNER PRESET CH buttons plus power** until **Initialized** appears.",
+  "sections": [
+    {
+      "heading": "How do you fix a Denon receiver that is not working? 9 fixes in order",
+      "body": "Stop as soon as it works. Only the last step erases your settings.\n\n1. **Read the power light.** Steady means the fault is in settings or cables. Flashing red means the protection circuit has shut the receiver down, so go to the table below.\n2. **Unplug it and check the speaker wires.** Look for loose strands touching the next terminal or the back panel.\n3. **Let it cool.** Denon's figure is about **an hour** with the power off.\n4. **Restart it.** Hold the power button until **Restart** appears on the display, or remove and refit the power cord. Denon recommends this before any reset.\n5. **Check source, volume and mute.** Pick the input your player is really plugged into.\n6. **Unplug headphones.** A plug in the PHONES jack silences the speaker terminals and the pre-outs.\n7. **Check where the sound is being sent.** In the menu, **HDMI Audio Out** must be **AVR**, not TV.\n8. **Reseat the HDMI cables** at both ends, and make sure inputs and outputs are not swapped.\n9. **Factory reset,** after saving your setup with **Save & Load**.\n\nIf only some of the speakers are silent, skip to our guide to [surround sound speakers not working](/surround-sound-speakers-not-working/)."
+    },
+    {
+      "heading": "What does the blinking red light on a Denon receiver mean?",
+      "body": "Count the flashes. The speed is the message.\n\n| Power light | What Denon says it means | What to do |\n|---|---|---|\n| Red, about every **2 seconds** | The inside got too hot | Power off, wait about **1 hour**, give it more air, then power on |\n| Red, about every **0.5 seconds** | Speaker wire cores touching each other or the back panel | Unplug, re-twist the strands, reconnect, turn the volume down, power on |\n| Red, about every **0.5 seconds**, and the wiring is clean | The amplifier circuit has failed | Unplug it and contact Denon |\n\n**How to find a short.** Unplug the receiver and take **every** speaker wire off the back. Plug in and power on with nothing connected. If it stays on, a wire or a speaker is at fault, and you can add them back one at a time, unplugging before each change. If it still shuts down with no speakers attached, the wiring is not the cause, and the receiver needs service.\n\n**Low-impedance speakers** make both problems more likely, because they draw more current. Our [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/) shows what each Denon is rated to drive."
+    },
+    {
+      "heading": "Why does my Denon receiver keep shutting off?",
+      "body": "If there is no red flash, it is probably doing what it was told.\n\n- **Sleep timer.** Someone set it on the remote. Turn the receiver back on and clear the timer.\n- **Auto Standby.** The receiver powers down after a set time with no operation. Set **Auto Standby** to **Off** in the menu to stop it.\n- **HDMI-CEC.** With HDMI Control on, turning the TV off can turn the receiver off as well. See [how to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) for the setting on your TV.\n- **Heat or a short.** If it dies during loud scenes, watch for the red light as it goes off.\n\n**The opposite problem: it will not turn off.** If the display says **ZONE2 On**, the second zone is still running. Press **ZONE2 ON/OFF** on the front panel. On the remote, press the **ZONE2** button and then **POWER**.\n\n**It will not turn on at all.** Check the plug at the wall and try an outlet you know works. No light on a good outlet means it needs service."
+    },
+    {
+      "heading": "Why is there no sound from my Denon receiver?",
+      "body": "Work down this table. The first four rows are the ones people miss.\n\n| What you notice | Cause | Fix |\n|---|---|---|\n| Nothing from any speaker | Headphones plugged in | Unplug them from **PHONES** |\n| Sound only in Bluetooth headphones | **Output Mode** is **Bluetooth Only** | Change it to **Bluetooth + Speakers** |\n| Sound comes from the TV instead | **HDMI Audio Out** is **TV** | Set it to **AVR** |\n| TV apps are silent, players are fine | eARC is off, or the wrong input | Turn on eARC on the TV and select **TV Audio** |\n| Volume stops too low | A volume **Limit** is set | Raise **Limit** in the menu |\n| One speaker is silent | Wire, **Speaker Layout** or **Amp Assign** | Check the wire, then make sure that speaker is not set to **No** |\n| Only the front speakers and sub play | Sound mode is **Stereo** | Pick a Dolby or DTS mode |\n| Distorted when loud | **ECO Mode** is **On** or **Auto** | Set it to **Off** and lower the volume |\n\n**The eARC catch.** Denon says eARC does not work if you have assigned an HDMI input to the **TV Audio** source. Remove that assignment, then restart both the receiver and the TV. The [HDMI ARC vs eARC chart](/what-is-hdmi-arc/) shows what each one can carry.\n\n**No Dolby Atmos or TrueHD?** Those need an HDMI connection, and some players send **PCM** by default. Change the player's audio output to bitstream."
+    },
+    {
+      "heading": "Why is my subwoofer not working with my Denon receiver?",
+      "body": "Denon's list has five checks:\n\n1. The sub cable is in the **SUBWOOFER** pre-out, and the sub is powered on.\n2. **Speaker Layout > Subwoofer** is **Yes**.\n3. The front speakers are not on **Full Range** in **Crossovers**. If they are, the sub may get nothing, depending on the signal and the sound mode.\n4. The source has bass to send. If a track has no LFE channel, the sub may stay silent.\n5. To hear the sub all the time, set **Subwoofer Output** to **LFE + Main**.\n\nIf all five are right, test the sub by itself. Our [subwoofer not working](/subwoofer-not-working/) guide shows how to tell a dead sub from a dead signal, and how to stop a hum."
+    },
+    {
+      "heading": "Why is there no picture through my Denon receiver?",
+      "body": "1. **Match the input at both ends.** The TV must be on the HDMI port the receiver feeds, and the receiver on the source you want.\n2. **Reseat every HDMI cable,** and check that nothing is plugged into an output by mistake.\n3. **Check the cable grade.** Denon recommends a **Premium High Speed** cable for 4K, and a certified **Ultra High Speed** cable for 8K or 4K at 120 Hz. The [HDMI cable types chart](/hdmi-cable-types-chart/) explains the labels.\n4. **Check copy protection.** Protected 4K needs **HDCP 2.2 or 2.3** on the player and the TV. An old TV in the chain gives a black screen.\n5. **Lower the player's resolution** to one the TV supports, then work back up.\n6. **Bypass the receiver.** Plug the player straight into the TV. If that works, the player and the TV are fine.\n\nSeeing the receiver's menu but no video behind it is normal: Denon says the video does not show in the background while you use the menu. For a dead socket on any device, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "How do you reset a Denon receiver?",
+      "body": "There are three levels. Start with the gentlest.\n\n| Reset | How to do it | What you lose |\n|---|---|---|\n| **Restart** | Hold the power button until **Restart** shows, or pull and refit the power cord | Nothing |\n| **Network only** | Power on, turn **SOURCE SELECT** to **HEOS Music**, then hold **TUNER PRESET CH +** and **ZONE2 ON/OFF** for at least **3 seconds** until **Network Reset...** shows | Wi-Fi and network settings. Speaker Layout and Video settings stay |\n| **Everything** | Power off. Hold **TUNER PRESET CH +** and **TUNER PRESET CH -** and press power. Let go when **Initialized** shows | All settings, including your speaker calibration |\n\nYou can also use the on-screen menu: **Reset > All Settings** or **Reset > Network Settings**.\n\n**Save first.** Denon tells owners to use **Save & Load** in the menu before a reset, so the setup can be restored. Do not cut the power while a network reset is running. Wait for **Completed**.\n\nAfter a full reset you are back at day one. Our guide on [how to set up a Denon receiver](/how-to-set-up-a-denon-receiver/) covers speaker layout, Amp Assign and Audyssey in order."
+    },
+    {
+      "heading": "Why is my Denon remote, Bluetooth or Wi-Fi not working?",
+      "body": "**Remote.** Fit new batteries, stay within **23 feet (7 m)** and 30 degrees of the front, and clear anything blocking the sensor. Then press **MAIN**. If the remote was left on **ZONE2**, it is controlling another room. Strong sunlight on the front panel can also blind the sensor.\n\n**Bluetooth from a phone.** The receiver cannot take a phone while its own Bluetooth **Transmitter** is **On**. Press **Bluetooth** on the remote to switch to that input, then connect.\n\n**Bluetooth headphones.** Set **Transmitter** to **On** under **General**. Only one pair can be connected at a time, and it will not work while the receiver is grouped in the HEOS app. Denon says the receiver cannot correct a sound delay on Bluetooth headphones.\n\n**Wi-Fi dropouts.** Microwaves, cordless phones and other wireless gear share the band. Move them, change the router's channel, or run a network cable, which Denon suggests for large music files."
+    },
+    {
+      "heading": "Does Audyssey show an error on your Denon?",
+      "body": "Turn the receiver off before you touch any wire, then match the message.\n\n| Message | Meaning | Fix |\n|---|---|---|\n| **No speakers found** | The microphone was not detected, or not all speakers were | Plug the supplied mic into **SETUP MIC**, check the wires |\n| **Ambient noise is too high or level is too low** | The room is loud, or the sub is quiet | Switch off fans, turn the sub up, run it again |\n| **Front R : None** | That speaker was not detected | Check its wire at both ends |\n| **Front R : Phase** | Its + and - may be reversed | Fix the wire, or choose **Ignore** if you are sure it is right |\n\nDenon says the phase message can appear for some speakers even when they are wired properly, so check once and move on."
+    },
+    {
+      "heading": "When should you repair or replace a Denon receiver?",
+      "body": "Call Denon if the fast red flash comes back with no speaker wires connected, if there is no light on a good outlet, or if the receiver runs hot at low volume with clear space around it. Denon's manual is blunt on the failed-amplifier case: unplug it and contact service.\n\nIf it is out of warranty, set the repair quote against a new one:\n\n| Denon receiver | Our score | Price band |\n|---|---|---|\n| [AVR-S770H](/gear/denon-avr-s770h/) | **80** | $550-$700 |\n| [AVR-X1800H](/gear/denon-avr-x1800h/) | **84** | $700-$900 |\n| [AVR-X2800H](/gear/denon-avr-x2800h/) | **85** | $1,000-$1,300 |\n| [AVR-X3800H](/gear/denon-avr-x3800h/) | **89** | $1,600-$2,000 |\n\nThe full field, with other brands, is in our [best home theater receiver](/best-home-theater-receiver/) guide. To see where Denon beats its rivals and where it does not, read [is Denon a good brand](/is-denon-good/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Resetting before restarting",
+      "body": "A factory reset wipes your speaker calibration. A restart wipes nothing, and Denon recommends trying it first."
+    },
+    {
+      "title": "Turning it back on again and again",
+      "body": "If the light flashes red, the receiver is protecting itself. Find the short or let it cool before you power it on."
+    },
+    {
+      "title": "Touching speaker wires with the power on",
+      "body": "Unplug the receiver first, every time. A slip with a live terminal can cause the short you are looking for."
+    },
+    {
+      "title": "Blaming the receiver for a stereo source",
+      "body": "If the TV or player sends two channels and the mode is Stereo, silent surrounds are normal."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my Denon receiver blinking red?",
+      "a": "It has gone into protection. A flash about every 2 seconds means it overheated: turn it off for about an hour. A flash about every 0.5 seconds means speaker wires may be touching each other or the back panel, or the amplifier has failed."
+    },
+    {
+      "q": "How do I reset my Denon receiver?",
+      "a": "Turn it off, hold TUNER PRESET CH + and TUNER PRESET CH -, and press power. Let go when Initialized appears. This erases every setting, so save them with Save & Load first. Try a restart before you reset."
+    },
+    {
+      "q": "Why does my Denon receiver have no sound?",
+      "a": "Check for headphones in the PHONES jack, a muted or low volume, the wrong input, and HDMI Audio Out set to TV instead of AVR. For TV apps, turn on eARC on the TV and choose the TV Audio input."
+    },
+    {
+      "q": "Why does my Denon receiver turn off by itself?",
+      "a": "Without a red light, it is usually the sleep timer, Auto Standby or HDMI Control following the TV. With a red light, it is heat or a speaker wire short."
+    },
+    {
+      "q": "How do I restart a Denon receiver?",
+      "a": "Hold the power button until Restart shows on the display, or pull the power cord and plug it back in. You keep all your settings."
+    },
+    {
+      "q": "Will a factory reset delete my Audyssey calibration?",
+      "a": "Yes. It returns every setting to the factory default. Use Save & Load in the menu first, or plan to run Audyssey again."
+    }
+  ],
+  "related": [
+    "best-home-theater-receiver",
+    "how-to-set-up-a-denon-receiver",
+    "surround-sound-speakers-not-working",
+    "is-denon-good",
+    "subwoofer-not-working"
+  ],
+  "bottomLine": "Read the red light first: **every 2 seconds is heat, every 0.5 seconds is wiring or a failed amplifier**. With no red light, restart the receiver, then check headphones, input, **HDMI Audio Out** and eARC. Save your setup before you use the **Initialized** reset. If the fast flash returns with no speakers connected, stop and call Denon, or compare replacements in our [best home theater receiver](/best-home-theater-receiver/) guide.",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "updates": [
+    {
+      "date": "2026-12-28",
+      "note": "Published. Steps from Denon's online manual for the AVR-X1800H (power, no sound, no picture, remote, Bluetooth, Audyssey messages, restart, network reset, factory reset), read 28 Dec 2026. The red-light and factory-reset pages were also checked in the AVR-S770H and AVR-X3800H manuals."
+    }
+  ]
+}
