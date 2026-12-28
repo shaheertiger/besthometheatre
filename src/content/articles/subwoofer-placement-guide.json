@@ -49,7 +49,7 @@
     },
     {
       "heading": "8. Why is my subwoofer boomy or weak, and how do you fix it?",
-      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| One-note boom on some bass notes | A room peak, often from a corner | Move the sub 1-2 ft out of the corner; rerun room correction |\n| Almost no bass at the seat, plenty elsewhere | Your seat is in a null | Crawl again; try a side-wall spot or a second sub |\n| You can tell where the sub is | Crossover too high, or sub far to one side | Crossover to 80 Hz; move the sub towards the front stage (SVS) |\n| Bass thin around 80-120 Hz | Phase or distance wrong | Phase 0 vs 180 test; rerun calibration |\n| Rattles in the room | Loose items, not the sub | Find and damp them; lower the sub 2-3 dB |\n| No bass at all from a soundbar sub | Wireless sub lost its link | Power-cycle the bar and sub, then reconnect (see our soundbar fix guides) |\n\nFor wireless subs that drop out, our [Samsung soundbar not working](/samsung-soundbar-not-working/) and [Bose soundbar not working](/bose-soundbar-not-working/) guides cover the reconnect steps for each brand.\n\nIf bass is still uneven after the crawl, corner bass traps help; where they and the other panels go is in our [acoustic panel placement](/acoustic-panel-placement-guide/) guide."
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| One-note boom on some bass notes | A room peak, often from a corner | Move the sub 1-2 ft out of the corner; rerun room correction |\n| Almost no bass at the seat, plenty elsewhere | Your seat is in a null | Crawl again; try a side-wall spot or a second sub |\n| You can tell where the sub is | Crossover too high, or sub far to one side | Crossover to 80 Hz; move the sub towards the front stage (SVS) |\n| Bass thin around 80-120 Hz | Phase or distance wrong | Phase 0 vs 180 test; rerun calibration |\n| Rattles in the room | Loose items, not the sub | Find and damp them; lower the sub 2-3 dB |\n| No bass at all from a soundbar sub | Wireless sub lost its link | Power-cycle the bar and sub, then reconnect (see our soundbar fix guides) |\n\nFor wireless subs that drop out, our [Samsung soundbar not working](/samsung-soundbar-not-working/) and [Bose soundbar not working](/bose-soundbar-not-working/) guides cover the reconnect steps for each brand.\n\nIf bass is still uneven after the crawl, corner bass traps help; where they and the other panels go is in our [acoustic panel placement](/acoustic-panel-placement-guide/) guide.\n\nIf the sub is silent or humming rather than just weak, work through [subwoofer not working](/subwoofer-not-working/) first."
     },
     {
       "heading": "9. Does a subwoofer need to be on the floor?",
@@ -109,7 +109,8 @@
     "is-svs-good",
     "dolby-atmos-speaker-layout-chart",
     "home-theater-room-design",
-    "home-theater-setup-guide"
+    "home-theater-setup-guide",
+    "subwoofer-not-working"
   ],
   "bottomLine": "Start in a **front corner**, do the **4-step crawl**, and move the sub a foot or two at a time, listening at the seat. Set speakers to **Small**, crossover to **80 Hz**, phase to **0**, the sub's low-pass to **LFE/off**, then run room correction. Two subs smooth bass for more seats. Pick the sub itself from our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide.",
   "published": "2026-12-08",

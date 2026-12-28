@@ -1,6 +1,6 @@
 # What works on besthometheaterreview.com (rules for every new page)
 
-Last updated: 27 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
+Last updated: 28 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
 including the daily-publish skill's priority order.**
 
 ## Why these rules (the evidence)
@@ -25,8 +25,8 @@ to home theater, plus measured Bing demand from the keyword research below.
 
 Demand data: [`docs/keywords/bing-keyword-research-2026-11-27.md`](keywords/bing-keyword-research-2026-11-27.md)
 (summary) and [`docs/keywords/bing-keywords-2026-11-27.json`](keywords/bing-keywords-2026-11-27.json) (555 on-topic
-keywords, Bing impressions over 90 days, US). Latest refresh: [`docs/keywords/bing-keyword-research-2026-12-21.md`](keywords/bing-keyword-research-2026-12-21.md)
-(639 on-topic keywords, 20 Sep - 19 Dec 2026; previous: [14 Dec](keywords/bing-keyword-research-2026-12-14.md)). Refreshed weekly by the daily-publish skill (Mondays).
+keywords, Bing impressions over 90 days, US). Latest refresh: [`docs/keywords/bing-keyword-research-2026-12-28.md`](keywords/bing-keyword-research-2026-12-28.md)
+(27 Sep - 26 Dec 2026, wider seed list; previous: [21 Dec](keywords/bing-keyword-research-2026-12-21.md)). Refreshed weekly by the daily-publish skill (Mondays).
 
 Replace a rule with the site's own data once a format has **14+ days and 5+ live pages** of evidence here
 (see "Updating this file").
@@ -189,6 +189,10 @@ separate TV mounting page). Still unwritten and now paused with the format (see 
 Written 27 Dec 2026 (do not repeat): Sony soundbar not working, JBL soundbar not working, Logitech Harmony remote not working (software, sync, supported models),
 how to turn on HDMI-CEC (all TV brands on one page; no Anynet+ or SIMPLINK pages), how to connect a Bluetooth speaker to a TV (all brands on one page). Next fix/how-to
 candidates: onn soundbar not working (onn soundbar 376), TCL soundbar not working (408), Hisense soundbar not working. Banana plugs (742) belong in the wire gauge chart.
+Written 28 Dec 2026 (do not repeat): Denon receiver not working, subwoofer not working (no sound, hum, no power; all brands on one page), TCL soundbar not working,
+HDMI splitter vs switch (audio extractors as H2s; no separate switch, splitter or extractor page), how to connect RCA to HDMI (HDMI to RCA as an H2). Next fix/how-to candidates:
+Onkyo receiver not working ("onkyo receivers" 1,277), how to add Bluetooth to a receiver ("bluetooth audio receiver" 1,615, partly a Windows app), Yamaha receiver not working,
+Hisense soundbar not working (230). onn soundbar (400) only once a maker manual can be read.
 **From 27 Dec, pick brand fix and how-to pages first** (the only guide format earning Bing-family visitors), from live queries such as "the bass box on my lg soundbar is not working",
 "connect jvc soundbar to braun tv", "roku soundbar interrupt isn't available", then position work on the earning roundups and gear pages.
 **Do not type numbers into section headings:** the template already numbers every H2, so "1. ..." shows as "2. 1. ..." on the page.
@@ -258,6 +262,7 @@ Write the date and the numbers next to every change.
 
 | Date | Change |
 |---|---|
+| 2026-12-28 | No rule changed. Bing page stats moved (136 pages, was 123 on 21 Dec) and point the same way as the 26 Dec rule: fix/how-to guides now show 30 impr and 3 clicks over 7 pages (first clicks for Roku soundbar and surround speakers not working), charts 14 impr and 0 clicks over 3, brand trust 2 impr and 0 clicks over 1. The pause stays; the re-check is still 9 Jan. Judged the 14 Dec link push: /compare/denon-avr-x1800h-vs-yamaha-rx-v6a/ (1 -> 6 linking articles) went from 3 impr at #7 to 6 impr at #6, still 0 clicks: a slight move, not a win. Observed: Bing 1,375 impr / 40 clicks (30 d), 410 / 7 (7 d; CTR 1.7%, down from 2.4%, on single-digit clicks); Bing-family visitors 195 (30 d), 60 (7 d). Judge today's five and the Bose position fix on 11 Jan. |
 | 2026-12-27 | No rule changed. First run under the 26 Dec pause: five fix/how-to pages, no brand trust or charts. Fix/how-to guides had 5 search landings in the last 7 d (Roku soundbar 2, surround speakers not working, Sonos Arc to TV, Sonos surround setup 1 each), in line with putting them first. Observed: Bing 1,330 impr / 40 clicks (30 d), 424 / 10 (7 d); Bing-family visitors 187 (30 d), 55 (7 d, was 50 yesterday). Page stats still frozen at 21 Dec. Judge today's five on 10 Jan 2027; the brand-trust and chart re-check stays 9 Jan. |
 | 2026-12-26 | **Rule change, from the scheduled re-check.** Guides live 14+ days, Bing-family visitors since 27 Nov (Vercel) and Bing page stats: fix/how-to 16 pages, 6 visitors (0.38 a page), 1 click; brand trust 9 pages, 0 visitors, 2 impr; charts 11 pages, 0 visitors, 7 impr; cost 5 pages, 0 visitors, 4 impr (its landings all came from Google). Site average 181 / 535 = 0.34. By "Updating this file": **fix/how-to is at the site average, so it leads the list**; brand trust and charts are under half with impressions, so new ones are **paused from 27 Dec** (see STOP). Caveats: the counts are tiny and Bing page stats have not moved since 21 Dec, so this is a pause with a re-check on 9 Jan, not a verdict. Today's five were picked and written before this check and are in the two paused formats; they are the last until the re-check. Cost stays (5 pages, re-check 9 Jan). Judged the 12 Dec Sonos fix: /sonos-home-theater-review/ went from 8 impr at #4.5 with 0 clicks to 22 impr, 1 click at #3.7, with 6 Bing-family visitors in 30 d: a small gain, keep. Observed: Bing 1,285 impr / 39 clicks (30 d), 418 / 10 (7 d); newest day 24 Dec 52 / 0; Bing-family visitors 181 (30 d), 50 (7 d). |
 | 2026-12-25 | 25 Dec guide checkpoint: **no rule changed.** The trigger to stop new guides was "still no Bing impressions"; nine guides now have some (25 impr, 1 click together, page stats of 21 Dec), so it is not met. That is still only 5% of the 510 page impressions, from most of the site's articles, so roundups, brand reviews and gear pages remain the earners. Judged the 11 Dec link push: /best-surge-protector-for-home-theater/ (9 -> 23, now 29 linking articles) went from 3 to 6 search visitors in 30 d, but Bing still shows it at #7 with 2 impr and 0 clicks, and it had no Bing-family landing in the last 7 d. Reading: no ranking gain after 14 days, the same as the other pushes judged so far. Observed: Bing 1,258 impr / 39 clicks (30 d), 424 / 13 (7 d); 22 Dec was the best impressions day yet (83) but had 0 clicks; Bing-family search visitors 176 (30 d), 48 (7 d, was 57 yesterday; the holiday week). Charts and brand trust keep the 26 Dec re-check. |

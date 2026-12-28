@@ -25,7 +25,7 @@
     },
     {
       "heading": "2. HDMI not working: symptom, cause and fix table",
-      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| \"No Signal\" on every port | Source off, wrong input, handshake stuck | Fix 1, then fix 3 |\n| \"No Signal\" on one port only | Port format setting, bad cable, or faulty port | Fixes 4-6; test another device on that port |\n| Picture flashes on and off | Cable cannot carry the bandwidth, or HDCP handshake failing | Shorter or certified cable; Samsung HDMI Delay Slow 1/Slow 2; power-cycle |\n| Picture but no sound | TV or receiver audio output setting | See our [ARC/eARC no sound](/soundbar-no-sound-hdmi-arc-earc/) fixes |\n| 4K works but not HDR or 120 Hz | Port in standard format, or wrong cable | Enable the enhanced format on that port; Ultra High Speed cable |\n| Worked until a firmware update | Changed format or CEC settings | Recheck port format and HDMI-CEC; power-cycle |\n| Works direct to TV, not through receiver | Receiver pass-through, input assignment or its 4K/8K setting | Section 5 |\n| Laptop not detected | Laptop display output not switched | See [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/) for the display-mode keys |"
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| \"No Signal\" on every port | Source off, wrong input, handshake stuck | Fix 1, then fix 3 |\n| \"No Signal\" on one port only | Port format setting, bad cable, or faulty port | Fixes 4-6; test another device on that port |\n| Picture flashes on and off | Cable cannot carry the bandwidth, or HDCP handshake failing | Shorter or certified cable; Samsung HDMI Delay Slow 1/Slow 2; power-cycle |\n| Picture but no sound | TV or receiver audio output setting | See our [ARC/eARC no sound](/soundbar-no-sound-hdmi-arc-earc/) fixes |\n| 4K works but not HDR or 120 Hz | Port in standard format, or wrong cable | Enable the enhanced format on that port; Ultra High Speed cable |\n| Worked until a firmware update | Changed format or CEC settings | Recheck port format and HDMI-CEC; power-cycle |\n| Works direct to TV, not through receiver | Receiver pass-through, input assignment or its 4K/8K setting | Section 5 |\n| Laptop not detected | Laptop display output not switched | See [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/) for the display-mode keys |\n\nIs the player so old that it has only yellow, white and red plugs? Here is [how to connect RCA to HDMI](/how-to-connect-rca-to-hdmi/)."
     },
     {
       "heading": "3. Which TV settings stop an HDMI port from working?",
@@ -49,7 +49,7 @@
     },
     {
       "heading": "8. When should you call the TV or receiver maker?",
-      "body": "Call after fixes 1-9 fail with a known-good cable and source, when one port shows no signal from any device, after physical damage, or when the problem started right after a firmware update and a reset did not clear it. Have the model number, firmware version and which port fails ready. For the TVs we rank and their HDMI 2.1 and eARC support, see the [best TV for home theater](/best-tv-for-home-theater/) guide."
+      "body": "Call after fixes 1-9 fail with a known-good cable and source, when one port shows no signal from any device, after physical damage, or when the problem started right after a firmware update and a reset did not clear it. Have the model number, firmware version and which port fails ready. For the TVs we rank and their HDMI 2.1 and eARC support, see the [best TV for home theater](/best-tv-for-home-theater/) guide.\n\nIf the port works but you have run out of them, [HDMI splitter vs switch](/hdmi-splitter-vs-switch/) explains which box adds more."
     }
   ],
   "mistakes": [
@@ -105,7 +105,8 @@
     "soundbar-no-sound-hdmi-arc-earc",
     "how-to-connect-projector-to-laptop",
     "samsung-soundbar-not-working",
-    "best-home-theater-receiver"
+    "best-home-theater-receiver",
+    "hdmi-splitter-vs-switch"
   ],
   "bottomLine": "Unplug every device for **60 seconds**, reseat the cable, pick the right input, then swap in a certified cable (**18 Gbps** for 4K60 HDR, **48 Gbps** for 4K120) and try another port. Match the port's enhanced format to the source, take the receiver out of the chain to test, update firmware, and only then suspect the port. Our [best TV for home theater](/best-tv-for-home-theater/) guide notes each pick's HDMI 2.1 and eARC support.",
   "published": "2026-12-08",

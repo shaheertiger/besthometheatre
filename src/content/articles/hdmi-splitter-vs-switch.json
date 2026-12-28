@@ -1,0 +1,121 @@
+{
+  "slug": "hdmi-splitter-vs-switch",
+  "kind": "guide",
+  "title": "HDMI Splitter vs Switch: Which One You Need and How to Connect",
+  "metaDescription": "An HDMI splitter sends 1 source to 2 or more screens; a switch puts 2 or more sources on 1 TV. How to connect each, plus audio extractors for older receivers.",
+  "h1": "HDMI Splitter vs Switch: Which Do You Need?",
+  "keyword": "hdmi splitter",
+  "keywords": [
+    "hdmi splitter",
+    "hdmi switch",
+    "hdmi splitter vs switch",
+    "hdmi audio extractor",
+    "hdmi switcher",
+    "how to connect hdmi splitter",
+    "how to connect hdmi switch",
+    "hdmi splitter not working",
+    "hdmi switch with soundbar",
+    "add more hdmi ports to tv"
+  ],
+  "hub": "guides",
+  "intro": "**An HDMI splitter sends one source to two or more screens. An HDMI switch does the reverse: it lets two or more sources share one TV port.** If your TV has run out of HDMI ports, you want a **switch**. If you want the same movie on a TV and a projector, you want a **splitter**. If the picture is fine but an older receiver or soundbar gets no sound, you want a third box, an **audio extractor**.\n\nBelow is a table to pick the right one, how to connect each, what to check on the label for 4K and HDR, and fixes for a black screen or missing sound. The steps come from user manuals and support pages by OREI, J-Tech Digital, SIIG and Denon.",
+  "quickAnswer": "**Out of HDMI ports?** Buy a **switch** (2 or 3 in, 1 out). **One source, two screens?** Buy a **splitter** (1 in, 2 out). **An older receiver or soundbar with no HDMI, or no eARC on the TV?** Buy an **audio extractor**. Match three things on the box to your gear: **resolution** (4K at 60 or 120 Hz), **HDCP 2.2 or 2.3**, and **HDR**. Choose one with its own power supply. On a splitter, look for **downscaling**, or a 1080p screen can pull your 4K screen down to 1080p. Keep the soundbar in the TV's own **ARC/eARC** port, not on a switch.",
+  "sections": [
+    {
+      "heading": "HDMI splitter vs switch vs audio extractor: which one do you need?",
+      "body": "| Your problem | Box you need | Inputs and outputs |\n|---|---|---|\n| The TV has too few HDMI ports | **Switch** | 2-5 in, 1 out |\n| Same picture on a TV and a projector | **Splitter** | 1 in, 2 or more out |\n| Several sources **and** two screens | **Matrix** | 2 or more in, 2 or more out |\n| Old receiver with optical only | **Audio extractor** | 1 in, 1 out, plus optical or analog audio |\n| eARC soundbar, TV without eARC | **eARC audio extractor** | 1 in, 1 to the TV, 1 to the soundbar |\n| Player has RCA plugs, TV has HDMI | **RCA to HDMI converter** | See [how to connect RCA to HDMI](/how-to-connect-rca-to-hdmi/) |\n\n**A splitter will not add ports,** even though the shops list them side by side. Plug two players into a splitter's outputs and nothing happens, because those sockets only send.\n\n**You may already own a switch.** An AV receiver is one. The [Denon AVR-X1800H](/gear/denon-avr-x1800h/) takes **6 HDMI inputs** and sends one cable to the TV. If you were about to buy a switch and a soundbar, compare the cost in [how much does a receiver cost](/how-much-does-a-receiver-cost/)."
+    },
+    {
+      "heading": "How do you connect an HDMI switch?",
+      "body": "1. **Turn everything off** and unplug the switch.\n2. Run an HDMI cable from each player to the switch's **IN** sockets.\n3. Run one cable from **OUT** to a normal HDMI port on the TV. **Leave the ARC/eARC port for your soundbar.**\n4. Plug in the switch's power adapter if it has one.\n5. Turn on the TV, then the switch, then the players.\n6. Set the TV to that port and leave it there. From now on, change sources on the switch.\n\n**Auto-switching can be a nuisance.** Many switches jump to whatever just woke up, and consoles and streamers wake up to download updates. Buy one with a **remote**, or with a way to turn auto mode off.\n\n**Put your best source straight into the TV.** A console running 4K at 120 Hz needs a switch rated for it. It is simpler and cheaper to give the console its own TV port and put the older gear on the switch."
+    },
+    {
+      "heading": "How do you connect an HDMI splitter?",
+      "body": "1. Turn everything off.\n2. Connect the source to the splitter's **IN**.\n3. Connect **OUT 1** to your main screen and **OUT 2** to the second one. On splitters that copy one screen's settings, output 1 is normally the one they copy.\n4. Plug in the splitter's power.\n5. Turn on the screens first, then the splitter, then the source.\n\n**Every screen shows the same thing.** A splitter mirrors. It cannot put a game on one screen and a film on the other.\n\n**The 1080p trap.** A splitter asks each screen what it can show, then has to give the source one answer. In a basic splitter that is the lowest common one, so a 4K TV beside a 1080p projector gives you 1080p on both. Two ways around it:\n\n- **Buy a splitter with downscaling.** It takes the 4K signal and shrinks it only for the 1080p screen.\n- **Change the EDID setting.** EDID is the note a screen sends to say what it supports. SIIG's splitters, for example, offer **Copy**, **Mixed** and **Auto**. Only the copy mode gives the main screen everything, and the other screen must be able to accept the same signal.\n\nA receiver with two outputs can do this job too. Our data lists **2 HDMI outputs** on the [Denon AVR-X2800H](/gear/denon-avr-x2800h/) and **3** on the [AVR-X3800H](/gear/denon-avr-x3800h/)."
+    },
+    {
+      "heading": "What is an HDMI audio extractor, and when do you need one?",
+      "body": "It splits the **sound** off an HDMI signal and passes the picture on. There are three good reasons to use one.\n\n**Your receiver has no HDMI.** The extractor feeds it by optical cable or RCA plugs, while the TV gets the picture.\n\n**Your TV has no eARC, but your soundbar does.** The OREI HDA-932 sits between the player and the TV, and sends full audio to the soundbar from its own eARC port. OREI's manual says it works \"even if you have a non-eARC TV\".\n\n**Your projector has no useful sound.** The extractor catches the sound before it reaches the ceiling.\n\nWhat fits down each output:\n\n| Extractor output | Stereo | Dolby Digital or DTS 5.1 | Atmos, TrueHD, DTS:X |\n|---|---|---|---|\n| **3.5 mm or RCA** | Yes | No | No |\n| **Optical** | Yes | Yes | **No** |\n| **HDMI audio or eARC** | Yes | Yes | Yes, on models that list it |\n\n**An extractor cannot upgrade a soundbar.** If the bar has ARC only, it still gets ARC formats. The [HDMI ARC vs eARC chart](/what-is-hdmi-arc/) shows the difference."
+    },
+    {
+      "heading": "How do you connect an HDMI audio extractor?",
+      "body": "**From a player** (OREI's steps for the HDA-932):\n\n1. Player to the extractor's **HDMI IN**.\n2. Extractor's **TV** output to the TV.\n3. Extractor's **soundbar** port to an ARC or eARC soundbar, or its **audio** port to an older receiver.\n4. Press the audio button until it matches your system: **2CH, 5.1CH** or **7.1CH**.\n5. Connect the **5 V** power adapter and press play.\n\n**From the TV's own apps:** connect the extractor's TV output to the TV port marked **ARC** or **eARC**, and turn on [HDMI-CEC](/how-to-turn-on-hdmi-cec/).\n\n**Set the mode to match what you own.** With a 5.1 receiver on optical, use **5.1CH**. For RCA plugs into a stereo amp, use **2CH**, and set the player or TV to **PCM**. OREI gives a TV that is not sending PCM as the reason for noise from the 3.5 mm jack."
+    },
+    {
+      "heading": "What should you check before you buy? 4K, HDR and HDCP",
+      "body": "| On the label | You need it if | Why |\n|---|---|---|\n| **4K at 60 Hz, 18 Gbps** | You stream or watch 4K discs | Older boxes stop at 30 Hz |\n| **4K at 120 Hz, HDMI 2.1, 40-48 Gbps** | You have a PS5, Xbox Series X or gaming PC | An 18 Gbps box cannot pass 4K at 120 Hz with full color |\n| **HDCP 2.2 or 2.3** | You watch any protected 4K | Without it, expect a black screen or 1080p |\n| **HDR10, Dolby Vision** | Your TV supports them | The box must pass the format through |\n| **Its own power supply** | Long cables or 4K | Boxes that draw power from the HDMI cable are more prone to dropouts |\n| **Downscaling** (splitters) | Your screens differ | Keeps 4K on the 4K screen |\n\n**The weakest link wins.** One old cable in the chain is enough to spoil a good box. J-Tech Digital's manual for its 48 Gbps extractor recommends HDMI 2.1 cables of only **6.6-10 feet** for 8K, but up to **33 feet** for 4K at 60 Hz. The [HDMI cable types chart](/hdmi-cable-types-chart/) shows which label to look for."
+    },
+    {
+      "heading": "Can you use an HDMI switch or splitter with a soundbar or eARC?",
+      "body": "Yes, if you keep it out of the ARC link.\n\n**Do this:** players into the switch, switch into any normal TV port, soundbar into the TV's **ARC/eARC** port. The TV then passes the sound of whatever is playing to the bar.\n\n**Not this:** the soundbar and a player sharing the ARC port through a basic switch or splitter. ARC runs **backwards** along the cable, from the TV to the bar, and needs a CEC conversation at the same time. Most cheap boxes pass neither. There are switches built for it, and they say **ARC or eARC** on the box.\n\n**No Atmos after adding a switch?** The TV may be sending the wrong format. Set its audio output to **Auto** or **Pass-through**. If the TV has ARC only, an eARC extractor is the way around it.\n\nIf your bar went silent after you moved cables, our [soundbar no sound over HDMI ARC](/soundbar-no-sound-hdmi-arc-earc/) guide has the checks in order."
+    },
+    {
+      "heading": "Why is my HDMI splitter or switch not working?",
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| No picture on any screen | No power, or IN and OUT swapped | Use the power adapter, check the labels |\n| Black screen on 4K apps only | The box has no HDCP 2.2 | Replace the box. Test at 1080p to confirm |\n| 4K TV shows 1080p | The splitter is matching the lower screen | Downscaling splitter, or change the EDID mode |\n| Picture but no sound | The source sends Dolby, and one screen takes only stereo | Set the source to **PCM**, or the splitter's EDID to **2 channel** (SIIG's advice) |\n| Picture flickers or drops | Long or old cable, or no power supply | Shorter certified cable, plug in the adapter |\n| Jumps between inputs | Auto-switching | Turn auto off, or fully power down the idle device |\n| Sound cuts in and out | The devices have lost track of each other's settings | Power cycle everything: OREI's fix |\n\n**Test without the box.** Plug the player straight into the TV with the same cable. If that fails too, the box is innocent, and you should go to [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "Is there a better fix than a switch or splitter?",
+      "body": "Sometimes.\n\n- **Use the TV's own apps.** Dropping one streaming stick frees a port.\n- **Use the inputs on your soundbar.** Some bars have HDMI inputs. Our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide shows the inputs on each pick.\n- **Buy a receiver.** It replaces the switch, the extractor and the amplifier. See the [best budget home theater receiver](/best-budget-home-theater-receiver/) list.\n- **Go wireless for a far screen.** A [wireless HDMI transmitter and receiver](/wireless-hdmi-transmitter-and-receiver/) avoids a 40-foot cable to a projector.\n- **Watch a stream in two rooms** by opening the app on both TVs. You need a splitter only when the source is a single box."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying a splitter to add ports",
+      "body": "A splitter has one input. To add ports to a TV you need a switch."
+    },
+    {
+      "title": "Putting the soundbar on the switch",
+      "body": "ARC needs a direct cable to the TV unless the switch is sold as ARC or eARC."
+    },
+    {
+      "title": "Trusting \"4K\" on the box",
+      "body": "Look for 60 or 120 Hz, HDCP 2.2 or 2.3, and your HDR format. \"4K\" alone can mean 30 Hz."
+    },
+    {
+      "title": "Leaving out the power adapter",
+      "body": "Some boxes light up without it, then drop the picture on 4K."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between an HDMI splitter and a switch?",
+      "a": "A splitter takes one source and sends it to two or more screens. A switch takes two or more sources and sends one at a time to a single screen. To add ports to a TV, buy a switch."
+    },
+    {
+      "q": "Can I use an HDMI splitter to connect two devices to one TV?",
+      "a": "No. A splitter has one input. Use a switch, which has several inputs and one output, or an AV receiver."
+    },
+    {
+      "q": "Does an HDMI splitter reduce quality?",
+      "a": "It can. A basic splitter sends every screen the best signal they all support, so a 1080p screen can hold a 4K TV at 1080p. A splitter with downscaling avoids that."
+    },
+    {
+      "q": "Do HDMI switches need power?",
+      "a": "Simple ones can run from the HDMI cable. For 4K, HDR or long cables, choose one with its own power adapter, as it is less likely to drop the signal."
+    },
+    {
+      "q": "Will an HDMI switch work with my soundbar?",
+      "a": "Yes, with the players on the switch and the soundbar in the TV's ARC or eARC port. Do not put the soundbar itself on the switch unless it is sold as ARC or eARC compatible."
+    },
+    {
+      "q": "Can an HDMI audio extractor give me Dolby Atmos?",
+      "a": "Only over HDMI or eARC, and only if the extractor and the soundbar both list Atmos. Optical stops at Dolby Digital or DTS 5.1, and the analog outputs are stereo."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "hdmi-port-not-working",
+    "what-is-hdmi-arc",
+    "hdmi-cable-types-chart",
+    "how-to-connect-rca-to-hdmi"
+  ],
+  "bottomLine": "Count your screens and your sources. **More sources than ports means a switch. More screens than sources means a splitter.** An older sound system that is left out needs an audio extractor. Match the 4K rate, HDCP and HDR to your gear, use the power adapter, and keep the soundbar in the TV's ARC or eARC port. If you need all three boxes, a receiver from our [best home theater receiver](/best-home-theater-receiver/) guide does the lot.",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "updates": [
+    {
+      "date": "2026-12-28",
+      "note": "Published. Facts from OREI's HDA-932 user manual and splitter/switch guide, J-Tech Digital's 48 Gbps extractor manual, SIIG's splitter pages, Denon's AVR-X1800H manual and Engadget's splitter vs switch explainer, all read 28 Dec 2026. OREI's splitter support pages on EDID were read through search results because they block automated reading. HDMI port counts come from our product data."
+    }
+  ]
+}

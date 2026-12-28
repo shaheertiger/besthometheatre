@@ -1,0 +1,117 @@
+{
+  "slug": "tcl-soundbar-not-working",
+  "kind": "guide",
+  "title": "TCL Soundbar Not Working? 9 Fixes, Sub Pairing and Reset",
+  "metaDescription": "9 fixes for a TCL soundbar not working: pick the right input, set the TV to PCM, turn on T-Link, unplug for 30 seconds, then re-pair the sub or reset it.",
+  "h1": "TCL Soundbar Not Working? How to Fix It",
+  "keyword": "tcl soundbar not working",
+  "keywords": [
+    "tcl soundbar not working",
+    "tcl soundbar no sound",
+    "how to reset tcl soundbar",
+    "tcl soundbar subwoofer not working",
+    "tcl subwoofer not pairing",
+    "tcl soundbar not connecting to tv",
+    "tcl alto 9+ reset",
+    "tcl s55h not working",
+    "tcl soundbar bluetooth not connecting",
+    "tcl soundbar"
+  ],
+  "hub": "guides",
+  "intro": "**A TCL soundbar not working is usually on the wrong input, or getting a sound format it cannot play.** TCL's own no-sound steps start there: cycle the **INPUT** button, then change the TV's audio format to **PCM**, which TCL calls especially important on optical and ARC. If that fails, unplug the bar and the TV for **30 seconds**.\n\nBelow are 9 fixes in order, what the subwoofer light means, how to pair the sub again, and the factory resets TCL has published. Those resets differ by model, so check the table before you hold any buttons. The steps come from TCL's US and Canadian support pages.",
+  "quickAnswer": "**Try these in order:** (1) raise the volume and press **mute** once on both remotes; (2) press **INPUT** until it matches your cable, because optical and AUX do not switch by themselves; (3) set the TV's audio output to HDMI ARC or optical, not **TV Speakers**; (4) set the TV's audio format to **PCM**; (5) use the HDMI port marked **ARC** and turn on CEC, called **T-Link** on TCL TVs; (6) reseat the cable or try another; (7) unplug the bar and TV for **30 seconds**; (8) for missing bass, unplug the bar and sub for **60 seconds**, then hold the sub's **PAIR** button; (9) factory reset, using the method for your model.",
+  "sections": [
+    {
+      "heading": "How do you fix a TCL soundbar that is not working? 9 fixes in order",
+      "body": "Stop when you hear sound. Only the last step erases anything.\n\n1. **Volume and mute.** Turn up both the bar and the TV, and press mute on both remotes. If the bar has buttons, try those in case the remote is the problem.\n2. **Input.** Press **INPUT** (or Source) to step through the inputs. TCL warns that a bar on **optical or AUX will not switch by itself**.\n3. **TV output.** In the TV's sound menu, pick HDMI ARC, optical or external speakers. It must not be on TV Speakers only.\n4. **Audio format.** Set the TV to **PCM**.\n5. **The right port, with CEC on.** ARC works only in the HDMI socket labeled **ARC** or **eARC**, and only with CEC on.\n6. **The cable.** Push it in firmly at both ends, look for bent pins, then try a different one.\n7. **Power cycle.** Turn everything off, unplug the bar and the TV for **30 seconds**, then plug them back in.\n8. **Another source.** Play a phone over Bluetooth, or a streaming box. If that works, the bar is fine and the TV settings are not.\n9. **Reset.** Use the table further down.\n\nThe same checks for every brand are in our [soundbar no sound over HDMI ARC](/soundbar-no-sound-hdmi-arc-earc/) guide."
+    },
+    {
+      "heading": "Why is there no sound from my TCL soundbar?",
+      "body": "The fix depends on the cable you use.\n\n| Connection | What TCL says to check | Good to know |\n|---|---|---|\n| **HDMI ARC or eARC** | CEC on (**T-Link** on TCL TVs), ARC-labeled port only, format on PCM to test | Best choice. The TV remote can control the bar |\n| **Optical** | TV set to **PCM**, not Dolby or DTS. Pick the input by hand | TCL says optical cannot carry Dolby or DTS on most of its bars |\n| **AUX (3.5 mm)** | A normal stereo cable, not a 4-pole headset cable. Pick the input by hand | Stereo only |\n| **Bluetooth** | Disconnect other paired devices, then pair again | Fine for music. Expect dropouts near a router |\n\n**Once PCM works, try Dolby again.** PCM is a safe test, and on a plain ARC link it means stereo. For Atmos on a bar connected by eARC, change the TV's format back to **Auto** or **Pass-through** after the bar is playing. If the sound dies, go back to PCM. Our [HDMI ARC vs eARC chart](/what-is-hdmi-arc/) shows which formats fit through each link.\n\n**Not sure where the CEC switch is?** [How to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) lists the menu path for TCL, Samsung, LG, Sony and other TVs."
+    },
+    {
+      "heading": "Why is my TCL soundbar subwoofer not working?",
+      "body": "Start with the light on the sub. TCL notes that colors and patterns vary by model, but the general meaning holds.\n\n| Sub light | What it usually means | What to do |\n|---|---|---|\n| **None** | No power, or a low-power state | Plug it straight into the wall. If it has a power switch, turn it on |\n| **Blinking** | Standby, or searching for the bar | Turn the bar on, wait, then pair by hand |\n| **Solid** (often amber) | On and paired | Raise the bass level and play something with bass |\n\n**Let it pair by itself first.** Plug in both, turn on the bar and wait. TCL says not to press PAIR while this is happening.\n\n**Pair it by hand:**\n\n1. Unplug the bar and the sub, wait at least **60 seconds**, and plug both back in.\n2. Put the sub within about **10 feet** of the bar.\n3. Hold the **PAIR** button on the back of the sub until its light blinks.\n4. Turn on the bar. On S-Series bars, TCL uses the **right arrow** button on the bar or remote. Some older models also need a Pair or Subwoofer button held on the bar or remote, which TCL says most models after 2023 do not.\n5. Wait for a solid light.\n\n**Use the sub that came in the box.** TCL says a sub from another TCL set may not pair. If it is powered and paired but silent, our [subwoofer not working](/subwoofer-not-working/) guide has more checks."
+    },
+    {
+      "heading": "How do you reset a TCL soundbar?",
+      "body": "TCL has no single reset. These are the methods on its own support pages.\n\n| Model on TCL's page | How to reset | What you see |\n|---|---|---|\n| **Alto 9+** (US and Canada) | In standby with the white light blinking, hold **Play/Pause/OK** on the remote for **5 seconds**. When **FACTORY RESET** shows, press it again | The bar restarts |\n| **TS9030** (UK) | In standby, hold **OK** on the remote for about **7 seconds**, choose **FACTORY RESET**, press **OK** | **RESETTING** for a couple of minutes |\n| **Another TCL bar** (UK page, no model given) | Hold **SOURCE** and **VOL -** together for **5 seconds** | Not stated |\n| **Another TCL bar** (Ireland page, no model given) | On the remote, hold **Mode** and **Mute** for **5 seconds**, then press **Play/Pause** | Not stated |\n\n**Which one is yours?** If your bar has a text display and an OK button, try the first method. For any other bar, look up your model number on TCL's support site or in the manual. We could not confirm a reset for the S55H, Q75H or Q85H on a TCL page, so we do not list one.\n\nA reset can clear Bluetooth pairings and Wi-Fi, so expect to set those up again. A **30-second unplug** clears most glitches and erases nothing, so do that first."
+    },
+    {
+      "heading": "Why does my TCL soundbar crackle, hiss or cut out?",
+      "body": "- **On a cable:** unplug the HDMI, optical or AUX cable and push it back in at both ends. Look for bent pins or a frayed jacket, then swap it.\n- **On Bluetooth:** move the phone or TV closer. Keep the bar away from Wi-Fi routers, microwaves and baby monitors. Unpair it and pair again.\n- **At extreme volumes:** TCL says a source set to its minimum or maximum can distort. Put the TV near the middle and use the bar for the rest.\n- **Sound out of step with the picture:** power cycle first, then use the audio delay setting on the TV or the bar if you have one.\n\nIf the bar crackles on **every** input, even Bluetooth from a phone next to it, the fault is in the bar. If it happens on one input only, it is the cable or the source."
+    },
+    {
+      "heading": "Why won't my TCL soundbar connect to my TV?",
+      "body": "**Check the label on the socket first.** Most TVs have one ARC port. The bar will not get TV sound from any other.\n\n1. Plug the HDMI cable into the TV's **ARC** or **eARC** port and the bar's HDMI output (often marked **TV** or **ARC**).\n2. Turn on CEC. On a TCL TV the setting is **T-Link**.\n3. Set the TV's audio output to the soundbar or HDMI ARC.\n4. Turn both off and on again, with the TV first.\n5. No luck? Use an **optical** cable, set the TV to **PCM**, and press INPUT on the bar until optical is selected.\n\nAn old TV with no ARC and no optical port can still use the AUX input. Our guide on [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/) covers each cable step by step."
+    },
+    {
+      "heading": "Why is my TCL soundbar remote not working?",
+      "body": "Try the buttons on the bar itself. TCL suggests this too, since it shows at once whether the bar or the remote has failed.\n\n1. Fit fresh batteries, the right way round.\n2. Point the remote at the front of the bar, with nothing in the way. A TV stand lip or a decoration can block the sensor.\n3. Unplug the bar for 30 seconds.\n4. Use the TV remote for volume meanwhile. With CEC on over HDMI ARC, it should control the bar.\n\nLost the remote for good? A [universal remote](/best-universal-remote-for-home-theater/) is worth a look, but check that it lists your bar first."
+    },
+    {
+      "heading": "When should you contact TCL, and what if it is out of warranty?",
+      "body": "Contact TCL when the sub has no light on a good outlet, keeps blinking after pairing, or gets unusually hot, or when the bar is silent on every input after a reset. TCL asks for the **model number, serial number** and what the sub's light is doing.\n\nTCL's North America warranty covers a soundbar for **1 year**, parts and labor, for the original buyer from an authorized dealer. You pay to ship it in. The details are in [is a TCL soundbar good](/is-tcl-soundbar-good/).\n\nOut of warranty, compare a repair with these:\n\n| Soundbar | Our score | Price band | In the box |\n|---|---|---|---|\n| [TCL Q85H](/gear/tcl-q85h/) | **80** | $500-$800 | Bar, wireless sub, wireless rears |\n| [Vizio SV210Y](/gear/vizio-soundbar-se-sv210y/) | **65** | $90-$120 | One-piece 2.1 bar |\n\nMore choices at each price are in the [best sound bars for TV](/best-sound-bars-for-tv/). If the TV is TCL as well, see [is TCL a good TV brand](/is-tcl-tv-good/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Leaving the TV on Dolby over optical",
+      "body": "TCL says optical cannot carry Dolby or DTS on most of its soundbars. Set the TV to PCM."
+    },
+    {
+      "title": "Pressing PAIR too soon",
+      "body": "TCL says to let the sub connect by itself first. Pressing PAIR in the middle can interrupt it."
+    },
+    {
+      "title": "Using a headset cable on AUX",
+      "body": "A 4-pole plug, the kind with a microphone contact, can leave the bar silent. Use a plain stereo cable."
+    },
+    {
+      "title": "Copying a reset from another model",
+      "body": "TCL's resets use different buttons on different bars. Find your model number before holding anything."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my TCL soundbar on but no sound?",
+      "a": "It is usually on the wrong input, or the TV is sending a format it cannot play. Press INPUT until it matches your cable, set the TV's audio format to PCM, and make sure the TV is not set to TV Speakers."
+    },
+    {
+      "q": "How do I reset my TCL soundbar?",
+      "a": "It depends on the model. On the Alto 9+, hold Play/Pause/OK on the remote for 5 seconds in standby, then press it again at FACTORY RESET. Other models use other buttons, so check TCL's page for yours. Try a 30-second unplug first."
+    },
+    {
+      "q": "How do I reconnect my TCL subwoofer?",
+      "a": "Unplug the bar and the sub for at least 60 seconds, then plug both in and turn on the bar. If the light keeps blinking, hold PAIR on the back of the sub, within 10 feet of the bar, until it turns solid."
+    },
+    {
+      "q": "What is T-Link on a TCL TV?",
+      "a": "T-Link is TCL's name for HDMI-CEC. It lets the TV and soundbar turn on together and share volume control. HDMI ARC sound needs it switched on."
+    },
+    {
+      "q": "Can I use a different subwoofer with my TCL soundbar?",
+      "a": "Usually not. TCL says its wireless subs are made for specific soundbars, and one from another set may not pair, even if TCL made it."
+    },
+    {
+      "q": "Does a TCL soundbar work with a Samsung or LG TV?",
+      "a": "Yes. Use the TV's ARC or eARC port and turn on its CEC setting: Anynet+ on Samsung, SIMPLINK on LG. Optical works as a backup, with the TV set to PCM."
+    }
+  ],
+  "related": [
+    "best-sound-bars-for-tv",
+    "is-tcl-soundbar-good",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "how-to-turn-on-hdmi-cec",
+    "subwoofer-not-working"
+  ],
+  "bottomLine": "Most TCL soundbar faults end with three settings: the right **INPUT**, the TV on **PCM**, and **T-Link** on with the cable in the ARC port. Missing bass needs a **60-second** unplug and a fresh pairing. Leave the factory reset until last, and use only the one TCL gives for your model. If the bar is silent on every input, contact TCL or compare the [best sound bars for TV](/best-sound-bars-for-tv/).",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "updates": [
+    {
+      "date": "2026-12-28",
+      "note": "Published. Steps from TCL's US and Canadian support pages (no sound, subwoofer power, S-Series subwoofer pairing, Alto 9+ reset) and TCL's UK, EU and Ireland reset pages, all read 28 Dec 2026. Two of those reset pages do not name a model, and we say so."
+    }
+  ]
+}

@@ -59,7 +59,7 @@
     },
     {
       "heading": "Denon setup problems: symptom, cause, fix",
-      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Setup Assistant not on TV | TV on the wrong input | Switch TV to the receiver's HDMI input; or press SETUP |\n| Audyssey shows ERROR or CAUTION | Loose or reversed wire, speaker missing | Check the named speaker's wiring, rerun |\n| Surrounds silent | Stereo sound mode, or Amp Assign set to Zone 2 / Front B | Pick a surround mode; set Amp Assign to 7.1ch |\n| No TV sound | ARC/eARC or HDMI-CEC off on the TV | Enable CEC and ARC on the TV; use the TV's ARC port |\n| Hum or noise | TV with a 3-prong plug on the same system | Denon advises a 2-prong-plug TV with this unit |\n| Power light flashing red | Protection: heat or a shorted wire | See the protection table in [surround sound speakers not working](/surround-sound-speakers-not-working/) |\n\nStill stuck? Denon support and your model's online manual list factory reset steps (General > Reset). Before buying another receiver, read [is Denon a good brand](/is-denon-good/).\n\nIf a Harmony switches the receiver to the wrong input, see [Logitech Harmony remote not working](/logitech-harmony-remote-not-working/); HDMI-CEC is a common cause."
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Setup Assistant not on TV | TV on the wrong input | Switch TV to the receiver's HDMI input; or press SETUP |\n| Audyssey shows ERROR or CAUTION | Loose or reversed wire, speaker missing | Check the named speaker's wiring, rerun |\n| Surrounds silent | Stereo sound mode, or Amp Assign set to Zone 2 / Front B | Pick a surround mode; set Amp Assign to 7.1ch |\n| No TV sound | ARC/eARC or HDMI-CEC off on the TV | Enable CEC and ARC on the TV; use the TV's ARC port |\n| Hum or noise | TV with a 3-prong plug on the same system | Denon advises a 2-prong-plug TV with this unit |\n| Power light flashing red | Protection: heat or a shorted wire | See the protection table in [surround sound speakers not working](/surround-sound-speakers-not-working/) |\n\nStill stuck? Denon support and your model's online manual list factory reset steps (General > Reset). Before buying another receiver, read [is Denon a good brand](/is-denon-good/).\n\nIf a Harmony switches the receiver to the wrong input, see [Logitech Harmony remote not working](/logitech-harmony-remote-not-working/); HDMI-CEC is a common cause.\n\nFor the red-light codes, no-sound checks and all three reset methods, use our [Denon receiver not working](/denon-receiver-not-working/) guide."
     }
   ],
   "mistakes": [
@@ -116,7 +116,8 @@
     "how-much-does-a-receiver-cost",
     "surround-sound-speakers-not-working",
     "receiver-power-speaker-impedance-chart",
-    "dolby-atmos-speaker-layout-chart"
+    "dolby-atmos-speaker-layout-chart",
+    "denon-receiver-not-working"
   ],
   "bottomLine": "Set up a Denon receiver in this order: speakers placed, wired with the receiver unplugged, TV on HDMI ARC/eARC, sources on the HDMI inputs, then the **Setup Assistant** and **Audyssey** from up to 8 positions at seated ear height. Check Amp Assign and the 80 Hz crossover afterwards. Choosing one first? See our ranked [best home theater receiver](/best-home-theater-receiver/) picks.",
   "published": "2026-12-13",
