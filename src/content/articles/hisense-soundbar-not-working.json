@@ -1,0 +1,118 @@
+{
+  "slug": "hisense-soundbar-not-working",
+  "kind": "guide",
+  "title": "Hisense Soundbar Not Working? 8 Fixes, Pairing and Reset",
+  "metaDescription": "8 fixes for a Hisense soundbar not working: power cycle bar and sub, set the TV to PCM, re-pair the subwoofer with its PAIR button, then factory reset.",
+  "h1": "Hisense Soundbar Not Working? How to Fix It",
+  "keyword": "hisense soundbar not working",
+  "keywords": [
+    "hisense soundbar not working",
+    "hisense soundbar no sound",
+    "how to reset hisense soundbar",
+    "hisense soundbar subwoofer not working",
+    "hisense subwoofer not pairing",
+    "hisense soundbar not connecting to tv",
+    "hisense ax5120g reset",
+    "hisense hs2100 reset",
+    "hisense soundbar bluetooth not connecting",
+    "hisense soundbar"
+  ],
+  "hub": "guides",
+  "intro": "**When a Hisense soundbar is not working, unplug both the bar and the subwoofer, plug them back in, and switch the bar on.** That is Hisense's own fix for no sound. If the bar plays but the bass or the rear speakers are gone, the wireless link has dropped, and a **2-second press** of the PAIR button on the silent speaker starts it again.\n\nBelow are 8 fixes in order, the light codes, the pairing steps and the factory reset, which is different on each model. The steps come from Hisense's manuals for the HS2100, U5120GW+, AX5100Q and AX5125H, and its quick start guide for the [AX5120G](/gear/hisense-ax5120g/). We have not read an AX5140Q manual, so check yours before a reset on that model.",
+  "quickAnswer": "**Try these in order:** (1) unplug the bar and the sub, then plug both back in; (2) press **mute** or volume up in case it is muted; (3) press **Source** until it shows the input you use; (4) set the TV's digital audio to **PCM** or **Dolby Digital**; (5) use the TV's **ARC or eARC** port; (6) unplug a silent sub for **4 minutes**; (7) hold **PAIR** on the sub for about **2 seconds** to re-pair it; (8) factory reset the bar; on the HS2100, select **Optical** and hold the **power button on the bar**.",
+  "sections": [
+    {
+      "heading": "How do you fix a Hisense soundbar that is not working? 8 fixes in order",
+      "body": "1. **Power cycle both boxes.** Unplug the bar and the subwoofer, plug them back in, then switch on the bar.\n2. **Clear mute.** Press the mute button or **VOL+**.\n3. **Pick the right source.** Press **Source** until you reach **HDMI ARC**, **Optical**, **AUX** or **Bluetooth**.\n4. **Change the TV's audio format.** Set it to **PCM** or **Dolby Digital**. Hisense says the bar goes silent when it gets a format it cannot decode, and that this is not a defect.\n5. **Move the HDMI cable** to the TV port marked **ARC** or **eARC**, and to the bar's HDMI OUT port.\n6. **Rest the sub.** If its light is off, unplug it and plug it back in after **4 minutes**.\n7. **Re-pair the sub or rears,** as shown below.\n8. **Factory reset the bar.** The steps depend on the model.\n\nIf the TV itself sends no sound to any bar, start with [soundbar no sound through ARC or eARC](/soundbar-no-sound-hdmi-arc-earc/)."
+    },
+    {
+      "heading": "Why is there no sound from my Hisense soundbar?",
+      "body": "| What you notice | Cause | Fix |\n|---|---|---|\n| Silent on the TV, fine on Bluetooth | TV audio format or ARC port | Set **PCM** or **Dolby Digital**, use the ARC port |\n| Silent on everything | Muted, or the bar has locked up | Unmute, then unplug bar and sub |\n| Silent on one app or disc | A format the bar cannot decode | Switch that device to PCM |\n| No bass | Sub link lost or out of range | Move it closer, re-pair it |\n| Nothing behind you | Rear speakers unpaired or unplugged | Check their power, re-pair them |\n| Turns itself off | Signal too quiet for **15 minutes** | Raise the TV or player volume |\n\n**PCM or Dolby Digital?** Try PCM first, because every Hisense bar plays it. Once you have sound, move up to Dolby Digital or bitstream to get surround back.\n\n**Hisense TV owners** get an extra menu. When a bar is connected by HDMI ARC, the TV shows a **Soundbar Setting** page, which Hisense calls **EzPlay**. If that page is missing, the TV has not recognized the bar, so check the port and the [HDMI-CEC setting](/how-to-turn-on-hdmi-cec/)."
+    },
+    {
+      "heading": "What do the lights on a Hisense subwoofer mean?",
+      "body": "The light is on the back of the sub, next to **PAIR**. The rears on models that have them use the same code.\n\n| Light | Meaning | What to do |\n|---|---|---|\n| Solid | Connected | Nothing. Raise the bass if it is quiet |\n| Fast blink | Pairing mode | Turn on the bar and wait |\n| Slow blink | Pairing failed | Unplug for 4 minutes, then re-pair |\n| Off | No power, or idle | Check the outlet, unplug for 4 minutes |\n\nDo not press **PAIR** while the light is solid. Hisense says to leave that button alone unless you are pairing by hand, because pressing it clears the link.\n\nIf the light is solid and there is still no bass, test with a film scene you know has some. The checks in [subwoofer not working](/subwoofer-not-working/) apply to wireless subs too."
+    },
+    {
+      "heading": "How do you pair a Hisense subwoofer and rear speakers?",
+      "body": "They pair by themselves when everything is plugged in and switched on. Do this only if that fails.\n\n**AX5120G (bar, sub and rears):**\n\n1. Plug in the bar, the sub and the rear speakers. Connect the two rears to each other with their cable.\n2. Turn on the bar.\n3. Hold **Source** for **3 seconds**.\n4. Hold **PAIR** on the back of the sub for **2 seconds**, until the light blinks fast.\n5. Hold **PAIR** on the rear speaker for **2 seconds**.\n6. Wait for both lights to turn solid.\n\n**HS2100 (bar and sub):**\n\n1. Put the bar in **standby**.\n2. Hold **PAIR** on the back of the sub for a few seconds, until the light blinks fast.\n3. Turn on the bar, then hold **Source** on the bar or remote for a few seconds.\n4. Wait for a solid light.\n\n**U5120GW+ rears:** pair one side at a time, with the other rear powered off.\n\nKeep each speaker within about **20 feet (6 m)** of the bar. If pairing fails twice, move Wi-Fi routers and other wireless gear away from it and try again."
+    },
+    {
+      "heading": "How do you factory reset a Hisense soundbar?",
+      "body": "There is no single button combination. These are the ones we could confirm in Hisense's manuals:\n\n| Model | Reset steps | How you know it worked |\n|---|---|---|\n| **HS2100** | Select **Optical**, then hold the **power button on the bar** | It drops to standby |\n| **AX5100Q** | Same as the HS2100 | It drops to standby |\n| **U5120GW+** | From standby, press **Previous**, **Next**, **VOL+** and **BASS-** on the remote, in that order | The display shows **RESET** |\n| **U5120GW+ Wi-Fi only** | With the bar on, hold **MUTE** | The display shows **RESET** |\n\nAfter a reset, the HS2100 goes back to **Optical** at volume **30**. If your TV is on HDMI, it will seem dead until you press **Source** to pick HDMI ARC again.\n\n**AX5120G, AX5125H and AX5140Q:** we found no reset steps in the AX5120G quick start guide or the AX5125H manual, and we could not read an AX5140Q manual. Do not trust a sequence borrowed from another model. Use the 4-minute unplug and re-pair the speakers instead.\n\nA reset clears sound settings. Have the TV remote ready, because you may need to pick the bar again in the TV's sound menu."
+    },
+    {
+      "heading": "Why won't my Hisense soundbar connect to the TV?",
+      "body": "Go port by port:\n\n- **HDMI:** bar **HDMI OUT (ARC)** to TV **HDMI (ARC or eARC)**. The bar's HDMI IN is for a player or console, not the TV.\n- **TV sound output:** choose the external or HDMI ARC speaker, not the TV speakers.\n- **HDMI-CEC:** turn it on, or the TV will not wake the bar or control its volume.\n- **Optical:** a good fallback. Set the bar to **Optical**. The TV remote may no longer change the volume.\n\n**Not a Hisense TV?** It still works. ARC and optical are standard, and only the EzPlay menu is lost. On a Roku TV, the AX5120G and HS2100 are both listed as Roku TV Ready.\n\nOur [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/) guide has the menu names for each TV brand."
+    },
+    {
+      "heading": "Why won't Bluetooth or the remote work on my Hisense soundbar?",
+      "body": "**Bluetooth.** Press the Bluetooth button so the bar is on that source, then look for its name on your phone, for example **Hisense HS2100**. If another phone grabbed it first, disconnect that one. Hold the Bluetooth button to drop the current device and start pairing again. Stay within about **26 feet (8 m)**.\n\n**Remote.** Choose the right source before you press play. Replace the batteries, check that they are the right way around, and aim at the front of the bar. If the bar's own buttons work, the remote is the problem.\n\n**Bar turns off during quiet scenes.** That is the 15-minute standby rule. The AX5125H has an **Auto Standby** switch in its settings, so you can turn it off there. On other models, raise the volume at the source."
+    },
+    {
+      "heading": "When should you repair or replace a Hisense soundbar?",
+      "body": "Hisense's manuals say to try the troubleshooting list first and never to open the unit, because that voids the warranty. Ask for service if the bar has no lights on a good outlet, or if the sub never leaves a slow blink after a 4-minute rest and a second pairing.\n\n**Warranty:** Hisense's US site gives **1 year** on products from authorized resellers. More on that is in [is a Hisense soundbar good](/is-hisense-soundbar-good/).\n\nOut of warranty, a cheap bar is rarely worth a repair bill:\n\n| Soundbar | Our score | Price band |\n|---|---|---|\n| [Hisense AX5120G](/gear/hisense-ax5120g/) | **72** | $300-$350 |\n| [LG S70TY](/gear/lg-s70ty/) | **76** | $300-$450 |\n| [TCL Q85H](/gear/tcl-q85h/) | **80** | $500-$800 |\n\nOur [best sound bars for TV](/best-sound-bars-for-tv/) guide picks one for each TV brand. Got a different make? See [TCL soundbar not working](/tcl-soundbar-not-working/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Copying a reset from another Hisense model",
+      "body": "The HS2100 and U5120GW+ resets are completely different. Match the model number on the back of the bar."
+    },
+    {
+      "title": "Pressing PAIR when the light is solid",
+      "body": "That clears a working link. Leave it alone unless the light blinks or is off."
+    },
+    {
+      "title": "Plugging the TV into HDMI IN",
+      "body": "HDMI IN is for players. The TV goes on the bar's HDMI OUT, marked ARC or eARC."
+    },
+    {
+      "title": "Giving up on the sub too fast",
+      "body": "Hisense asks for 4 minutes unplugged. A ten-second unplug may not clear it."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I reset my Hisense soundbar?",
+      "a": "It depends on the model. On the HS2100 and AX5100Q, select Optical, then hold the power button on the bar until it goes to standby. On the U5120GW+, press Previous, Next, VOL+ and BASS- from standby until RESET shows. Check your manual for other models."
+    },
+    {
+      "q": "Why is my Hisense soundbar not producing sound?",
+      "a": "Check mute and the source, then set the TV's digital audio to PCM or Dolby Digital. If that fails, unplug the bar and the subwoofer, plug them back in and switch the bar on."
+    },
+    {
+      "q": "Why is my Hisense subwoofer not working?",
+      "a": "Look at the light on its back. A slow blink means pairing failed. Unplug it for 4 minutes, plug it back in, then hold PAIR for about 2 seconds until it blinks fast, and turn on the bar."
+    },
+    {
+      "q": "Why does my Hisense soundbar keep turning off?",
+      "a": "It switches off after 15 minutes when the incoming signal is too quiet. Turn up the volume on the TV or player. On the AX5125H you can also turn off Auto Standby."
+    },
+    {
+      "q": "Does the Hisense AX5120G have rear speakers?",
+      "a": "Yes. Hisense's quick start guide shows two rear surround speakers in the box. They connect to each other by cable, one of them plugs into the wall, and they link to the bar wirelessly."
+    },
+    {
+      "q": "Does a Hisense soundbar work with a Samsung or LG TV?",
+      "a": "Yes, over HDMI ARC or optical. You lose only the Soundbar Setting menu that Hisense TVs show."
+    }
+  ],
+  "related": [
+    "best-sound-bars-for-tv",
+    "is-hisense-soundbar-good",
+    "tcl-soundbar-not-working",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "subwoofer-not-working",
+    "how-to-connect-soundbar-to-tv"
+  ],
+  "bottomLine": "Unplug the bar **and** the sub first, then check the source and set the TV to **PCM**. For missing bass, read the light: **slow blink means pairing failed**, so rest the sub for **4 minutes** and hold **PAIR** for 2 seconds. Factory reset steps differ by model, so match yours before you press anything. If the bar is beyond saving, start with our [best sound bars for TV](/best-sound-bars-for-tv/).",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "updates": [
+    {
+      "date": "2026-12-29",
+      "note": "Published. Steps from Hisense's manuals for the HS2100, U5120GW+, AX5100Q and AX5125H and its AX5120G quick start guide, read 29 Dec 2026. No reset steps were found for the AX5120G, AX5125H or AX5140Q, and the page says so."
+    }
+  ]
+}

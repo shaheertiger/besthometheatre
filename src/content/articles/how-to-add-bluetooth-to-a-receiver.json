@@ -1,0 +1,122 @@
+{
+  "slug": "how-to-add-bluetooth-to-a-receiver",
+  "kind": "guide",
+  "title": "How to Add Bluetooth to a Receiver in 5 Steps (Any Age)",
+  "metaDescription": "5 steps to add Bluetooth to a receiver: plug a Bluetooth adapter into any AUX, CD or TAPE input (never PHONO), pick that input, pair your phone and play.",
+  "h1": "How to Add Bluetooth to a Receiver",
+  "keyword": "how to add bluetooth to a receiver",
+  "keywords": [
+    "how to add bluetooth to a receiver",
+    "bluetooth receiver for home stereo",
+    "bluetooth audio receiver",
+    "bluetooth adapter for receiver",
+    "add bluetooth to old stereo receiver",
+    "how to connect bluetooth to receiver",
+    "bluetooth receiver rca",
+    "bluetooth transmitter for receiver",
+    "connect phone to receiver bluetooth",
+    "bluetooth receiver"
+  ],
+  "hub": "guides",
+  "intro": "**To add Bluetooth to a receiver, plug a small Bluetooth audio adapter into any free line input, such as AUX, CD or TAPE IN, select that input, and pair your phone with the adapter.** It takes about five minutes, works on receivers of any age, and needs one RCA cable. The one input to avoid is **PHONO**, which is built for a turntable's much weaker signal.\n\nCheck first that you need one. All **15** AV receivers in our data already have Bluetooth built in, from the [Sony STR-DH590](/gear/sony-str-dh590/) up. This guide covers the check, the hookup, analog or optical, Wi-Fi as an alternative, sound delay, and how to go the other way and send sound to Bluetooth headphones. Product facts come from Audioengine's and WiiM's own pages and manuals, read in December 2026.",
+  "quickAnswer": "**Five steps:** (1) check that the receiver has no Bluetooth input already; (2) connect the adapter's RCA output to **AUX, CD or TAPE IN**, not PHONO; (3) power the adapter from a USB plug; (4) turn the receiver's selector to that input and start with the volume low; (5) choose the adapter in your phone's Bluetooth list and play. If the receiver has a digital **optical** input, you can use that instead. For better quality and longer range, a **Wi-Fi streamer** connects the same way.",
+  "sections": [
+    {
+      "heading": "How do you add Bluetooth to a receiver? 5 steps",
+      "body": "1. **Look for Bluetooth you already have.** Turn the input selector or open the input menu. A **Bluetooth** source, or a logo on the front, means you can stop here and pair.\n2. **Turn the receiver off and connect the adapter.** Run an RCA cable from the adapter's output to a free **line input**: red to red, white to white.\n3. **Power the adapter.** Most run on 5 volts from a USB plug. Use a wall adapter, not a USB port on the receiver that switches off with it.\n4. **Select the input.** Choose the one you plugged into and turn the volume down.\n5. **Pair and play.** On your phone, open Bluetooth and tap the adapter's name. Raise the phone's volume most of the way, then set the level on the receiver.\n\nOn the Audioengine B1, the light on the pair button **flashes** when it is ready and goes **solid** when it is connected. It holds one device at a time and remembers up to **six**."
+    },
+    {
+      "heading": "Does my receiver already have Bluetooth?",
+      "body": "Probably, if it is an AV receiver from the last several years.\n\n| Receiver in our data | Bluetooth | Wi-Fi streaming |\n|---|---|---|\n| [Sony STR-DH590](/gear/sony-str-dh590/) | Yes | No |\n| Denon S770H, X1800H, X2800H, X3800H, X4800H | Yes | HEOS, AirPlay 2 |\n| Marantz Cinema 60, Cinema 50 | Yes | HEOS, AirPlay 2 |\n| Yamaha RX-V4A, RX-V6A, RX-A4A | Yes | MusicCast, AirPlay 2 |\n| Onkyo NR5100, NR6100, RZ50 | Yes | Chromecast, AirPlay 2 |\n| [Sony STR-AN1000](/gear/sony-str-an1000/) | Yes | Chromecast, AirPlay 2 |\n\n**Stereo gear is mixed.** The [Denon PMA-600NE](/gear/denon-pma-600ne/) amp has Bluetooth. The [Yamaha A-S501](/gear/yamaha-a-s501/) and [Fosi Audio V3](/gear/fosi-audio-v3/) do not list it.\n\n**It has Bluetooth but will not pair?** That is a fault, not a missing feature. On a Yamaha, stand the rear antennas upright. On an Onkyo, clear the old pairing list. The steps are in our [Yamaha receiver](/yamaha-receiver-not-working/), [Onkyo receiver](/onkyo-receiver-not-working/) and [Denon receiver](/denon-receiver-not-working/) fix guides."
+    },
+    {
+      "heading": "Which input should you use for a Bluetooth adapter?",
+      "body": "| Input on the receiver | Use it? | Why |\n|---|---|---|\n| **AUX, CD, TAPE IN, TUNER, DVD** | **Yes** | All take a line-level signal. The label does not matter |\n| **Optical or coaxial digital** | **Yes**, if the adapter has that output | The receiver does the digital conversion |\n| **PHONO** | **No** | It adds a lot of gain and a bass boost meant for records |\n| **TAPE OUT / REC OUT** | **No** | These are outputs |\n| **MAIN IN / PRE IN** | **No** | They can bypass the volume control, so it plays at full power |\n| **6-CH or MULTI-CH IN** | Front pair only | It works, but bass settings may be skipped |\n\n**Only a PHONO input free?** Move your CD player or tuner over to a small RCA switch and share one line input. Do not use PHONO as a spare.\n\n**Only a 3.5 mm jack on the front?** Use a 3.5 mm to RCA cable. A front AUX jack is a line input like the rest.\n\n**A receiver with a tape loop** has one more trick. Plug the adapter into TAPE IN and press **TAPE MONITOR** to hear it."
+    },
+    {
+      "heading": "Analog or optical: which sounds better?",
+      "body": "Use whichever input you have free. The difference is where the digital signal is turned into sound.\n\n- **Analog (RCA)** uses the converter inside the adapter. It works on everything, including a receiver from the 1970s.\n- **Optical** uses the converter inside your receiver. That can help if the adapter is very cheap, and it avoids hum from a ground loop because no electrical wire links the two.\n\nBluetooth itself sets the ceiling. It compresses music with a **codec**, and your phone and the adapter must both support the same one. If they do not, they fall back to **SBC**, which every Bluetooth audio device has.\n\n| Device | Bluetooth codecs | Outputs |\n|---|---|---|\n| **Audioengine B1** | SBC, AAC, aptX, aptX HD, aptX Adaptive | RCA and optical |\n| **WiiM Mini** | SBC, AAC | 3.5 mm and optical |\n\niPhones use **AAC**, so paying extra for aptX brings nothing on an iPhone. Many Android phones support aptX, but check yours."
+    },
+    {
+      "heading": "Is a Wi-Fi streamer better than Bluetooth?",
+      "body": "For music at home, often yes. A streamer plugs into the same AUX input, but the music comes over your Wi-Fi.\n\n| | Bluetooth adapter | Wi-Fi streamer |\n|---|---|---|\n| Range | One or two rooms | Anywhere your Wi-Fi reaches |\n| Phone calls and alerts | Can interrupt the music | Do not interrupt it |\n| Quality | Compressed by Bluetooth | Can be lossless |\n| Works without Wi-Fi | **Yes** | No |\n| Guests can use it | **Yes**, in seconds | They must join your network |\n| Setup | None | App and account |\n\n**WiiM Mini** does both. It takes AirPlay 2, Spotify Connect and TIDAL Connect over Wi-Fi, and it also accepts plain Bluetooth. To pair it, hold **Volume +** and **Volume -** together for **2 seconds**. In its app, set the output to **AUX Out** or **Optical Out** to match your cable, because it plays through one output at a time.\n\n**In a Sonos home,** a Sonos Port does the same job and joins your other rooms. See [how to set up a Sonos Port](/how-to-set-up-sonos-port/). We do not score adapters or streamers, so we give no price or rating for them here."
+    },
+    {
+      "heading": "Will there be a sound delay with TV or video?",
+      "body": "Yes, a small one. Audioengine lists about **80 milliseconds** for the B1, and other adapters can be slower.\n\n- **Music:** you will never notice.\n- **Video on the same phone or tablet:** most apps delay the picture to match.\n- **TV sound over Bluetooth:** lips can look out of step.\n\nFor a TV, skip Bluetooth and use a cable. HDMI ARC or optical has far less delay and can carry surround sound, which plain Bluetooth stereo cannot. [How to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/) explains the ports, and they are the same ones a receiver uses.\n\nIf you have to use it with a TV, look for an **audio delay** or **lip sync** setting. It can only delay the sound further, so what you need is a TV setting that delays the picture, and few have one."
+    },
+    {
+      "heading": "How do you send sound from a receiver to Bluetooth headphones?",
+      "body": "This is the opposite job, and it needs a Bluetooth **transmitter**. The adapter in the steps above is a Bluetooth **receiver**, and most of them work one way only.\n\n**Built in on some models:**\n\n- **Denon AVR-X1800H:** turn on **Transmitter** under **General** in the menu.\n- **Onkyo TX-RZ70:** set **Bluetooth Transmitter** to **On(Tx)** for headphones only, or **On(Main + Tx)** for headphones and speakers together.\n\n**Not built in?** Connect a Bluetooth transmitter to an output that always carries sound, such as **TAPE OUT**, or to the headphone jack. The headphone jack usually silences the speakers.\n\nTwo limits to know. Denon says its receiver cannot correct the sound delay on Bluetooth headphones. And passive speakers never become wireless this way. For that, see [how to connect a Bluetooth speaker to a TV](/how-to-connect-bluetooth-speaker-to-tv/)."
+    },
+    {
+      "heading": "Why is my Bluetooth adapter not working with my receiver?",
+      "body": "| What you notice | Cause | Fix |\n|---|---|---|\n| Paired, but silent | Wrong input selected | Turn the selector to the input you used |\n| Paired, but silent on a streamer | Wrong output chosen in the app | Pick AUX or optical to match your cable |\n| Loud, boomy, distorted | Plugged into **PHONO** | Move it to AUX or CD |\n| Very quiet | Phone volume is low | Raise the phone first |\n| Your phone cannot see it | Paired with another phone | Disconnect that phone, or hold the pair button until it flashes |\n| Dropouts | Distance, walls or a router close by | Move the adapter out from behind the receiver |\n| Hum when plugged in | Ground loop from the USB power | Try another USB plug, or use optical |\n\n**Position matters most for range.** A metal receiver blocks the signal. Audioengine quotes up to **100 feet (30 m)** for the B1 as typical, but that shrinks with every wall. Put the adapter on top of the shelf, not behind the rack.\n\nStill silent on every input? The receiver may be the problem: try [surround sound speakers not working](/surround-sound-speakers-not-working/)."
+    },
+    {
+      "heading": "Should you add Bluetooth or buy a new receiver?",
+      "body": "**Add an adapter** if the receiver sounds good and Bluetooth is all you miss. A stereo amp does not wear out just because it lacks a radio chip.\n\n**Replace it** if you also want HDMI switching, 4K video, Dolby Atmos or room correction. No adapter adds those.\n\n| If you want | Look at | Price band |\n|---|---|---|\n| Bluetooth and basic 5.1 | [Sony STR-DH590](/gear/sony-str-dh590/) (66) | $250-$350 |\n| Bluetooth, Wi-Fi and Atmos | [Denon AVR-S770H](/gear/denon-avr-s770h/) (80) | $550-$700 |\n| The same with better room correction | [Denon AVR-X1800H](/gear/denon-avr-x1800h/) (84) | $700-$900 |\n| A stereo amp with Bluetooth | [Denon PMA-600NE](/gear/denon-pma-600ne/) (77) | $450-$600 |\n\nNot sure which type fits? Read [stereo receiver vs AV receiver](/stereo-receiver-vs-av-receiver/), then see our [best home theater receiver](/best-home-theater-receiver/) picks."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using the PHONO input",
+      "body": "It is made for a turntable's tiny signal. An adapter will sound loud, boomy and distorted there."
+    },
+    {
+      "title": "Buying a transmitter by mistake",
+      "body": "A receiver adapter takes music in from your phone. A transmitter sends sound out to headphones. Check which one the listing describes."
+    },
+    {
+      "title": "Hiding the adapter behind the receiver",
+      "body": "The metal case blocks Bluetooth. Put it on top or to the side."
+    },
+    {
+      "title": "Using MAIN IN or PRE IN",
+      "body": "These inputs can skip the volume control and send full power to your speakers."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you add Bluetooth to an old receiver?",
+      "a": "Yes. Any receiver with a line input, such as AUX, CD, TUNER or TAPE IN, can take a Bluetooth adapter through an RCA cable. Age does not matter. Only the PHONO input is unsuitable."
+    },
+    {
+      "q": "What do I need to connect Bluetooth to my receiver?",
+      "a": "A Bluetooth audio receiver, an RCA cable and a USB power plug. If the adapter has a 3.5 mm output, you need a 3.5 mm to RCA cable. An optical cable works too if both ends have the port."
+    },
+    {
+      "q": "Do Bluetooth adapters lose sound quality?",
+      "a": "A little. Bluetooth compresses the music, and the codec your phone and adapter share sets the quality. For lossless sound, use a Wi-Fi streamer or a cable."
+    },
+    {
+      "q": "Can I connect two phones to one Bluetooth adapter?",
+      "a": "Usually one at a time. The Audioengine B1 connects to one device but remembers up to six, so switching means disconnecting the first phone."
+    },
+    {
+      "q": "Can I connect my TV to an old receiver with Bluetooth?",
+      "a": "You can if the TV sends Bluetooth audio, but expect some delay. An optical or analog cable from the TV to the receiver is better for lip sync."
+    },
+    {
+      "q": "Does a Bluetooth receiver make my speakers wireless?",
+      "a": "No. It makes the link from your phone to the receiver wireless. Your speakers still use speaker wire."
+    }
+  ],
+  "related": [
+    "best-home-theater-receiver",
+    "stereo-receiver-vs-av-receiver",
+    "yamaha-receiver-comparison-chart",
+    "how-to-set-up-sonos-port",
+    "how-to-connect-bluetooth-speaker-to-tv",
+    "what-is-an-av-receiver"
+  ],
+  "bottomLine": "Plug a Bluetooth adapter into **AUX, CD or TAPE IN**, never **PHONO**, select that input and pair your phone. Check for built-in Bluetooth first, because all **15** AV receivers we track have it. Pick a **Wi-Fi streamer** if you want longer range and lossless music. If you also need HDMI and surround sound, an adapter will not do it, so see our [best home theater receiver](/best-home-theater-receiver/) guide.",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "updates": [
+    {
+      "date": "2026-12-29",
+      "note": "Published. Adapter facts from Audioengine's B1 product and setup page and the WiiM Mini user manual (version 1.10.1), read 29 Dec 2026. Receiver Bluetooth support is from our product data; transmitter settings are from Denon's and Onkyo's manuals. Adapters and streamers are not scored and carry no prices."
+    }
+  ]
+}

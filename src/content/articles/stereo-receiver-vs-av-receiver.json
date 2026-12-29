@@ -39,7 +39,7 @@
     },
     {
       "heading": "Is an AV receiver good for music?",
-      "body": "Yes for most listeners. Every AV receiver plays two-channel music through the front pair, and most in our data stream too: the Denon AVR-S770H and AVR-X1800H list HEOS, AirPlay 2 and Bluetooth. Room correction (Audyssey MultEQ on the S770H, MultEQ XT on the X1800H) also corrects bass problems a stereo amp leaves alone.\n\nWhere a stereo amp still wins for music: simpler controls, no TV menus, and a **phono input** for a turntable on both the Yamaha A-S501 and Denon PMA-600NE. Some AV receivers have a phono input and some do not, so check the spec sheet if you play records. If you want both, an AV receiver for the main room and a stereo amp for a second system is a common split. Want streaming on a receiver you already own? A Sonos Port adds it on one input: see [how to set up a Sonos Port](/how-to-set-up-sonos-port/)."
+      "body": "Yes for most listeners. Every AV receiver plays two-channel music through the front pair, and most in our data stream too: the Denon AVR-S770H and AVR-X1800H list HEOS, AirPlay 2 and Bluetooth. Room correction (Audyssey MultEQ on the S770H, MultEQ XT on the X1800H) also corrects bass problems a stereo amp leaves alone.\n\nWhere a stereo amp still wins for music: simpler controls, no TV menus, and a **phono input** for a turntable on both the Yamaha A-S501 and Denon PMA-600NE. Some AV receivers have a phono input and some do not, so check the spec sheet if you play records. If you want both, an AV receiver for the main room and a stereo amp for a second system is a common split. Want streaming on a receiver you already own? A Sonos Port adds it on one input: see [how to set up a Sonos Port](/how-to-set-up-sonos-port/).\n\nOnly need your phone to play through it? [How to add Bluetooth to a receiver](/how-to-add-bluetooth-to-a-receiver/) takes one cable and a small adapter."
     },
     {
       "heading": "Stereo amp or AV receiver: how much power do you need?",
@@ -104,7 +104,8 @@
     "how-much-does-a-receiver-cost",
     "receiver-power-speaker-impedance-chart",
     "how-to-set-up-a-denon-receiver",
-    "soundbar-vs-home-theater"
+    "soundbar-vs-home-theater",
+    "how-to-add-bluetooth-to-a-receiver"
   ],
   "bottomLine": "A **stereo receiver** powers two speakers for music; an **AV receiver** powers 5-9+ channels, switches HDMI and decodes Dolby Atmos and DTS:X. For any TV or projector system, buy an AV receiver: in our data a good 7.2 Atmos model is $550-$900 and it plays stereo music too. Choose a stereo amp only for a two-speaker music system. See our ranked [best home theater receiver](/best-home-theater-receiver/) picks.",
   "published": "2026-12-13",

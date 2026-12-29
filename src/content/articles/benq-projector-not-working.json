@@ -1,0 +1,122 @@
+{
+  "slug": "benq-projector-not-working",
+  "kind": "guide",
+  "title": "BenQ Projector Not Working? 9 Fixes and Every Light Code",
+  "metaDescription": "9 fixes for a BenQ projector not working: wait 90 seconds before a restart, press Source for No Signal, and let a red TEMP light cool for 45 minutes.",
+  "h1": "BenQ Projector Not Working? How to Fix It",
+  "keyword": "benq projector not working",
+  "keywords": [
+    "benq projector not working",
+    "benq projector no signal",
+    "benq projector red light",
+    "benq projector won't turn on",
+    "benq projector temp light",
+    "benq projector lamp light",
+    "benq projector keeps shutting off",
+    "how to reset benq projector",
+    "benq th575 not turning on",
+    "benq projector"
+  ],
+  "hub": "guides",
+  "intro": "**A BenQ projector that is not working tells you why with three lights: POWER, TEMP and LIGHT.** A solid orange POWER light alone is normal standby. A red **TEMP** light with green POWER means it is too hot, and a red **LIGHT** on its own means the lamp or light source has failed. If the lights look normal but the screen says **No Signal**, press **Source** and pick your input.\n\nBelow are 9 fixes in order, the full light code table, and separate checks for no picture, shutdowns and the remote. The steps come from BenQ's manual for the [TH575](/gear/benq-th575/) lamp projector. We checked the codes against the manual for the TH690ST, an LED model, and the shared codes match. Other BenQ models can differ.",
+  "quickAnswer": "**Try these in order:** (1) check the wall outlet and the power cord at both ends; (2) if you just turned it off, wait **90 seconds** for it to cool; (3) read the three lights; (4) press **Source** and choose the right HDMI input; (5) reseat the HDMI cable and turn the player on; (6) check that the lens cover is open; (7) clear the vents and let a hot unit cool for **45 minutes**; (8) turn on **High Altitude Mode** above **1,500 m** (about 4,900 ft); (9) use **System > Factory Default**.",
+  "sections": [
+    {
+      "heading": "How do you fix a BenQ projector that is not working? 9 fixes in order",
+      "body": "1. **Check the power.** Seat the cord firmly in the projector and the wall. If the outlet has a switch, turn it on.\n2. **Wait out the cooling.** After shutdown, the fan runs for about **90 seconds**. The projector ignores every button during that time, so it can look dead.\n3. **Read the lights,** using the table below.\n4. **Press Source.** Pick the HDMI input your device is on.\n5. **Reseat the cable** and make sure the player is on.\n6. **Open the lens cover.** BenQ lists it under both no picture and blurred picture.\n7. **Let it cool.** Switch it off, clear the vents and wait **45 minutes** if TEMP and LIGHT are both on.\n8. **Set High Altitude Mode** if you live between 1,500 and 3,000 m.\n9. **Factory Default,** in the Advanced Menu under **System**.\n\nConnecting a computer? The Windows and Mac steps are in [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/)."
+    },
+    {
+      "heading": "What do the lights on a BenQ projector mean?",
+      "body": "From the TH575 manual. The TH690ST lists the same meanings for the codes marked with a star.\n\n| POWER | TEMP | LIGHT | Meaning |\n|---|---|---|---|\n| Orange | Off | Off | Standby * |\n| Green, flashing | Off | Off | Starting up * |\n| Green | Off | Off | Normal * |\n| Orange, flashing | Off | Off | Cooling down * |\n| Green | Red | Off | Too hot * |\n| Red | Red | Off | Fan 1 fault * |\n| Red | Red, flashing | Off | Fan 2 fault * |\n| Red | Green | Off | Fan 3 fault * |\n| Green | Off | Orange | Lamp or light source worn out * |\n| Off | Off | Red | Light source fault while running * |\n| Off | Off | Orange, flashing | Lamp did not light |\n| Green | Off | Red | Color wheel did not start |\n| Red, flashing | Off | Off | Internal shutdown fault |\n| All red, flashing | | | Firmware download * |\n\n**What you can fix:** heat, and a worn-out lamp. **What needs service:** a fan fault, a color wheel fault, or a red LIGHT that comes back after the projector has cooled."
+    },
+    {
+      "heading": "Why does my BenQ projector say No Signal?",
+      "body": "The projector is working. It just cannot find a picture.\n\n1. **Press Source** and choose the right input. HDMI-1 and HDMI-2 are easy to mix up.\n2. **Turn the player on first,** then the projector.\n3. **Reseat the HDMI cable** at both ends, or try another one.\n4. **Turn on Auto Source Search** so the projector hunts for inputs by itself.\n5. **Turn off anything in the middle.** Skip the splitter or receiver and plug straight in.\n\n**Out of Range is a different message.** It means the device is sending a resolution or refresh rate the projector cannot show. Set the device to **1080p at 60 Hz** and work up from there.\n\n**Old player, strange picture?** The TH690ST has an **HDMI EDID** setting. Changing it from **Enhanced** to **Standard** limits the input to 1080p at 60 Hz, which BenQ says may fix display trouble with some older players.\n\nWith no signal for **3 minutes**, the projector goes into a power-saving mode. That is normal. A socket that fails with every cable is covered in [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "Why won't my BenQ projector turn on?",
+      "body": "| What you see | Cause | Fix |\n|---|---|---|\n| No lights | No power | Try another outlet and cord |\n| Orange, flashing | Still cooling | Wait about 90 seconds |\n| Solid orange, ignores the remote | Remote batteries or range | Press **POWER** on the projector itself |\n| Solid orange, ignores its own keys | **Panel Key Lock** | POWER still works. To unlock a TH690ST, hold the **right key** for 3 seconds |\n| Asks for a password | **Power On Lock** | Enter the code, or use the recall steps |\n| Starts, then LIGHT flashes orange | Lamp did not light | Let it cool fully and try once more |\n\n**Pulled the plug right after a film?** BenQ allows that on the TH575, but says to wait about **10 minutes** before you start it again. The fan may run for a few minutes first. Press power again when it stops.\n\n**Forgot the password?** On the TH575, hold **AUTO** for **3 seconds** at the password screen. The projector shows a code. Give it to BenQ service, who will ask for proof of purchase.\n\n**Want faster restarts?** **Quick Cooling** cuts the wait from 90 seconds to about **15**."
+    },
+    {
+      "heading": "Why does my BenQ projector keep shutting off?",
+      "body": "**Heat is the first suspect.** Check that nothing blocks the vents. If the **TEMP** and **LIGHT** lights are both on, BenQ says the lamp got too hot. Turn the projector off for **45 minutes**. If the lights come back, contact your dealer.\n\n**Altitude is the second.** Thin air cools less. BenQ says a projector between **1,500 m and 3,000 m** (about 4,900 to 9,800 ft) may shut itself down until you turn on **High Altitude Mode**, which speeds up the fan. Do not use it lower down, because BenQ says it over-cools the projector there.\n\n**A timer is the third.** Look at **Auto Power Off** and **Power Off Timer** under **Power On/Off Settings**. Auto Power Off switches the projector off when it sees no signal for a set time, such as during a long pause.\n\nBenQ rates the TH575 for rooms up to **40 C (104 F)** at sea level. A shelf with a closed back can be hotter than the room. Ceiling mounts need clear space too: see [projector ceiling mount height](/projector-ceiling-mount-height/)."
+    },
+    {
+      "heading": "Is it the lamp? How to tell on a BenQ",
+      "body": "Only lamp models such as the TH575 have a lamp to change. BenQ's LED and laser models do not. BenQ says the LEDs in the TH690ST last about **20,000 to 30,000 hours** and are not something owners can replace.\n\n**Signs of a worn lamp:** the picture is dim in every mode, LIGHT is orange, or a **Replace lamp** message shows. To see the hours, open the **Information** menu and read **Light Usage Time**.\n\nBenQ does not count every hour the same. Its lamp formula weighs them by mode:\n\n| Light mode | Counts as |\n|---|---|\n| **Normal** | **3x** each hour |\n| **ECO** | **1.5x** |\n| **SmartEco** | **1.5x** |\n| **LampSave** | **1x** |\n\nSo 1,000 hours in Normal uses up as much lamp as 3,000 hours in LampSave.\n\n**After a new lamp,** the light timer has to be reset under **Light Settings**. BenQ marks this as a job for service staff, and warns that resetting it without a new lamp can cause damage. Let the projector cool completely before anyone opens it."
+    },
+    {
+      "heading": "Why is my BenQ picture blurry, dim or the wrong color?",
+      "body": "- **Blurry:** turn the focus ring, then square the projector to the screen. Heavy keystone correction also softens the image.\n- **Blurry at one edge:** the projector is tilted or off center. Move it before you use keystone. The [projector throw distance chart](/projector-throw-distance-chart/) helps you find the right spot.\n- **Dim:** check the **Light Mode**. ECO and LampSave cut brightness. Then check the lamp hours.\n- **Washed-out or crushed blacks:** change **HDMI Format** from **Auto** to **RGB Limited** for a player, or **RGB Full** for a PC.\n- **Upside down or mirrored:** fix **Projector Installation**. The choices are front table, rear table, rear ceiling and front ceiling.\n\nFor picture modes by content, use our [best projector settings](/best-projector-settings/) page."
+    },
+    {
+      "heading": "How do you reset a BenQ projector?",
+      "body": "On the TH575, open the **Advanced Menu**. There are small resets and one big one:\n\n| Reset | Where | What it clears |\n|---|---|---|\n| **Reset Display** | Display | HDMI format and display settings |\n| **Reset Settings** | Settings | Only that menu |\n| **Reset System** | System | Only that menu |\n| **Factory Default** | System | Nearly everything |\n\n**Factory Default keeps some things on purpose:** keystone, projector position, light hours, High Altitude Mode and security settings. It will not remove a password.\n\nAndroid TV models with a BenQ Launcher, such as the TK810, have **Reset All Settings** under **Settings > About** instead.\n\nTry the small reset for the menu you changed before you use the big one."
+    },
+    {
+      "heading": "When should you repair or replace a BenQ projector?",
+      "body": "Contact BenQ for any **fan** code, a **color wheel** code, or a heat warning that returns after 45 minutes of cooling. BenQ's US support line is **866-600-2367**.\n\n**Warranty:** BenQ's US terms are **3 years** on the projector, but only **1 year or 2,000 hours** on the lamp that came with it. The details are in [is BenQ a good projector brand](/is-benq-good/).\n\nIf the repair costs too much, these are the BenQ models we score:\n\n| Projector | Our score | Price band |\n|---|---|---|\n| [BenQ TH575](/gear/benq-th575/) | **75** | $550-$700 |\n| [BenQ TK710](/gear/benq-tk710/) | **82** | $1,700-$1,900 |\n| [BenQ HT4550i](/gear/benq-ht4550i/) | **84** | $2,500-$3,500 |\n\nCompare them with other brands in our [best projector for home theater](/best-projector-for-home-theater/) guide, or see [Epson projector not working](/epson-projector-not-working/) if you own both."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Pressing power over and over while it cools",
+      "body": "The projector ignores all buttons for about 90 seconds after shutdown. Wait for a solid orange light."
+    },
+    {
+      "title": "Using High Altitude Mode at sea level",
+      "body": "BenQ says not to use it below 1,500 m, because the projector is over-cooled."
+    },
+    {
+      "title": "Resetting the lamp timer without a new lamp",
+      "body": "It hides the warning and BenQ says it can cause damage."
+    },
+    {
+      "title": "Opening a hot projector",
+      "body": "Let it cool completely before you touch the lamp or clean the lens."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my BenQ projector showing a red light?",
+      "a": "Look at which one. Red TEMP with green POWER means it is too hot. Red TEMP with red POWER is a fan fault. Red LIGHT alone is a lamp or light source fault. Let it cool for 45 minutes, and call BenQ if the light returns."
+    },
+    {
+      "q": "Why does my BenQ projector say No Signal?",
+      "a": "It cannot find a picture on the chosen input. Press Source, pick the right HDMI port, check that the player is on and reseat the cable. Plug straight in to rule out a splitter or receiver."
+    },
+    {
+      "q": "Why won't my BenQ projector turn back on?",
+      "a": "It is probably cooling. The fan runs for about 90 seconds after shutdown and the projector ignores buttons until it ends. If you pulled the plug, wait about 10 minutes."
+    },
+    {
+      "q": "How do I reset my BenQ projector?",
+      "a": "On the TH575, open the Advanced Menu and choose System, then Factory Default. It keeps your keystone, light hours, High Altitude Mode and security settings."
+    },
+    {
+      "q": "How long does a BenQ projector lamp last?",
+      "a": "It depends on the light mode. BenQ counts an hour in Normal mode as three times an hour in LampSave, so brighter modes use the lamp faster. Read your hours under Information, Light Usage Time."
+    },
+    {
+      "q": "What does Out of Range mean on a BenQ projector?",
+      "a": "Your device is sending a resolution or refresh rate the projector does not support. Lower it to 1080p at 60 Hz."
+    }
+  ],
+  "related": [
+    "best-projector-for-home-theater",
+    "is-benq-good",
+    "epson-projector-not-working",
+    "how-to-connect-projector-to-laptop",
+    "best-projector-settings",
+    "projector-ceiling-mount-height"
+  ],
+  "bottomLine": "Read the lights first. **Solid orange is standby, flashing orange is cooling, red TEMP is heat or a fan, and red LIGHT is the lamp or light source.** For **No Signal**, press Source and reseat the cable. Give a hot projector **45 minutes**, and a normal restart **90 seconds**. Call BenQ for fan and color wheel codes. If it is time for a new one, start with our [best projector for home theater](/best-projector-for-home-theater/) guide.",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "updates": [
+    {
+      "date": "2026-12-29",
+      "note": "Published. Steps and light codes from BenQ's user manuals for the TH575 (V1.01), TH690ST (V1.05) and TK810 (V1.01), read 29 Dec 2026. Warranty terms are from our BenQ brand page."
+    }
+  ]
+}
