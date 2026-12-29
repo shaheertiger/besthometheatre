@@ -69,7 +69,7 @@
     },
     {
       "heading": "Where does Onkyo fall short?",
-      "body": "- **Basic room correction below the RZ50.** AccuEQ sets speaker distances, levels and crossovers, but our room-correction sub-scores are 68 (NR5100) and 72 (NR6100), against 72 for the Denon AVR-S770H and 82 for the AVR-X1800H. In a room with boomy bass, that matters more than any watts gap.\n- **Two subwoofer outputs.** Every Onkyo we score has two sub outputs. Denon's AVR-X3800H and X4800H have four independent ones, which helps smooth bass across several seats.\n- **Ease of use.** Onkyo averages 81.3 for streaming and ease of use, under the 84.0 category average and Denon's 86.0. Its control app and setup are less polished than Denon's.\n- **Mixed HDMI inputs on the NR6100.** Onkyo's spec list says inputs 1-3 support 8K/60 and 4K/120, but inputs 4-6 only 4K/60. Put consoles on the first three.\n- **Dirac takes effort.** Dirac Live shares our top room-correction sub-score (92), but a full calibration takes longer than a one-button Audyssey or YPAO run.\n- **Fewer models we can score.** We track three Onkyo receivers against five Denons. The RZ30, RZ70 and NR7100 are still unscored."
+      "body": "- **Basic room correction below the RZ50.** AccuEQ sets speaker distances, levels and crossovers, but our room-correction sub-scores are 68 (NR5100) and 72 (NR6100), against 72 for the Denon AVR-S770H and 82 for the AVR-X1800H. In a room with boomy bass, that matters more than any watts gap.\n- **Two subwoofer outputs.** Every Onkyo we score has two sub outputs. Denon's AVR-X3800H and X4800H have four independent ones, which helps smooth bass across several seats.\n- **Ease of use.** Onkyo averages 81.3 for streaming and ease of use, under the 84.0 category average and Denon's 86.0. Its control app and setup are less polished than Denon's.\n- **Mixed HDMI inputs on the NR6100.** Onkyo's spec list says inputs 1-3 support 8K/60 and 4K/120, but inputs 4-6 only 4K/60. Put consoles on the first three.\n- **Dirac takes effort.** Dirac Live shares our top room-correction sub-score (92), but a full calibration takes longer than a one-button Audyssey or YPAO run.\n- **Fewer models we can score.** We track three Onkyo receivers against five Denons. The RZ30, RZ70 and NR7100 are still unscored.\n\nOwn one that shows a speaker wire message or will not stay on? The fixes and the reset are in [Onkyo receiver not working](/onkyo-receiver-not-working/)."
     },
     {
       "heading": "Is Onkyo better than Denon or Yamaha?",
@@ -146,7 +146,8 @@
     "is-yamaha-good",
     "best-budget-home-theater-receiver",
     "how-much-does-a-receiver-cost",
-    "receiver-power-speaker-impedance-chart"
+    "receiver-power-speaker-impedance-chart",
+    "onkyo-receiver-not-working"
   ],
   "bottomLine": "Onkyo is a good brand: a 1946 audio maker, now in the same group as Klipsch, with honest power ratings, at least seven channels on every model and a 2- to 3-year US warranty. As a receiver brand it is average, with an **81.0 average** against 81.2 for the category, because the cheaper NR models use basic AccuEQ. Buy the [TX-RZ50](/gear/onkyo-tx-rz50/) for 5.1.4 Atmos with Dirac Live, which is where Onkyo beats Denon and Yamaha. Under $900, compare the [TX-NR6100](/gear/onkyo-tx-nr6100/) and [TX-NR5100](/gear/onkyo-tx-nr5100/) with the Denons in our [best home theater receiver](/best-home-theater-receiver/) guide first.",
   "published": "2026-12-16",

@@ -1,0 +1,122 @@
+{
+  "slug": "onkyo-receiver-not-working",
+  "kind": "guide",
+  "title": "Onkyo Receiver Not Working? 9 Fixes, Speaker Wire and Reset",
+  "metaDescription": "9 fixes for an Onkyo receiver not working: hold ON/STANDBY 5 seconds to restart it, fix a CHECK SP WIRE short, then hold CBL plus ON/STANDBY to reset.",
+  "h1": "Onkyo Receiver Not Working? How to Fix It",
+  "keyword": "onkyo receiver not working",
+  "keywords": [
+    "onkyo receiver not working",
+    "onkyo receiver no sound",
+    "onkyo check sp wire",
+    "onkyo receiver won't turn on",
+    "onkyo receiver keeps shutting off",
+    "how to reset onkyo receiver",
+    "onkyo receiver no hdmi picture",
+    "onkyo receiver diagnostic mode",
+    "onkyo tx-nr6100 no sound",
+    "onkyo receiver"
+  ],
+  "hub": "guides",
+  "intro": "**When an Onkyo receiver is not working, restart it first: put it in standby, wait 5 seconds, then hold ON/STANDBY on the unit for at least 5 seconds.** Onkyo says that keeps all your settings. If the display shows **CHECK SP WIRE**, **CH SP WIRE** or **Diagnostic mode**, the receiver is looking for a speaker wire short, and no amount of restarting will clear it until the wire is fixed.\n\nBelow are 9 fixes in order, what the display messages mean, and separate checks for no sound, no picture and a dead subwoofer. The steps come from Onkyo's TX-RZ70 manual, which we read in full, and Onkyo's support pages for the [TX-NR6100](/gear/onkyo-tx-nr6100/). Button names differ a little between models, and the table in the reset section shows which.",
+  "quickAnswer": "**Try these in order:** (1) set the unit to standby, wait **5 seconds**, then hold **ON/STANDBY** for **5 seconds** to restart it; (2) unplug it, wait 5 seconds and plug it back in; (3) if the display mentions speaker wire, re-twist and reseat every speaker cable; (4) if it ran hot, let it cool with space around it; (5) match the input selector to the jack in use; (6) unplug headphones and clear **MUTING**; (7) reseat the HDMI cables; (8) turn off **Auto Standby** if it switches itself off; (9) reset it by holding **CBL** (or **CBL/SAT**) and pressing **ON/STANDBY** until **Clear** shows.",
+  "sections": [
+    {
+      "heading": "How do you fix an Onkyo receiver that is not working? 9 fixes in order",
+      "body": "Stop as soon as it works. Only step 9 erases your settings.\n\n1. **Restart it.** Set it to standby and wait 5 seconds or more. Then press and hold **ON/STANDBY** on the unit, not the remote, for at least **5 seconds**. Your settings are kept.\n2. **Unplug it.** Pull the power cord, wait at least **5 seconds** and plug it back in. Onkyo says static or outside interference can lock up the processor, and this clears it.\n3. **Check every speaker wire** if the display mentions one. Unplug the receiver first.\n4. **Let it cool.** An overheated Onkyo turns off again each time you switch it on. Give it more air and wait.\n5. **Match the input.** Pick the input selector for the jack your player is really plugged into.\n6. **Unplug headphones and clear mute.** A plug in **PHONES** silences the speakers. If **MUTING** is blinking, press mute on the remote.\n7. **Reseat the HDMI cables** at both ends, then turn the receiver and the other device off and on.\n8. **Turn off Auto Standby.** On the RZ70 it is under **Hardware > Power Management** in the Setup menu.\n9. **Reset it.** Write down your settings first.\n\nIf only the rear or center speakers are silent, go to [surround sound speakers not working](/surround-sound-speakers-not-working/) instead."
+    },
+    {
+      "heading": "What do CHECK SP WIRE, Diagnostic mode and NG mean on an Onkyo?",
+      "body": "All three come from the protection circuit. It shuts the receiver down, then tests whether the fault is in the wiring or in the unit.\n\n| Display | What Onkyo says it means | What to do |\n|---|---|---|\n| **CHECK SP WIRE** or **CH SP WIRE** | A speaker cable may be shorted | Set to standby, unplug, reconnect the speaker cables |\n| **Diagnostic mode** | The unit is testing itself and the speaker wiring | Wait for the result |\n| **Check speaker wire** after that test | A speaker cable may be shorted | Re-twist the strands so none stick out of the terminal |\n| **NG** | The unit may be faulty | Standby at once, pull the plug, contact a dealer |\n\n**How to find the short.** Unplug the receiver and take **every** speaker wire off the back. Plug in and switch on with nothing connected. If the message is gone, the fault is in a wire or a speaker. Add them back one at a time, unplugging before each change. The one that brings the message back is the bad one.\n\nIf the receiver still trips with no speakers attached, stop there. It needs service, not another restart. The right wire thickness helps too: our [speaker wire gauge chart](/speaker-wire-gauge-chart/) lists what fits which run."
+    },
+    {
+      "heading": "Why does my Onkyo receiver keep turning off?",
+      "body": "| What happens | Likely cause | Fix |\n|---|---|---|\n| Off after a quiet spell | **Auto Standby** | Turn it off in the Setup menu |\n| Off again within moments, every time | Heat protection | Clear the space around it, wait until it cools |\n| Off with a speaker message | Wire short | Fix the wire, as above |\n| Off when the TV goes off | **HDMI CEC** link | Turn CEC off on the receiver if you do not want it |\n\nVolume that **drops by itself** is also heat. Onkyo says the receiver can lower the volume automatically to protect its circuits after long use at a high temperature.\n\n**Smoke, a burning smell or a strange noise** is different. Onkyo's instruction is to pull the plug immediately and contact the dealer or Onkyo support.\n\nLow-impedance speakers make a receiver run hotter, because they draw more current. See what your model is rated for in our [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/)."
+    },
+    {
+      "heading": "Why is there no sound from my Onkyo receiver?",
+      "body": "| What you notice | Cause | Fix |\n|---|---|---|\n| Nothing from any speaker | Headphones, mute or the setup mic | Unplug headphones and the mic, clear **MUTING** |\n| TV apps are silent | ARC or eARC is not working | Turn on ARC or eARC on the TV, or run an optical cable |\n| A player or console is silent | Wrong input, or digital audio is off on the player | Match the input, check the player's audio output |\n| Only some discs or apps play | **PCM Fixed Mode** is on | Set it to **Off** under **Source > Audio Select** |\n| One speaker is silent | Wire, speaker setup or the listening mode | Check polarity and the wire, then try another mode |\n| Surround back speakers are silent | No surround speakers fitted | Onkyo says surround backs need surrounds too |\n| No Atmos or TrueHD | The player is mixing in secondary audio | Turn off **BD video supplementary sound** on the player |\n\n**TV sound takes the longest to track down.** The TV must support ARC, the cable must be in the TV's ARC port, and CEC is often needed at both ends. Our guide to [soundbar no sound through ARC or eARC](/soundbar-no-sound-hdmi-arc-earc/) covers the TV side by brand, and the steps are the same for a receiver.\n\n**A missing first second of sound** over HDMI is normal. The receiver needs a moment to identify the format."
+    },
+    {
+      "heading": "Why is there no picture through my Onkyo receiver?",
+      "body": "1. **Check the TV's input,** then the receiver's input selector.\n2. **Reseat both HDMI cables.** Onkyo warns against winding the cable, because a twisted plug may not seat well.\n3. **Look for Resolution Error** on the receiver's display. It means the TV cannot show what the player is sending. Lower the player's resolution.\n4. **Pick the right output.** Models with **HDMI OUT SUB** need it selected under **HDMI Out**, or with the MAIN/SUB button.\n5. **Turn off Deep Color** if the picture still fails. On the RZ70, hold **STM** and press **ON/STANDBY** until **Deep Color:Off** shows.\n6. **Turn on HDMI Standby Through** if you want the picture to pass while the receiver is off.\n7. **Bypass the receiver.** Plug the player straight into the TV. If that works, the player and the TV are fine.\n\n**Sound and picture out of step?** Open **Quick Menu > HDMI > A/V Sync** and adjust it there.\n\nIf one HDMI socket is dead with every cable and every device, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "Why is my subwoofer not working with my Onkyo?",
+      "body": "On an Onkyo, the front speaker setting is the usual reason. If the fronts are set to **Full Band**, bass from two-channel music and TV goes to them, not to the sub. You have two fixes:\n\n- **Change the front crossover** from **Full Band** to a frequency, under **Speaker > Crossover**. Bass below that point then goes to the sub.\n- **Turn on Double Bass.** The fronts and the sub both play the low end. Onkyo warns this can sound too heavy.\n\nSome tracks have no **[LFE](/glossary/lfe/)** channel, so a quiet sub on one film is not proof of a fault. Check the sub's own power, volume and cable next. The full list, including hum, is in [subwoofer not working](/subwoofer-not-working/)."
+    },
+    {
+      "heading": "How do you reset an Onkyo receiver to factory settings?",
+      "body": "| Level | How to do it | What you lose |\n|---|---|---|\n| **Restart** | Standby, wait 5 seconds, hold **ON/STANDBY** for 5 seconds | Nothing |\n| **Full reset, TX-RZ70** | Unit on. Hold **CBL** and press **ON/STANDBY** | Every setting |\n| **Full reset, TX-NR6100** | Unit on. Hold **CBL/SAT** and press **ON/STANDBY** | Every setting |\n| **Remote only, TX-RZ70** | Hold **MODE** and press **CLEAR** for at least 3 seconds | Remote settings |\n\nThe display shows **Clear** and the receiver goes to standby. **Do not pull the plug until Clear disappears.**\n\nTwo things catch people out. The reset does not work during **Initial Setup**, so exit that first. And some Onkyo stereo models use a different button: the TX-8390 manual says **ZONE 2** instead of CBL. Check your own manual if nothing happens.\n\nAfterward you need to redo the speaker layout and room calibration. The [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/) shows which terminals each layout uses."
+    },
+    {
+      "heading": "Why won't Bluetooth, Wi-Fi or the remote work on my Onkyo?",
+      "body": "**Bluetooth will not pair.** Clear both ends. On the receiver, go to **Hardware > Bluetooth > Bluetooth Receiver > Pairing Information** and press ENTER on **Clear**. Delete the Onkyo from your phone too, then pair again. Your phone has to support the A2DP profile, which nearly all do.\n\n**Bluetooth headphones will not connect.** Set **Bluetooth Transmitter** to **On(Tx)** or **On(Main + Tx)**.\n\n**Bluetooth connects but is silent.** Raise the volume on the phone as well as the receiver.\n\n**Wi-Fi or streaming fails.** A blinking **NET** light means the receiver is not on your home network. Unplug the receiver and the router, then plug them back in. Network services can take about a minute to start.\n\n**The remote does nothing.** Fit new batteries, and do not mix old and new. Keep direct sunlight off the front sensor. A colored glass cabinet door can block the signal too.\n\n**The display is dark.** Press **DIMMER** before you assume the unit is dead."
+    },
+    {
+      "heading": "When should you repair or replace an Onkyo receiver?",
+      "body": "Stop troubleshooting when you see **NG**, when it trips with no speakers connected, or when a good wall outlet brings no light at all.\n\n**Check the warranty first.** Onkyo's US page lists **2 years** on receivers such as the TX-NR5100 and TX-NR6100 and **3 years** on the RZ Series, for the first buyer from an authorized dealer. Our page on [is Onkyo a good brand](/is-onkyo-good/) has the full terms and exclusions.\n\nOut of warranty, set the repair quote against a new one:\n\n| Receiver | Our score | Price band |\n|---|---|---|\n| [Onkyo TX-NR5100](/gear/onkyo-tx-nr5100/) | **76** | $500-$650 |\n| [Onkyo TX-NR6100](/gear/onkyo-tx-nr6100/) | **81** | $700-$900 |\n| [Denon AVR-X1800H](/gear/denon-avr-x1800h/) | **84** | $700-$900 |\n| [Onkyo TX-RZ50](/gear/onkyo-tx-rz50/) | **86** | $1,200-$1,500 |\n\nEvery brand is ranked in our [best home theater receiver](/best-home-theater-receiver/) guide. Replacing it on a budget? Our [Onkyo TX-NR5100 review](/gear/onkyo-tx-nr5100/) explains what the cheapest one gives up."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Holding the button on the remote",
+      "body": "The restart and the reset both use buttons on the receiver itself. The remote will not do it."
+    },
+    {
+      "title": "Resetting to clear a speaker wire message",
+      "body": "The message comes from a short, not a setting. A reset wipes your calibration and the message comes straight back."
+    },
+    {
+      "title": "Pulling the plug while Clear is showing",
+      "body": "Onkyo says to leave the power cord in until Clear disappears from the display."
+    },
+    {
+      "title": "Leaving the setup microphone plugged in",
+      "body": "Onkyo lists it as one of the first things to check when there is no sound."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does my Onkyo receiver say CHECK SP WIRE?",
+      "a": "The protection circuit has found a possible short in a speaker cable. Unplug the receiver, re-twist the bare strands so none touch the next terminal or the back panel, and reconnect. If the message returns with no speakers attached, the receiver needs service."
+    },
+    {
+      "q": "How do I reset my Onkyo receiver?",
+      "a": "With the unit on, hold CBL (CBL/SAT on the TX-NR6100) and press ON/STANDBY. Clear shows on the display and it goes to standby. This erases every setting, so try the restart first: standby, wait 5 seconds, then hold ON/STANDBY for 5 seconds."
+    },
+    {
+      "q": "Why does my Onkyo receiver have no sound?",
+      "a": "Check for headphones in the PHONES jack, a blinking MUTING message, a setup mic left plugged in and the wrong input. If only TV apps are silent, turn on ARC or eARC on the TV or connect an optical cable."
+    },
+    {
+      "q": "Why does my Onkyo receiver keep shutting off?",
+      "a": "Usually Auto Standby, heat or a speaker wire short. If it goes off again every time you switch it on, let it cool with clear space around it. If a speaker message shows, fix the wire."
+    },
+    {
+      "q": "What does Diagnostic mode mean on an Onkyo?",
+      "a": "The protection circuit tripped and the receiver is testing itself and the speaker wiring. If it then returns to normal, a cable may be shorted. If it stops on NG, unplug it and contact a dealer."
+    },
+    {
+      "q": "Will resetting an Onkyo receiver delete my settings?",
+      "a": "Yes, a reset with the CBL button returns everything to factory settings, including speaker setup. The 5-second ON/STANDBY restart keeps them."
+    }
+  ],
+  "related": [
+    "best-home-theater-receiver",
+    "is-onkyo-good",
+    "denon-receiver-not-working",
+    "yamaha-receiver-not-working",
+    "surround-sound-speakers-not-working",
+    "subwoofer-not-working"
+  ],
+  "bottomLine": "Start with the restart: standby, wait 5 seconds, hold **ON/STANDBY** for 5 seconds. A speaker wire message means a **short**, so fix the cable before anything else. For no sound, check headphones, mute, input and ARC. Use the **CBL + ON/STANDBY** reset last, because it erases your setup. If the display stops on **NG**, unplug it and check the warranty, or compare replacements in our [best home theater receiver](/best-home-theater-receiver/) guide.",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "updates": [
+    {
+      "date": "2026-12-29",
+      "note": "Published. Steps from Onkyo's TX-RZ70 instruction manual (restart, reset, protection messages, audio, video, subwoofer, Bluetooth, network, remote), read 29 Dec 2026. The TX-NR6100 wording (CH SP WIRE, CBL/SAT reset) and the TX-8390 reset button were read through search results of Onkyo's support site and ManualsLib, because those pages block automated reading."
+    }
+  ]
+}

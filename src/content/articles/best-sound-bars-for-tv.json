@@ -20,7 +20,7 @@
   ],
   "hub": "soundbar",
   "published": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-29",
   "intro": "A bigger watt number does not make TV voices clearer. A center channel, a dialogue mode and a bar that suits your TV do. Here are the 8 sound bars for TV worth buying, from a simple speech fixer to a full Atmos system.\n\nThe best sound bar for TV for most people is the **[Sonos Arc Ultra](/gear/sonos-arc-ultra/)**: a 9.1.4-rated Dolby Atmos bar with 14 drivers, Trueplay room tuning and clear dialogue, and it grows into a full system with a sub and rears. If you own a Samsung, LG, Sony or Roku TV, a bar from the same ecosystem adds one-remote control and TV-plus-bar sound modes, so we name the best match for each TV brand below.\n\nThis guide is for anyone replacing thin TV speakers, from a 43-inch bedroom set to a 75-inch living room screen. We rank eight bars by dialogue clarity, real channels, connection type and fit with your TV, and we explain sizing, subwoofers and HDMI eARC.",
   "quickAnswer": "The best sound bar for TV is the **Sonos Arc Ultra**, thanks to a 9.1.4-rated Atmos design, Trueplay tuning and an easy upgrade path. Samsung TV owners should buy the **Samsung HW-Q800F** (5.1.2 with a wireless sub), LG TV owners the **LG S70TY**. For clearer voices on a budget, the **Bose TV Speaker** is the simplest fix, and the **Hisense AX5120G** is the cheapest bar here with a wireless sub and real Atmos decoding.",
   "picksHeading": "The Best Sound Bars for TV",
@@ -53,7 +53,7 @@
     {
       "product": "hisense-ax5120g",
       "award": "Best Budget Bar With Subwoofer",
-      "body": "The Hisense AX5120G is the cheapest bar on this list with a **wireless subwoofer** and decoding for both **Dolby Atmos** and **DTS:X**. Hisense rates it **5.1.2** at **420 W** total.\n\nRead that watt figure carefully. Split across eight channels, it averages about **53 W**, and the sub takes the biggest share. That suits a small to mid-size living room, not an open-plan space. The surround channels are also built into the bar, so effects come from the front, not from behind you.\n\nWhere it shines is connections for the money: **HDMI eARC**, an **HDMI input with 4K passthrough**, optical, AUX, USB and **Bluetooth 5.3**. It is **Roku TV Ready**, so on a Roku TV, including Hisense and TCL Roku models, your TV remote controls the bar and its settings appear on screen. That makes it our pick for Roku TVs too.\n\nThe trade-off: no Wi-Fi streaming and no real rear speakers. Compared with the LG S70TY, the Hisense adds DTS:X and more channels for a similar price; the LG has better LG TV integration. For real rears in one box, see the [TCL Q85H](/gear/tcl-q85h/) below."
+      "body": "The Hisense AX5120G is the cheapest bar on this list with a **wireless subwoofer** and decoding for both **Dolby Atmos** and **DTS:X**. Hisense rates it **5.1.2** at **420 W** total.\n\nRead that watt figure carefully. Split across eight channels, it averages about **53 W**, and the sub takes the biggest share. That suits a small to mid-size living room, not an open-plan space. Hisense's quick start guide also shows two wireless rear speakers in the box, so effects can come from behind you.\n\nWhere it shines is connections for the money: **HDMI eARC**, an **HDMI input with 4K passthrough**, optical, AUX, USB and **Bluetooth 5.3**. It is **Roku TV Ready**, so on a Roku TV, including Hisense and TCL Roku models, your TV remote controls the bar and its settings appear on screen. That makes it our pick for Roku TVs too.\n\nThe trade-off: no Wi-Fi streaming, and patchy stock. Compared with the LG S70TY, the Hisense adds DTS:X and more channels for a similar price; the LG has better LG TV integration. For rears that also fire upward, see the [TCL Q85H](/gear/tcl-q85h/) below."
     },
     {
       "product": "bose-tv-speaker",
@@ -86,7 +86,7 @@
     },
     {
       "heading": "Do I Need a Soundbar With a Subwoofer?",
-      "body": "For movies, yes. Even a large bar cannot reproduce the deep bass of the [LFE](/glossary/lfe/) channel. A subwoofer handles everything below about 80 Hz and frees the bar's drivers for voices.\n\n- **Included sub:** the Samsung HW-Q800F, LG S70TY, Hisense AX5120G and TCL Q85H come with a wireless sub, so you get full sound on day one.\n- **Optional sub:** the Sonos and Bose bars sell their subs separately. You pay more in total but can buy in stages.\n- **No sub:** the Bose TV Speaker, Roku Streambar SE and VIZIO SE are dialogue upgrades, fine for news and sitcoms in small rooms.\n\nIn apartments, a sub also annoys neighbors more than the bar does. Every bar here with a sub has a bass or night setting; use it. For a stronger sub, see our [subwoofer guide](/best-subwoofer-for-home-theater/).\n\nOwn a TCL bar that has lost its bass? [TCL soundbar not working](/tcl-soundbar-not-working/) shows how to pair the sub again."
+      "body": "For movies, yes. Even a large bar cannot reproduce the deep bass of the [LFE](/glossary/lfe/) channel. A subwoofer handles everything below about 80 Hz and frees the bar's drivers for voices.\n\n- **Included sub:** the Samsung HW-Q800F, LG S70TY, Hisense AX5120G and TCL Q85H come with a wireless sub, so you get full sound on day one.\n- **Optional sub:** the Sonos and Bose bars sell their subs separately. You pay more in total but can buy in stages.\n- **No sub:** the Bose TV Speaker, Roku Streambar SE and VIZIO SE are dialogue upgrades, fine for news and sitcoms in small rooms.\n\nIn apartments, a sub also annoys neighbors more than the bar does. Every bar here with a sub has a bass or night setting; use it. For a stronger sub, see our [subwoofer guide](/best-subwoofer-for-home-theater/).\n\nOwn a TCL bar that has lost its bass? [TCL soundbar not working](/tcl-soundbar-not-working/) shows how to pair the sub again.\n\nIf a Hisense sub or rear speaker drops its link, [Hisense soundbar not working](/hisense-soundbar-not-working/) has the pairing steps."
     },
     {
       "heading": "How Do I Connect a Sound Bar to My TV: HDMI eARC, ARC or Optical?",
@@ -170,6 +170,10 @@
   ],
   "bottomLine": "The best sound bar for TV for most people is the [Sonos Arc Ultra](/gear/sonos-arc-ultra/): the clearest dialogue, real scale and the easiest path to a full system. Match your TV brand where you can: the [Samsung HW-Q800F](/gear/samsung-hw-q800f/) for Samsung TVs and the [LG S70TY](/gear/lg-s70ty/) for LG. The [Bose Smart Soundbar](/gear/bose-smart-soundbar/) is best for dialogue with Atmos, the [Sonos Beam (Gen 2)](/gear/sonos-beam-gen-2/) for smaller TVs, and the [Hisense AX5120G](/gear/hisense-ax5120g/) is the cheapest bar with a sub and suits Roku TVs. For a simple speech fix, buy the [Bose TV Speaker](/gear/bose-tv-speaker/); for an older TV that needs apps too, the [Roku Streambar SE](/gear/roku-streambar-se/). Use the eARC port, size the bar to the room and add a sub for movies.",
   "updates": [
+    {
+      "date": "2026-12-29",
+      "note": "Corrected the Hisense AX5120G: Hisense's quick start guide shows two wireless rear speakers in the box. We had said the surround channels were built into the bar."
+    },
     {
       "date": "2026-11-29",
       "note": "Published: 8 sound bars for TV ranked by dialogue, real channels and TV-brand fit, with a TV brand pairing table, a size chart and notable mentions. Section headings worded as the questions people search."

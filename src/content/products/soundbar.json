@@ -808,10 +808,10 @@
         "value": 84
       }
     ],
-    "summary": "A budget 5.1.2 Hisense bar with a wireless subwoofer, 420 W total, Dolby Atmos and DTS:X, 4K HDMI pass-through and Bluetooth 5.3; the surround channels are built into the bar rather than separate rear speakers.",
-    "verdict": "The Hisense AX5120G takes the budget-Atmos slot on our list. It is a **5.1.2-channel** bar with a **wireless subwoofer**, rated at **420 W** total, and it decodes both **Dolby Atmos** and **DTS:X**. Connections are generous for the money: **HDMI eARC**, an **HDMI input with 4K pass-through**, optical, AUX, USB and **Bluetooth 5.3**. It is Roku TV Ready, so a Roku TV remote controls both, and seven EQ presets cover music, movies and news.\n\n**Know where the surrounds are.** Hisense says the front, center and rear surround channels are all built into the bar. That keeps setup clean, with only the sub to place, but bar-mounted surround channels cannot put effects behind you the way physical rear speakers do. If true rear sound is the goal, choose a system with separate surrounds.\n\n**Read the watts.** 420 W is a total across every driver and the sub, not a per-channel figure measured like a receiver's. Split across eight channels (5 + 1 + 2), it averages about **53 W**, and the sub takes a large share in practice. That suits a small to mid-size living room rather than a large open-plan space.\n\nConnect it to your TV's [eARC](/glossary/earc/) port for lossless Atmos from TV apps, or run a 4K source through its HDMI input. The formats are explained in [Dolby Atmos](/glossary/dolby-atmos/) and [DTS:X](/glossary/dts-x/). For rotating height speakers in a similar price band, compare the [VIZIO 5.1.2 Elevate SE Soundbar (SL512X-08)](/gear/vizio-elevate-se-sl512x/); for real rear speakers on a budget, the [Sony HT-S40R 5.1 Home Theater System](/gear/sony-ht-s40r/) is an option. More picks in the [best soundbar for home theater](/best-soundbar-for-home-theater/) guide.",
-    "bestFor": "Budget buyers who want Atmos, DTS:X and a wireless sub from one simple bar",
-    "skipIf": "You want physical rear speakers, Wi-Fi streaming or large-room output",
+    "summary": "A budget 5.1.2 Hisense bar with a wireless subwoofer, 420 W total, Dolby Atmos and DTS:X, 4K HDMI pass-through and Bluetooth 5.3. Hisense's quick start guide shows two wireless rear speakers in the box.",
+    "verdict": "The Hisense AX5120G takes the budget-Atmos slot on our list. It is a **5.1.2-channel** bar with a **wireless subwoofer** and **two wireless rear speakers**, rated at **420 W** total, and it decodes both **Dolby Atmos** and **DTS:X**. Connections are generous for the money: **HDMI eARC**, an **HDMI input with 4K pass-through**, optical, AUX, USB and **Bluetooth 5.3**. It is Roku TV Ready, so a Roku TV remote controls both, and seven EQ presets cover music, movies and news.\n\n**The rears are real speakers.** Hisense's quick start guide for the AX5120G shows two rear surround speakers in the box. One plugs into the wall, a cable links the two, and the signal from the bar is wireless. Some store listings leave the rears out, so check the box contents before you pay.\n\n**Read the watts.** 420 W is a total across every driver and the sub, not a per-channel figure measured like a receiver's. Split across eight channels (5 + 1 + 2), it averages about **53 W**, and the sub takes a large share in practice. That suits a small to mid-size living room rather than a large open-plan space.\n\nConnect it to your TV's [eARC](/glossary/earc/) port for lossless Atmos from TV apps, or run a 4K source through its HDMI input. The formats are explained in [Dolby Atmos](/glossary/dolby-atmos/) and [DTS:X](/glossary/dts-x/). For rotating height speakers in a similar price band, compare the [VIZIO 5.1.2 Elevate SE Soundbar (SL512X-08)](/gear/vizio-elevate-se-sl512x/); the [Sony HT-S40R 5.1 Home Theater System](/gear/sony-ht-s40r/) also has real rears, without Atmos. More picks in the [best soundbar for home theater](/best-soundbar-for-home-theater/) guide.",
+    "bestFor": "Budget buyers who want Atmos, DTS:X, a wireless sub and rear speakers in one box",
+    "skipIf": "You want Wi-Fi streaming, large-room output or no speakers behind the sofa",
     "pros": [
       "5.1.2 channels with Dolby Atmos and DTS:X",
       "Wireless subwoofer included",
@@ -820,7 +820,7 @@
       "Seven EQ presets"
     ],
     "cons": [
-      "Surround channels are built into the bar, not separate rears",
+      "The rears need a wall outlet and a cable between them",
       "420 W is a total, not per-channel power",
       "No Wi-Fi streaming listed"
     ],
@@ -828,10 +828,10 @@
       "Channels": "5.1.2",
       "Atmos/DTS:X": "Dolby Atmos and DTS:X",
       "Subwoofer": "Wireless subwoofer included",
-      "Surrounds": "Built into the bar (no separate rear speakers listed)",
+      "Surrounds": "Two wireless rear speakers (per Hisense's quick start guide)",
       "Inputs": "HDMI eARC, HDMI in (4K pass-through), optical, AUX, USB, Bluetooth 5.3",
       "Streaming": "Bluetooth 5.3",
-      "Wireless": "Wireless sub",
+      "Wireless": "Wireless sub and rears",
       "Power (total)": "420 W"
     },
     "keySpecs": [
@@ -843,7 +843,7 @@
     "faqs": [
       {
         "q": "Does the Hisense AX5120G come with rear speakers?",
-        "a": "No separate ones. Hisense lists all five main channels, including the left and right surrounds, as built into the bar, plus a wireless subwoofer. For physical rear speakers, choose a system that includes them."
+        "a": "Yes. Hisense's quick start guide for the AX5120G shows two rear surround speakers in the box, next to the bar and the wireless subwoofer. Some store listings do not mention them, so check the box contents before you buy."
       },
       {
         "q": "Does the Hisense AX5120G support DTS:X?",

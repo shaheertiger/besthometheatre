@@ -51,7 +51,7 @@
     },
     {
       "heading": "Is a Bluetooth speaker good enough for a TV, or should you buy a soundbar?",
-      "body": "Samsung's own support page calls Bluetooth audio \"usually a last resort\" and says HDMI ARC, optical or Wi-Fi is often better. We agree for a main TV.\n\n| | Bluetooth speaker | Soundbar on HDMI ARC |\n|---|---|---|\n| Delay | Yes, needs correcting | None in normal use |\n| Turns on with the TV | No | Yes, with [HDMI-CEC on](/how-to-turn-on-hdmi-cec/) |\n| TV remote changes volume | Sometimes | Yes |\n| Surround or Dolby Atmos | No | Yes, on bars that support it |\n| Good for | Bedroom, kitchen, patio, late-night listening | The main TV |\n\n**Dolby Atmos is out.** JBL's soundbar manuals say it is not supported over Bluetooth, even on a bar that plays Atmos over HDMI.\n\n**Use what you own first.** For a kitchen or patio TV, a portable speaker you already have is a free upgrade on the TV's own sound. If you were about to buy one for the living room, put the money toward a bar. Prices by tier are in [how much does a soundbar cost](/how-much-does-a-soundbar-cost/), and [best sound bars for TV](/best-sound-bars-for-tv/) matches them to TV brands."
+      "body": "Samsung's own support page calls Bluetooth audio \"usually a last resort\" and says HDMI ARC, optical or Wi-Fi is often better. We agree for a main TV.\n\n| | Bluetooth speaker | Soundbar on HDMI ARC |\n|---|---|---|\n| Delay | Yes, needs correcting | None in normal use |\n| Turns on with the TV | No | Yes, with [HDMI-CEC on](/how-to-turn-on-hdmi-cec/) |\n| TV remote changes volume | Sometimes | Yes |\n| Surround or Dolby Atmos | No | Yes, on bars that support it |\n| Good for | Bedroom, kitchen, patio, late-night listening | The main TV |\n\n**Dolby Atmos is out.** JBL's soundbar manuals say it is not supported over Bluetooth, even on a bar that plays Atmos over HDMI.\n\n**Use what you own first.** For a kitchen or patio TV, a portable speaker you already have is a free upgrade on the TV's own sound. If you were about to buy one for the living room, put the money toward a bar. Prices by tier are in [how much does a soundbar cost](/how-much-does-a-soundbar-cost/), and [best sound bars for TV](/best-sound-bars-for-tv/) matches them to TV brands.\n\nHave a stereo receiver and wired speakers instead? See [how to add Bluetooth to a receiver](/how-to-add-bluetooth-to-a-receiver/)."
     }
   ],
   "mistakes": [
@@ -103,7 +103,8 @@
     "how-to-connect-soundbar-to-tv",
     "how-to-turn-on-hdmi-cec",
     "best-sound-bars-for-tv",
-    "is-edifier-good"
+    "is-edifier-good",
+    "how-to-add-bluetooth-to-a-receiver"
   ],
   "bottomLine": "Put the speaker in pairing mode, switch off your phone's Bluetooth, and choose the speaker in the TV's **Sound Output**, **Sound Out** or **Remotes & Accessories** menu. Fix late sound with **A/V sync**. If your TV has no Bluetooth audio, and most Roku TVs do not, use a transmitter set to **PCM** or a plain AUX cable. For a bedroom or patio that is all you need. For the main TV, a bar on HDMI ARC from our [best sound bars for TV](/best-sound-bars-for-tv/) guide, or a pair from the [best wireless speakers for home theater](/best-wireless-speakers-for-home-theater/) list, will do the job better.",
   "published": "2026-12-27",

@@ -68,7 +68,7 @@
     },
     {
       "heading": "Where does Yamaha fall short?",
-      "body": "- **Room correction.** YPAO is simpler than Audyssey MultEQ XT on the Denon AVR-X1800H, and far behind Audyssey XT32 or Dirac Live. Our room-correction sub-scores: 70-74 for Yamaha, 82 for the X1800H and 92 for the X3800H and Onkyo TX-RZ50. In a room with strong bass problems, that matters more than any wattage gap.\n- **Seven channels until the RX-A6A.** No Yamaha we score can power four height speakers. Denon's [AVR-X3800H](/gear/denon-avr-x3800h/) does it at $1,600-$2,000.\n- **One HDMI output on the RX-V models.** You need the RX-A4A to drive a TV and a projector from one receiver.\n- **An early HDMI problem.** Owners report that early RX-V4A and RX-V6A units had a 4K/120 chipset issue with some consoles, which Yamaha addressed with a free fix. If you buy used, check the unit with Yamaha.\n- **Weak subwoofer and boxed system.** The [NS-SW100](/gear/yamaha-ns-sw100/) (66) has a 50 W amp and the [YHT-5960U](/gear/yamaha-yht-5960u/) (71) is 5.1 only with no 4K/120. Both trail their categories by 7-11 points.\n- **The RX-V4A has no height channels.** It handles Atmos soundtracks, but with five amps there is nothing left for physical height speakers."
+      "body": "- **Room correction.** YPAO is simpler than Audyssey MultEQ XT on the Denon AVR-X1800H, and far behind Audyssey XT32 or Dirac Live. Our room-correction sub-scores: 70-74 for Yamaha, 82 for the X1800H and 92 for the X3800H and Onkyo TX-RZ50. In a room with strong bass problems, that matters more than any wattage gap.\n- **Seven channels until the RX-A6A.** No Yamaha we score can power four height speakers. Denon's [AVR-X3800H](/gear/denon-avr-x3800h/) does it at $1,600-$2,000.\n- **One HDMI output on the RX-V models.** You need the RX-A4A to drive a TV and a projector from one receiver.\n- **An early HDMI problem.** Owners report that early RX-V4A and RX-V6A units had a 4K/120 chipset issue with some consoles, which Yamaha addressed with a free fix. If you buy used, check the unit with Yamaha.\n- **Weak subwoofer and boxed system.** The [NS-SW100](/gear/yamaha-ns-sw100/) (66) has a 50 W amp and the [YHT-5960U](/gear/yamaha-yht-5960u/) (71) is 5.1 only with no 4K/120. Both trail their categories by 7-11 points.\n- **The RX-V4A has no height channels.** It handles Atmos soundtracks, but with five amps there is nothing left for physical height speakers.\n\nShutting off, silent or showing Check SP Wires? Work through [Yamaha receiver not working](/yamaha-receiver-not-working/)."
     },
     {
       "heading": "Is Yamaha better than Denon?",
@@ -144,7 +144,8 @@
     "is-denon-good",
     "yamaha-home-theater-review",
     "best-budget-home-theater-receiver",
-    "receiver-power-speaker-impedance-chart"
+    "receiver-power-speaker-impedance-chart",
+    "yamaha-receiver-not-working"
   ],
   "bottomLine": "Yamaha is a good brand, with a history back to 1887, honest power ratings, the easiest setup in the category and a warranty up to 5 years on AVENTAGE models. It is not the best receiver value: a **78.0 average** against 81.2 for the category and 85.2 for Denon. Buy the [RX-V6A](/gear/yamaha-rx-v6a/) for 5.1.2 Atmos, the [RX-A4A](/gear/yamaha-rx-a4a/) for a TV-plus-projector setup, or the [RX-V4A](/gear/yamaha-rx-v4a/) for a room that stays 5.1. If room correction or 5.1.4 matters more than MusicCast, compare the Denons in our [best home theater receiver](/best-home-theater-receiver/) guide.",
   "published": "2026-12-11",
