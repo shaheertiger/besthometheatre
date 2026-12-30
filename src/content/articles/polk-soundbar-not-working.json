@@ -1,0 +1,118 @@
+{
+  "slug": "polk-soundbar-not-working",
+  "kind": "guide",
+  "title": "Polk Soundbar Not Working? 9 Fixes, Sub Pairing and Reset",
+  "metaDescription": "9 fixes for a Polk soundbar not working: use the TV port marked ARC, re-pair the sub with a 3-second CONNECT hold, and reset a Signa S4 in 5 seconds.",
+  "h1": "Polk Soundbar Not Working? How to Fix It",
+  "keyword": "polk soundbar not working",
+  "keywords": [
+    "polk soundbar not working",
+    "polk soundbar no sound",
+    "polk subwoofer not connecting to soundbar",
+    "how to reset polk soundbar",
+    "polk signa s4 not working",
+    "polk signa s2 subwoofer not working",
+    "polk magnifi max ax reset",
+    "polk soundbar red light",
+    "polk soundbar keeps turning off",
+    "polk soundbar"
+  ],
+  "hub": "guides",
+  "intro": "**When a Polk soundbar is not working, the HDMI cable is often in the wrong TV port.** Only the port marked **ARC** or **eARC** sends TV sound out. If the bar plays but the bass is gone, the wireless subwoofer has lost its link. That takes a **3-second** button press to fix.\n\nBelow are 9 fixes in order, then no sound, the subwoofer, the reset for each model, lights, Bluetooth and shutdowns. The steps come from Polk's manuals for the **Signa S4**, the **Signa S2** and the **MagniFi Max AX**, which is the bar in the [MagniFi Max AX SR](/gear/polk-magnifi-max-ax-sr/) set. Buttons differ by model, so use the right row.",
+  "quickAnswer": "**Try these in order:** (1) check the power cord at the bar; (2) move the HDMI cable to the TV port marked **ARC** or **eARC**; (3) choose the **TV** input; (4) turn up the volume on the bar and turn off mute; (5) set the TV to **PCM** if the light is red; (6) unplug the subwoofer for **30 seconds**; (7) pair the sub again; (8) turn off the TV's own speakers; (9) factory reset the bar.",
+  "sections": [
+    {
+      "heading": "How do you fix a Polk soundbar that is not working? 9 fixes in order",
+      "body": "1. **Check the power.** Seat the cord in the bar and the wall, then press power on the bar itself.\n2. **Use the right TV port.** Only one is marked ARC or eARC. Polk says you will not hear TV sound from any other.\n3. **Press the TV input** on the remote. Bluetooth or AUX may be selected.\n4. **Turn it up** with the button on the bar, and make sure mute is off.\n5. **Read the light.** On the Signa S4, a red audio light means the format is not supported. Set the TV to **PCM**.\n6. **Unplug the subwoofer for 30 seconds,** then plug it back in.\n7. **Pair the subwoofer again.** The buttons are below.\n8. **Turn off the TV speakers** if you hear an echo.\n9. **Reset the bar** if nothing else works.\n\n**No ARC port on the TV?** Use the optical cable and choose the optical input. You lose Dolby Atmos that way, but TV sound works."
+    },
+    {
+      "heading": "Why does my Polk soundbar have no sound from the TV?",
+      "body": "| Check | What to do |\n|---|---|\n| Port | HDMI cable in the TV port marked **ARC** or **eARC** |\n| Input | Press **TV** on the Polk remote |\n| TV speaker setting | Send sound to the audio system or receiver |\n| HDMI control | Turn on **CEC** in the TV menu |\n| Audio format | Set digital audio to **PCM** as a test |\n| Cable | Swap it, then try optical |\n\n**CEC** is the feature that lets the TV and the bar control each other. Each TV brand has its own name for it. Find yours in [how to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/).\n\n**You hear an echo?** Both the TV and the bar are playing. Turn off the TV's built-in speakers.\n\n**Lips do not match the voices?** On the MagniFi Max AX, press **DELAY** on the remote and use **+** and **-**.\n\nIf optical works and HDMI does not, the fault is ARC. Our [soundbar no sound over HDMI ARC](/soundbar-no-sound-hdmi-arc-earc/) guide goes deeper."
+    },
+    {
+      "heading": "Why is my Polk subwoofer not connecting to the soundbar?",
+      "body": "The sub and bar are linked at the factory. A power cut or a move can break the link. First, unplug the sub for **30 seconds**. If its light is still not solid green, pair it again.\n\n| Model | On the subwoofer | On the soundbar |\n|---|---|---|\n| **Signa S4** | Hold **CONNECT** for 3 seconds. The light blinks green | Hold **Bluetooth** and **Volume +** for 5 seconds, until the light blinks red |\n| **Signa S2** | Hold **BAR SYNC** for 3 seconds | Hold **Bluetooth** and **Volume +** for 5 seconds |\n| **MagniFi Max AX** | Hold **CONNECT** for 3 seconds, until the tone | First hold **CONNECT** on the back for 3 seconds. Press it again at the end to save |\n\n**On the MagniFi Max AX, start with the soundbar,** then do the sub. On the two Signa models, start with the sub.\n\n**How to tell it worked:**\n\n- **Signa S4:** the light on the sub is solid green.\n- **Signa S2:** the lights on the bar stop flashing. If the first two flash together **5 times**, it failed, so try again.\n- **MagniFi Max AX:** the SUB light on the back of the bar and the light on the sub are both green.\n\n**Still dropping out?** Move the sub closer. Polk says no more than **30 ft (10 m)** from the MagniFi Max AX, and closer is better. Keep both away from a Wi-Fi router and a microwave oven. For other brands, see [subwoofer not working](/subwoofer-not-working/)."
+    },
+    {
+      "heading": "How do you reset a Polk soundbar?",
+      "body": "| Model | Buttons on the bar | How long | What you see |\n|---|---|---|---|\n| **Signa S4** | **Power + Input + Volume +** | At least 5 seconds | The light blinks red 3 times |\n| **MagniFi Max AX** | **Power + Mute** | 7 seconds | A countdown, then **RESET** and a chime |\n\nTurn the bar **on** before you start.\n\n**Signa S4:** wait about **10 seconds** after the light goes out, then press power.\n\n**MagniFi Max AX:** the bar restarts by itself. The reset erases the Wi-Fi and Bluetooth settings, so you have to set them up again.\n\n**Signa S2:** its quick guide gives no factory reset. Unplug the bar and the sub for a few minutes, then pair the sub again.\n\n**Reset last, not first.** On the forum, some Polk owners report that a reset did not bring the subwoofer back. Pairing is the fix for that."
+    },
+    {
+      "heading": "What do the lights on a Polk soundbar mean?",
+      "body": "**Signa S4:**\n\n| Light | Meaning |\n|---|---|\n| Audio light is red | The format is not supported. Set the TV to PCM |\n| Far-left light flashes red, then power goes off | **Too hot.** The protection circuit cut in |\n| Light blinks red while you hold buttons | Pairing mode or reset |\n| Sub light is solid green | The sub is linked |\n| Sub light is off | Standby, or no link |\n\n**Too hot?** Unplug the bar and wait about **1 hour**. Turn it back on at a lower volume, and give it more space.\n\n**Signa S2:** a pulsing blue light means it is ready to pair with Bluetooth. Solid blue means it is connected.\n\n**MagniFi Max AX:** the front light blinks when the bar is muted, starting up or updating. Press the **info** button on the remote to see the input, format, Wi-Fi and subwoofer status on the display. That is the fastest way to find the fault."
+    },
+    {
+      "heading": "Why does my Polk soundbar turn off or on by itself?",
+      "body": "**Turns off after about 20 minutes without sound:** that is auto standby.\n\n- **MagniFi Max AX:** it is on from the factory. Hold **Power** and **Volume -** on the bar for 5 seconds to turn it off.\n- **Signa S4:** it is off from the factory, but one long press turns it on. Hold the **Night mode** button (the moon) for 5 seconds to switch it. Green and white lights mean on. Red and white mean off.\n\n**Turns on:** the MagniFi Max AX wakes when a connected device plays. To stop it for one input, press that input on the Polk remote. Then press and hold the same button for 5 seconds.\n\n**Will not wake up?** The Signa S4 may be in **deep standby**, so Bluetooth and optical cannot start it. Press power on the bar. The MagniFi Max AX has a **Vacation Mode** that does the same. Press any button on the bar to leave it.\n\n**Goes off with the TV?** That is CEC doing its job."
+    },
+    {
+      "heading": "Why won't my Polk soundbar pair with Bluetooth, Wi-Fi or a remote?",
+      "body": "**Bluetooth:** only one device can connect at a time.\n\n1. Turn off Bluetooth on other phones.\n2. Press the **Bluetooth** button on the bar.\n3. Choose the Polk name on your phone.\n4. If it fails, delete the bar from the phone's list and pair again.\n\nOn the MagniFi Max AX, hold the Bluetooth button on the bar for **3 seconds** to drop the current phone. The display shows **BT READY TO PAIR**.\n\n**Wi-Fi (MagniFi Max AX):** set it up in the Google Home app or the Alexa app. On an iPhone, hold **power** on the bar until it shows **WI-FI SETUP**. Then open Settings > Wi-Fi on the phone and choose the Polk under **Set up new AirPlay speaker**.\n\nIf Wi-Fi seems dead, it may be turned off. Holding **Mute** and **Source** for 5 seconds switches it on or off.\n\n**Polk remote:** change the batteries and aim at the front of the bar. On the Signa S4, stay within **23 ft (7 m)**.\n\n**TV remote:** the bar can learn it. On the MagniFi Max AX, hold **Source** for about 3 seconds until you see **REMOTE LEARN**, then follow the display."
+    },
+    {
+      "heading": "When should you call Polk, and is the bar worth replacing?",
+      "body": "Call Polk if the bar has no light on a good outlet, if the heat warning returns when it is cool, or if the sub fails to pair after three tries. Polk's US number is **1-800-377-7655**. Have the model, serial number and receipt ready.\n\n**Check the warranty on Polk's site.** The term depends on the product and the country, so we do not quote one here.\n\nIf a new one makes more sense:\n\n| Soundbar | Our score | Price band |\n|---|---|---|\n| [Polk MagniFi Max AX SR](/gear/polk-magnifi-max-ax-sr/) | **82** | $900-$1,200 |\n\nCompare it with Samsung, Sonos and Bose in our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide. For cheaper bars in the Signa price range, see [sound bars for TV](/best-sound-bars-for-tv/). For Polk's regular speakers, read [is Polk Audio good](/is-polk-audio-good/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using any HDMI port on the TV",
+      "body": "Only the one marked ARC or eARC sends sound to the bar."
+    },
+    {
+      "title": "Resetting to fix the subwoofer",
+      "body": "Pair it first. A reset wipes your settings and may not bring the sub back."
+    },
+    {
+      "title": "Pairing the wrong side first",
+      "body": "Start with the bar on the MagniFi Max AX, and with the sub on the Signa S2 and S4."
+    },
+    {
+      "title": "Turning it back on while hot",
+      "body": "Give a Signa S4 about an hour unplugged after a heat shutdown."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I reset my Polk soundbar?",
+      "a": "On a Signa S4, hold Power, Input and Volume + for at least 5 seconds until the light blinks red three times. On a MagniFi Max AX, hold Power and Mute for 7 seconds until RESET shows."
+    },
+    {
+      "q": "Why is my Polk subwoofer not working?",
+      "a": "It has lost its wireless link. Unplug it for 30 seconds. If the light is not solid green, hold the connect button on the sub for 3 seconds and pair it with the bar again."
+    },
+    {
+      "q": "Why is my Polk soundbar light red?",
+      "a": "On a Signa S4, a red audio light means the sound format is not supported, so set the TV to PCM. If the far-left light flashes red and the bar turns off, it is too hot."
+    },
+    {
+      "q": "Why does my Polk soundbar keep turning off?",
+      "a": "Auto standby turns it off after about 20 minutes without sound. It is on by default on the MagniFi Max AX and off by default on the Signa S4. If the bar stops during a film with a red light, it is overheating."
+    },
+    {
+      "q": "Can I use a Polk soundbar without HDMI ARC?",
+      "a": "Yes. Use the optical cable. TV sound works, but Polk says optical does not carry Dolby Atmos or DTS:X on the MagniFi Max AX."
+    },
+    {
+      "q": "Can I use any subwoofer with a Polk soundbar?",
+      "a": "No. The wireless sub is made to link with its own bar, so replace it with the same Polk model."
+    }
+  ],
+  "related": [
+    "best-soundbar-for-home-theater",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "is-polk-audio-good",
+    "subwoofer-not-working",
+    "best-sound-bars-for-tv",
+    "how-to-turn-on-hdmi-cec"
+  ],
+  "bottomLine": "Check the TV port first: **it must say ARC or eARC.** For missing bass, unplug the sub for **30 seconds**, then pair it again. A red light on a Signa S4 means the wrong audio format or too much heat. Reset only at the end: **Power + Input + Volume +** on a Signa S4, **Power + Mute** on a MagniFi Max AX. If the bar is finished, start with our [best soundbar for home theater](/best-soundbar-for-home-theater/) guide.",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "updates": [
+    {
+      "date": "2026-12-30",
+      "note": "Published. Steps, lights, pairing and reset buttons from Polk's owner's manuals for the Signa S4 and MagniFi Max AX and the Signa S2 quick reference guide, read 30 Dec 2026. Polk's phone number and owner reports about resets come from Polk's website and forum as quoted in search results. Scores and price bands from our product data."
+    }
+  ]
+}

@@ -43,7 +43,7 @@
     },
     {
       "heading": "Why won't my TV find my Bluetooth speaker?",
-      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Speaker never appears | It joined a phone or tablet | Turn off Bluetooth on that device, then pair again |\n| Appears, will not connect | Stale pairing | Forget it on the TV, restart both, pair again |\n| Pairs, but the TV speakers still play | Sound output not changed | Pick the speaker in the sound output menu |\n| Connects, then drops | Distance or interference | Move it closer, and away from the router and microwave |\n| Worked before, not now | TV needs a restart | Unplug the TV for **10 seconds**, then pair again |\n| Soundbar will not pair | An HDMI cable is also connected | Unplug HDMI, or use HDMI and skip Bluetooth |\n| Second speaker will not join | One audio device limit | See the next section |\n\nGoogle's support page adds a useful test: pair the speaker with a phone. If that works, the fault is at the TV. If it does not, the speaker needs a reset or an update.\n\nSamsung also lists its limits. You cannot use Bluetooth audio at the same time as its **Wi-Fi surround** setup or **TV SoundConnect**, and some Bluetooth headphones made only for phones will not pair with a TV."
+      "body": "| Symptom | Likely cause | Fix |\n|---|---|---|\n| Speaker never appears | It joined a phone or tablet | Turn off Bluetooth on that device, then pair again |\n| Appears, will not connect | Stale pairing | Forget it on the TV, restart both, pair again |\n| Pairs, but the TV speakers still play | Sound output not changed | Pick the speaker in the sound output menu |\n| Connects, then drops | Distance or interference | Move it closer, and away from the router and microwave |\n| Worked before, not now | TV needs a restart | Unplug the TV for **10 seconds**, then pair again |\n| Soundbar will not pair | An HDMI cable is also connected | Unplug HDMI, or use HDMI and skip Bluetooth |\n| Second speaker will not join | One audio device limit | See the next section |\n\nGoogle's support page adds a useful test: pair the speaker with a phone. If that works, the fault is at the TV. If it does not, the speaker needs a reset or an update.\n\nSamsung also lists its limits. You cannot use Bluetooth audio at the same time as its **Wi-Fi surround** setup or **TV SoundConnect**, and some Bluetooth headphones made only for phones will not pair with a TV.\n\nFor a powered bookshelf pair, [Edifier speakers not working](/edifier-speakers-not-working/) shows which light color means Bluetooth."
     },
     {
       "heading": "Can you connect two Bluetooth speakers to a TV for stereo or surround?",
@@ -104,7 +104,8 @@
     "how-to-turn-on-hdmi-cec",
     "best-sound-bars-for-tv",
     "is-edifier-good",
-    "how-to-add-bluetooth-to-a-receiver"
+    "how-to-add-bluetooth-to-a-receiver",
+    "edifier-speakers-not-working"
   ],
   "bottomLine": "Put the speaker in pairing mode, switch off your phone's Bluetooth, and choose the speaker in the TV's **Sound Output**, **Sound Out** or **Remotes & Accessories** menu. Fix late sound with **A/V sync**. If your TV has no Bluetooth audio, and most Roku TVs do not, use a transmitter set to **PCM** or a plain AUX cable. For a bedroom or patio that is all you need. For the main TV, a bar on HDMI ARC from our [best sound bars for TV](/best-sound-bars-for-tv/) guide, or a pair from the [best wireless speakers for home theater](/best-wireless-speakers-for-home-theater/) list, will do the job better.",
   "published": "2026-12-27",

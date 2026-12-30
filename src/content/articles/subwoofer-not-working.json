@@ -47,7 +47,7 @@
     },
     {
       "heading": "Why is my wireless soundbar subwoofer not connecting?",
-      "body": "A soundbar sub has no audio cable, so the fault is power or pairing.\n\n1. Unplug **both** the bar and the sub for **60 seconds**, then plug both in and turn on the bar.\n2. Move the sub within about **10 feet** of the bar.\n3. Keep both away from the Wi-Fi router and the microwave.\n4. Watch the light on the sub. On most brands, blinking means searching and solid means linked.\n5. Still blinking? Press the **pair** button on the back of the sub, then follow the steps for your brand.\n\nThe buttons differ by maker, so use the right page: [TCL](/tcl-soundbar-not-working/), [Samsung](/samsung-soundbar-not-working/), [Vizio](/vizio-soundbar-not-working/), [LG](/lg-soundbar-not-working/), [JBL](/jbl-soundbar-not-working/), [Sony](/sony-soundbar-not-working/) or [Bose](/bose-soundbar-not-working/).\n\n**A sub from another set will not pair.** Wireless subs talk only to their own family.\n\nFor Hisense, the blink codes and the 4-minute rest are in [Hisense soundbar not working](/hisense-soundbar-not-working/)."
+      "body": "A soundbar sub has no audio cable, so the fault is power or pairing.\n\n1. Unplug **both** the bar and the sub for **60 seconds**, then plug both in and turn on the bar.\n2. Move the sub within about **10 feet** of the bar.\n3. Keep both away from the Wi-Fi router and the microwave.\n4. Watch the light on the sub. On most brands, blinking means searching and solid means linked.\n5. Still blinking? Press the **pair** button on the back of the sub, then follow the steps for your brand.\n\nThe buttons differ by maker, so use the right page: [TCL](/tcl-soundbar-not-working/), [Samsung](/samsung-soundbar-not-working/), [Vizio](/vizio-soundbar-not-working/), [LG](/lg-soundbar-not-working/), [JBL](/jbl-soundbar-not-working/), [Sony](/sony-soundbar-not-working/) or [Bose](/bose-soundbar-not-working/).\n\n**A sub from another set will not pair.** Wireless subs talk only to their own family.\n\nFor Hisense, the blink codes and the 4-minute rest are in [Hisense soundbar not working](/hisense-soundbar-not-working/).\n\nPolk bars use a CONNECT or BAR SYNC button, and the order matters: see [Polk soundbar not working](/polk-soundbar-not-working/)."
     },
     {
       "heading": "Is my subwoofer blown? How to tell",
@@ -107,7 +107,8 @@
     "best-subwoofer-for-home-theater",
     "subwoofer-placement-guide",
     "what-is-a-subwoofer",
-    "surround-sound-speakers-not-working"
+    "surround-sound-speakers-not-working",
+    "polk-soundbar-not-working"
   ],
   "bottomLine": "Most silent subs come back with three moves: **Auto to On, volume to 50%, receiver subwoofer to Yes**. The phone test settles the rest. If the sub plays from a phone, fix the cable or the menu. If it does not, the sub needs a repair. For a hum, disconnect the cable-TV line before anything else. If it is time to replace it, start with the [best budget subwoofer for home theater](/best-budget-subwoofer-for-home-theater/).",
   "published": "2026-12-28",

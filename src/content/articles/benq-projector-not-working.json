@@ -55,7 +55,7 @@
     },
     {
       "heading": "When should you repair or replace a BenQ projector?",
-      "body": "Contact BenQ for any **fan** code, a **color wheel** code, or a heat warning that returns after 45 minutes of cooling. BenQ's US support line is **866-600-2367**.\n\n**Warranty:** BenQ's US terms are **3 years** on the projector, but only **1 year or 2,000 hours** on the lamp that came with it. The details are in [is BenQ a good projector brand](/is-benq-good/).\n\nIf the repair costs too much, these are the BenQ models we score:\n\n| Projector | Our score | Price band |\n|---|---|---|\n| [BenQ TH575](/gear/benq-th575/) | **75** | $550-$700 |\n| [BenQ TK710](/gear/benq-tk710/) | **82** | $1,700-$1,900 |\n| [BenQ HT4550i](/gear/benq-ht4550i/) | **84** | $2,500-$3,500 |\n\nCompare them with other brands in our [best projector for home theater](/best-projector-for-home-theater/) guide, or see [Epson projector not working](/epson-projector-not-working/) if you own both."
+      "body": "Contact BenQ for any **fan** code, a **color wheel** code, or a heat warning that returns after 45 minutes of cooling. BenQ's US support line is **866-600-2367**.\n\n**Warranty:** BenQ's US terms are **3 years** on the projector, but only **1 year or 2,000 hours** on the lamp that came with it. The details are in [is BenQ a good projector brand](/is-benq-good/).\n\nIf the repair costs too much, these are the BenQ models we score:\n\n| Projector | Our score | Price band |\n|---|---|---|\n| [BenQ TH575](/gear/benq-th575/) | **75** | $550-$700 |\n| [BenQ TK710](/gear/benq-tk710/) | **82** | $1,700-$1,900 |\n| [BenQ HT4550i](/gear/benq-ht4550i/) | **84** | $2,500-$3,500 |\n\nCompare them with other brands in our [best projector for home theater](/best-projector-for-home-theater/) guide, or see [Epson projector not working](/epson-projector-not-working/) if you own both.\n\nOther makes have their own codes: [Optoma projector not working](/optoma-projector-not-working/) and [XGIMI projector not working](/xgimi-projector-not-working/)."
     }
   ],
   "mistakes": [
@@ -108,7 +108,9 @@
     "epson-projector-not-working",
     "how-to-connect-projector-to-laptop",
     "best-projector-settings",
-    "projector-ceiling-mount-height"
+    "projector-ceiling-mount-height",
+    "optoma-projector-not-working",
+    "xgimi-projector-not-working"
   ],
   "bottomLine": "Read the lights first. **Solid orange is standby, flashing orange is cooling, red TEMP is heat or a fan, and red LIGHT is the lamp or light source.** For **No Signal**, press Source and reseat the cable. Give a hot projector **45 minutes**, and a normal restart **90 seconds**. Call BenQ for fan and color wheel codes. If it is time for a new one, start with our [best projector for home theater](/best-projector-for-home-theater/) guide.",
   "published": "2026-12-29",

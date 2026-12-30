@@ -1,0 +1,122 @@
+{
+  "slug": "xgimi-projector-not-working",
+  "kind": "guide",
+  "title": "XGIMI Projector Not Working? 8 Fixes for Power and Signal",
+  "metaDescription": "8 fixes for an XGIMI projector not working: use the original adapter, unplug it for 30 seconds, pick the right HDMI input and re-pair the remote within 10 cm.",
+  "h1": "XGIMI Projector Not Working? How to Fix It",
+  "keyword": "xgimi projector not working",
+  "keywords": [
+    "xgimi projector not working",
+    "xgimi projector won't turn on",
+    "xgimi no signal hdmi",
+    "xgimi remote not working",
+    "how to pair xgimi remote",
+    "xgimi projector blurry",
+    "xgimi red light flashing",
+    "xgimi factory reset",
+    "xgimi horizon not turning on",
+    "xgimi projector"
+  ],
+  "hub": "guides",
+  "intro": "**When an XGIMI projector is not working, the cause is most often power, the wrong HDMI input or an unpaired remote.** Start with the original power adapter, plugged straight into the wall. Then press the button on the projector itself, not the remote. If it starts, but shows **No Signal**, the fault is in the input, the cable or the player.\n\nBelow are 8 fixes in order, the light meanings XGIMI prints for the Aura 2 and Halo, and the menu paths for keystone, focus, HDMI and updates. The steps come from XGIMI's manuals for the [Aura 2](/gear/xgimi-aura-2/), Horizon Ultra and Halo, and its US support pages. **XGIMI does not print one light chart for every model,** so we say which model each code is for.",
+  "quickAnswer": "**Try these in order:** (1) use the original adapter in a wall outlet; (2) press the power button on the projector; (3) unplug all HDMI and USB devices and start it alone; (4) turn everything off for **30 seconds**; (5) pick the exact HDMI port your player is on; (6) set the player to **1080p at 60 Hz**; (7) hold the remote within **10 cm (4 in.)** and press **Back + Home** to pair it; (8) check for an update in **Settings > Device Preferences > About**.",
+  "sections": [
+    {
+      "heading": "How do you fix an XGIMI projector that is not working? 8 fixes in order",
+      "body": "1. **Use the original adapter.** Plug it into the wall, not a power strip. XGIMI warns that a phone charger may not give a portable model enough power.\n2. **Press the button on the projector.** If it starts that way, the remote is the problem.\n3. **Start it alone.** Unplug HDMI, USB and everything else. Then add devices back one at a time.\n4. **Power cycle.** Turn off the projector, the player and any receiver. Wait **30 seconds**, then turn them back on.\n5. **Choose the right input.** HDMI 1 and HDMI 2 are separate choices.\n6. **Lower the signal.** Set the player to 1080p at 60 Hz and turn HDR off for now.\n7. **Pair the remote again.** Steps are below.\n8. **Update it.** On the Horizon Ultra, go to **Settings > Device Preferences > About > System Update**. Keep the Wi-Fi on and do not cut the power.\n\n**Do not install firmware made for another model.** XGIMI says it is not supported."
+    },
+    {
+      "heading": "Why won't my XGIMI projector turn on?",
+      "body": "| What you see | Likely cause | Fix |\n|---|---|---|\n| Nothing at all | Outlet, cable or adapter | Test the outlet, then use the original adapter |\n| Portable model, no response | Flat battery | Charge it with its own adapter first |\n| Halo: one press does nothing | **Accidental-press lock** | Press the power button **twice** |\n| Remote does nothing | Remote not paired, or flat | Use the button on the projector |\n| Aura 2: light flashes fast | The lens cover is stuck | Clear anything around the cover |\n| Picture is off, fan runs | **Display Off** mode | Wake it with the remote |\n\n**The Halo catches people out.** XGIMI calls it mistouch prevention. It is on from the factory, so a single press is ignored. Two presses start it.\n\n**On the Horizon Ultra,** the power button is on the **back**.\n\n**It worked, then stopped after getting hot?** Let it cool. Keep the vents open and take it out of any closed cabinet. XGIMI rates the Horizon Ultra for use between **0 and 40 C (32 to 104 F)**.\n\nXGIMI advises against trying secret button combinations. If it stays dead on the right adapter, go to support."
+    },
+    {
+      "heading": "What do the lights on an XGIMI projector mean?",
+      "body": "We found printed light charts for two models. Use them only for these two.\n\n**Aura 2** (light on the power button):\n\n| Light | Meaning |\n|---|---|\n| Steady | Turning on or off, restarting, or just plugged in |\n| Slow pulse | Eco mode, or **Display Off** was chosen |\n| Fast flash | **The lens cover cannot open or close properly** |\n\n**Halo** (battery model):\n\n| Light | Meaning |\n|---|---|\n| Flashing red | On, with less than **30%** battery |\n| Off | On, with more than 30% battery |\n| Solid red | Off and charging, below **90%** |\n| Solid green, then off | Off and charged above 90% |\n\n**Horizon owners:** the Horizon Ultra manual has no light chart. If your light flashes and there is no picture, try the original adapter and a 30-second power cycle. Then send XGIMI a short video of the light."
+    },
+    {
+      "heading": "Why does my XGIMI projector say No Signal?",
+      "body": "The projector works. It just is not getting a picture it can use.\n\n1. **Pick the exact port** your player is plugged into.\n2. **Wake the player.** A sleeping laptop or console sends nothing.\n3. **Reseat the cable** at both ends, then try another cable.\n4. **Plug in directly.** Take out receivers, switches and adapters. Add them back one at a time.\n5. **Start in order.** Projector first, then the player.\n6. **Drop to 1080p at 60 Hz.** If that works, the problem is cable speed or format. Try 4K at 60 Hz next, and 120 Hz last.\n\n**A setting to know on the Horizon Ultra:** the shortcut menu has an **HDMI version** switch, **1.4** or **2.0**. If an old player shows nothing, try 1.4. The switch only appears while you are on the HDMI input.\n\n**Laptop?** Press **Windows + P** and choose Duplicate or Extend. More in [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/).\n\n**Menus show but films are black?** That points to copy protection or the app, not to a dead port. For a port that fails with everything, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "How do you pair an XGIMI remote that is not working?",
+      "body": "1. Put in two fresh **AAA** batteries (Aura 2).\n2. Turn the projector on with its own button.\n3. Hold the remote within **10 cm (4 in.)** of the projector.\n4. Press **Back** and **Home** together until the light on the remote flashes.\n5. Let go. A **ding** means it is paired.\n\nPairing mode ends after **30 seconds**. If you hear nothing, wait for it to end and start again.\n\nThese steps are the same in XGIMI's pages for the Horizon, Horizon Ultra and Aura 2.\n\n**No remote at hand?** The Android TV app on a phone can control a Horizon on the same Wi-Fi. XGIMI says its own XGIMI Assistant app does not work with that model."
+    },
+    {
+      "heading": "Why is my XGIMI picture blurry, crooked or dim?",
+      "body": "- **Blurry:** press the **Focus** button once for auto focus. For manual focus, hold it, then use the volume buttons.\n- **Blurry at one edge:** the projector is at an angle. Square it to the wall, because keystone cannot restore lost detail.\n- **Crooked:** turn on **Auto Keystone Correction** in **Projection Settings** (Projector Settings on the Horizon Ultra). It corrects up to **40 degrees** either way on the Horizon Ultra.\n- **It keeps refocusing:** turn off auto focus or auto keystone on movement.\n- **Picture shrinks:** **Obstacle Avoidance** is making it smaller to miss a lamp or a picture frame. Turn it off.\n- **Odd colors:** **Wall Color Adaption** changes the picture to suit a painted wall. Turn it off if you use a white screen.\n- **Dim:** choose a brighter mode and darken the room.\n\nFor picture modes, see [best projector settings](/best-projector-settings/)."
+    },
+    {
+      "heading": "Why is there no sound from my XGIMI projector?",
+      "body": "**Check where the sound is being sent.** On the Horizon Ultra, press the shortcut button and open **Sound Settings > Sound Output**. The choices are the internal speaker, **SPDIF** (optical) and **ARC**. If it is set to ARC with no soundbar attached, you hear nothing.\n\n**Using a soundbar?** Plug it into the HDMI port marked **eARC**. That is **HDMI 1** on the Aura 2, but **HDMI 2** on the Horizon Ultra. The wrong port gives a picture with no sound. See [soundbar no sound over HDMI ARC](/soundbar-no-sound-hdmi-arc-earc/).\n\n**Using a Bluetooth speaker?** Add it under **Remotes & Accessories**. If a speaker is still paired in the next room, the sound may be going there."
+    },
+    {
+      "heading": "How do you factory reset an XGIMI projector?",
+      "body": "**We did not find a reset path in XGIMI's own manuals or support pages.** On the Horizon Ultra, one owner on AVS Forum reports finding the option in the Android settings. Look in **Settings > Device Preferences**, near **About**. The name and place can differ by model and software version.\n\nBefore you do it:\n\n1. Try the 30-second power cycle.\n2. Check for a system update.\n3. Write down your Wi-Fi password and app logins. A reset removes them.\n\n**No picture at all?** Then you cannot reach a menu reset. Contact XGIMI, and do not follow button combinations from a forum. The same owner thread says one of those did not work."
+    },
+    {
+      "heading": "When should you repair or replace an XGIMI projector?",
+      "body": "Contact XGIMI if the projector stays dead on its own adapter, if an error keeps coming back, or if you notice a burning smell. The US address is **service-usa@xgimi.com**. Do not open the case. XGIMI tells owners not to repair it themselves.\n\n**Check your cover.** XGIMI's US warranty is **2 years** on the Horizon 20 and Aura 2, and **1 year** on the MoGo, Halo and older Horizon models. It covers units bought from XGIMI's site or its official Amazon store. Details are in [is XGIMI a good brand](/is-xgimi-good/).\n\nIf it is time to replace it:\n\n| Projector | Our score | Price band |\n|---|---|---|\n| [XGIMI Horizon 20 Max](/gear/xgimi-horizon-20-max/) | **85** | $2,500-$2,700 |\n| [XGIMI Aura 2](/gear/xgimi-aura-2/) | **79** | $2,000-$2,800 |\n| [Nebula Cosmos 4K SE](/gear/nebula-cosmos-4k-se/) | **76** | $1,000-$1,300 |\n| [Dangbei N2 mini](/gear/dangbei-n2-mini/) | **64** | $180-$220 |\n\nSee all of them in our [best projector for home theater](/best-projector-for-home-theater/) and [best mini projector](/best-mini-projector/) guides."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Charging with a phone charger",
+      "body": "XGIMI says it may not supply enough power, so the projector looks dead when it is not."
+    },
+    {
+      "title": "Pairing the remote from the sofa",
+      "body": "It only pairs within 10 cm. Walk up to the projector."
+    },
+    {
+      "title": "Reading another model's light chart",
+      "body": "Red on a Halo is about the battery. It does not mean the same on a Horizon."
+    },
+    {
+      "title": "Installing firmware from another model",
+      "body": "XGIMI does not support it. Use the built-in update."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why won't my XGIMI projector turn on?",
+      "a": "Usually it is the outlet, the adapter or a flat battery. Use the original adapter in a wall outlet and press the button on the projector. On a Halo, press it twice, because its accidental-press lock is on from the factory."
+    },
+    {
+      "q": "How do I pair my XGIMI remote?",
+      "a": "Hold it within 10 cm of the projector and press Back and Home together until the light flashes. A ding means it worked. Pairing mode ends after 30 seconds, so repeat it if needed."
+    },
+    {
+      "q": "Why does my XGIMI say no signal on HDMI?",
+      "a": "The input is wrong, the player is asleep, or the signal is too much for the cable. Pick the exact port, reseat the cable and set the player to 1080p at 60 Hz."
+    },
+    {
+      "q": "What does a flashing light on an XGIMI Aura 2 mean?",
+      "a": "A fast flash means the lens cover cannot open or close properly. A slow pulse is normal: it means Eco mode or Display Off."
+    },
+    {
+      "q": "Can I reset an XGIMI projector without a remote?",
+      "a": "Pair a new remote or use the Android TV app on the same Wi-Fi to reach the settings. XGIMI does not print a button reset in the manuals we read."
+    },
+    {
+      "q": "How long is the XGIMI warranty in the US?",
+      "a": "It is 2 years on the Horizon 20 and Aura 2 lines, and 1 year on the MoGo, Halo, Elfin and older Horizon models, when bought from XGIMI or its official Amazon store."
+    }
+  ],
+  "related": [
+    "best-projector-for-home-theater",
+    "is-xgimi-good",
+    "best-mini-projector",
+    "optoma-projector-not-working",
+    "how-to-connect-projector-to-laptop",
+    "best-projector-settings"
+  ],
+  "bottomLine": "Start with power: **original adapter, wall outlet, button on the projector.** For **No Signal**, pick the exact HDMI port and drop the player to 1080p at 60 Hz. For a dead remote, hold it within **10 cm** and press **Back + Home**. Read a light chart only for your own model. If XGIMI cannot fix it, compare new ones in our [best projector for home theater](/best-projector-for-home-theater/) guide.",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "updates": [
+    {
+      "date": "2026-12-30",
+      "note": "Published. Steps from XGIMI's Aura 2 (WM03B), Horizon Ultra (XM13N) and Halo manuals, its US support pages for the Horizon and Horizon Ultra, and its troubleshooting articles, read 30 Dec 2026. No factory reset path was found in XGIMI's own documents; that one point rests on an owner report quoted in search results. Warranty terms are from our XGIMI brand page."
+    }
+  ]
+}
