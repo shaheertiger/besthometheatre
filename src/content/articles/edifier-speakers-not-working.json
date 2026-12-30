@@ -1,0 +1,122 @@
+{
+  "slug": "edifier-speakers-not-working",
+  "kind": "guide",
+  "title": "Edifier Speakers Not Working? 8 Fixes for No Sound and Power",
+  "metaDescription": "8 fixes for Edifier speakers not working: check the input light color, set the TV to PCM at 48 kHz, reseat the link cable, and pair within 10 m (33 ft).",
+  "h1": "Edifier Speakers Not Working? How to Fix Them",
+  "keyword": "edifier speakers not working",
+  "keywords": [
+    "edifier speakers not working",
+    "edifier speakers no sound",
+    "edifier only one speaker working",
+    "edifier bluetooth not connecting",
+    "edifier r1280t no sound",
+    "edifier r1280db optical no sound",
+    "edifier speakers won't turn on",
+    "edifier speakers buzzing",
+    "how to reset edifier speakers",
+    "edifier speakers"
+  ],
+  "hub": "guides",
+  "intro": "**If your Edifier speakers are not working, look at the light on the main speaker.** No light means no power. A light with no sound usually means the wrong input. On the R1280DB the color tells you which one is chosen: **green** for the RCA sockets, **red** for optical or coaxial, **blue** for Bluetooth.\n\nBelow are 8 fixes in order, then no sound, one dead speaker, optical from a TV, Bluetooth and noise. The steps come from Edifier's manuals for the [R1280T](/gear/edifier-r1280t/), R1280Ts, R1280DB and R1700BTs, and its US support pages. These are all pairs with **one powered speaker and one passive speaker**, which explains several of the faults.",
+  "quickAnswer": "**Try these in order:** (1) turn on the wall outlet and the **power switch on the back**; (2) check that the light is on; (3) turn the volume up on the speaker itself; (4) choose the right input; (5) push the RCA plugs in fully; (6) reseat the **cable between the two speakers**; (7) for optical, set the TV to **PCM**; (8) for Bluetooth, disconnect other phones and stay within **10 m (33 ft)**.",
+  "sections": [
+    {
+      "heading": "How do you fix Edifier speakers that are not working? 8 fixes in order",
+      "body": "1. **Turn on the power.** Check the outlet, then the switch on the back of the powered speaker.\n2. **Look for the light.** If it stays dark, the speaker has no power.\n3. **Turn up the volume** on the speaker or its remote, and on the phone, PC or TV.\n4. **Choose the right input.** On models with Bluetooth, press the volume dial to step through them.\n5. **Reseat the audio cable** at both ends.\n6. **Reseat the link cable** between the two speakers.\n7. **Test the source.** Plug in a phone or use headphones on the PC. If that is silent too, the speakers are fine.\n8. **Try another cable** before you blame the speakers.\n\n**Is the wall outlet switched?** Edifier's own first answer for a dead pair is an outlet that is turned off."
+    },
+    {
+      "heading": "Why do my Edifier speakers have power but no sound?",
+      "body": "The light is on, so the fault is the input, the volume or the source.\n\n| Input light (R1280DB) | Input | What must be plugged in |\n|---|---|---|\n| **Green** | Line 1 or Line 2 | RCA cable |\n| **Red** | Optical or coaxial | Digital cable |\n| **Blue** | Bluetooth | A paired phone or TV |\n\nOn the R1280DB, each press of the volume dial moves to the next input: **Line 1, Line 2, optical, coaxial, Bluetooth**.\n\nOn the **R1700BTs**, the light flashes green **once** for Line 1 and **twice** for Line 2. Blue is Bluetooth.\n\n**The R1280T is different.** It has two RCA inputs and no Bluetooth or optical, so there is nothing to pair.\n\n**Using a PC?** Check that Windows or the Mac is sending sound to the right output, and that the app is not muted.\n\n**Pressed the dial too long?** On the R1280DB and R1700BTs, holding the dial puts the speakers in standby. Hold it again, or use the remote."
+    },
+    {
+      "heading": "Why is only one Edifier speaker working?",
+      "body": "The powered speaker has the amp for both sides. The passive speaker gets its sound through the cable that joins them. So one silent side is usually a cable fault, not a dead speaker.\n\n1. **Reseat the link cable** at both ends. Check for bent pins or a loose bare wire.\n2. **Swap the red and white RCA plugs** on the back of the speaker.\n3. **Listen to which side is silent now.**\n\n| After the swap | The fault is |\n|---|---|\n| The silence moves to the other side | The source or the RCA cable |\n| The same speaker is still silent | The link cable or the speakers |\n\n**Check the balance setting** on the phone, PC or TV. A slider pushed to one side mutes the other.\n\n**If the powered speaker is silent and the passive one plays,** the fault is inside the powered speaker. That one needs service.\n\n**Do not connect the pair to an AV receiver's speaker terminals.** The powered speaker expects a small signal, and a receiver's speaker outputs can damage it."
+    },
+    {
+      "heading": "Why do my Edifier speakers have no sound over optical from the TV?",
+      "body": "The TV is probably sending Dolby. The R1280DB manual says its optical and coaxial inputs only accept **PCM at 44.1 or 48 kHz**. Anything else is silent.\n\n1. Press the dial until the light is **red**, or press **OPT** on the remote.\n2. Open the TV's sound settings.\n3. Set **Digital Audio Out** to **PCM**. Turn off Dolby, Auto and Pass-through.\n4. If the player has its own setting, choose PCM or stereo there too.\n5. Take the plastic caps off the ends of the optical cable. New cables ship with them on.\n\nA **red light on the cable end** means the TV is sending something. No light means the TV's output is off.\n\n**No optical port on your speakers?** The R1280T and R1280Ts have RCA only. Use the TV's headphone socket or an audio converter. Our [HDMI splitter vs switch](/hdmi-splitter-vs-switch/) page explains audio extractors."
+    },
+    {
+      "heading": "Why won't my Edifier speakers connect to Bluetooth?",
+      "body": "1. **Choose Bluetooth first.** Edifier says the speakers will not connect while another input is selected. Press the dial until the light is **blue**.\n2. **Drop the old device.** Hold the Bluetooth button on the remote. On the R1700BTs, hold it for **2 seconds**.\n3. **Search from your phone.** Look for the model name, such as **EDIFIER R1700BTs**. The light stops flashing when it connects.\n4. **Stay close.** The range is **10 m (33 ft)** with a clear path.\n5. **Try another phone.** If that one pairs, delete the speaker from the first phone and pair it again.\n\n**Is your phone connected but silent?** The speakers may be linked to a laptop or a family member's phone. Turn off Bluetooth on the others.\n\n**Check that your model has it.** The **B** in the name means Bluetooth. The R1280DB has it. The R1280T and R1280Ts do not. To pair with a TV, see [how to connect a Bluetooth speaker to a TV](/how-to-connect-bluetooth-speaker-to-tv/)."
+    },
+    {
+      "heading": "Why are my Edifier speakers buzzing or hissing?",
+      "body": "**Do Edifier's own test first.** Unplug every audio cable, leave the power on and turn up the volume. If you hear nothing from **1 m (3 ft)** away, the speakers are fine and the noise comes from your source.\n\nA soft hiss with your ear against the tweeter is normal in a powered speaker.\n\n| Noise | Likely cause | Try this |\n|---|---|---|\n| Buzz that stops when you unplug the RCA cable | Noisy PC or a ground loop | Use another outlet, or switch to optical or Bluetooth |\n| Crackle when you move the cable | Loose or worn cable | Replace the cable |\n| Hum near a charger or router | Interference | Move them apart |\n| Distortion when loud | Too much signal | Turn the source down and the speaker up |\n| Buzz with nothing plugged in | Fault in the speaker | Contact Edifier |\n\nOptical and Bluetooth have no copper link to the PC, so they stop most ground-loop buzz."
+    },
+    {
+      "heading": "Why won't my Edifier subwoofer output or remote work?",
+      "body": "**Bass got thinner after you plugged something into Sub Out?** That is by design. The socket on the R1280Ts and R1700BTs senses a plug, then cuts the speakers' own bass and sends it to the sub. Take the plug out if the sub is off.\n\n**The R1280T and R1280DB have no sub output.** Only names that end in a small **s** do.\n\n**Remote dead?**\n\n- Pull out the plastic battery tab on a new remote.\n- Fit a new coin battery. The R1280Ts and R1700BTs use a **CR2032**. Check the old one on other models before you buy.\n- Aim at the powered speaker. The passive one has no sensor.\n\nKeep coin batteries away from children. Edifier warns that swallowing one can cause serious injury or death."
+    },
+    {
+      "heading": "How do you reset Edifier speakers?",
+      "body": "**The four manuals we read give no factory reset.** These models have few settings to clear. This does the same job:\n\n1. Hold the Bluetooth button to drop the paired device.\n2. Switch the speakers off at the back.\n3. Unplug them for a minute.\n4. Delete the speaker from your phone's Bluetooth list.\n5. Turn them back on, choose the input and pair again.\n\nApp-controlled Edifier models are different. Look for a reset in the app or in that model's manual."
+    },
+    {
+      "heading": "When should you repair or replace Edifier speakers?",
+      "body": "Contact Edifier if there is still no light on a known good outlet, or if there is a buzz with nothing plugged in. For the US and Canada, the manuals list **service@edifier.ca**. Do not open the cabinet.\n\n**Check the date.** Edifier covers home speakers for **2 years** in the US and Canada, if you bought them from an authorized seller. Terms are in [is Edifier good](/is-edifier-good/).\n\n**The R1280T sells for $100-$150 a pair,** so paying to ship an old set for repair rarely makes sense.\n\n| Speakers | Our score | Price band |\n|---|---|---|\n| [Edifier S3000MKII](/gear/edifier-s3000mkii/) | **79** | $950-$1,050 |\n| [Edifier R1280T](/gear/edifier-r1280t/) | **68** | $100-$150 a pair |\n\nFor other choices, see our [best wireless speakers for home theater](/best-wireless-speakers-for-home-theater/) guide. If you mainly want clearer TV voices, look at [sound bars for TV](/best-sound-bars-for-tv/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Pairing a model that has no Bluetooth",
+      "body": "The R1280T and R1280Ts have RCA inputs only."
+    },
+    {
+      "title": "Leaving the TV on Dolby",
+      "body": "The optical input needs PCM. Dolby gives silence."
+    },
+    {
+      "title": "Blaming the passive speaker",
+      "body": "It has no amp. Check the link cable first."
+    },
+    {
+      "title": "Wiring them to a receiver's speaker terminals",
+      "body": "Powered speakers need a line signal. This can damage both."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is there no sound from my Edifier speakers?",
+      "a": "If the light is on, the input is probably wrong. Press the volume dial to change it, or use the remote. Then turn up the volume and reseat the audio cable."
+    },
+    {
+      "q": "Why is only one of my Edifier speakers working?",
+      "a": "The cable between the two speakers is loose, or one RCA channel is missing. Reseat the link cable, then swap the red and white plugs to see if the fault moves."
+    },
+    {
+      "q": "Why won't my Edifier speakers connect to my phone?",
+      "a": "They must be on the Bluetooth input, with a blue light. Drop any other device, stay within 10 m and try again."
+    },
+    {
+      "q": "What do the light colors on Edifier R1280DB speakers mean?",
+      "a": "Green is Line 1 or Line 2, red is optical or coaxial, and blue is Bluetooth."
+    },
+    {
+      "q": "How do I connect Edifier speakers to a TV with optical?",
+      "a": "Plug in the optical cable, press OPT, and set the TV's digital audio to PCM. The R1280DB accepts PCM at 44.1 or 48 kHz only."
+    },
+    {
+      "q": "How long do Edifier speakers last under warranty?",
+      "a": "Edifier covers home speakers for 2 years in the US and Canada when you buy from an authorized seller."
+    }
+  ],
+  "related": [
+    "is-edifier-good",
+    "best-wireless-speakers-for-home-theater",
+    "how-to-connect-bluetooth-speaker-to-tv",
+    "best-bookshelf-speakers-for-home-theater",
+    "subwoofer-not-working",
+    "hdmi-splitter-vs-switch"
+  ],
+  "bottomLine": "Start with the light. **No light is power. A light with no sound is the input.** For a silent side, reseat the cable between the speakers. For a TV over optical, set it to **PCM**. For Bluetooth, get a blue light and drop the other phone. If the pair is dead after **2 years**, replacing it costs less trouble than repair: see our [best wireless speakers](/best-wireless-speakers-for-home-theater/) guide.",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "updates": [
+    {
+      "date": "2026-12-30",
+      "note": "Published. Steps from Edifier's user manuals for the R1280T, R1280Ts, R1280DB and R1700BTs and its US support pages for the R1280T, R1280DBs and R1700BTs, read 30 Dec 2026. The left-right swap test, TV menu steps and ground-loop advice are general audio checks, not Edifier's. Warranty terms are from our Edifier brand page."
+    }
+  ]
+}

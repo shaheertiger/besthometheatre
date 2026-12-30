@@ -55,7 +55,7 @@
     },
     {
       "heading": "When should you repair or replace a Yamaha receiver?",
-      "body": "Call Yamaha for a **blinking standby light**, an **Internal Error** message, or a unit that trips with every speaker wire removed.\n\n**Warranty:** Yamaha's US terms are **2 years** on RX-V receivers and **3 years** on the AVENTAGE line, for the first owner and an authorized dealer. The full terms are in [is Yamaha a good brand](/is-yamaha-good/).\n\nIf it is out of warranty, compare the repair quote with these:\n\n| Receiver | Our score | Price band |\n|---|---|---|\n| [Yamaha RX-V4A](/gear/yamaha-rx-v4a/) | **73** | $450-$600 |\n| [Yamaha RX-V6A](/gear/yamaha-rx-v6a/) | **80** | $600-$800 |\n| [Yamaha RX-A4A](/gear/yamaha-rx-a4a/) | **81** | $1,000-$1,400 |\n| [Denon AVR-X1800H](/gear/denon-avr-x1800h/) | **84** | $700-$900 |\n\nAll of Yamaha's current models are side by side in the [Yamaha receiver comparison chart](/yamaha-receiver-comparison-chart/), and every brand is ranked in our [best home theater receiver](/best-home-theater-receiver/) guide."
+      "body": "Call Yamaha for a **blinking standby light**, an **Internal Error** message, or a unit that trips with every speaker wire removed.\n\n**Warranty:** Yamaha's US terms are **2 years** on RX-V receivers and **3 years** on the AVENTAGE line, for the first owner and an authorized dealer. The full terms are in [is Yamaha a good brand](/is-yamaha-good/).\n\nIf it is out of warranty, compare the repair quote with these:\n\n| Receiver | Our score | Price band |\n|---|---|---|\n| [Yamaha RX-V4A](/gear/yamaha-rx-v4a/) | **73** | $450-$600 |\n| [Yamaha RX-V6A](/gear/yamaha-rx-v6a/) | **80** | $600-$800 |\n| [Yamaha RX-A4A](/gear/yamaha-rx-a4a/) | **81** | $1,000-$1,400 |\n| [Denon AVR-X1800H](/gear/denon-avr-x1800h/) | **84** | $700-$900 |\n\nAll of Yamaha's current models are side by side in the [Yamaha receiver comparison chart](/yamaha-receiver-comparison-chart/), and every brand is ranked in our [best home theater receiver](/best-home-theater-receiver/) guide.\n\nFor the PROTECT message on a Sony, see [Sony receiver not working](/sony-receiver-not-working/)."
     }
   ],
   "mistakes": [
@@ -108,7 +108,8 @@
     "yamaha-receiver-comparison-chart",
     "denon-receiver-not-working",
     "onkyo-receiver-not-working",
-    "surround-sound-speakers-not-working"
+    "surround-sound-speakers-not-working",
+    "sony-receiver-not-working"
   ],
   "bottomLine": "Hold power for more than **15 seconds** first. If it shuts off at once or shows **Check SP Wires**, unplug it and fix the speaker cables before you try again, because **three trips in a row** lock it until service. For no sound, check input, **ARC** and **2ch Stereo**. Save a USB backup before **Initialization > All**. If Yamaha says it needs repair, weigh the quote against our [best home theater receiver](/best-home-theater-receiver/) picks.",
   "published": "2026-12-29",

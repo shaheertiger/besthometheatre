@@ -59,7 +59,7 @@
     },
     {
       "heading": "When should you repair or replace a Denon receiver?",
-      "body": "Call Denon if the fast red flash comes back with no speaker wires connected, if there is no light on a good outlet, or if the receiver runs hot at low volume with clear space around it. Denon's manual is blunt on the failed-amplifier case: unplug it and contact service.\n\nIf it is out of warranty, set the repair quote against a new one:\n\n| Denon receiver | Our score | Price band |\n|---|---|---|\n| [AVR-S770H](/gear/denon-avr-s770h/) | **80** | $550-$700 |\n| [AVR-X1800H](/gear/denon-avr-x1800h/) | **84** | $700-$900 |\n| [AVR-X2800H](/gear/denon-avr-x2800h/) | **85** | $1,000-$1,300 |\n| [AVR-X3800H](/gear/denon-avr-x3800h/) | **89** | $1,600-$2,000 |\n\nThe full field, with other brands, is in our [best home theater receiver](/best-home-theater-receiver/) guide. To see where Denon beats its rivals and where it does not, read [is Denon a good brand](/is-denon-good/).\n\nDifferent badge on the front? See [Onkyo receiver not working](/onkyo-receiver-not-working/) or [Yamaha receiver not working](/yamaha-receiver-not-working/)."
+      "body": "Call Denon if the fast red flash comes back with no speaker wires connected, if there is no light on a good outlet, or if the receiver runs hot at low volume with clear space around it. Denon's manual is blunt on the failed-amplifier case: unplug it and contact service.\n\nIf it is out of warranty, set the repair quote against a new one:\n\n| Denon receiver | Our score | Price band |\n|---|---|---|\n| [AVR-S770H](/gear/denon-avr-s770h/) | **80** | $550-$700 |\n| [AVR-X1800H](/gear/denon-avr-x1800h/) | **84** | $700-$900 |\n| [AVR-X2800H](/gear/denon-avr-x2800h/) | **85** | $1,000-$1,300 |\n| [AVR-X3800H](/gear/denon-avr-x3800h/) | **89** | $1,600-$2,000 |\n\nThe full field, with other brands, is in our [best home theater receiver](/best-home-theater-receiver/) guide. To see where Denon beats its rivals and where it does not, read [is Denon a good brand](/is-denon-good/).\n\nDifferent badge on the front? See [Onkyo receiver not working](/onkyo-receiver-not-working/) or [Yamaha receiver not working](/yamaha-receiver-not-working/).\n\nSony uses the word PROTECT instead: see [Sony receiver not working](/sony-receiver-not-working/)."
     }
   ],
   "mistakes": [
@@ -112,7 +112,8 @@
     "surround-sound-speakers-not-working",
     "is-denon-good",
     "subwoofer-not-working",
-    "onkyo-receiver-not-working"
+    "onkyo-receiver-not-working",
+    "sony-receiver-not-working"
   ],
   "bottomLine": "Read the red light first: **every 2 seconds is heat, every 0.5 seconds is wiring or a failed amplifier**. With no red light, restart the receiver, then check headphones, input, **HDMI Audio Out** and eARC. Save your setup before you use the **Initialized** reset. If the fast flash returns with no speakers connected, stop and call Denon, or compare replacements in our [best home theater receiver](/best-home-theater-receiver/) guide.",
   "published": "2026-12-28",

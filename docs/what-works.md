@@ -1,6 +1,6 @@
 # What works on besthometheaterreview.com (rules for every new page)
 
-Last updated: 29 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
+Last updated: 30 Dec 2026. Read this before choosing or writing any page. **The STOP list overrides everything,
 including the daily-publish skill's priority order.**
 
 ## Why these rules (the evidence)
@@ -197,6 +197,10 @@ Written 29 Dec 2026 (do not repeat): Onkyo receiver not working, Yamaha receiver
 (full light code table), how to add Bluetooth to a receiver (Wi-Fi streamers and transmitters as H2s; no separate transmitter page). Next fix/how-to candidates: XGIMI projector not
 working ("xgimi projector" 786), Optoma projector not working (581), Marantz receiver not working ("marantz receivers" 870; only if its steps differ from the Denon page), Sony receiver
 not working (277), and "input source hdmi" / "hdmi input settings" (2,821 / 632, partly PC searches). Check that a maker manual can be read before picking.
+Written 30 Dec 2026 (do not repeat): Optoma projector not working, XGIMI projector not working, Sony receiver not working (AV receivers; the soundbar page is separate), Edifier speakers not
+working, Polk soundbar not working (sub pairing and reset by model). Next fix/how-to candidates: Nebula projector not working ("nebula projector" 388), Klipsch powered speakers or Flexus not
+working (beside /klipsch-home-theater-review, the #1 Bing-family landing of the week; "klipsch soundbar" itself is only 12), Marantz receiver not working (only if its steps differ from Denon's), ViewSonic
+projector not working. "optical audio cable" (325) belongs as an H2 in the HDMI cable chart or the soundbar connection guide. Do not pick JVC, Philips or Insignia soundbars (6 / 77 / 0).
 **From 27 Dec, pick brand fix and how-to pages first** (the only guide format earning Bing-family visitors), from live queries such as "the bass box on my lg soundbar is not working",
 "connect jvc soundbar to braun tv", "roku soundbar interrupt isn't available", then position work on the earning roundups and gear pages.
 **Do not type numbers into section headings:** the template already numbers every H2, so "1. ..." shows as "2. 1. ..." on the page.
@@ -266,6 +270,7 @@ Write the date and the numbers next to every change.
 
 | Date | Change |
 |---|---|
+| 2026-12-30 | No rule changed. Bing page stats are still those of 28 Dec (136 pages), so there is no new evidence by format; the brand-trust and chart pause and its 9 Jan re-check stand. Newest day (28 Dec) was the best yet: 97 impr, 5 clicks. Observed: Bing 1,519 impr / 47 clicks (30 d), 439 / 12 (7 d, CTR 2.7%); Bing-family visitors 210 (30 d), 65 (7 d, was 61). No link push was due for judging today; the Klipsch review push is due 31 Dec. **Data lesson:** text pulled from a PDF can turn button icons into wrong characters (Polk's moon button came out as "3"), so look at the page image before writing any button step. Judge today's five and the Dangbei N2 mini fix on 13 Jan. |
 | 2026-12-29 | No rule changed. Bing page stats are the same as yesterday (136 pages), so there is no new evidence by format; the brand-trust and chart pause and its 9 Jan re-check stand. Newest day (27 Dec) was the best yet: 88 impr, 3 clicks. Observed: Bing 1,442 impr / 42 clicks (30 d), 425 / 7 (7 d, CTR 1.6%); Bing-family visitors 203 (30 d), 61 (7 d, was 60). No link push was due for judging today. **Data lesson:** reading the maker's own quick start guide showed our Hisense AX5120G page was wrong about its rear speakers; check maker manuals, not only store listings, for what is in the box. Judge today's five and the Onkyo TX-NR5100 link push on 12 Jan. |
 | 2026-12-28 | No rule changed. Bing page stats moved (136 pages, was 123 on 21 Dec) and point the same way as the 26 Dec rule: fix/how-to guides now show 30 impr and 3 clicks over 7 pages (first clicks for Roku soundbar and surround speakers not working), charts 14 impr and 0 clicks over 3, brand trust 2 impr and 0 clicks over 1. The pause stays; the re-check is still 9 Jan. Judged the 14 Dec link push: /compare/denon-avr-x1800h-vs-yamaha-rx-v6a/ (1 -> 6 linking articles) went from 3 impr at #7 to 6 impr at #6, still 0 clicks: a slight move, not a win. Observed: Bing 1,375 impr / 40 clicks (30 d), 410 / 7 (7 d; CTR 1.7%, down from 2.4%, on single-digit clicks); Bing-family visitors 195 (30 d), 60 (7 d). Judge today's five and the Bose position fix on 11 Jan. |
 | 2026-12-27 | No rule changed. First run under the 26 Dec pause: five fix/how-to pages, no brand trust or charts. Fix/how-to guides had 5 search landings in the last 7 d (Roku soundbar 2, surround speakers not working, Sonos Arc to TV, Sonos surround setup 1 each), in line with putting them first. Observed: Bing 1,330 impr / 40 clicks (30 d), 424 / 10 (7 d); Bing-family visitors 187 (30 d), 55 (7 d, was 50 yesterday). Page stats still frozen at 21 Dec. Judge today's five on 10 Jan 2027; the brand-trust and chart re-check stays 9 Jan. |

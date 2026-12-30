@@ -1,0 +1,122 @@
+{
+  "slug": "sony-receiver-not-working",
+  "kind": "guide",
+  "title": "Sony Receiver Not Working? 9 Fixes for PROTECT and No Sound",
+  "metaDescription": "9 fixes for a Sony receiver not working: unplug it for 30 minutes to clear PROTECT, test speakers one by one, and hold power 5 or 10+ seconds to reset.",
+  "h1": "Sony Receiver Not Working? How to Fix It",
+  "keyword": "sony receiver not working",
+  "keywords": [
+    "sony receiver not working",
+    "sony receiver protect",
+    "sony receiver protector",
+    "sony receiver no sound",
+    "sony receiver keeps turning off",
+    "how to reset sony receiver",
+    "sony str-dh590 reset",
+    "sony str-an1000 no sound",
+    "sony receiver bluetooth not working",
+    "sony receiver"
+  ],
+  "hub": "guides",
+  "intro": "**If a Sony receiver is not working and shows PROTECT, PROTECTOR or THERMAL, unplug it for 30 minutes.** Those words mean it shut down to save itself. The usual causes are a stray speaker wire, blocked vents or speakers with too low an impedance. If the receiver runs but is silent, press the **SPEAKERS** button first. One setting on it turns every speaker off.\n\nBelow are 9 fixes in order, then PROTECT, no sound, no TV sound, no picture and the reset for each model. The steps come from Sony's own help guides for the [STR-AN1000](/gear/sony-str-an1000/) and the [STR-DH590](/gear/sony-str-dh590/). Other Sony receivers use similar words, but the menus can differ.",
+  "quickAnswer": "**Try these in order:** (1) check the outlet and cord; (2) if it says **PROTECT**, unplug it for **30 minutes**; (3) twist and reseat every speaker wire; (4) clear the vents; (5) press **SPEAKERS** until it is not off; (6) unplug headphones and turn off mute; (7) choose the right input; (8) turn off **Auto Standby** if it shuts down by itself; (9) reset it: hold power for **5 seconds** on the STR-DH590, or **more than 10 seconds** on the STR-AN1000, with the receiver off.",
+  "sections": [
+    {
+      "heading": "How do you fix a Sony receiver that is not working? 9 fixes in order",
+      "body": "1. **Check the power.** Test the outlet with a lamp, then seat the cord firmly.\n2. **Read the display.** PROTECT, PROTECTOR or THERMAL means unplug it for **30 minutes**.\n3. **Check every speaker wire.** Twist loose strands tight at both ends. One strand touching the next terminal is enough to shut it down.\n4. **Clear the vents** and give the case some space.\n5. **Press SPEAKERS** on the front until the display shows something other than **SPK OFF** (or **OFF**).\n6. **Unplug headphones** and cancel mute. Check that the volume is not at **VOL MIN**.\n7. **Pick the right input** with the remote or the INPUT SELECTOR knob.\n8. **Turn off Auto Standby** if the receiver switches off during quiet spells.\n9. **Reset it.** The steps by model are below.\n\nIs only one speaker or the rears silent? Our [surround sound speakers not working](/surround-sound-speakers-not-working/) guide has the swap test."
+    },
+    {
+      "heading": "What does PROTECT mean on a Sony receiver, and how do you clear it?",
+      "body": "The receiver found a fault and turned itself off a few seconds later. The STR-DH590 shows **PROTECT**. The STR-AN1000 shows **PROTECTOR** or **THERMAL**.\n\nSony's steps:\n\n1. **Unplug the power cord for 30 minutes.** A power surge or outage can trip it, and this also lets it cool.\n2. **Uncover the vents.**\n3. **Disconnect all speakers and the subwoofer.**\n4. **Twist the bare wire tight** at both ends of every cable.\n5. **Connect only the front speaker.** Turn the volume up and run the receiver for at least **30 minutes**, until it is fully warm.\n6. **Add one speaker at a time** and test each one. When PROTECT comes back, the last speaker or its cable is the cause.\n7. **Check the impedance.** It must be inside the range printed on the back panel.\n\n**If it shows PROTECT with no speakers connected,** the fault is inside the receiver. That is a repair.\n\nImpedance is the resistance your speakers put on the amp. If yours are rated at 4 ohms, look at our [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/) before you connect them again."
+    },
+    {
+      "heading": "Why does my Sony receiver keep turning off?",
+      "body": "| Cause | How to tell | Fix |\n|---|---|---|\n| **Auto Standby** | It turns off after a quiet spell, with no message | Turn Auto Standby off |\n| **PROTECT or THERMAL** | The word shows first | Follow the steps above |\n| **Sleep timer** (STR-DH590) | It stops at a set time | Cancel the sleep timer |\n| **Standby Linked to TV** | It goes off with the TV | Change it in HDMI Settings |\n\n**On the STR-DH590,** the setting is **AUTO.STBY** in the **SYSTEM** menu. Set it to **STBY OFF**.\n\n**On the STR-AN1000,** find **Auto Standby** in the setup menu and set it to **Off**.\n\n**It only shuts down when loud?** That points to heat, a shorted wire or low-impedance speakers. Turn it down and check those three."
+    },
+    {
+      "heading": "Why is there no sound from my Sony receiver?",
+      "body": "**No sound from any source:**\n\n- **SPEAKERS** is set to off. Press the button on the receiver.\n- **Headphones** are plugged in. They cut the speakers.\n- **Mute** is on, or the volume is at VOL MIN.\n- **Bluetooth Mode** on the STR-AN1000 is set to **Transmitter**, so the sound is going to a headphone.\n- **DSD Native** is on. Sony says to turn it off if your speakers do not match the recording.\n\n**Sound from some speakers only:**\n\n- Plug in headphones. If you hear just one side, the player's cable is the problem. If you hear both, it is a speaker connection.\n- Run the **Test Tone** in the speaker settings.\n- Check that **Speaker Pattern** matches the speakers you own.\n- **Height speakers silent with DTS?** Sony says to set the pattern to **5.1.2 (FH)**.\n\n**No bass?** Make sure the sub is on, and that its own volume is up. Some sound fields do not use it at all. More checks are in [subwoofer not working](/subwoofer-not-working/)."
+    },
+    {
+      "heading": "Why does my Sony receiver have no sound from the TV?",
+      "body": "TV sound travels back to the receiver over a special HDMI port.\n\n1. **Use the ARC or eARC port on the TV,** and **HDMI OUT A (TV)** on the STR-AN1000.\n2. **Set the receiver's input to TV.**\n3. **STR-AN1000:** in **HDMI Settings**, set **Audio Return Channel** to **eARC**. If your TV has only ARC, set it to **ARC**.\n4. **STR-DH590:** set **CTRL.HDMI** to **CTRL ON** in the HDMI menu. Turn on HDMI control on the TV too.\n5. **On the TV,** set the speakers to **Audio System**.\n6. **Watch the power order.** Sony says the receiver can end up muted depending on which one you turn on first. If you see **MUTING**, turn on the TV first, then the receiver.\n\n**Still nothing?** Run an optical cable from the TV. On the STR-AN1000, also set Audio Return Channel to **Off**. The other brands' menu names are in [how to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/).\n\n**Sound from both the TV and the speakers?** Set **Audio Out** to **AMP**."
+    },
+    {
+      "heading": "Why is there no picture through my Sony receiver?",
+      "body": "1. **Choose the input** for your player on the receiver, and the right HDMI input on the TV.\n2. **Check which output you use.** On the STR-AN1000, the TV belongs on **HDMI OUT A (TV)**. Press the **HDMI OUT** button until it shows **HDMI A**. If it says **HDMI OFF**, no picture leaves the receiver.\n3. **Unplug and reconnect** the HDMI cable at the receiver and the TV.\n4. **Lower the signal format.** On the STR-DH590, set **SIG. FMT.** to **STANDARD** for that input. On the STR-AN1000, change **HDMI Signal Format**.\n5. **Check the cable.** Sony asks for a Premium High Speed cable (18 Gbps) for 4K, and an **Ultra High Speed** cable (48 Gbps) for 4K at 120 Hz or 8K.\n\nThe STR-DH590 passes 4K HDR, but **not 4K at 120 Hz**. Set a game console to 60 Hz.\n\n**No picture when the receiver is off?** Turn on **Signal Pass Through** (STBY.THRU on the STR-DH590). Our [HDMI port not working](/hdmi-port-not-working/) guide covers dead sockets."
+    },
+    {
+      "heading": "How do you reset a Sony receiver?",
+      "body": "Turn the receiver **off** first. Use the buttons on the receiver, not the remote.\n\n| Model | Buttons | How long | Display |\n|---|---|---|---|\n| **STR-DH590** | Hold **power** | **5 seconds** | CLEARING, then **CLEARED** |\n| **STR-AN1000** | Hold **power** | **More than 10 seconds** | **RESET** |\n\nIt takes a few minutes. **Do not turn it off until the last word shows.**\n\n**With a working screen,** the STR-AN1000 has a menu reset: **Setup > Resetting > All Settings > Start**.\n\n**Only the sound seems wrong?** Reset just the sound fields on the STR-AN1000. Hold **MUSIC** and press **power**. You will see **S.F.INITIALIZED!**\n\n**What you lose:** speaker setup, Wi-Fi and input names. A wireless Sony subwoofer or rear speakers may also drop off and need to be connected again. Run the auto calibration afterwards."
+    },
+    {
+      "heading": "Why won't Bluetooth, Wi-Fi or the remote work on my Sony?",
+      "body": "**Bluetooth will not pair:** move the phone closer and turn off other Bluetooth devices nearby. If the STR-DH590 asks for a passkey, enter **0000**.\n\n**Wi-Fi drops (STR-AN1000):** move the router closer, keep the receiver away from a microwave oven, and set up the network again. A LAN cable is the sure fix.\n\n**Remote dead:** change both batteries, aim at the front panel and clear the path.\n\n**Wireless speakers cut out (STR-AN1000):** do not put the receiver in a metal rack. Keep it at least **1.5 m (5 ft)** from a Wi-Fi router.\n\n**Calibration shows a number?**\n\n| Code | Meaning |\n|---|---|\n| **Error 30** | Headphones are plugged in |\n| **Error 31** | SPEAKERS is set to off |\n| **Error 32** | The microphone heard nothing |\n| **Error 34** | A front speaker, or the mic, may be swapped left to right |\n| **Error 37** | A wireless surround speaker has no power |\n| **Warning 40** | It finished, but the room was noisy |"
+    },
+    {
+      "heading": "When should you repair or replace a Sony receiver?",
+      "body": "Contact Sony if PROTECT returns with every speaker disconnected, or if the reset never finishes. Check your warranty papers first. We could not confirm Sony's US receiver term, so we do not quote one.\n\n**The STR-DH590 is the one to replace,** not repair. It has no Dolby Atmos, no 4K at 120 Hz and a low price new.\n\n| Receiver | Our score | Price band |\n|---|---|---|\n| [Sony STR-AN1000](/gear/sony-str-an1000/) | **80** | $800-$1,000 |\n| [Sony STR-DH590](/gear/sony-str-dh590/) | **66** | $250-$350 |\n\nCompare them with Denon, Yamaha and Onkyo in our [best home theater receiver](/best-home-theater-receiver/) guide. Is your Sony a soundbar? The steps are different: see [Sony soundbar not working](/sony-soundbar-not-working/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Plugging it back in after a minute",
+      "body": "Sony says 30 minutes. A quick off and on may not clear PROTECT."
+    },
+    {
+      "title": "Reconnecting every speaker at once",
+      "body": "Add them one by one, or you will not learn which one trips it."
+    },
+    {
+      "title": "Turning it off during a reset",
+      "body": "Wait for CLEARED or RESET. It can take a few minutes."
+    },
+    {
+      "title": "Using a game console at 120 Hz with the STR-DH590",
+      "body": "It passes 4K HDR but not 4K at 120 Hz, so the screen may stay black."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I get my Sony receiver out of protect mode?",
+      "a": "Unplug it for 30 minutes. Clear the vents, disconnect all speakers and tighten the bare wire. Then add the speakers back one at a time until you find the one that trips it."
+    },
+    {
+      "q": "Why does my Sony receiver turn on but have no sound?",
+      "a": "The SPEAKERS button may be set to off, headphones may be plugged in, or mute may be on. Check those three first, then the input."
+    },
+    {
+      "q": "How do I reset my Sony STR-DH590?",
+      "a": "Turn it off, then hold the power button on the receiver for 5 seconds. Wait until the display changes from CLEARING to CLEARED."
+    },
+    {
+      "q": "How do I reset my Sony STR-AN1000?",
+      "a": "Turn it off, then hold the power button for more than 10 seconds. Wait for RESET on the display. You can also use Setup, Resetting, All Settings."
+    },
+    {
+      "q": "Why does my Sony receiver turn off by itself?",
+      "a": "Auto Standby turns it off after a quiet spell. If you see PROTECT or THERMAL first, it is a speaker wire, impedance or heat problem."
+    },
+    {
+      "q": "Why is there no TV sound through my Sony receiver?",
+      "a": "The HDMI cable must be in the TV's ARC or eARC port, and the receiver must be on the TV input. Set the TV speakers to Audio System."
+    }
+  ],
+  "related": [
+    "best-home-theater-receiver",
+    "surround-sound-speakers-not-working",
+    "sony-home-theater-review",
+    "denon-receiver-not-working",
+    "receiver-power-speaker-impedance-chart",
+    "how-to-turn-on-hdmi-cec"
+  ],
+  "bottomLine": "**PROTECT means unplug it for 30 minutes, then add speakers back one by one.** Silence usually means the **SPEAKERS** button is off, headphones are plugged in, or the wrong input is chosen. To reset, hold power with the receiver off: **5 seconds** on the STR-DH590, **more than 10** on the STR-AN1000. If PROTECT returns with no speakers connected, it needs a repair. Our [best home theater receiver](/best-home-theater-receiver/) guide has the replacements.",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "updates": [
+    {
+      "date": "2026-12-30",
+      "note": "Published. Steps, messages and reset times from Sony's STR-AN1000 help guide (5-037-030-11) and STR-DH590 help guide (4-731-210-11), read 30 Dec 2026. Sony's US warranty term could not be confirmed, so none is quoted. Scores and price bands from our product data."
+    }
+  ]
+}

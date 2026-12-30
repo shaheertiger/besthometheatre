@@ -1,0 +1,126 @@
+{
+  "slug": "optoma-projector-not-working",
+  "kind": "guide",
+  "title": "Optoma Projector Not Working? 9 Fixes and Every Light Code",
+  "metaDescription": "9 fixes for an Optoma projector not working: unplug it for 30 seconds, read the LAMP and TEMP lights, and check Mute and the HDMI input before the lamp.",
+  "h1": "Optoma Projector Not Working? How to Fix It",
+  "keyword": "optoma projector not working",
+  "keywords": [
+    "optoma projector not working",
+    "optoma projector red light",
+    "optoma projector no signal",
+    "optoma projector won't turn on",
+    "optoma projector temp light",
+    "optoma projector lamp light",
+    "optoma projector keeps shutting off",
+    "how to reset optoma projector",
+    "optoma uhd38x not turning on",
+    "optoma projector"
+  ],
+  "hub": "guides",
+  "intro": "**When an Optoma projector is not working, three lights tell you why: On/Standby, LAMP and TEMP.** Steady red On/Standby with the other two off is normal standby. **Flashing red On/Standby** is a fault. If **LAMP** is lit too, the lamp failed. If **TEMP** is steady, the projector overheated. If **TEMP** flashes, a fan failed.\n\nBelow are 9 fixes in order, the full light table, and separate checks for no picture, shutdowns, the remote and the lamp. The steps come from Optoma's manual for the [UHD38x](/gear/optoma-uhd38x/), a 4K lamp projector. Other models use similar codes, but the colors can differ, so check your own manual before you order a part.",
+  "quickAnswer": "**Try these in order:** (1) check the outlet and the power cord; (2) read the three lights; (3) unplug it for **30 seconds** and try again; (4) if it ignores every button, turn it off and unplug it for at least **20 seconds**; (5) pick the right input, **HDMI 1** or **HDMI 2**; (6) reseat the HDMI cable; (7) make sure **Mute** is off; (8) clear the vents and let it cool; (9) use **Setup > Reset > Reset to Default**.",
+  "sections": [
+    {
+      "heading": "How do you fix an Optoma projector that is not working? 9 fixes in order",
+      "body": "1. **Check the power.** Seat the cord at both ends and test the outlet with a lamp. A steady red On/Standby light means power is reaching the projector.\n2. **Read the lights,** using the table below.\n3. **Unplug it for 30 seconds.** This is Optoma's first step for any warning light. If the light comes back, it needs service.\n4. **Frozen and ignoring buttons?** Turn it off if you can, unplug it, and wait at least **20 seconds** before you reconnect power.\n5. **Pick the right input.** The UHD38x has HDMI 1 and HDMI 2, and they are easy to mix up.\n6. **Reseat the HDMI cable** and look for bent pins.\n7. **Turn Mute off.** Optoma lists it as a cause of no image.\n8. **Clear the vents** and let the projector cool.\n9. **Reset to Default,** under **Setup > Reset**.\n\nIs a computer the source? The Windows and Mac steps are in [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/)."
+    },
+    {
+      "heading": "What do the lights on an Optoma projector mean?",
+      "body": "From the UHD38x manual:\n\n| On/Standby | TEMP | LAMP | Meaning |\n|---|---|---|---|\n| Red, steady | Off | Off | Standby, normal |\n| Blue, flashing | Off | Off | Warming up or cooling down |\n| Blue, steady | Off | Off | On, normal |\n| Red, flashing | Off | **Red, steady** | **Lamp failure** |\n| Red, flashing | **Red, flashing** | Off | **Fan failure** |\n| Red, flashing | **Red, steady** | Off | **Too hot** |\n\nWhile it warms up or cools down, the blue light goes half a second on and half a second off. After cooling, it turns back to steady red.\n\n**What you can fix:** heat, and a dead lamp. Optoma says an overheated projector can normally be switched back on once it cools.\n\n**What needs service:** a fan fault, or any warning light that returns after the 30-second unplug. The screen may also say **FAN LOCKED**. That one is a service job too."
+    },
+    {
+      "heading": "Why is there no picture from my Optoma projector?",
+      "body": "The blue light is on but the screen is blank. Work from the source to the lens.\n\n1. **Is the right input chosen?** Go to **Setup > Options > Input Source**. Or turn on **Auto Source**, which makes the projector look for a signal by itself.\n2. **Is the player awake?** Turn it on before you blame the projector.\n3. **Is Mute on?** Press Mute once.\n4. **Does it say Out Of Range?** The projector is getting a signal it cannot show. The UHD38x manual lists 4K at **24, 50 and 60 Hz** for video, so set a console or PC to 1080p at 60 Hz first, then step up.\n5. **Is something in the middle?** Skip the receiver or splitter and plug straight in.\n\n**No message at all?** The **Information Hide** setting turns off the searching message, so the projector may be looking for a signal without saying so.\n\nIf one HDMI socket fails with every cable and every source, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "Why won't my Optoma projector turn on?",
+      "body": "| What you see | Likely cause | Fix |\n|---|---|---|\n| No lights | No power | Try another outlet and cord |\n| Blue, flashing, just after shutdown | Still cooling | Wait for steady red, then press power |\n| Steady red, remote does nothing | Remote, or **IR Function** set to Off | Use the power button on the projector |\n| Steady red, keypad does nothing | **Keypad Lock** is on | Use the remote, then turn the lock off |\n| Red flashing with LAMP lit | Dead lamp | Replace the lamp |\n| Asks for a password | **Security** is on | Enter the password you set |\n| Dead after a lamp change | Lamp cover not seated | Refit the cover. It will not start without it |\n\n**Heard a pop?** Optoma says a lamp can burn out with a loud popping sound at the end of its life. The projector will not turn on again until the lamp module is replaced.\n\n**Turning it back on right away?** Optoma advises against it. The UHD38x fan runs for about **10 seconds** after shutdown. The manual also says to allow **90 seconds** of cooling before you cut the power."
+    },
+    {
+      "heading": "Why does my Optoma projector keep shutting off?",
+      "body": "**Check the timers first.** They are the easy fix.\n\n- **Auto Power Off** shuts the projector down when it gets no signal. On the UHD38x it is set to **20 minutes** from the factory. A long pause or a sleeping console can trigger it.\n- **Sleep Timer** shuts it down whether or not there is a signal. The default is **0**, which means off. **Always On** keeps the timer active every time you start up.\n\nBoth are in **Setup > Power Settings**.\n\n**Then check heat.** The warning reads **TEMPERATURE TOO HIGH**. Optoma says to keep the air vents clear and the room under **45 C (113 F)**. A closed cabinet can be much hotter than the room around it.\n\n**Live at altitude?** Turn on **High Altitude** in the Options menu. It spins the fan faster because thin air cools less.\n\n**On a ceiling mount,** leave open space on the vent sides. Our [projector ceiling mount height](/projector-ceiling-mount-height/) page covers the drop.\n\n**Turning off with your TV or player?** Look at **HDMI Link**. Its **Power Off Link** lets connected devices and the projector switch off together."
+    },
+    {
+      "heading": "How do you know if an Optoma lamp is bad, and how do you change it?",
+      "body": "Signs of a worn lamp: **Lamp life exceeded** shows on screen, the picture looks dim in every mode, or LAMP is lit red. The **Info** menu shows the hours used.\n\nLaser models, such as the [UHZ36](/gear/optoma-uhz36/), have no lamp for you to change.\n\nOptoma's steps for the UHD38x:\n\n1. Turn the projector off and let it cool for at least **30 minutes**. The lamp area is hot.\n2. **Unplug the power cord.**\n3. Undo the cover screw and lift off the lamp cover.\n4. Undo the lamp module screw, raise the handle and unplug the lamp cord.\n5. Slide the old module out and fit the new one the same way.\n6. Refit the cover, turn the projector on, and run **Setup > Lamp Settings > Lamp Reset**.\n\n**Do not touch the glass.** Oil from your hand can make a lamp shatter. If you do touch it, wipe it with a dry cloth. Under a ceiling mount, Optoma recommends safety glasses, because loose parts can fall.\n\n**Use a genuine lamp.** Optoma's US warranty terms exclude a lamp module that is not its own."
+    },
+    {
+      "heading": "Why is my Optoma picture blurry, slanted or doubled?",
+      "body": "| Problem | Cause | Fix |\n|---|---|---|\n| Blurry all over | Focus or distance | Turn the focus ring, then check the distance |\n| Double, ghosted image | A **3D** display mode | Change **Display Mode** to anything but 3D |\n| Slanted sides | Projector is off center | Center it on the screen before you use keystone |\n| Upside down or mirrored | Wrong mounting mode | **Setup > Projection** |\n| Stretched | Wrong **Aspect Ratio** | Change it in the Display menu |\n| Keystone is grayed out | **Enhanced Gaming** is on | Turn gaming mode off, or square up the projector |\n\nThe last row catches many gamers. Enhanced Gaming turns off keystone, four corners and warp to cut input lag, so Optoma recommends lining up the projector without them.\n\nThe UHD38x has a short zoom, so distance matters. Find yours in the [projector throw distance chart](/projector-throw-distance-chart/). For picture modes, see [best projector settings](/best-projector-settings/)."
+    },
+    {
+      "heading": "Why is my Optoma remote not working?",
+      "body": "1. **Move closer.** The range is about **7 m (22 ft)**.\n2. **Aim straight.** Stay within **15 degrees** either side of the sensor.\n3. **Change the batteries** and check which way round they go.\n4. **Clear the path** between the remote and the projector.\n5. **Check IR Function.** If **Setup > Remote Settings > IR Function** is Off, the projector ignores the remote. Use the buttons on the projector to turn it back on.\n\n**The opposite problem:** if the remote works but the projector's own buttons do not, **Keypad Lock** is on. Turn it off with the remote in the Options menu."
+    },
+    {
+      "heading": "How do you reset an Optoma projector?",
+      "body": "| Reset | Where | What it clears |\n|---|---|---|\n| **Reset OSD** | Setup > Reset | Only the menu settings |\n| **Reset to Default** | Setup > Reset | All settings |\n| **Lamp Reset** | Setup > Lamp Settings | The lamp hour count |\n\nChoose **Yes** to confirm. Write down your picture settings first, because Reset to Default wipes them.\n\nOnly use **Lamp Reset** after you fit a new lamp. If you reset it on an old lamp, the hour count is wrong and the warning comes too late."
+    },
+    {
+      "heading": "When should you repair or replace an Optoma projector?",
+      "body": "Contact Optoma for a fan fault, for **FAN LOCKED**, or for any warning light that returns after 30 seconds unplugged. The US service line is **1-888-289-6786**.\n\n**Check the date first.** Optoma's 3-year lamp plan covers the projector for **3 years**, but the lamp for only **1 year or 1,000 hours**, whichever comes first. The plan depends on the model. The terms are in [is Optoma a good projector brand](/is-optoma-good/).\n\nIf the repair costs too much, these are the Optoma models we score:\n\n| Projector | Our score | Price band |\n|---|---|---|\n| [Optoma UHD38x](/gear/optoma-uhd38x/) | **80** | $1,000-$1,400 |\n| [Optoma UHZ36](/gear/optoma-uhz36/) (laser) | **79** | $1,100-$1,300 |\n| [Optoma UHD35STx](/gear/optoma-uhd35stx/) | **78** | $1,000-$1,400 |\n| [Optoma HD146X](/gear/optoma-hd146x/) | **73** | $450-$600 |\n\nCompare them with other brands in our [best projector for home theater](/best-projector-for-home-theater/) guide. Own another make too? See [BenQ projector not working](/benq-projector-not-working/) or [Epson projector not working](/epson-projector-not-working/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Blaming the lamp for a blank screen",
+      "body": "If the On/Standby light is steady blue, check the input, the cable and Mute first."
+    },
+    {
+      "title": "Cutting the power while it cools",
+      "body": "Wait for steady red. Optoma says to allow 90 seconds before you unplug it."
+    },
+    {
+      "title": "Resetting the lamp hours on an old lamp",
+      "body": "The hour count becomes wrong, and you lose the warning before it fails."
+    },
+    {
+      "title": "Touching the new lamp's glass",
+      "body": "Skin oil can make it shatter. Hold the module by its frame."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my Optoma projector flashing red?",
+      "a": "A flashing red On/Standby light means a fault. LAMP lit red with it is a lamp failure. TEMP steady red is overheating. TEMP flashing red is a fan failure. Unplug it for 30 seconds and try again."
+    },
+    {
+      "q": "Why does my Optoma projector say no signal?",
+      "a": "It cannot find a picture on the chosen input. Choose the right HDMI port, wake the player, reseat the cable, and plug in directly without a receiver or splitter."
+    },
+    {
+      "q": "How do I reset my Optoma projector to factory settings?",
+      "a": "On the UHD38x, open Setup, then Reset, then Reset to Default, and choose Yes. It clears all settings, so note your picture settings first."
+    },
+    {
+      "q": "Why does my Optoma projector turn off after 20 minutes?",
+      "a": "That is Auto Power Off. The UHD38x turns off after 20 minutes with no signal. Change it in Setup, Power Settings."
+    },
+    {
+      "q": "How long should an Optoma projector cool down?",
+      "a": "On the UHD38x the fan runs for about 10 seconds, but the manual says to allow 90 seconds before you cut the power. Wait 30 minutes before you change the lamp."
+    },
+    {
+      "q": "Can I use an Optoma projector after the lamp message?",
+      "a": "For a while. Lamp life exceeded is a warning to change the lamp soon. If the lamp burns out, the projector will not turn on until you replace it."
+    }
+  ],
+  "related": [
+    "best-projector-for-home-theater",
+    "is-optoma-good",
+    "benq-projector-not-working",
+    "epson-projector-not-working",
+    "xgimi-projector-not-working",
+    "projector-throw-distance-chart"
+  ],
+  "bottomLine": "Look at the lights first. **Steady red is standby, flashing blue is warming up or cooling down, and flashing red is a fault:** LAMP for the lamp, steady TEMP for heat, flashing TEMP for a fan. Unplug it for **30 seconds** once. For a blank screen, check the input and Mute. Call Optoma for a fan fault. If it is time for a new one, start with our [best projector for home theater](/best-projector-for-home-theater/) guide.",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "updates": [
+    {
+      "date": "2026-12-30",
+      "note": "Published. Steps, light codes, menu paths and lamp instructions from Optoma's UHD38x user manual, read 30 Dec 2026. Warranty terms and phone number are from our Optoma brand page. Scores and price bands from our product data."
+    }
+  ]
+}
