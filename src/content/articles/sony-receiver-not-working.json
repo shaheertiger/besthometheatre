@@ -55,7 +55,7 @@
     },
     {
       "heading": "When should you repair or replace a Sony receiver?",
-      "body": "Contact Sony if PROTECT returns with every speaker disconnected, or if the reset never finishes. Check your warranty papers first. We could not confirm Sony's US receiver term, so we do not quote one.\n\n**The STR-DH590 is the one to replace,** not repair. It has no Dolby Atmos, no 4K at 120 Hz and a low price new.\n\n| Receiver | Our score | Price band |\n|---|---|---|\n| [Sony STR-AN1000](/gear/sony-str-an1000/) | **80** | $800-$1,000 |\n| [Sony STR-DH590](/gear/sony-str-dh590/) | **66** | $250-$350 |\n\nCompare them with Denon, Yamaha and Onkyo in our [best home theater receiver](/best-home-theater-receiver/) guide. Is your Sony a soundbar? The steps are different: see [Sony soundbar not working](/sony-soundbar-not-working/)."
+      "body": "Contact Sony if PROTECT returns with every speaker disconnected, or if the reset never finishes. Check your warranty papers first. We could not confirm Sony's US receiver term, so we do not quote one.\n\n**The STR-DH590 is the one to replace,** not repair. It has no Dolby Atmos, no 4K at 120 Hz and a low price new.\n\n| Receiver | Our score | Price band |\n|---|---|---|\n| [Sony STR-AN1000](/gear/sony-str-an1000/) | **80** | $800-$1,000 |\n| [Sony STR-DH590](/gear/sony-str-dh590/) | **66** | $250-$350 |\n\nCompare them with Denon, Yamaha and Onkyo in our [best home theater receiver](/best-home-theater-receiver/) guide. Is your Sony a soundbar? The steps are different: see [Sony soundbar not working](/sony-soundbar-not-working/).\n\nIs it the TV and not the receiver? See [Sony TV not working](/sony-tv-not-working/)."
     }
   ],
   "mistakes": [
@@ -108,7 +108,8 @@
     "sony-home-theater-review",
     "denon-receiver-not-working",
     "receiver-power-speaker-impedance-chart",
-    "how-to-turn-on-hdmi-cec"
+    "how-to-turn-on-hdmi-cec",
+    "sony-tv-not-working"
   ],
   "bottomLine": "**PROTECT means unplug it for 30 minutes, then add speakers back one by one.** Silence usually means the **SPEAKERS** button is off, headphones are plugged in, or the wrong input is chosen. To reset, hold power with the receiver off: **5 seconds** on the STR-DH590, **more than 10** on the STR-AN1000. If PROTECT returns with no speakers connected, it needs a repair. Our [best home theater receiver](/best-home-theater-receiver/) guide has the replacements.",
   "published": "2026-12-30",

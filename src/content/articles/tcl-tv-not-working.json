@@ -1,0 +1,118 @@
+{
+  "slug": "tcl-tv-not-working",
+  "kind": "guide",
+  "title": "TCL TV Not Working? 9 Fixes for Power, Picture and Sound",
+  "metaDescription": "9 fixes for a TCL TV not working: unplug it for 60 seconds, hold its power button for 15, remove HDMI devices, then check the input, audio output and remote.",
+  "h1": "TCL TV Not Working? How to Fix It",
+  "keyword": "tcl tv not working",
+  "keywords": [
+    "tcl tv not working",
+    "tcl tv won't turn on",
+    "tcl tv no sound",
+    "tcl tv black screen",
+    "tcl tv no picture but sound",
+    "tcl tv remote not working",
+    "tcl tv power button",
+    "how to reset tcl tv",
+    "tcl tv remote",
+    "tcl tv"
+  ],
+  "hub": "guides",
+  "intro": "**When a TCL TV is not working, unplug it for at least 60 seconds and hold the power button on the TV for about 15 seconds while it is unplugged.** TCL gives that same step for its Google TV, Roku TV and Fire TV models. It drains leftover power and clears a freeze, and it does not erase anything.\n\nBelow are 9 fixes in order, then separate checks for power, a black screen, sound, the remote and apps. They come from TCL's US support pages. **TCL sells TVs with three different systems,** so where the menus differ, we give the path for each.",
+  "quickAnswer": "**Try these in order:** (1) plug the TV straight into a wall outlet that works; (2) unplug it for **60 seconds** and hold its power button for **15 seconds**; (3) press the button **on the TV**, not the remote; (4) unplug every HDMI and USB device; (5) press **Home** to see if the screen works; (6) pick the right input; (7) check the **Audio Output** setting; (8) hold **Home + OK** to pair the remote; (9) factory reset last. On Google TV that is **Settings > System > About > Reset**.",
+  "sections": [
+    {
+      "heading": "How do you fix a TCL TV that is not working? 9 fixes in order",
+      "body": "1. **Use a wall outlet.** Skip the power strip, extension cord and smart plug. Test the outlet with a lamp.\n2. **Reseat the cord.** If it comes off the TV, unplug both ends and push them back in firmly.\n3. **Do the full power cycle.** Unplug for **60 seconds**. Hold the TV's own power button for about **15 seconds** while it is unplugged.\n4. **Press the button on the TV.** If it starts, the remote is the problem.\n5. **Strip it back.** Unplug HDMI devices, USB drives, the antenna and any soundbar.\n6. **Press Home.** If a menu shows, the screen is fine.\n7. **Check the input** and the audio output.\n8. **Install updates.** On Google TV: Settings > System > About > System Update.\n9. **Factory reset,** only if the rest fails.\n\nIf the TV starts with nothing connected, add devices back **one at a time**. TCL says one bad device, cable or HDMI control command can stop a TV from starting."
+    },
+    {
+      "heading": "Why won't my TCL TV turn on?",
+      "body": "**First, find the button on the TV.** TCL lists these places: under the center of the screen, behind the TCL logo, along the bottom edge, or on the back or side.\n\n| What happens | What it points to |\n|---|---|\n| Button works, remote does not | The remote or its batteries |\n| No light, no sound, no click | Outlet, cord or power supply |\n| Light blinks, TV never starts | A fault. Call TCL |\n| Turns on, then straight off | A fault, or an HDMI device |\n| Sound, but a dark screen | Backlight, panel or input |\n\n**Look and listen.** A standby light, a click, a startup sound or a brief glow means the TV has power. The problem is then the picture, not the power.\n\n**Give the 60 seconds in full.** TCL warns that a quick unplug may not be long enough to clear the fault.\n\n**Unplug it at once** if you see smoke or sparks, smell burning or have spilled liquid on it. Do not test it again."
+    },
+    {
+      "heading": "Why does my TCL TV have a black screen or no picture?",
+      "body": "**Press Home, Settings or Menu.** This one test splits the problem in two.\n\n**The menu shows.** The TV is fine. Look at the source:\n\n1. Choose the input your device is on. On Roku TV, press Home and pick the HDMI tile.\n2. Wake the device with its own remote.\n3. Unplug both the TV and the device for **60 seconds**. Start the TV first.\n4. Try another HDMI cable, then another port.\n5. Take out any splitter, switch or adapter.\n\n**No menu, but there is sound.** Do the power cycle with everything unplugged. If the screen is still black, shine a flashlight at it from a few inches away in a dark room. A faint picture means the backlight has failed.\n\n**On Fire TV models,** TCL suggests turning off **HDMI CEC Device Control** in **Display & Sounds** if one HDMI device gives no picture.\n\nIf the same port fails with every device, see [HDMI port not working](/hdmi-port-not-working/). If you use a splitter, [HDMI splitter vs switch](/hdmi-splitter-vs-switch/) explains what can go wrong."
+    },
+    {
+      "heading": "Why is there no sound on my TCL TV?",
+      "body": "The TV may be sending sound to something else. TCL's order for Google TV is:\n\n1. Check mute and volume. If the volume bar does not move, change the remote batteries.\n2. Try another app and another input. One silent app is an app fault.\n3. Unplug soundbars and receivers. Turn off Bluetooth headphones.\n4. Open **Settings > Display & Sound > Audio Output** and choose the TV speakers.\n5. Restart the TV.\n6. Look for **Reset Audio Settings** in the same Audio menu.\n\n**On Roku TV,** the path is **Settings > Audio**.\n\n**Sound from the TV but not the soundbar?** Then the TV is fine. The cable must be in the port marked ARC or eARC. See [soundbar no sound over HDMI ARC](/soundbar-no-sound-hdmi-arc-earc/), or [TCL soundbar not working](/tcl-soundbar-not-working/) for a TCL bar.\n\n**A Bluetooth headset you used last week** can still hold the sound. Forget it in **Remotes & Accessories**."
+    },
+    {
+      "heading": "Why is my TCL TV remote not working?",
+      "body": "TCL remotes can talk to the TV in two ways. **Infrared** handles the basic keys and needs a clear path. **Bluetooth** handles voice.\n\n| What fails | What to do |\n|---|---|\n| Every key | New batteries, then the camera test |\n| Voice only | Pair the remote again |\n| Works only when aimed at the TV | Bluetooth has dropped. Pair again |\n| Works only up close | Move the soundbar off the sensor |\n\n**To pair a TCL voice remote (Android TV steps):**\n\n1. Stand within about **3 feet** of the TV.\n2. Hold **Home** and **OK** together until pairing starts.\n3. Follow the screen.\n\n**The camera test.** Open your phone's camera, point it at the tip of the remote and hold **Power**. A flashing purple, white or pink light means the remote is sending. No light with new batteries means it needs replacing. The front camera often works better.\n\n**Lost it?** The Google TV app on a phone works with Google TV sets on the same Wi-Fi. For other options, see our [best universal remote](/best-universal-remote-for-home-theater/) guide."
+    },
+    {
+      "heading": "Why are apps or Wi-Fi not working on my TCL TV?",
+      "body": "On a TCL Google TV:\n\n1. **Check the network** in **Settings > Network & Internet**. Make sure it is your network, and the right band.\n2. **Restart the router.** Unplug it and plug it back in.\n3. **Check for an update** in **System > About > System update**.\n4. **Restart the TV** in **System > Restart**.\n5. **Clear the app's data** in **Apps > See all apps**. You will need to sign in again.\n6. **Check the profile.** Under Accounts & Sign In, make sure it is the one you use for that service.\n\n**Every app is slow?** Use a network cable, or the router's 5 GHz band if the TV is close to it.\n\n**Do you use a DNS or ad-blocking box?** TCL says it can affect the connection. Take it out and test.\n\n**Only one app fails?** The TV is probably fine. Remove the app and install it again."
+    },
+    {
+      "heading": "How do you restart or factory reset a TCL TV?",
+      "body": "**A restart keeps everything.** A factory reset erases apps, logins, saved passwords and your settings.\n\n| System | Restart |\n|---|---|\n| Google TV | Settings > System > Restart |\n| Roku TV | Settings > System > Power > System restart |\n| Fire TV | Settings > Device & Software > Restart |\n\n**To factory reset a TCL Google TV:**\n\n1. Open **Settings > System > About**.\n2. Choose **Reset**, then **Factory Reset**.\n3. Confirm, and leave the TV plugged in until the setup screen shows.\n\nMenu names can differ by model and software version. TCL says the same.\n\n**Write down your Wi-Fi password first.** If you use a soundbar, expect to choose it again under Audio Output."
+    },
+    {
+      "heading": "When should you repair or replace a TCL TV?",
+      "body": "Contact TCL if:\n\n- there is still no light, sound or click after the 60-second cycle;\n- the TV turns itself off right after it starts;\n- the standby light keeps flashing and nothing loads;\n- it clicks, buzzes or smells hot.\n\nHave the **model number, serial number, purchase date** and what the light does. TCL asks for all four.\n\n**Check the warranty term for your exact model.** TCL's US store banner says 1 year, but a named list of TVs gets 2. We go through it in [is TCL a good TV brand](/is-tcl-tv-good/).\n\nIf the panel or backlight has failed out of warranty, weigh the quote against a new set:\n\n| TV | Our score | Price band |\n|---|---|---|\n| [TCL QM8L](/gear/tcl-qm8l/) | **86** | $950-$1,100 |\n| [Hisense U8QG](/gear/hisense-u8qg/) | **84** | $1,000-$1,400 |\n| [Hisense U7SG](/gear/hisense-u7sg/) | **81** | $750-$850 |\n| [TCL QM7K](/gear/tcl-qm7k/) | **80** | $800-$1,200 |\n\nAll the TVs we score are in the [best TV for home theater](/best-tv-for-home-theater/) guide. Another brand in the house? See [Hisense TV not working](/hisense-tv-not-working/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "A five-second unplug",
+      "body": "TCL asks for 60 seconds, with the TV's button held for 15 of them."
+    },
+    {
+      "title": "Testing through a power strip",
+      "body": "A failed strip looks just like a dead TV. Use the wall outlet."
+    },
+    {
+      "title": "Calling a black screen a power fault",
+      "body": "If you hear a click or sound, the TV is on. Check the input and the backlight."
+    },
+    {
+      "title": "Following Roku steps on a Google TV",
+      "body": "TCL sells both, with different menus. Look at the home screen to see which you have."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why won't my TCL TV turn on?",
+      "a": "Usually it is the outlet, a frozen TV or the remote. Unplug it for 60 seconds, hold the TV's power button for 15 seconds while it is unplugged, then plug it straight into the wall."
+    },
+    {
+      "q": "Where is the power button on a TCL TV?",
+      "a": "TCL lists four places: under the center of the TV, behind the TCL logo, along the bottom edge, or on the back or side panel. It varies by model."
+    },
+    {
+      "q": "How do I reset my TCL TV?",
+      "a": "On Google TV, open Settings > System > About > Reset > Factory Reset. It erases your apps, logins and settings, so try a restart and a 60-second unplug first."
+    },
+    {
+      "q": "Why does my TCL TV have sound but no picture?",
+      "a": "Press Home. If the menu shows, change the input or cable. If it does not, shine a flashlight at the screen in a dark room. A faint picture means the backlight has failed."
+    },
+    {
+      "q": "How do I pair my TCL TV remote?",
+      "a": "Stand within 3 feet of the TV and hold Home and OK together until pairing starts. That is TCL's step for its Android TV voice remotes."
+    },
+    {
+      "q": "Why does my TCL TV keep turning itself off?",
+      "a": "Unplug every HDMI device and test. If it stays on, one of them is sending an off command. If it still shuts off right after starting, TCL says to contact support."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "is-tcl-tv-good",
+    "hisense-tv-not-working",
+    "sony-tv-not-working",
+    "hdmi-port-not-working",
+    "tcl-soundbar-not-working"
+  ],
+  "bottomLine": "Do the full power cycle first: **60 seconds unplugged, with the TV's button held for 15.** Then press **Home**. A menu means the TV is fine, and the input, cable or app is not. No sound usually means the wrong **Audio Output**. Leave the factory reset for last. If the backlight or power supply has failed out of warranty, see our [best TV for home theater](/best-tv-for-home-theater/) guide.",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "updates": [
+    {
+      "date": "2026-12-31",
+      "note": "Published. Steps read 31 Dec 2026 from TCL's US support pages on TVs that will not power on, no picture or sound, Google TV sound, Google TV problems and Android TV remotes. The flashlight test is from a TCL support page read through search results. TCL does not publish a blink-code list on the pages we read, so none is given. Warranty terms are from our TCL TV brand page."
+    }
+  ]
+}

@@ -43,7 +43,7 @@
     },
     {
       "heading": "Why won't my TCL soundbar connect to my TV?",
-      "body": "**Check the label on the socket first.** Most TVs have one ARC port. The bar will not get TV sound from any other.\n\n1. Plug the HDMI cable into the TV's **ARC** or **eARC** port and the bar's HDMI output (often marked **TV** or **ARC**).\n2. Turn on CEC. On a TCL TV the setting is **T-Link**.\n3. Set the TV's audio output to the soundbar or HDMI ARC.\n4. Turn both off and on again, with the TV first.\n5. No luck? Use an **optical** cable, set the TV to **PCM**, and press INPUT on the bar until optical is selected.\n\nAn old TV with no ARC and no optical port can still use the AUX input. Our guide on [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/) covers each cable step by step."
+      "body": "**Check the label on the socket first.** Most TVs have one ARC port. The bar will not get TV sound from any other.\n\n1. Plug the HDMI cable into the TV's **ARC** or **eARC** port and the bar's HDMI output (often marked **TV** or **ARC**).\n2. Turn on CEC. On a TCL TV the setting is **T-Link**.\n3. Set the TV's audio output to the soundbar or HDMI ARC.\n4. Turn both off and on again, with the TV first.\n5. No luck? Use an **optical** cable, set the TV to **PCM**, and press INPUT on the bar until optical is selected.\n\nAn old TV with no ARC and no optical port can still use the AUX input. Our guide on [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/) covers each cable step by step.\n\nIf the TV is silent on its own speakers too, start with [TCL TV not working](/tcl-tv-not-working/)."
     },
     {
       "heading": "Why is my TCL soundbar remote not working?",
@@ -104,7 +104,8 @@
     "soundbar-no-sound-hdmi-arc-earc",
     "how-to-turn-on-hdmi-cec",
     "subwoofer-not-working",
-    "hisense-soundbar-not-working"
+    "hisense-soundbar-not-working",
+    "tcl-tv-not-working"
   ],
   "bottomLine": "Most TCL soundbar faults end with three settings: the right **INPUT**, the TV on **PCM**, and **T-Link** on with the cable in the ARC port. Missing bass needs a **60-second** unplug and a fresh pairing. Leave the factory reset until last, and use only the one TCL gives for your model. If the bar is silent on every input, contact TCL or compare the [best sound bars for TV](/best-sound-bars-for-tv/).",
   "published": "2026-12-28",
