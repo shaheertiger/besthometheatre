@@ -39,7 +39,7 @@
     },
     {
       "heading": "How do you factory reset a Hisense soundbar?",
-      "body": "There is no single button combination. These are the ones we could confirm in Hisense's manuals:\n\n| Model | Reset steps | How you know it worked |\n|---|---|---|\n| **HS2100** | Select **Optical**, then hold the **power button on the bar** | It drops to standby |\n| **AX5100Q** | Same as the HS2100 | It drops to standby |\n| **U5120GW+** | From standby, press **Previous**, **Next**, **VOL+** and **BASS-** on the remote, in that order | The display shows **RESET** |\n| **U5120GW+ Wi-Fi only** | With the bar on, hold **MUTE** | The display shows **RESET** |\n\nAfter a reset, the HS2100 goes back to **Optical** at volume **30**. If your TV is on HDMI, it will seem dead until you press **Source** to pick HDMI ARC again.\n\n**AX5120G, AX5125H and AX5140Q:** we found no reset steps in the AX5120G quick start guide or the AX5125H manual, and we could not read an AX5140Q manual. Do not trust a sequence borrowed from another model. Use the 4-minute unplug and re-pair the speakers instead.\n\nA reset clears sound settings. Have the TV remote ready, because you may need to pick the bar again in the TV's sound menu."
+      "body": "There is no single button combination. These are the ones we could confirm in Hisense's manuals:\n\n| Model | Reset steps | How you know it worked |\n|---|---|---|\n| **HS2100** | Select **Optical**, then hold the **power button on the bar** | It drops to standby |\n| **AX5100Q** | Same as the HS2100 | It drops to standby |\n| **U5120GW+** | From standby, press **Previous**, **Next**, **VOL+** and **BASS-** on the remote, in that order | The display shows **RESET** |\n| **U5120GW+ Wi-Fi only** | With the bar on, hold **MUTE** | The display shows **RESET** |\n\nAfter a reset, the HS2100 goes back to **Optical** at volume **30**. If your TV is on HDMI, it will seem dead until you press **Source** to pick HDMI ARC again.\n\n**AX5120G, AX5125H and AX5140Q:** we found no reset steps in the AX5120G quick start guide or the AX5125H manual, and we could not read an AX5140Q manual. Do not trust a sequence borrowed from another model. Use the 4-minute unplug and re-pair the speakers instead.\n\nA reset clears sound settings. Have the TV remote ready, because you may need to pick the bar again in the TV's sound menu.\n\nIf the TV itself has no sound without the bar, see [Hisense TV not working](/hisense-tv-not-working/)."
     },
     {
       "heading": "Why won't my Hisense soundbar connect to the TV?",
@@ -104,7 +104,8 @@
     "tcl-soundbar-not-working",
     "soundbar-no-sound-hdmi-arc-earc",
     "subwoofer-not-working",
-    "how-to-connect-soundbar-to-tv"
+    "how-to-connect-soundbar-to-tv",
+    "hisense-tv-not-working"
   ],
   "bottomLine": "Unplug the bar **and** the sub first, then check the source and set the TV to **PCM**. For missing bass, read the light: **slow blink means pairing failed**, so rest the sub for **4 minutes** and hold **PAIR** for 2 seconds. Factory reset steps differ by model, so match yours before you press anything. If the bar is beyond saving, start with our [best sound bars for TV](/best-sound-bars-for-tv/).",
   "published": "2026-12-29",

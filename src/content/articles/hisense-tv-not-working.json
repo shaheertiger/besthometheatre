@@ -1,0 +1,122 @@
+{
+  "slug": "hisense-tv-not-working",
+  "kind": "guide",
+  "title": "Hisense TV Not Working? 9 Fixes for Power, Picture and Sound",
+  "metaDescription": "9 fixes for a Hisense TV not working: unplug it for 60 seconds, test the button on the TV, re-pair the remote with Back + Home, and turn off CEC auto power.",
+  "h1": "Hisense TV Not Working? How to Fix It",
+  "keyword": "hisense tv not working",
+  "keywords": [
+    "hisense tv not working",
+    "hisense tv won't turn on",
+    "hisense tv no sound",
+    "hisense tv black screen",
+    "hisense tv remote not working",
+    "hisense tv keeps turning off",
+    "how to reset hisense tv",
+    "hisense tv remote",
+    "hisense tv not connecting to wifi",
+    "hisense tv"
+  ],
+  "hub": "guides",
+  "intro": "**When a Hisense TV is not working, unplug it from the wall for 60 seconds first.** That is the first step Hisense gives for a TV that will not start, a missing picture and an unsteady signal, and it keeps your settings. Then press the button on the TV itself. If the TV starts that way, the remote is the problem.\n\nBelow are 9 fixes in order, then the checks for power, a black screen, sound, the remote and Wi-Fi. They come from a **Google TV** user manual on Hisense's US download site, plus the U7K guide. **Hisense also sells TVs with Roku TV and Fire TV software.** The power and cable steps are the same on those, but the menu paths are not.",
+  "quickAnswer": "**Try these in order:** (1) unplug the TV for **60 seconds**; (2) press the power button **on the TV**; (3) plug straight into a wall outlet you know works; (4) unplug every HDMI and USB device; (5) pick the right input; (6) put new batteries in the remote, then hold **Back + Home** for **3 seconds** to pair it; (7) check **Audio Output** is set to **TV Speaker**; (8) turn off the sleep timer and CEC auto power off; (9) factory reset in **Settings > System > About > Reset**.",
+  "sections": [
+    {
+      "heading": "How do you fix a Hisense TV that is not working? 9 fixes in order",
+      "body": "1. **Unplug it for 60 seconds.** Pressing Power on the remote only puts it in standby. Pull the plug.\n2. **Press the button on the TV.** Look under the middle or along the lower edge.\n3. **Change the outlet.** Skip the power strip for this test.\n4. **Strip it back.** Unplug every HDMI and USB device, then start the TV alone.\n5. **Pick the right input.** HDMI 1 and HDMI 2 are separate choices.\n6. **Fix the remote.** New batteries, then pair it again.\n7. **Check where the sound goes.** A soundbar or headphones may have taken it.\n8. **Check the timers.** They turn the TV off on schedule.\n9. **Update, then reset.** A reset wipes your apps and logins, so leave it for last.\n\nIf it works with everything unplugged, add devices back **one at a time**. The one that brings the fault back is your answer."
+    },
+    {
+      "heading": "Why won't my Hisense TV turn on?",
+      "body": "Start with the light. On the U7K, the power light is **white in standby**.\n\n| What you see | Likely cause | Do this |\n|---|---|---|\n| No light at all | Outlet, strip or cord | Try another outlet, straight into the wall |\n| Light on, remote does nothing | The remote | Press the button on the TV |\n| Light on, TV button does nothing | TV has frozen | Unplug for 60 seconds |\n| Sound, but no picture | Backlight or panel | Try another input, then call Hisense |\n| Picture after a few seconds | Normal | Hisense says the TV is loading its settings |\n\n**The light can be turned off.** Hisense has a **Power LED** setting. If you switched it off, a dark light proves nothing, so test with the button.\n\n**On the U7K, the TV button also opens a menu.** With the TV on, a short press moves the choice and a long press confirms it.\n\n**After a storm,** a TV with no light on a good outlet may have a failed power supply. Hisense's US warranty card excludes surges, so a [surge protector](/best-surge-protector-for-home-theater/) matters for the next one."
+    },
+    {
+      "heading": "Why does my Hisense TV have a black screen?",
+      "body": "1. **Press Home.** If the menu shows, the screen works. The fault is the input, the cable or the player.\n2. **Pick the input your player is on.** A cable in HDMI 1 needs HDMI 1.\n3. **Reseat the cable** at both ends, or try another.\n4. **Try another app or channel.** One black app is an app fault.\n5. **Unplug the TV for 60 seconds.**\n\n**No menu, but you hear sound?** Shine a flashlight at the screen from close up in a dark room. If you can just make out a picture, the backlight has failed. That is a repair, not a setting.\n\n**Black and white picture?** Hisense says to check that **Color** is at **50 or higher** in **Settings > Display & Sound > Picture**.\n\n**Lines or dots?** Lower the output resolution on the player. If the lines stay in the TV's own menu, it is the panel.\n\nFor a port that fails with every device, go to [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "Why is there no sound on my Hisense TV?",
+      "body": "The usual cause is that the sound is going somewhere else.\n\n1. Press **Mute** once, then raise the volume.\n2. Open **Settings > Display & Sound > Audio Output**. Choose **TV Speaker**.\n3. Turn off nearby Bluetooth headphones and speakers.\n4. Check the volume on the cable box or player.\n5. Unplug the TV for 60 seconds.\n\n**Using a soundbar?** Choose **HDMI (ARC/eARC)** on that same screen, and make sure **HDMI control** is on in **Settings > Channels & Inputs > Inputs**. The cable has to be in the port marked ARC or eARC. If it still fails, see [soundbar no sound over HDMI ARC](/soundbar-no-sound-hdmi-arc-earc/) or, for a Hisense bar, [Hisense soundbar not working](/hisense-soundbar-not-working/).\n\n**Sound out of step with the picture?** Set **Digital Audio Delay** to **0** under **Sound > Digital Audio Output**. Then adjust **Lip Sync** under **TV Sound Effect**.\n\n**A clicking noise from the case** is normal. Hisense says the plastic moves as it warms up and cools down."
+    },
+    {
+      "heading": "Why is my Hisense TV remote not working?",
+      "body": "**Test the TV first.** Press its own button. If that works, stay with the remote.\n\n1. **Look at the light on the remote** as you press a key. No flash usually means weak batteries. Some remotes have no light.\n2. **Reset it.** Take the batteries out, press any key for **1 to 2 seconds**, and put them back.\n3. **Clear the path.** Move anything in front of the TV's lower edge. A soundbar is a common blocker.\n4. **Pair it again.** With the TV **on**, hold **Back** and **Home** together for at least **3 seconds**.\n5. **Move wireless gear away.** Hisense names Wi-Fi access points, microwaves and other Bluetooth devices.\n\n**Pairing will not work in standby.** Turn the TV on with its own button first.\n\n**A solar remote?** Leave it in the light, or charge it with a USB-C cable.\n\n**Lost or broken?** The Google TV app on a phone can control a Google TV on the same Wi-Fi. A [universal remote](/best-universal-remote-for-home-theater/) is the other way out, and our [GE universal remote codes](/ge-universal-remote-codes/) page shows how the setup works."
+    },
+    {
+      "heading": "Why does my Hisense TV keep turning off or on by itself?",
+      "body": "Hisense lists settings before faults here, so check these first:\n\n| Problem | Setting to check |\n|---|---|\n| Turns off | **Sleep Timer**, **Power Off Timer** or **Auto Sleep** in System > Power & Energy |\n| Turns off with another device | **Device auto power off** in Channels & Inputs > Inputs |\n| Turns on at a set time | **Power On Timer** in Power & Energy |\n| Turns on with a console or box | **TV auto power on** in Channels & Inputs > Inputs |\n\nThe second and fourth rows are HDMI-CEC at work. It lets one device switch another on and off. You can turn off those two settings and still keep volume control for a soundbar. [How to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) explains which parts to keep.\n\n**One restart is normal** after a system update or a reset.\n\n**Turns off at random, with all of that off?** Try another outlet. If it still happens with nothing plugged in, call Hisense."
+    },
+    {
+      "heading": "Why won't my Hisense TV connect to Wi-Fi?",
+      "body": "1. **Check the status** in **Settings > System > About > Status**.\n2. **Type the password again.** Capital letters count.\n3. **Restart the router.** Turn it off for at least **60 seconds**. Give it a few minutes to come back.\n4. **Test with a phone** on the same network. If that fails too, call your internet provider.\n5. **Move the router closer,** out of corners and away from microwaves.\n6. **Try a network cable.** If the cable works, the TV is fine and the Wi-Fi is not.\n\n**One app will not load?** The network is not the problem. Clear that app's cache, or remove it and install it again.\n\n**Everything is slow?** Hisense says low memory causes lag, even in the volume bar. Remove apps you do not use, then unplug the TV for 60 seconds."
+    },
+    {
+      "heading": "How do you factory reset a Hisense TV?",
+      "body": "**Restart before you reset.** Turn the TV off, unplug it for 60 seconds and start it again. That clears nothing. A factory reset erases your accounts, files and downloaded apps.\n\n**On a Hisense Google TV:**\n\n1. Unplug any USB drive.\n2. Open **Settings > System > About > Reset**.\n3. Choose **Factory reset** and confirm. You may be asked for a PIN.\n4. Let it restart by itself, then set it up again.\n\n**No picture or no remote?** Then you cannot reach that menu. Many websites describe a pinhole or a hidden button. **We did not find one in the Hisense manual we read,** so ask Hisense for the method for your exact model.\n\n**Bought from a store display?** The TV may be in **Store Mode**, which runs demos. Turn it off in the system settings and choose Home Mode."
+    },
+    {
+      "heading": "When should you repair or replace a Hisense TV?",
+      "body": "Call Hisense if there is no light on a good outlet, if you hear sound with no picture on every input, or if lines show in the TV's own menu.\n\n**Check your cover first.** Hisense's US warranty card, dated May 2023, gives **2 years on ULED TVs** and **1 year on others**. Screen repairs mean the TV goes back to Hisense, so keep the box. The full terms are in [is Hisense a good TV brand](/is-hisense-tv-good/).\n\nOut of warranty, a new panel often costs more than the TV is worth. Compare the quote with these:\n\n| TV | Our score | Price band |\n|---|---|---|\n| [TCL QM8L](/gear/tcl-qm8l/) | **86** | $950-$1,100 |\n| [Hisense U8QG](/gear/hisense-u8qg/) | **84** | $1,000-$1,400 |\n| [Hisense U7SG](/gear/hisense-u7sg/) | **81** | $750-$850 |\n| [TCL QM7K](/gear/tcl-qm7k/) | **80** | $800-$1,200 |\n\nEvery TV we score is in our [best TV for home theater](/best-tv-for-home-theater/) guide."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Restarting with the remote only",
+      "body": "That puts the TV in standby. Pull the plug and wait the full 60 seconds."
+    },
+    {
+      "title": "Pairing the remote in standby",
+      "body": "Hisense says it will not work. Turn the TV on with its own button first."
+    },
+    {
+      "title": "Resetting too soon",
+      "body": "A reset erases your apps and accounts. Check the input, sound output and timers before you use it."
+    },
+    {
+      "title": "Following steps for other software",
+      "body": "A Hisense Roku TV has different menus from a Hisense Google TV. Check which one you own."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why won't my Hisense TV turn on?",
+      "a": "Most often it is the outlet, a frozen TV or the remote. Unplug it for 60 seconds, plug it straight into the wall and press the button on the TV. No light on a good outlet means it needs service."
+    },
+    {
+      "q": "How do I reset my Hisense TV?",
+      "a": "On a Google TV model, open Settings > System > About > Reset > Factory reset. It erases your apps and accounts. Try a 60-second unplug first, because that keeps everything."
+    },
+    {
+      "q": "How do I pair my Hisense TV remote?",
+      "a": "Turn the TV on with its own button. Then hold Back and Home on the remote together for at least 3 seconds. It does not work while the TV is in standby."
+    },
+    {
+      "q": "Why does my Hisense TV have sound but no picture?",
+      "a": "Press Home. If the menu shows, change the input or the cable. If the screen stays black but you can see a faint picture with a flashlight, the backlight has failed."
+    },
+    {
+      "q": "Why does my Hisense TV keep turning off?",
+      "a": "Check Sleep Timer, Power Off Timer and Auto Sleep in the Power & Energy menu. Then turn off Device auto power off, which lets other HDMI devices switch the TV off."
+    },
+    {
+      "q": "How long is the Hisense TV warranty?",
+      "a": "The US warranty card dated May 2023 gives 2 years on ULED models and 1 year on others. Read the card in your own box, because terms change."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "is-hisense-tv-good",
+    "tcl-tv-not-working",
+    "sony-tv-not-working",
+    "hdmi-port-not-working",
+    "how-to-turn-on-hdmi-cec"
+  ],
+  "bottomLine": "Unplug it for **60 seconds**, then press the button **on the TV**. If that starts it, pair the remote again with **Back + Home**. For no sound, set **Audio Output** to **TV Speaker**. For a TV that switches itself off, check the timers and CEC. Keep the factory reset for last. If the screen itself has failed and the warranty is over, compare new sets in our [best TV for home theater](/best-tv-for-home-theater/) guide.",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "updates": [
+    {
+      "date": "2026-12-31",
+      "note": "Published. Steps read 31 Dec 2026 from Hisense's Google TV user manual (E-Manual 9603GTV, December 2023) and the U7K guide, both on Hisense's US download site. They do not cover Hisense Roku TV or Fire TV models. The flashlight test is TCL's advice for the same symptom, read through search results. Warranty terms are from our Hisense TV brand page."
+    }
+  ]
+}

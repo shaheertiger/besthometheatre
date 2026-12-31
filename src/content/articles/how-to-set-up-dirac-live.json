@@ -1,0 +1,118 @@
+{
+  "slug": "how-to-set-up-dirac-live",
+  "kind": "guide",
+  "title": "How to Set Up Dirac Live on a Denon or Marantz: 10 Steps",
+  "metaDescription": "10 steps to set up Dirac Live on a Denon or Marantz: buy the license, use a USB mic, aim for -15 to -30 dB, measure every position and export up to 3 filters.",
+  "h1": "How to Set Up Dirac Live",
+  "keyword": "how to set up dirac live",
+  "keywords": [
+    "how to set up dirac live",
+    "dirac live",
+    "dirac live denon",
+    "dirac live marantz",
+    "dirac live microphone",
+    "dirac live vs audyssey",
+    "dirac live bass control",
+    "dirac live art",
+    "umik-1 dirac",
+    "dirac live not finding receiver"
+  ],
+  "hub": "guides",
+  "intro": "**To set up Dirac Live, you need four things: a receiver that supports it, a Dirac license, a USB measurement microphone and a computer or phone on the same network.** On a Denon or Marantz the license is a paid extra, and **the Audyssey microphone from the box does not work with Dirac.** That catches a lot of people out on the day.\n\nBelow are the 10 steps, the level targets from Denon's own Dirac manual, and what each license adds. The Onkyo TX-RZ50 and some Klipsch speakers include Dirac at no extra cost, and we cover those too. This is a setup guide built from the makers' documents, not a listening test.",
+  "quickAnswer": "**In short:** (1) update the receiver; (2) buy and activate the license; (3) install the Dirac Live software; (4) set the speaker layout and crossovers; (5) connect a USB mic and load its **90-degree** calibration file; (6) put the mic on a stand at ear height, pointing up; (7) set levels between **-15 and -30 dB**; (8) measure every position on the screen; (9) design the filter; (10) export it to one of **3 slots** and turn it on under **Audio > Dirac Live**.",
+  "sections": [
+    {
+      "heading": "What do you need for Dirac Live? A checklist",
+      "body": "| Item | Detail |\n|---|---|\n| Receiver | One that lists Dirac Live (see below) |\n| License | Tied to **one** receiver. It does not move to another |\n| Microphone | USB. Denon recommends the **miniDSP UMIK-1** |\n| Calibration file | From miniDSP, by serial number. Pick the **_90deg** file |\n| Stand | A normal **boom mic stand** |\n| Computer | Windows or Mac, with internet |\n| Network | The computer and receiver on the **same** one |\n\n**Three details save a wasted evening:**\n\n- **Do not use the little stand that comes with the UMIK.** Denon says so directly. Do not hold the mic in your hand either.\n- **Need a longer USB cable?** Buy an **active** USB 2.0 or 3.0 extension. A plain long one can fail.\n- **You need your own screen.** Once Dirac starts, the receiver shows a status page on the TV, so you cannot use the TV as your computer monitor.\n\n**No computer?** Dirac's phone app works too, but not with the phone's built-in mic. Plug the USB mic into the front of the receiver."
+    },
+    {
+      "heading": "Which receivers have Dirac Live?",
+      "body": "In the receivers we score:\n\n| Receiver | Dirac Live | Our score |\n|---|---|---|\n| [Onkyo TX-RZ50](/gear/onkyo-tx-rz50/) | **Included** | 86 |\n| [Denon AVR-X3800H](/gear/denon-avr-x3800h/) | Paid upgrade | 89 |\n| [Denon AVR-X4800H](/gear/denon-avr-x4800h/) | Paid upgrade | 88 |\n| [Marantz Cinema 50](/gear/marantz-cinema-50/) | Paid upgrade | 87 |\n| Denon X1800H, X2800H; Marantz Cinema 60 | No | 82-85 |\n\n**Other models that list it:** Denon X2900H, X3900H, X6800H, A10H and A1H. On the Marantz side, the Cinema 40, Cinema 30 and the Series 2 versions of the 50, 60 and 70s. The full lists are in our [Denon receiver comparison chart](/denon-receiver-comparison-chart/) and [Marantz receiver comparison chart](/marantz-receiver-comparison-chart/).\n\n**The Series 2 trap.** The original Cinema 60 cannot run Dirac. The Cinema 60 **Series 2** can. Check the exact name before you buy a license.\n\n**Outside receivers,** Klipsch lists Dirac Live on The Sevens II, The Nines II and the [Flexus Core 300](/gear/klipsch-flexus-core-300/) at no fee. You run that one from the Klipsch Connect Plus app."
+    },
+    {
+      "heading": "Which Dirac Live license should you buy?",
+      "body": "There are three, and they stack.\n\n| License | What it adds | Buy it if |\n|---|---|---|\n| **Room Correction** | Fixes each speaker's response and timing | Everyone. The others need it |\n| **Bass Control** | Blends speakers and subs as one system | You have a sub, and above all two or more |\n| **Active Room Treatment (ART)** | Speakers help cancel each other's bass ringing | You want the most, and have the budget |\n\n**The rules that trip people up:**\n\n- With a subwoofer, **ART needs all three** licenses. Without a sub, it needs Room Correction and ART.\n- ART works only with the **Full Bandwidth** version of Room Correction, not the Limited one. Bass Control works with either.\n- ART covers **20 to 150 Hz**. Denon says it suits rooms of about **130 to 1,100 square feet**.\n\n**Start with Room Correction.** It already includes a basic bass management filter. You can add a license later and build the new filter from your saved project, **without measuring again**. That makes waiting free.\n\nPrices change, so check them on Dirac's own site. We do not quote one."
+    },
+    {
+      "heading": "How do you prepare a Denon or Marantz for Dirac?",
+      "body": "Do these on the receiver before you open the software.\n\n1. **Update the firmware** in Setup Menu > General > Firmware.\n2. **Connect it to your network,** the same one as your computer.\n3. **Set the speaker layout** in Speakers > Manual Setup. It must match the speakers you own.\n4. **Set the crossovers.** Basic Dirac Room Correction does **not** choose them for you. 80 Hz is the usual starting point for most speakers. See [crossover](/glossary/crossover/).\n5. **Unplug headphones.** The measurement will not run with them connected.\n\n**Your Audyssey setup is safe only in Preset 1.** The first time you use Dirac, it saves to **Speaker Preset 2** and overwrites what is there. If you keep something in Preset 2, note it down first.\n\n**Get the speakers right before you measure.** Dirac cannot fix a sub in a bad corner or a tweeter behind a sofa. Use the [subwoofer placement guide](/subwoofer-placement-guide/) and the [Dolby Atmos speaker layout chart](/dolby-atmos-speaker-layout-chart/) first. New to the receiver? Start with [how to set up a Denon receiver](/how-to-set-up-a-denon-receiver/)."
+    },
+    {
+      "heading": "How do you run Dirac Live? The 10 steps",
+      "body": "1. **Open Dirac Live** on your computer and log in.\n2. **Pick your receiver.** Not there? Choose **Rescan**, or type its IP address.\n3. **Plug in the mic,** to the computer or to the receiver's front USB port.\n4. **Select the mic and load its calibration file.** Do not pick your laptop's built-in mic by mistake.\n5. **Place the mic** at the main seat, at ear height, pointing at the **ceiling**.\n6. **Set the levels.** Put mic gain at **100%** and the master output near **-55 dB**. Play each speaker and bring the bar to between **-15 and -30 dB**.\n7. **Choose the listening area.** Denon suggests **Wide Imaging** for more than one row, or a room for more than two people.\n8. **Measure.** Start in the center, then move the mic to each spot shown on the screen.\n9. **Design the filter,** covered in the next section.\n10. **Export it** to a slot. Keep the name under **20 characters**.\n\n**Keep the room quiet.** Turn off the air conditioner, close the windows and stay out of the line between the mic and the speakers.\n\n**Measure every position.** You are allowed to stop early, but Denon says more positions give a more accurate result.\n\n**Save the project file** before you close the program. It is what lets you add a license or try a new curve later."
+    },
+    {
+      "heading": "Which filter and target curve should you choose?",
+      "body": "**Pick the filter type your license allows:**\n\n| Filter | Who sets the crossover |\n|---|---|\n| Dirac Live | You, in the receiver menu |\n| Bass Management | Dirac |\n| Bass Control | Dirac |\n| ART | No crossover. It uses its own settings |\n\n**The target curve** is the sound Dirac aims for. You can drag it. A gentle rise in the bass is a common choice for films. Leave the treble alone at first.\n\n**The curtains** are the two sliders at the edges. They limit where Dirac works. Do not pull the low one far below what your speaker can play.\n\n**Use the 3 slots to compare.** Export the default curve to slot 1 and your own to slot 2. Then switch between them from your seat with **Option > Dirac Live** on the remote.\n\n**Dirac remembers the filter for each input,** so your console and your disc player can use different ones. Check each input once, or you may be listening without it."
+    },
+    {
+      "heading": "Why is Dirac Live not working? Symptom and fix",
+      "body": "| Problem | Fix |\n|---|---|\n| Receiver not found | Same network for both, then restart both |\n| \"Device data inconsistent\" | The speaker layout changed. Set it back, or measure again |\n| Filters have vanished | Changing the speaker layout **deletes** them |\n| No difference in sound | **Direct** and **Pure Direct** skip the filter |\n| Dirac is off | Headphones turn it off |\n| Levels or crossovers are locked | Normal with Bass Control and ART |\n| Graphic EQ is missing | It cannot run with Dirac |\n| Stuck on the Dirac screen | Press **Back** on the remote and start again |\n\n**The vanishing filter is the big one.** Add two height speakers next month and your Dirac filters are gone. If you saved the project, go back to the old layout and you can export them again. A new layout needs new measurements.\n\n**A restart helps with most network trouble.** Hold the power button on the receiver until **Restart** shows, or unplug it for a moment.\n\n**Receiver silent or shutting off?** That is not Dirac. See [Denon receiver not working](/denon-receiver-not-working/)."
+    },
+    {
+      "heading": "Is Dirac Live better than Audyssey?",
+      "body": "On paper, Dirac gives you more control. Audyssey is faster and costs nothing extra.\n\n| | Dirac Live | Audyssey |\n|---|---|---|\n| Cost on Denon and Marantz | Paid license, plus a mic | Included, with the mic |\n| Runs on | Computer or phone | The receiver itself |\n| Target curve | You can edit it | Needs a paid app |\n| Several subs | Bass Control or ART | Good on **XT32** models |\n\n**Our view from the specs:** run Audyssey first, with care, on a stand and in every position. If the bass still booms, move the sub. Buy Dirac when you have done both and still want more, or when you own two or more subs.\n\n**If you are choosing a receiver now,** the [Onkyo TX-RZ50](/gear/onkyo-tx-rz50/) includes Dirac at $1,200-$1,500. The [Denon AVR-X3800H](/gear/denon-avr-x3800h/) costs $1,600-$2,000 before the license, but it has four separate sub outputs. We compare them in [Denon AVR-X3800H vs Onkyo TX-RZ50](/compare/denon-avr-x3800h-vs-onkyo-tx-rz50/), and rank the rest in [best home theater receiver](/best-home-theater-receiver/).\n\nNo software removes echo. For that, see the [acoustic panel placement](/acoustic-panel-placement-guide/) guide."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using the Audyssey mic",
+      "body": "Both Denon and Dirac say it is not compatible. You need a USB measurement mic."
+    },
+    {
+      "title": "Loading the wrong calibration file",
+      "body": "The mic points at the ceiling, so it needs the 90-degree file."
+    },
+    {
+      "title": "Changing the speaker layout afterwards",
+      "body": "It deletes your filters. Settle the layout first and save the project."
+    },
+    {
+      "title": "Listening in Pure Direct",
+      "body": "The Dirac filter is skipped in that mode. Only levels and distances apply."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use the Audyssey microphone for Dirac Live?",
+      "a": "No. Denon and Dirac both say it is not compatible. Denon recommends the miniDSP UMIK-1, a USB microphone with its own calibration file."
+    },
+    {
+      "q": "Is Dirac Live free on Denon and Marantz?",
+      "a": "No. It is a paid license on every Denon and Marantz that supports it. It is included on the Onkyo TX-RZ50, and on some Klipsch powered speakers and the Flexus Core 300."
+    },
+    {
+      "q": "Can I use one Dirac license on two receivers?",
+      "a": "No. The license is registered to the receiver itself, so a second receiver needs its own."
+    },
+    {
+      "q": "Does Dirac Live set the crossover?",
+      "a": "Basic Room Correction does not. You set it in the receiver menu. Bass Management and Bass Control set it for you, and ART does not use one."
+    },
+    {
+      "q": "Do I need to measure again to add Bass Control or ART?",
+      "a": "No, if you saved the project file. Load it, choose the new filter type and export it to the receiver."
+    },
+    {
+      "q": "How many Dirac filters can a Denon store?",
+      "a": "Three. You can switch between them in the Option menu, and the receiver remembers the choice for each input."
+    }
+  ],
+  "related": [
+    "best-home-theater-receiver",
+    "how-to-set-up-a-denon-receiver",
+    "denon-receiver-comparison-chart",
+    "marantz-receiver-comparison-chart",
+    "subwoofer-placement-guide",
+    "is-onkyo-good"
+  ],
+  "bottomLine": "Buy the **USB mic and boom stand** along with the license, because the Audyssey mic will not work. Set the speaker layout and crossovers first, keep levels between **-15 and -30 dB**, measure every position and **save the project**. Start with Room Correction, and add Bass Control if you run two subs. Want Dirac without the extra license? The Onkyo TX-RZ50 includes it, and our [best home theater receiver](/best-home-theater-receiver/) guide shows how it compares.",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "updates": [
+    {
+      "date": "2026-12-31",
+      "note": "Published. Steps, level targets, license rules and error messages read 31 Dec 2026 from Denon's Dirac Live manual (web pages and PDF) and Dirac's help desk. The list of receivers with Dirac comes from our Denon, Marantz and Onkyo pages. The 80 Hz starting point, the bass curve advice and the comparison with Audyssey are our own guidance. No listening test was done, and license prices are not quoted."
+    }
+  ]
+}

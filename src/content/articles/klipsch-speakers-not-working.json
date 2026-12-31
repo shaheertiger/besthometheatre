@@ -1,0 +1,122 @@
+{
+  "slug": "klipsch-speakers-not-working",
+  "kind": "guide",
+  "title": "Klipsch Speakers Not Working? 8 Fixes for Sound and Pairing",
+  "metaDescription": "8 fixes for Klipsch speakers not working: use the TV's HDMI ARC port, turn CEC on, set optical to PCM, hold Pair to reconnect, or reset a Flexus in 10 secs.",
+  "h1": "Klipsch Speakers Not Working? How to Fix Them",
+  "keyword": "klipsch speakers not working",
+  "keywords": [
+    "klipsch speakers not working",
+    "klipsch the fives no sound",
+    "klipsch soundbar not working",
+    "klipsch flexus not working",
+    "klipsch subwoofer not connecting",
+    "how to reset klipsch speakers",
+    "klipsch bluetooth not pairing",
+    "klipsch the fives factory reset",
+    "klipsch flexus sub pairing",
+    "klipsch speakers"
+  ],
+  "hub": "guides",
+  "intro": "**When Klipsch speakers are not working, the cause is most often the TV connection or the source setting, not a blown speaker.** On powered models such as The Fives, sound from the TV only arrives through an **HDMI ARC** port with CEC on, or through the optical or analog input. A plain HDMI port gives silence.\n\nBelow are 8 fixes in order for The Fives and the Flexus soundbars, with the reset for each and a section on passive Klipsch speakers that run off a receiver. The steps come from Klipsch's own manuals for The Fives, the Flexus Core 100, 200 and 300, and the Flexus SUB 100. **The Fives II has its own manual, which we could not read,** so check its button names before you follow The Fives steps.",
+  "quickAnswer": "**Try these in order:** (1) check the outlet and that the speakers are not muted; (2) choose the source that matches the cable; (3) move the HDMI cable to the TV port marked **ARC** or **eARC**; (4) turn on **HDMI-CEC** in the TV menu; (5) on optical, set the TV's digital audio to **PCM** for The Fives; (6) power cycle the TV and speakers; (7) hold **Pair** to reconnect Bluetooth or a Flexus sub; (8) factory reset. On a Flexus bar, hold **Power + Source** for **10 seconds**.",
+  "sections": [
+    {
+      "heading": "How do you fix Klipsch speakers that are not working? 8 fixes in order",
+      "body": "These apply to powered Klipsch speakers and soundbars. For towers and bookshelves on a receiver, skip to the passive speaker section below.\n\n1. **Check power and mute.** Plug straight into a wall outlet that works. Raise the volume with the control on the speaker, not the remote.\n2. **Match the source to the cable.** HDMI needs **TV**. An optical cable needs **OPT** on The Fives, and shows as **DIGITAL** on a Flexus bar.\n3. **Use the right HDMI port.** It must be the TV port marked ARC or eARC.\n4. **Turn on HDMI-CEC.** The Fives need it for TV sound. [How to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) has the menu path for each TV brand.\n5. **Change the digital audio format.** On optical, set the TV to PCM for The Fives.\n6. **Power cycle.** Unplug the TV and the speakers for a minute. Start the TV first.\n7. **Pair again.** Clear the old pairing on your phone before you start.\n8. **Factory reset.** The steps by model are further down.\n\nTest after each step with the TV's own app, then with a phone over Bluetooth. If Bluetooth plays, the speakers are fine and the fault is in the TV connection."
+    },
+    {
+      "heading": "Why is there no sound from my Klipsch speakers through the TV?",
+      "body": "Klipsch's manual for The Fives is clear on this point: a basic TV HDMI input will not send the TV's audio to the speakers.\n\n| Connection | What it needs |\n|---|---|\n| HDMI | TV port marked **ARC**, with **CEC on** |\n| Optical | TV digital audio set to **PCM** or Stereo (The Fives) |\n| Analog | A TV with audio out or a headphone jack |\n\n**On a Flexus soundbar,** Klipsch also tells you to set **TV Speakers** to **Auto on ARC**, which it recommends, or to **Off**. If the TV has no such setting, turn its own volume all the way down.\n\n**Still silent?** Unplug the HDMI cable at both ends, wait a few seconds and plug it back in with everything on. Then look at the TV's sound output. It may have gone back to the internal speakers after an update. The full routine for any TV is in [soundbar no sound over HDMI ARC](/soundbar-no-sound-hdmi-arc-earc/).\n\n**Does optical work when HDMI does not?** Then the speakers are healthy. Look at the port, the cable or the CEC setting."
+    },
+    {
+      "heading": "What do the lights and display messages on Klipsch speakers mean?",
+      "body": "**The Fives** have a row of lights on top, one for each source: TV, Bluetooth, optical, USB, analog and phono.\n\n| The Fives light | Meaning |\n|---|---|\n| Bluetooth flashing | Waiting to pair |\n| Bluetooth solid | Paired |\n| Flashing for 10 seconds | Factory reset is done |\n\n**Flexus soundbars** show words instead:\n\n| Flexus display | Meaning |\n|---|---|\n| TV | HDMI eARC input is selected |\n| DIGITAL | Optical input is selected |\n| BT PAIRING | Waiting for a phone |\n| CEC ON or OFF | CEC was just switched |\n| NGT ON | Night mode, which **cuts the bass** |\n| MUTE | Muted, or volume at minimum |\n| PAIR FAILED | Sub or surrounds did not connect |\n| PCM | The TV is sending PCM, not Dolby |\n\n**Two messages explain a lot of complaints.** **NGT ON** compresses the bass for quiet listening, so a bar in night mode sounds thin. **PCM** during an Atmos film means the TV is not passing the Dolby track through."
+    },
+    {
+      "heading": "Why is only one Klipsch speaker working?",
+      "body": "**On The Fives,** only one cabinet has an amplifier and a power cord. Klipsch calls it the primary speaker. The other is fed by the speaker cable in the box, which is 4 m long.\n\n1. Push the cable fully home at **both** ends.\n2. Check the primary speaker's **L / R** switch, so left and right are the right way round.\n3. Play music you know is stereo. Some old films and videos put everything in one channel.\n4. Swap to a different source. If the fault follows the source, the speakers are fine.\n\n**If the second speaker is dead on every source,** the cable is the first suspect, because it is the cheapest part to fail.\n\n**On a turntable,** a weak or one-sided signal can be the **Phono/Line** switch on the back. Use **Phono** for a deck with no built-in preamp, and **Line** for one that has a preamp."
+    },
+    {
+      "heading": "Why is my Klipsch subwoofer not connecting?",
+      "body": "The Flexus SUB 100 comes paired to its **Transport**, a small transmitter that plugs into the back of the soundbar. No Transport, no bass.\n\n**To reconnect a Flexus sub:**\n\n1. Turn on the bar and the sub. Check that the Transport is pushed in.\n2. Hold the pair button on the **sub** for more than **1 second**. Its light starts to pulse.\n3. Hold the pair button on the back of the **soundbar** for more than **1 second**.\n4. Wait for the sub's light to turn **solid**. The bar shows **SUB PAIRED**.\n\nIf you see **PAIR FAILED**, move the sub to within a few feet of the bar and try again. Once it is paired, move it back.\n\n**On a wired sub,** use the bar's or speaker's **SUB OUT** and turn the sub's own volume to about halfway. Klipsch's R-series and SPL subs are wired. For hum, no power light or a sub that sleeps, see [subwoofer not working](/subwoofer-not-working/).\n\n**Weak, not dead?** Klipsch notes that a corner gives more bass and the middle of a wall gives less. The [subwoofer placement guide](/subwoofer-placement-guide/) shows where to try next."
+    },
+    {
+      "heading": "How do you pair Klipsch speakers over Bluetooth?",
+      "body": "The button depends on the model:\n\n| Model | Hold this to pair |\n|---|---|\n| The Fives | **Bluetooth** on the remote for 3 seconds, or **PAIR** on the speaker |\n| Flexus Core 100 and 200 | **Volume +** and **Volume -** on the bar, more than 1 second |\n| Flexus Core 300 | **Source** on the bar, more than 1 second |\n\nThen open Bluetooth on your phone and pick the speaker by name.\n\n**It will not show up?** Open the phone's Bluetooth list, forget the old Klipsch entry and turn Bluetooth off and on. Move other paired phones and TVs out of range, because one of them may be grabbing the connection first.\n\n**It worked before?** On The Fives you do not need to pair again. Press the Bluetooth button once and choose the speaker on your phone.\n\n**Want TV sound over Bluetooth?** It works, but picture and sound can drift apart. A cable is better. See [how to connect a Bluetooth speaker to a TV](/how-to-connect-bluetooth-speaker-to-tv/)."
+    },
+    {
+      "heading": "How do you factory reset Klipsch speakers?",
+      "body": "Do this last. It clears your Bluetooth pairings. On a Flexus bar it also clears any TV remote commands the bar has learned.\n\n**The Fives:**\n\n1. Choose the **phono, analog, digital or USB** source. The manual leaves TV and Bluetooth off the list.\n2. Press and hold **PAIR** on the back of the primary speaker.\n3. While holding it, press and release the **sub reset** button on the remote. It is the one marked **SUB** with a circular arrow.\n4. The lights flash for **10 seconds**. Pair your phone again.\n\n**Flexus Core 100, 200 and 300:**\n\n1. Turn the bar on.\n2. Hold **Power** and **Source** on the bar together for **10 seconds**.\n3. Set up Bluetooth and your remote again.\n\n**Before you reset,** install any update for the bar. Klipsch's app for the Flexus line is **Klipsch Connect Plus**. A bug fixed by an update will come straight back after a reset."
+    },
+    {
+      "heading": "Why are my passive Klipsch speakers silent on a receiver?",
+      "body": "Reference, Reference Premiere and Heritage speakers have no power of their own. If one is silent, the receiver, the wire or a setting is to blame far more often than the speaker.\n\n1. **Swap the wires** between a working and a silent speaker at the receiver. If the silence moves, the speaker is fine.\n2. **Check for a stray strand** of copper touching the next terminal. It can shut the receiver off.\n3. **Check the speaker layout menu.** A center or surround set to **None** gets no sound.\n4. **Check for headphones** in the front jack. They mute the speakers on many receivers.\n5. **Run the test tones.** They skip the TV and the player.\n\n**Hiss, not silence?** Klipsch horns are very sensitive, so a faint hiss from the tweeter at idle can be normal. Hum is not. It usually points to a cable or a ground loop.\n\nThe steps for every brand are in [surround sound speakers not working](/surround-sound-speakers-not-working/). For a unit that will not stay on, see [Onkyo receiver not working](/onkyo-receiver-not-working/) or [Denon receiver not working](/denon-receiver-not-working/)."
+    },
+    {
+      "heading": "When should you repair or replace Klipsch speakers?",
+      "body": "Contact Klipsch if the speakers stay dead on a good outlet, if one channel is silent on every source with a new cable, or if you smell burning. The manuals for The Fives and the Flexus Core 200 both give a **2-year US warranty** from the purchase date. It covers the first buyer only, needs an authorized dealer and asks for the receipt.\n\nIf yours is past that, compare the repair with a new one:\n\n| Model | Our score | Price band |\n|---|---|---|\n| [Klipsch The Fives II](/gear/klipsch-the-fives-ii/) | **83** | $850-$950 |\n| [Klipsch Flexus Core 300](/gear/klipsch-flexus-core-300/) | **81** | $900-$1,200 |\n| [Klipsch R-600F](/gear/klipsch-r-600f/) (passive) | **78** | $250-$400 each |\n| [Klipsch R-120SW](/gear/klipsch-r-120sw/) (sub) | **78** | $300-$400 |\n\nWe rank the whole range in [best Klipsch speakers](/klipsch-home-theater-review/), and other brands in [best wireless speakers for home theater](/best-wireless-speakers-for-home-theater/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Using any free HDMI port",
+      "body": "Only the TV port marked ARC or eARC sends sound out. The others only bring it in."
+    },
+    {
+      "title": "Leaving CEC off",
+      "body": "The Fives get no TV sound over HDMI without it, even in the right port."
+    },
+    {
+      "title": "Leaving night mode on",
+      "body": "A Flexus bar showing NGT ON has its bass turned down on purpose."
+    },
+    {
+      "title": "Blaming a passive speaker first",
+      "body": "Swap the wires at the receiver. It takes a minute and tells you which side is at fault."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why are my Klipsch speakers not playing sound from the TV?",
+      "a": "The HDMI cable is probably in the wrong port, or CEC is off. Use the TV port marked ARC or eARC and turn CEC on. With an optical cable, set the TV's digital audio to PCM for The Fives."
+    },
+    {
+      "q": "How do I reset my Klipsch soundbar?",
+      "a": "On a Flexus Core 100, 200 or 300, hold Power and Source on the bar for 10 seconds. It clears Bluetooth pairings and any remote commands the bar has learned."
+    },
+    {
+      "q": "How do I reset Klipsch The Fives?",
+      "a": "Choose the phono, analog, digital or USB source. Hold PAIR on the speaker, then press and release the sub reset button on the remote. The lights flash for 10 seconds."
+    },
+    {
+      "q": "How do I reconnect my Klipsch Flexus subwoofer?",
+      "a": "Hold the pair button on the sub for more than 1 second until the light pulses. Then hold the pair button on the soundbar for more than 1 second. A solid light means it is connected."
+    },
+    {
+      "q": "Why is only one of my Klipsch Fives working?",
+      "a": "Only the primary speaker has power. It feeds the other one through the speaker cable, so check both ends of that cable first."
+    },
+    {
+      "q": "How long is the Klipsch warranty on powered speakers?",
+      "a": "The US manuals for The Fives and the Flexus Core 200 say 2 years from purchase, for the first buyer, from an authorized dealer."
+    }
+  ],
+  "related": [
+    "best-wireless-speakers-for-home-theater",
+    "klipsch-home-theater-review",
+    "is-klipsch-soundbar-good",
+    "soundbar-no-sound-hdmi-arc-earc",
+    "subwoofer-not-working",
+    "surround-sound-speakers-not-working"
+  ],
+  "bottomLine": "Check the port first: **HDMI ARC or eARC, with CEC on.** Then match the source to the cable, and set optical to PCM for The Fives. A Flexus sub needs its Transport plugged in and a press of both pair buttons. Reset a Flexus with **Power + Source for 10 seconds**. For passive models, swap the wires at the receiver before you blame the speaker. If it is time for new ones, start with our [best Klipsch speakers](/klipsch-home-theater-review/).",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "updates": [
+    {
+      "date": "2026-12-31",
+      "note": "Published. Steps read 31 Dec 2026 from Klipsch's manuals for The Fives, Flexus Core 100, Core 200 and SUB 100, and the button diagrams in a Polish retailer's copy of the Flexus Core 300 manual. The Core 300 uses a different Bluetooth pairing button from the Core 100 and 200. We could not read a manual for The Fives II."
+    }
+  ]
+}

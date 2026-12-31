@@ -1,0 +1,122 @@
+{
+  "slug": "sony-tv-not-working",
+  "kind": "guide",
+  "title": "Sony TV Not Working? 9 Fixes for Power, Picture and Sound",
+  "metaDescription": "9 fixes for a Sony TV not working: hold Power on the remote for 5 seconds, unplug for 2 minutes, count the red blinks and set HDMI signal format to Standard.",
+  "h1": "Sony TV Not Working? How to Fix It",
+  "keyword": "sony tv not working",
+  "keywords": [
+    "sony tv not working",
+    "sony bravia tv not working",
+    "sony tv won't turn on",
+    "sony tv red light blinking",
+    "sony tv no sound",
+    "sony tv no picture",
+    "sony tv remote not working",
+    "how to reset sony tv",
+    "sony bravia tv",
+    "sony tv"
+  ],
+  "hub": "guides",
+  "intro": "**When a Sony TV is not working, restart it properly: hold Power on the remote for about 5 seconds until it shuts down and starts again.** If that fails, unplug it, press the button on the TV once and wait **2 minutes**. Neither step erases your settings.\n\n**If a red light is blinking, count the blinks before you do anything else.** Sony's support team asks for that number. Below are 9 fixes in order, then the checks for power, a black screen, sound, the remote and Wi-Fi. The steps come from Sony's online Help Guides for its Google TV sets, including the BRAVIA 9, 8, 8 II, 7 and 5.",
+  "quickAnswer": "**Try these in order:** (1) hold **Power** on the remote for **5 seconds** to restart; (2) unplug the TV, press its power button once, wait **2 minutes**; (3) press the button **on the TV**; (4) if a red light blinks, **count the blinks** and call Sony if it returns; (5) unplug USB and HDMI devices; (6) pick the right input; (7) set that input's **HDMI signal format** to **Standard**; (8) set **Speakers** to **TV speakers**; (9) factory reset in **Settings > System > About > Reset**.",
+  "sections": [
+    {
+      "heading": "How do you fix a Sony TV that is not working? 9 fixes in order",
+      "body": "1. **Restart from the remote.** Hold **Power** for about **5 seconds**. Some models show a menu instead. Choose **Restart**.\n2. **Unplug for 2 minutes.** Pull the plug, press the power button on the TV once, wait, then plug it back in.\n3. **Wait 20 seconds more.** Sony says the TV may ignore the power button for 10 to 20 seconds after you plug it in.\n4. **Use the button on the TV.** If it works, the remote is the problem.\n5. **Remove USB drives.** Sony says to do this before any reset.\n6. **Check the input** and the cable.\n7. **Try a simpler HDMI signal.** Set the format to **Standard** for that input.\n8. **Run the built-in test.** Press **Input**, choose **Help**, then **Status & Diagnostics > Self diagnostics**. It can test picture, sound, network and devices.\n9. **Factory reset** if nothing else works.\n\n**No Help tile?** Choose **Edit** in the same bar and add it."
+    },
+    {
+      "heading": "Why is the red light blinking on my Sony TV?",
+      "body": "A blinking red light means the TV has found a fault. Sony's own steps are short:\n\n1. **Count the blinks.** There is a gap of about **3 seconds** between each group.\n2. Unplug the TV for **2 minutes**.\n3. Turn it on again.\n4. If it comes back, unplug the TV and **call Sony with the number**.\n\n**We do not print a list of what each number means.** Sony's Help Guides do not publish one, and the meaning can change by model. Be careful with lists on other sites.\n\n**Other lights are normal.** On BRAVIA 9, 8, 8 II, 7 and 5 sets:\n\n| Light | Meaning |\n|---|---|\n| White, steady | Turning on, or hearing the remote |\n| White, slow blink | Updating from a USB drive, or Power pressed during startup |\n| Amber | Listening for \"Hey Google\" |\n| Pale yellow, at the side | The microphone switch is off |\n\nYou can turn these off in **Settings > System > LED indicator**. Sony's older guide advises leaving the status light on, because without it you cannot tell whether the TV is on."
+    },
+    {
+      "heading": "Why won't my Sony TV turn on, or why does it turn off by itself?",
+      "body": "**Will not turn on:** do the first four fixes, in order. If there is no light on a good outlet, it needs service.\n\n**Turns off by itself:**\n\n| Check | Where |\n|---|---|\n| Sleep timer | Timers & Clock |\n| **Idle TV power off** or **Auto shut-off** | Settings > System > Power & Energy |\n| A device sending an off command | The CEC or BRAVIA Sync settings |\n\n**Turns on by itself:** look for an **On timer**. Then turn off **TV auto power on** in the CEC settings, which are called **BRAVIA Sync** on some sets. [How to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) shows what to keep on for a soundbar.\n\n**An OLED that turns off right after it starts** may be in **Picture reset mode**, a store feature. Sony says the screen goes off for about **10 minutes** and then comes back. It is not a fault. Turn it off in **Settings > System > Retail mode settings**. This is most likely on a set that was a store display."
+    },
+    {
+      "heading": "Why is there no picture on my Sony TV?",
+      "body": "**Press Home.** If the menu shows, the screen works, and the fault is outside the TV.\n\n1. Turn the player on and check its cable at both ends.\n2. Press **Input** and choose the port it is plugged into.\n3. **Set the HDMI signal format to Standard.** Go to **Settings > Channels & Inputs > External inputs > HDMI signal format** and pick that input.\n4. Try another cable and another port.\n\n**Step 3 is the one people miss.** The **Enhanced** formats carry 4K at high frame rates. An older player or a weak cable can fail on them and show nothing. Once you have a picture, move back up one step at a time. For 4K at 120 Hz, Sony calls for an **Ultra High Speed** cable. The [HDMI cable types chart](/hdmi-cable-types-chart/) explains the labels.\n\n**No menu either?** Do the 2-minute unplug. If you get sound and no menu after that, call Sony.\n\n**One film or app only?** It may need copy protection your player does not have. For a port that fails with everything, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "Why is there no sound on my Sony TV?",
+      "body": "1. Press **Mute**, then **Volume +**.\n2. Press the **Quick Settings** button and set **Speakers** to **TV speakers**.\n3. **Unplug headphones and turn off Bluetooth audio.** While they are connected, the TV's own speakers stay silent.\n4. Restart the TV.\n\n**Using a soundbar or receiver?** Check these:\n\n| Setting | Choose |\n|---|---|\n| Display & Sound > Audio output > Speakers | **Audio system** |\n| Audio system settings > eARC setting | **Auto** |\n| Digital audio output | **Auto**, or LPCM for older gear |\n| Digital audio out volume, if shown | Maximum |\n\nThe cable has to be in the TV port marked **eARC/ARC**. Only one port has it.\n\n**Movies play, but menu clicks and voice replies are silent?** That is the **Prioritize pass through** setting. Change Digital audio output to **Auto**.\n\nFor a bar that stays silent, see [Sony soundbar not working](/sony-soundbar-not-working/). For a receiver, see [Sony receiver not working](/sony-receiver-not-working/)."
+    },
+    {
+      "heading": "Why is my Sony TV remote not working?",
+      "body": "**Press the power button on the TV.** If the TV responds, it is the remote.\n\n1. **Reset the remote.** Take out the batteries, hold its power button for **3 seconds**, and put in new ones.\n2. **Clear the sensor.** Move anything in front of the TV's lower edge. Turn off fluorescent lights nearby.\n3. **Turn Bluetooth off and on** in **Settings > Remotes & accessories**.\n4. **Pair it again** in **Remotes & accessories > Remote control > Connect via Bluetooth**.\n\n**You need a working remote for steps 3 and 4.** Sony says another Sony TV's remote can do it.\n\n**On a rechargeable remote,** the light flashes red when the battery is at **30% or less**. A buzzer joins in at **10% or less**.\n\n**Lost the remote?** If yours has a buzzer, press the power button on the TV and choose **Find remote**.\n\n**Works, but slowly?** Keep Wi-Fi gear and microwaves away from the TV. They use the same 2.4 GHz band as Bluetooth."
+    },
+    {
+      "heading": "Why won't my Sony TV connect to Wi-Fi or open apps?",
+      "body": "1. Check that **Wi-Fi** is on in **Settings > Network & Internet**.\n2. Turn the router off and on.\n3. Run **Network status > Check connection**.\n4. Try a network cable.\n5. Move the TV or router so there are fewer walls between them.\n\n**Connected, but some apps fail?** Check the **date and time**. Sony says a wrong clock can block apps. Turn on **Automatic date & time** in **Settings > System**.\n\n**All apps slow or crashing?** Restart the TV with the 5-second hold. A TV that is only ever put in standby can run for weeks without a restart.\n\n**Update the software** from **Help > Status & Diagnostics > System software update**. No internet? Sony lets you download the update to a USB drive from its support site."
+    },
+    {
+      "heading": "How do you factory reset a Sony TV?",
+      "body": "A factory reset erases your Google account, apps, Wi-Fi details and settings. Try the two restarts first.\n\n1. Unplug any USB drive.\n2. Press **Quick Settings**, then **Settings**.\n3. Open **System > About > Reset**.\n4. Choose **Factory data reset** and confirm. Some models say **Factory reset** and then **Erase everything**.\n5. Enter your PIN if you set one.\n6. Leave the TV plugged in until the setup screen appears.\n\n**No picture, so no menu?** Some older Android TV sets have a forced reset that uses buttons on the TV. The method depends on the model and is not in the Help Guides we read. Ask Sony for the one that fits your TV.\n\n**Picture looks wrong, but the TV works?** Do not reset the whole TV. Reset only the current picture mode in the **Picture** settings."
+    },
+    {
+      "heading": "When should you repair or replace a Sony TV?",
+      "body": "Call Sony if the red blink comes back, if there is no light on a good outlet, or if you have sound and no menu after the 2-minute unplug. US support is at **sony.com/tvsupport**. Have the model number and the blink count ready.\n\n**Check your cover before you pay.** We could not confirm Sony's current US TV warranty terms today, so use the card that came with your set, and look at the store's plan and your credit card benefits.\n\nIf the panel has gone, weigh the repair against a new TV:\n\n| TV | Our score | Price band |\n|---|---|---|\n| [Sony Bravia 8 II](/gear/sony-bravia-8-ii/) | **89** | $2,800-$3,500 |\n| [Sony Bravia 9](/gear/sony-bravia-9/) | **87** | $2,500-$3,500 |\n| [TCL QM8L](/gear/tcl-qm8l/) | **86** | $950-$1,100 |\n| [Hisense U8QG](/gear/hisense-u8qg/) | **84** | $1,000-$1,400 |\n\nStaying with Sony? Our [Sony Bravia 8 II vs Bravia 9](/compare/sony-bravia-8-ii-vs-sony-bravia-9/) page compares the two. The full list is in [best TV for home theater](/best-tv-for-home-theater/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Trusting a blink-code list",
+      "body": "Codes differ by model. Count the blinks and give Sony the number."
+    },
+    {
+      "title": "Pressing Power too soon",
+      "body": "After you plug the TV in, wait 10 to 20 seconds before you try the button."
+    },
+    {
+      "title": "Leaving every input on Enhanced",
+      "body": "An older player may show nothing until that input is set to Standard."
+    },
+    {
+      "title": "Unplugging for a few seconds",
+      "body": "Sony asks for 2 minutes, with one press of the TV's button first."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why won't my Sony TV turn on?",
+      "a": "Unplug it, press the button on the TV once and wait 2 minutes. Plug it in, wait 20 seconds and use the button on the TV. If it starts, the remote is the problem."
+    },
+    {
+      "q": "What does a blinking red light mean on a Sony TV?",
+      "a": "The TV has found a fault. Count the blinks between the 3-second gaps, then unplug it for 2 minutes. If the light returns, call Sony with that number."
+    },
+    {
+      "q": "How do I restart a Sony Bravia TV?",
+      "a": "Hold Power on the remote for about 5 seconds until the shutting-down message shows. On some models a menu opens and you choose Restart. Your settings stay."
+    },
+    {
+      "q": "How do I factory reset a Sony TV?",
+      "a": "Open Settings > System > About > Reset > Factory data reset. It erases your accounts, apps and Wi-Fi details, so try both restarts first."
+    },
+    {
+      "q": "Why does my Sony OLED turn off right after I turn it on?",
+      "a": "It may be in Picture reset mode, a store feature that turns the screen off for about 10 minutes. Disable it in Settings > System > Retail mode settings."
+    },
+    {
+      "q": "Why is there no sound from my Sony TV?",
+      "a": "Headphones, Bluetooth audio or a soundbar may have taken the sound. Disconnect them, then set Speakers to TV speakers in Quick Settings."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "sony-home-theater-review",
+    "hisense-tv-not-working",
+    "tcl-tv-not-working",
+    "sony-soundbar-not-working",
+    "hdmi-port-not-working"
+  ],
+  "bottomLine": "Start with the two restarts: **Power on the remote for 5 seconds**, then **2 minutes unplugged**. For a red blink, count it and call Sony if it returns. For no picture from one device, set **HDMI signal format** to **Standard**. For no sound, set **Speakers** to **TV speakers**. Reset only when those fail. If the set is beyond repair, our [best TV for home theater](/best-tv-for-home-theater/) guide has the current picks.",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "updates": [
+    {
+      "date": "2026-12-31",
+      "note": "Published. Steps read 31 Dec 2026 from Sony's online Help Guides: BRAVIA 9, 8, 8 II, 7, 5 and A95L for restarts, lights and sound, and two other Sony Google TV guides for the red blink, HDMI signal format and remote steps. Menu names can differ on your model. Sony's US and Canada support articles block automated reading, so nothing here rests on them."
+    }
+  ]
+}
