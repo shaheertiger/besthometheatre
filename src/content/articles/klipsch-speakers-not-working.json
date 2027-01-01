@@ -35,7 +35,7 @@
     },
     {
       "heading": "Why is only one Klipsch speaker working?",
-      "body": "**On The Fives,** only one cabinet has an amplifier and a power cord. Klipsch calls it the primary speaker. The other is fed by the speaker cable in the box, which is 4 m long.\n\n1. Push the cable fully home at **both** ends.\n2. Check the primary speaker's **L / R** switch, so left and right are the right way round.\n3. Play music you know is stereo. Some old films and videos put everything in one channel.\n4. Swap to a different source. If the fault follows the source, the speakers are fine.\n\n**If the second speaker is dead on every source,** the cable is the first suspect, because it is the cheapest part to fail.\n\n**On a turntable,** a weak or one-sided signal can be the **Phono/Line** switch on the back. Use **Phono** for a deck with no built-in preamp, and **Line** for one that has a preamp."
+      "body": "**On The Fives,** only one cabinet has an amplifier and a power cord. Klipsch calls it the primary speaker. The other is fed by the speaker cable in the box, which is 4 m long.\n\n1. Push the cable fully home at **both** ends.\n2. Check the primary speaker's **L / R** switch, so left and right are the right way round.\n3. Play music you know is stereo. Some old films and videos put everything in one channel.\n4. Swap to a different source. If the fault follows the source, the speakers are fine.\n\n**If the second speaker is dead on every source,** the cable is the first suspect, because it is the cheapest part to fail.\n\n**On a turntable,** a weak or one-sided signal can be the **Phono/Line** switch on the back. Use **Phono** for a deck with no built-in preamp, and **Line** for one that has a preamp.\n\nA different brand? The steps for a wireless pair are in [KEF speakers not working](/kef-speakers-not-working/)."
     },
     {
       "heading": "Why is my Klipsch subwoofer not connecting?",
@@ -108,7 +108,8 @@
     "is-klipsch-soundbar-good",
     "soundbar-no-sound-hdmi-arc-earc",
     "subwoofer-not-working",
-    "surround-sound-speakers-not-working"
+    "surround-sound-speakers-not-working",
+    "kef-speakers-not-working"
   ],
   "bottomLine": "Check the port first: **HDMI ARC or eARC, with CEC on.** Then match the source to the cable, and set optical to PCM for The Fives. A Flexus sub needs its Transport plugged in and a press of both pair buttons. Reset a Flexus with **Power + Source for 10 seconds**. For passive models, swap the wires at the receiver before you blame the speaker. If it is time for new ones, start with our [best Klipsch speakers](/klipsch-home-theater-review/).",
   "published": "2026-12-31",

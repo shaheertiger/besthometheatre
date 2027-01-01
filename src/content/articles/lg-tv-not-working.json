@@ -1,0 +1,122 @@
+{
+  "slug": "lg-tv-not-working",
+  "kind": "guide",
+  "title": "LG TV Not Working? 9 Fixes for Power, Black Screen and Sound",
+  "metaDescription": "9 fixes for an LG TV not working: unplug it, hold the TV's own power button for 10 seconds, press Volume to check the screen, then re-pair the Magic Remote.",
+  "h1": "LG TV Not Working? How to Fix It",
+  "keyword": "lg tv not working",
+  "keywords": [
+    "lg tv not working",
+    "lg tv won't turn on",
+    "lg tv black screen",
+    "lg tv no sound",
+    "lg magic remote not working",
+    "lg tv keeps turning off",
+    "how to reset lg tv",
+    "lg tv remote",
+    "lg magic remote",
+    "lg tv"
+  ],
+  "hub": "guides",
+  "intro": "**When an LG TV is not working, hard reset it: unplug it, hold the power button on the TV itself for about 10 seconds, then plug it back in.** The button on the remote does not do this. Your apps and settings stay.\n\n**If the TV seems to be on, press Volume.** If a volume bar appears, the screen works and the fault is in a cable or a connected device. If nothing appears, the fault is in the TV. Below are 9 fixes in order, then the checks for power, a black screen, sound and the Magic Remote. The steps come from LG's own support pages.",
+  "quickAnswer": "**Try these in order:** (1) unplug the TV and hold **its own power button for 10 seconds**; (2) check the standby light and the outlet; (3) press **Volume** to see if the screen works; (4) pick the right input; (5) unplug the cable box or player for **10 seconds**; (6) re-pair the Magic Remote with **Home + Back for 5 seconds**; (7) set **Sound Out** to **TV Internal Speaker**; (8) run **Screen** and **Sound Self-Diagnosis**; (9) **Reset to Initial Settings**.",
+  "sections": [
+    {
+      "heading": "How do you fix an LG TV that is not working? 9 fixes in order",
+      "body": "1. **Hard reset.** Unplug the TV from the wall. Hold the power button **on the TV**, not the remote, for about **10 seconds**. Plug it in and turn it on.\n2. **Check the power.** Push the cord in firmly at the TV and try an outlet you know works.\n3. **Press Volume.** A volume bar on screen means the display works.\n4. **Pick the right input.** Press the Home Hub or Input button and choose the HDMI port in use.\n5. **Restart the other box.** Unplug the cable box or player for **10 seconds**. Reconnect the HDMI cable at both ends.\n6. **Re-pair the Magic Remote.** Hold **Home** and **Back** together for at least **5 seconds**, then press the wheel.\n7. **Check where the sound goes.** Open **Settings > All Settings > Sound > Sound Out**.\n8. **Run the built-in tests.** Go to **All Settings > Support** and choose **Screen Self-Diagnosis** or **Sound Self-Diagnosis**.\n9. **Reset to Initial Settings** if nothing else works."
+    },
+    {
+      "heading": "How do you find which webOS version your LG TV has?",
+      "body": "**Press the Settings or Mute button three times in a row.** LG says the TV then shows its webOS version. You need this because LG moves its menus from year to year.\n\n| TV year | webOS |\n|---|---|\n| 2026 | 26 |\n| 2023 to 2025 | 23 to 25 |\n| 2021 to 2022 | 6.0 to 22 |\n| 2020 | 5.0 |\n| 2019 | 4.5 |\n| 2018 or earlier | 4.0 or earlier |\n\n**Where the self-tests are:**\n\n| TV | Path after Settings > All Settings |\n|---|---|\n| 2021 or later | Support > Screen Self-Diagnosis or Sound Self-Diagnosis |\n| OLED, 2021 to 2023 | General > OLED Care > Device Self-Care |\n| 2020 | Support > Additional Settings > Picture Test or Sound Test |\n| Before 2020 | Picture > Picture Test, or Sound > Sound Test |"
+    },
+    {
+      "heading": "Why won't my LG TV turn on?",
+      "body": "**Look at the standby light.** On an LG TV, a lit standby light means the TV is **off** but has power. If the light is out, the TV is either running or has no power at all.\n\n**No light and no picture:**\n\n1. Push the cord in at the back of the TV.\n2. Try another outlet. Test it with a lamp.\n3. Do the hard reset with the button on the TV.\n4. Still no light? The TV needs service.\n\n**Light on, but the remote does nothing:** press the power button on the TV. If it starts, go to the remote section below.\n\n**You see the LG logo, then black:** unplug the TV for **1 minute** and plug it back in. If it happens again, LG says to contact support."
+    },
+    {
+      "heading": "Why does my LG TV keep turning off?",
+      "body": "Most of the time a setting or another device is doing it.\n\n| Cause | What to do |\n|---|---|\n| **Auto power off.** The TV can shut down after **4 hours** with no button press | Turn off **Auto Power Off after 4 Hours**, if your model has it |\n| **A timer** | General > System > Time & Timer > Timers. Turn off Power Off Timer |\n| **The wrong clock** | Fix the time first. A wrong clock makes timers fire at odd hours |\n| **A soundbar or streaming stick** sends an off signal | Turn off the auto-off timer on that device, or turn off SIMPLINK |\n| **Heat** | Leave space around the vents and let the TV cool |\n\n**Have an older Bose soundbar?** LG says it reproduced this one at the factory. With sound set to the TV speakers, the idle bar switched itself off after **20 minutes** and told the TV to turn off too. LG's fix is to disable the **auto-off timer** in the Bose SoundTouch app.\n\n**YouTube stops, but the TV stays on?** LG says Autoplay ends by itself after about **4 hours**. That is the app, not the TV.\n\n**Turns on and off at random?** LG names **Quick Start+** as one possible cause on webOS 6 and newer. Turn it off in the TV Management menu and watch for a day."
+    },
+    {
+      "heading": "Why is my LG TV screen black?",
+      "body": "**Press Volume, then Settings.** This is LG's own first test.\n\n| What you see | What it means | Next step |\n|---|---|---|\n| A volume bar or menu | The screen works | Check the cable and the device |\n| \"No Signal\" | The TV is waiting for a picture | Check the input, and that the device is on |\n| Nothing, but you hear sound | The display may have failed | Hard reset, then request service |\n| The LG logo, then black | A startup fault | Unplug for 1 minute |\n\n**If the screen works:**\n\n1. Unplug the cable box or player for **10 seconds**.\n2. Unplug the HDMI cable at both ends and push it back in.\n3. Try another cable, then another port.\n\n**Black only in Netflix or YouTube?** HDMI is not the cause, because those apps run inside the TV. Unplug the TV, plug it back in and check your internet.\n\nIf one port fails with every device, see [HDMI port not working](/hdmi-port-not-working/). If you need to replace the cable, the [HDMI cable types chart](/hdmi-cable-types-chart/) shows which one to buy."
+    },
+    {
+      "heading": "Why is there no sound on my LG TV?",
+      "body": "1. Press **Mute**, then **Volume +**.\n2. Open **Settings > All Settings > Sound > Sound Out**. Choose **TV Internal Speaker**.\n3. Reconnect the HDMI cable and restart the device.\n4. Run **Sound Self-Diagnosis**.\n5. Do the hard reset.\n\n**Using a soundbar?** Pick it in Sound Out, and plug it into the HDMI port marked **eARC/ARC**. Turn on **SIMPLINK**, which is LG's name for HDMI-CEC. [How to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) has the menu path.\n\nFor an LG bar that stays silent, go to [LG soundbar not working](/lg-soundbar-not-working/). For other brands, see [soundbar no sound over HDMI ARC or eARC](/soundbar-no-sound-hdmi-arc-earc/).\n\n**No sound from one channel or app?** Try another. If only the cable box is silent, restart the box and then call your provider."
+    },
+    {
+      "heading": "Why is my LG Magic Remote not working?",
+      "body": "**If only Power works, the remote has lost its pairing.** LG says the other buttons can stop when that happens.\n\n1. **Change the batteries.** Check that plus and minus are the right way around.\n2. **Pair it.** Turn on the TV, point at it and press the **wheel (OK)**.\n3. **Reset and pair it.** Hold **Back** and **Home** for at least **5 seconds**. When the power light flashes, press the wheel.\n4. **Clear the sensor.** It is at the bottom of the TV. A soundbar or picture frame can block it.\n5. **Turn off fluorescent lights** nearby and try again.\n\n**Home + Back does nothing?** Some remotes from 2021 on use **Home + Settings** for 5 seconds instead.\n\n**Check the remote with a phone.** Point it at an Android phone's camera and press a button. No flashing light on the phone screen means the remote may be dead.\n\n**Volume works, but the channel buttons do not?** Your cable box handles channels. Set it up in **Universal Control Settings**, under External Devices. Or replace both remotes with one from our [best universal remote](/best-universal-remote-for-home-theater/) list."
+    },
+    {
+      "heading": "How do you factory reset an LG TV?",
+      "body": "LG calls it **Reset to Initial Settings**. It deletes your apps, accounts, personal settings and saved data.\n\n| TV | Path after Settings > All Settings |\n|---|---|\n| 2021 to 2025 (webOS 6.0 to 25) | General > System > Reset to Initial Settings |\n| 2020 (webOS 5.0) | Support > Reset to Initial Settings |\n| 2019 or earlier (webOS 4.5 or earlier) | General > Reset to Initial Settings |\n\n**On webOS 24 and 25 you get a choice.** **Reset All** wipes the network settings too. **Reset all except network settings** keeps your Wi-Fi. Pick the second one unless you are selling the TV.\n\n**Do not unplug the TV during the reset.** It restarts and shows the setup screen.\n\n**Have a 2026 set with webOS 26?** LG moved some menus, and we did not find a reset page for that version. Look under **System** in All Settings.\n\n**No picture, so no menu?** You cannot reach the reset. Use the hard reset with the button on the TV."
+    },
+    {
+      "heading": "When should you repair or replace an LG TV?",
+      "body": "Ask LG for service if the standby light never comes on with a good outlet, if you hear sound but never see a volume bar, or if the LG logo keeps turning to black.\n\n**Check your cover before you pay.** We did not confirm LG's current US TV warranty terms today, and OLED panels can have their own terms. Look at the card that came with your set, the store's plan and your credit card benefits.\n\nIf the panel has failed, weigh the repair against a new TV:\n\n| TV | Our score | Price band |\n|---|---|---|\n| [Samsung S95F](/gear/samsung-s95f/) | **91** | $2,800–$3,400 |\n| [LG C6](/gear/lg-c6-oled/) | **89** | $1,300–$1,500 |\n| [LG C5](/gear/lg-c5-oled/) | **88** | $1,600–$2,200 |\n| [Samsung S90F](/gear/samsung-s90f/) | **87** | $1,500–$2,000 |\n\nStaying with LG? [LG C5 vs C6](/compare/lg-c5-oled-vs-lg-c6-oled/) shows what changed. The full list is in [best TV for home theater](/best-tv-for-home-theater/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Holding Power on the remote",
+      "body": "LG's hard reset uses the button on the TV, with the cord unplugged."
+    },
+    {
+      "title": "Thinking a lit standby light means the TV is on",
+      "body": "It means the TV is off and has power."
+    },
+    {
+      "title": "Blaming the TV for a cable box fault",
+      "body": "Press Volume. If the bar shows, the screen is fine."
+    },
+    {
+      "title": "Picking Reset All by habit",
+      "body": "On webOS 24 and 25 you can reset and still keep your Wi-Fi settings."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I hard reset my LG TV?",
+      "a": "Unplug it from the wall, hold the power button on the TV for about 10 seconds, then plug it back in. This does not erase your apps or settings."
+    },
+    {
+      "q": "Why does my LG TV turn off by itself?",
+      "a": "It can turn off after 4 hours with no button press. Timers, a wrong clock, or an off signal from a soundbar are the other common causes."
+    },
+    {
+      "q": "Why does my LG TV have sound but no picture?",
+      "a": "Press Volume. If the bar appears, check the device and the HDMI cable. If it does not, the TV may need service."
+    },
+    {
+      "q": "How do I re-pair my LG Magic Remote?",
+      "a": "Hold Back and Home for at least 5 seconds until the power light flashes. Then press the wheel while you point at the TV."
+    },
+    {
+      "q": "How do I factory reset an LG TV?",
+      "a": "On 2021 to 2025 sets, open Settings > All Settings > General > System > Reset to Initial Settings. It deletes your apps, accounts and saved data."
+    },
+    {
+      "q": "Which webOS version does my LG TV have?",
+      "a": "Press the Settings or Mute button three times in a row. The version appears on the screen."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "samsung-tv-not-working",
+    "sony-tv-not-working",
+    "lg-soundbar-not-working",
+    "hdmi-port-not-working",
+    "how-to-turn-on-hdmi-cec"
+  ],
+  "bottomLine": "Start with the hard reset: cord out, then **10 seconds on the TV's own power button**. Press **Volume** to learn whether the screen works. Re-pair the remote with **Home + Back for 5 seconds**. If the TV keeps shutting off, check the 4-hour setting, the timers and your soundbar. Reset only when those fail. If the set is beyond repair, our [best TV for home theater](/best-tv-for-home-theater/) guide has the current picks.",
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "updates": [
+    {
+      "date": "2027-01-01",
+      "note": "Published. Steps read 1 Jan 2027 from LG's support pages: the US guides to sound with no picture, remotes and self-diagnosis, and the UK, Canada, UAE, Australia and New Zealand guides to resets, timers, sound and power. Read through search results only: the Home + Settings pairing and the Quick Start+ advice. Menu names can differ on your model."
+    }
+  ]
+}

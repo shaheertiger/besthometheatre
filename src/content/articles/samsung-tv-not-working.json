@@ -1,0 +1,126 @@
+{
+  "slug": "samsung-tv-not-working",
+  "kind": "guide",
+  "title": "Samsung TV Not Working? 9 Fixes for Power, Picture and Sound",
+  "metaDescription": "9 fixes for a Samsung TV not working: hold Power on the remote until it restarts, unplug it for 30 seconds, read the red standby light and run Picture Test.",
+  "h1": "Samsung TV Not Working? How to Fix It",
+  "keyword": "samsung tv not working",
+  "keywords": [
+    "samsung tv not working",
+    "samsung tv won't turn on",
+    "samsung tv remote not working",
+    "samsung tv black screen",
+    "samsung tv no sound",
+    "samsung tv red light blinking",
+    "samsung tv turning on and off",
+    "how to reset samsung tv",
+    "samsung tv remote",
+    "samsung smart tv"
+  ],
+  "hub": "guides",
+  "intro": "**When a Samsung TV is not working, cold boot it first: with the TV on, hold Power on the remote until the screen goes off and comes back on.** If it will not turn on at all, unplug it for **30 seconds** and plug it straight into a wall outlet, not a surge protector.\n\n**Then look at the small red light on the TV.** On means the TV is in standby and has power. Off means it has no power, or it is running with a black screen. Blinking means a power or hardware fault. Below are 9 fixes in order, then the checks for power, picture, sound, the remote and Wi-Fi. The steps come from Samsung's own support pages.",
+  "quickAnswer": "**Try these in order:** (1) hold **Power** on the remote until the TV restarts; (2) unplug the TV, and its One Connect Box if it has one, for **30 seconds**; (3) use a wall outlet, **not a surge protector**; (4) press the power button **on the TV**; (5) pair the remote again with **Return + Play/Pause for 3 seconds**; (6) pick the right source; (7) run **Picture Test** and **Sound Test**; (8) update the software; (9) factory reset with PIN **0000**.",
+  "sections": [
+    {
+      "heading": "How do you fix a Samsung TV that is not working? 9 fixes in order",
+      "body": "1. **Cold boot it.** With the TV on, hold **Power** on the remote until the TV turns off and back on. Samsung says this drains the charge and resets the main board. Your settings stay.\n2. **Unplug it for 30 seconds.** If your TV has a One Connect Box, unplug that as well.\n3. **Plug it straight into the wall.** Samsung warns that surge protectors wear out and can stop giving the TV enough voltage.\n4. **Use the button on the TV.** It is usually under the Samsung logo, but the spot changes by model. If it works, the remote is the problem.\n5. **Pair the remote again.** Point it at the TV and hold **Return** and **Play/Pause** for at least **3 seconds**.\n6. **Check the source** and both ends of the HDMI cable.\n7. **Run the built-in tests.** Go to **Settings > Support > Device Care > Self Diagnosis**. You will find Picture Test, Sound Test and, on some sets, an HDMI Cable Test.\n8. **Update the software** in **Settings > Support > Software Update**.\n9. **Factory reset** if nothing else works.\n\n**Older menus differ.** On some models, Self Diagnosis sits directly under **Support**, with no Device Care step."
+    },
+    {
+      "heading": "What does the red light on a Samsung TV mean?",
+      "body": "The light works the opposite way from what most people expect. It is **on when the TV is off**.\n\n| Red standby light | What it means | What to do |\n|---|---|---|\n| On, steady | The TV has power and is in standby | Press the button on the TV. If that works, fix the remote |\n| Off | No power, or the TV is on with a black screen | Check the cord, then try another outlet |\n| Blinking | A power problem or a failed part | Unplug for 30 seconds, then use a wall outlet |\n\n**If the light turns steady on a new outlet,** the old outlet or surge protector was the fault. Replace the strip. Our guide to a [whole house surge protector vs power strip](/whole-house-surge-protector-vs-power-strip/) explains why strips wear out.\n\n**If it still blinks on a good outlet,** Samsung says something is wrong inside the TV. Book a repair.\n\n**Have a One Connect Box?** Unplug the thin Invisible Connection cable between the box and the TV, then plug it back in. A loose cable here can look like a dead TV."
+    },
+    {
+      "heading": "Why won't my Samsung TV turn on?",
+      "body": "**With the red light on:** try the remote, then the button on the TV. If the button works, change the batteries or charge the remote, and pair it again. If neither works and the light stays on, Samsung's advice is to contact support.\n\n**With the red light off:**\n\n1. Push the power cord in firmly at the TV or the One Connect Box.\n2. Unplug for **30 seconds**.\n3. Plug into an outlet you know works. Test it with a lamp.\n4. No light after that? The TV needs service.\n\n**Check that it is not just a black screen.** Press a volume button. If you hear sound or see a volume bar, the TV is on. Go to the picture section below."
+    },
+    {
+      "heading": "Why does my Samsung TV keep turning on and off?",
+      "body": "**Turns itself on.** There are two usual causes:\n\n| Cause | Setting to change |\n|---|---|\n| An HDMI device wakes the TV | Turn off **Anynet+ (HDMI-CEC)** in Settings > General > External Device Manager |\n| A phone or smart home signal wakes it | Turn off **Power On with Mobile** in Settings > General > Network > Expert Settings |\n\n**Anynet+ has a cost.** With it off, one remote no longer controls both devices, and a soundbar on HDMI ARC may stop following the TV. [How to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) shows what it does for each brand.\n\n**Turns itself off.** Look for a sleep timer or the auto power off setting first. A timer shuts the TV off once. It does not make it loop.\n\n**Loops on and off without stopping:**\n\n1. Unplug the TV for 30 seconds.\n2. Look along the power cord for damage.\n3. Plug straight into the wall.\n4. Unplug every HDMI device and watch for 10 minutes.\n\nIf it still loops with nothing connected, Samsung says to request service."
+    },
+    {
+      "heading": "Why is my Samsung TV screen black?",
+      "body": "**Press Home.** What you see next tells you where the fault is.\n\n| What you see | Where the fault is |\n|---|---|\n| The menu shows in full | The source, the cable or the port |\n| Part of the menu is cut off by black | The panel. Request service |\n| No menu, but you hear sound | The TV. Do a cold boot, then request service |\n\n**If the menu shows in full:**\n\n1. Choose the right source.\n2. **Run the HDMI Cable Test** if your TV has it: **Self Diagnosis > Signal Information > HDMI Cable Test**. Stay on the HDMI source you want to check.\n3. Try another cable, then another port.\n4. Try a different device on the same cable.\n\n**The cable test has limits.** Samsung says it is made for cables **under 2 meters (about 6.5 feet)** and can be wrong on longer ones. It also does not work on soundbars, because they send no picture.\n\n**Then run Picture Test.** If its photo looks perfect, the TV is fine and a connected device is at fault. For a port that fails with everything, see [HDMI port not working](/hdmi-port-not-working/)."
+    },
+    {
+      "heading": "Why is there no sound on my Samsung TV?",
+      "body": "1. Check **Mute** and the volume.\n2. Go to **Settings > All Settings > Sound > Sound Output** and choose **TV Speaker**.\n3. Unplug anything in the headphone jack, if your TV has one.\n4. Cold boot the TV.\n5. Run **Sound Test** in **Self Diagnosis**. It plays a melody.\n\n**The melody is the key step.** If it plays cleanly, the speakers work and the problem is a cable, an app or a connected device. If the melody is missing or distorted, Samsung says to request service.\n\n**Using a soundbar?** Set Sound Output to the soundbar. Plug it into the HDMI port marked **ARC** or **eARC**, and keep Anynet+ on. If the bar is still silent, go to [Samsung soundbar not working](/samsung-soundbar-not-working/), or read [soundbar no sound over HDMI ARC or eARC](/soundbar-no-sound-hdmi-arc-earc/) for other brands.\n\n**Sound drops out?** Swap the cable and the port, one at a time. If it only happens with a cable box, call your TV provider. Samsung says a weak signal can cause it."
+    },
+    {
+      "heading": "Why is my Samsung TV remote not working?",
+      "body": "**Press the power button on the TV first.** If the TV responds, the remote is the problem. Samsung lists three steps, and they use three different button pairs:\n\n| Step | Buttons | Hold for |\n|---|---|---|\n| 1. Restart the remote | **Return + Enter** | 10 seconds or more |\n| 2. Reset the remote | **Return + Voice** | 3 seconds or more |\n| 3. Pair it with the TV | **Return + Play/Pause** | 3 seconds or more |\n\nThese come from Samsung's guide to its 2025 SolarCell remote. **If your Smart Remote uses batteries,** take them out and put them back in place of step 1.\n\n**Charge it by cable.** The solar panel on the back only stretches the time between charges. Samsung says to charge through the **USB-C** port. The red light goes off when it is full.\n\n**Check the battery level** in **Settings > All Settings > General & Privacy > Remote Control**. That menu only appears while the remote is paired.\n\n**Need a spare today?** A universal remote can run the basics. Our [GE universal remote codes](/ge-universal-remote-codes/) page has the Samsung codes."
+    },
+    {
+      "heading": "Why won't my Samsung TV connect to Wi-Fi or open apps?",
+      "body": "1. Run **Settings > General > Network > Network Status**.\n2. Read where the **X** is:\n\n| X is between | The problem is |\n|---|---|\n| The TV and the router | The TV or your home network |\n| The router and the globe | Your internet service |\n\n3. Restart the router, then cold boot the TV.\n4. **Apps fail but Wi-Fi is fine?** Open **Self Diagnosis** and run **Start Smart Hub Connection Test**.\n5. Still failing? Choose **Reset Smart Hub** in the same menu and enter your PIN.\n\n**Resetting Smart Hub** removes your Samsung account and the app sign-ins. It leaves the picture and sound settings alone, so try it before a full reset."
+    },
+    {
+      "heading": "How do you factory reset a Samsung TV?",
+      "body": "A reset puts the settings back to new, and you will have to sign in to every app again. Write down your logins first.\n\n1. **Close any app.** Samsung says Reset is not available while Netflix, YouTube, Hulu or a similar app is open.\n2. Open **Settings > General & Privacy**.\n3. Choose **Reset**.\n4. Enter your PIN. The default is **0000**.\n5. Choose **Reset**, then **OK**. The TV restarts by itself.\n\n**No Reset there?** Look in **Settings > Support > Self Diagnosis**. Older sets keep it in that menu.\n\n**Your network settings may stay.** Samsung's US guide says this reset leaves them out.\n\n**Only the picture or the sound is wrong?** Reset just that part. Use **Picture > Expert Settings > Reset Picture**, or **Sound > Expert Settings > Reset Sound**. You keep your apps and logins."
+    },
+    {
+      "heading": "When should you repair or replace a Samsung TV?",
+      "body": "Ask Samsung for service if the red light keeps blinking on a good outlet, if the menu is cut off by a black area, if Picture Test shows a fault, or if Sound Test has no melody.\n\n**Check your cover before you pay.** We did not confirm Samsung's current US TV warranty terms today. Look at the card in the box, the store's plan and your credit card benefits.\n\nIf the panel has failed, weigh the repair against a new TV:\n\n| TV | Our score | Price band |\n|---|---|---|\n| [Samsung S95F](/gear/samsung-s95f/) | **91** | $2,800–$3,400 |\n| [LG C6](/gear/lg-c6-oled/) | **89** | $1,300–$1,500 |\n| [Samsung S90F](/gear/samsung-s90f/) | **87** | $1,500–$2,000 |\n| [TCL QM8L](/gear/tcl-qm8l/) | **86** | $950–$1,100 |\n\nStaying with Samsung? See [Samsung S90F vs S95F](/compare/samsung-s90f-vs-samsung-s95f/) and our [Samsung home theater review](/samsung-home-theater-review/). The full list is in [best TV for home theater](/best-tv-for-home-theater/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Reading the red light backwards",
+      "body": "A steady red light means standby, not a fault. A blinking one is the warning."
+    },
+    {
+      "title": "Testing on the same surge strip",
+      "body": "A worn strip can cause the fault. Plug into the wall before you judge the TV."
+    },
+    {
+      "title": "Mixing up the remote's button pairs",
+      "body": "Return + Play/Pause pairs. Return + Voice resets. Return + Enter restarts."
+    },
+    {
+      "title": "Resetting the whole TV for one bad app",
+      "body": "Use Reset Smart Hub first. It keeps your picture and sound settings."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why won't my Samsung TV turn on?",
+      "a": "Unplug it for 30 seconds, then plug it straight into a working wall outlet and press the button on the TV. If the red light stays off or keeps blinking, it needs service."
+    },
+    {
+      "q": "What does a blinking red light mean on a Samsung TV?",
+      "a": "It means a power problem or a failed part. Unplug the TV for 30 seconds and skip the surge protector. If it still blinks on a good outlet, contact Samsung."
+    },
+    {
+      "q": "How do I restart a Samsung TV?",
+      "a": "With the TV on, hold Power on the remote until the screen goes off and comes back on. Samsung calls this a cold boot. It does not erase your settings."
+    },
+    {
+      "q": "How do I re-pair a Samsung TV remote?",
+      "a": "Point it at the TV and hold Return and Play/Pause together for at least 3 seconds. If that fails, reset the remote with Return and Voice for 3 seconds and try again."
+    },
+    {
+      "q": "What is the default PIN on a Samsung TV?",
+      "a": "It is 0000, unless you changed it. You need it for a factory reset and for Reset Smart Hub."
+    },
+    {
+      "q": "Why is Reset grayed out on my Samsung TV?",
+      "a": "An app is probably open. Samsung says Reset is not available while Netflix, YouTube, Hulu or a similar app is in use. Go back to Home and try again."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "samsung-home-theater-review",
+    "lg-tv-not-working",
+    "samsung-soundbar-not-working",
+    "sony-tv-not-working",
+    "hdmi-port-not-working"
+  ],
+  "bottomLine": "Cold boot it with **Power on the remote**, then unplug it for **30 seconds** and use a wall outlet. Read the red light: **steady is standby, blinking is a fault**. Picture Test and Sound Test tell you whether the TV or a device is to blame. Pair the remote with **Return + Play/Pause**. Reset with PIN **0000** only when those fail. If the set is beyond repair, our [best TV for home theater](/best-tv-for-home-theater/) guide has the current picks.",
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "updates": [
+    {
+      "date": "2027-01-01",
+      "note": "Published. Steps read 1 Jan 2027 from Samsung's support pages: the US guides to resetting, sound and power cycling, and the UAE, Singapore, Australia and Philippines guides to power, black screens and the 2025 SolarCell remote. Menu names can differ on your model. The sleep timer and auto power off notes were read through search results only."
+    }
+  ]
+}

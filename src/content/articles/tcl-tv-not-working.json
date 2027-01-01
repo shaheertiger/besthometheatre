@@ -39,7 +39,7 @@
     },
     {
       "heading": "Why is my TCL TV remote not working?",
-      "body": "TCL remotes can talk to the TV in two ways. **Infrared** handles the basic keys and needs a clear path. **Bluetooth** handles voice.\n\n| What fails | What to do |\n|---|---|\n| Every key | New batteries, then the camera test |\n| Voice only | Pair the remote again |\n| Works only when aimed at the TV | Bluetooth has dropped. Pair again |\n| Works only up close | Move the soundbar off the sensor |\n\n**To pair a TCL voice remote (Android TV steps):**\n\n1. Stand within about **3 feet** of the TV.\n2. Hold **Home** and **OK** together until pairing starts.\n3. Follow the screen.\n\n**The camera test.** Open your phone's camera, point it at the tip of the remote and hold **Power**. A flashing purple, white or pink light means the remote is sending. No light with new batteries means it needs replacing. The front camera often works better.\n\n**Lost it?** The Google TV app on a phone works with Google TV sets on the same Wi-Fi. For other options, see our [best universal remote](/best-universal-remote-for-home-theater/) guide."
+      "body": "TCL remotes can talk to the TV in two ways. **Infrared** handles the basic keys and needs a clear path. **Bluetooth** handles voice.\n\n| What fails | What to do |\n|---|---|\n| Every key | New batteries, then the camera test |\n| Voice only | Pair the remote again |\n| Works only when aimed at the TV | Bluetooth has dropped. Pair again |\n| Works only up close | Move the soundbar off the sensor |\n\n**To pair a TCL voice remote (Android TV steps):**\n\n1. Stand within about **3 feet** of the TV.\n2. Hold **Home** and **OK** together until pairing starts.\n3. Follow the screen.\n\n**The camera test.** Open your phone's camera, point it at the tip of the remote and hold **Power**. A flashing purple, white or pink light means the remote is sending. No light with new batteries means it needs replacing. The front camera often works better.\n\n**Lost it?** The Google TV app on a phone works with Google TV sets on the same Wi-Fi. For other options, see our [best universal remote](/best-universal-remote-for-home-theater/) guide.\n\nHave a TCL with Roku built in? The steps differ, so see [Roku remote not working](/roku-remote-not-working/)."
     },
     {
       "heading": "Why are apps or Wi-Fi not working on my TCL TV?",
@@ -51,7 +51,7 @@
     },
     {
       "heading": "When should you repair or replace a TCL TV?",
-      "body": "Contact TCL if:\n\n- there is still no light, sound or click after the 60-second cycle;\n- the TV turns itself off right after it starts;\n- the standby light keeps flashing and nothing loads;\n- it clicks, buzzes or smells hot.\n\nHave the **model number, serial number, purchase date** and what the light does. TCL asks for all four.\n\n**Check the warranty term for your exact model.** TCL's US store banner says 1 year, but a named list of TVs gets 2. We go through it in [is TCL a good TV brand](/is-tcl-tv-good/).\n\nIf the panel or backlight has failed out of warranty, weigh the quote against a new set:\n\n| TV | Our score | Price band |\n|---|---|---|\n| [TCL QM8L](/gear/tcl-qm8l/) | **86** | $950-$1,100 |\n| [Hisense U8QG](/gear/hisense-u8qg/) | **84** | $1,000-$1,400 |\n| [Hisense U7SG](/gear/hisense-u7sg/) | **81** | $750-$850 |\n| [TCL QM7K](/gear/tcl-qm7k/) | **80** | $800-$1,200 |\n\nAll the TVs we score are in the [best TV for home theater](/best-tv-for-home-theater/) guide. Another brand in the house? See [Hisense TV not working](/hisense-tv-not-working/)."
+      "body": "Contact TCL if:\n\n- there is still no light, sound or click after the 60-second cycle;\n- the TV turns itself off right after it starts;\n- the standby light keeps flashing and nothing loads;\n- it clicks, buzzes or smells hot.\n\nHave the **model number, serial number, purchase date** and what the light does. TCL asks for all four.\n\n**Check the warranty term for your exact model.** TCL's US store banner says 1 year, but a named list of TVs gets 2. We go through it in [is TCL a good TV brand](/is-tcl-tv-good/).\n\nIf the panel or backlight has failed out of warranty, weigh the quote against a new set:\n\n| TV | Our score | Price band |\n|---|---|---|\n| [TCL QM8L](/gear/tcl-qm8l/) | **86** | $950-$1,100 |\n| [Hisense U8QG](/gear/hisense-u8qg/) | **84** | $1,000-$1,400 |\n| [Hisense U7SG](/gear/hisense-u7sg/) | **81** | $750-$850 |\n| [TCL QM7K](/gear/tcl-qm7k/) | **80** | $800-$1,200 |\n\nAll the TVs we score are in the [best TV for home theater](/best-tv-for-home-theater/) guide. Another brand in the house? See [Hisense TV not working](/hisense-tv-not-working/).\n\nThe same checks for the two biggest brands are in [Samsung TV not working](/samsung-tv-not-working/) and [LG TV not working](/lg-tv-not-working/)."
     }
   ],
   "mistakes": [
@@ -104,7 +104,8 @@
     "hisense-tv-not-working",
     "sony-tv-not-working",
     "hdmi-port-not-working",
-    "tcl-soundbar-not-working"
+    "tcl-soundbar-not-working",
+    "lg-tv-not-working"
   ],
   "bottomLine": "Do the full power cycle first: **60 seconds unplugged, with the TV's button held for 15.** Then press **Home**. A menu means the TV is fine, and the input, cable or app is not. No sound usually means the wrong **Audio Output**. Leave the factory reset for last. If the backlight or power supply has failed out of warranty, see our [best TV for home theater](/best-tv-for-home-theater/) guide.",
   "published": "2026-12-31",

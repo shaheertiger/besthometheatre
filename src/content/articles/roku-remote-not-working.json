@@ -1,0 +1,118 @@
+{
+  "slug": "roku-remote-not-working",
+  "kind": "guide",
+  "title": "Roku Remote Not Working? 8 Fixes for Pairing, Volume, Power",
+  "metaDescription": "8 fixes for a Roku remote not working: pull the batteries, press any 2 buttons, unplug the Roku for 5 seconds, then hold Back + Home for 5 seconds to pair.",
+  "h1": "Roku Remote Not Working? How to Fix It",
+  "keyword": "roku remote not working",
+  "keywords": [
+    "roku remote not working",
+    "how to pair roku remote",
+    "how to reset roku remote",
+    "roku remote",
+    "roku tv remote not working",
+    "roku remote light blinking",
+    "roku remote volume not working",
+    "how to pair roku remote without pairing button",
+    "roku remote not pairing",
+    "roku voice remote not working"
+  ],
+  "hub": "guides",
+  "intro": "**When a Roku remote is not working, take out both batteries, press any 2 buttons, and put the batteries back in.** Then unplug the Roku for **5 seconds** and plug it in again. That restarts both ends and fixes most dropouts.\n\n**Next, look for a microphone or magnifying glass button.** If you have one, it is a voice remote, and you can pair it again. If you do not, it is a simple remote. It has nothing to pair. It only needs a clear line to the front of the Roku. The steps below come from Roku's own support pages.",
+  "quickAnswer": "**Try these in order:** (1) pull the batteries, press **any 2 buttons**, put them back; (2) fit a fresh matching pair, or charge a rechargeable remote for **5 hours**; (3) unplug the Roku for **5 seconds**; (4) pair a voice remote by holding the **pairing button**, or **Back + Home**, for **5 seconds**; (5) point a simple remote at the **front** of the Roku; (6) add an HDMI extender to a stick; (7) update the software; (8) use the **Roku app** until you have a new remote.",
+  "sections": [
+    {
+      "heading": "How do you fix a Roku remote that is not working? 8 fixes in order",
+      "body": "1. **Restart the remote.** Take out both batteries, press any **two buttons**, and put the batteries back, negative end first.\n2. **Use fresh batteries.** Roku says to fit a matching pair. Do not mix old and new.\n3. **Restart the Roku.** Unplug it, wait **5 seconds**, plug it in and wait for the Home screen.\n4. **Pair it again** if it is a voice remote. Hold the pairing button, or **Back + Home**, for **5 seconds**.\n5. **Clear the path** if it is a simple remote. Nothing can sit between it and the front of the Roku.\n6. **Move a stick away from the TV.** Roku offers a free HDMI extender to cut interference.\n7. **Update the software** in **Settings > System > System Update > Check Now**.\n8. **Use the Roku app** on your phone while you wait for a new remote.\n\n**Is the remote hot?** Stop using it. Do not touch the batteries while it is hot. Put it on tile or another hard surface that cannot burn, and let it cool."
+    },
+    {
+      "heading": "Which Roku remote do you have: simple or voice?",
+      "body": "The fix depends on the type, so check this first.\n\n| | Simple remote | Voice remote |\n|---|---|---|\n| How to tell | No microphone or magnifying glass button | Has one, near the purple pad |\n| How it connects | Infrared light | A wireless link to the Roku |\n| Must you point it? | **Yes**, at the front of the Roku | No |\n| Works through a cabinet door? | **No** | Yes |\n| Can you pair it? | **No.** Fit batteries and use it | **Yes** |\n| Power source | Batteries | Batteries, or a built-in rechargeable one |\n\n**This explains a common dead end.** People hold Back + Home on a simple remote and nothing happens. Nothing should happen, because it has no pairing mode.\n\n**The volume buttons are a special case.** Even on a voice remote, they may control the TV by infrared. Point those at the TV."
+    },
+    {
+      "heading": "How do you pair a Roku remote?",
+      "body": "This is for voice remotes only.\n\n1. Unplug the Roku or the Roku TV.\n2. Wait at least **5 seconds** and plug it back in.\n3. Wait for the **Home screen**.\n4. **With a pairing button:** hold it for **5 seconds**, until the light flashes. It is on the back or under the battery cover.\n5. **Without a pairing button:** hold **Back + Home** for **5 seconds**, until the light flashes.\n6. Wait for the pairing message on the TV.\n\n**Still not pairing?** Roku says both ends must be in pairing mode **at the same time**. Start the remote as soon as the Home screen shows.\n\n**Have a second remote, or the app?** You can start pairing from the menu: **Settings > Remotes & devices > Add devices > Remote**. This avoids the timing problem.\n\n**Then check what is nearby.** Other electronics, walls and distance can all block the link. Stand close to the Roku while you pair."
+    },
+    {
+      "heading": "How do you reset a Roku remote?",
+      "body": "Resetting and pairing are two different things. A reset restarts the remote. Pairing links it to the Roku.\n\n| Remote | How to restart it |\n|---|---|\n| Uses batteries | Take both out, press any two buttons, put them back |\n| Rechargeable, with a pairing button | Hold the pairing button for **20 seconds** |\n| Rechargeable, no pairing button | Hold **Back + Home** for **20 seconds** |\n\n**Count the seconds.** On the same buttons, **5 seconds pairs** and **20 seconds restarts**.\n\nWait for the light to stop flashing after a restart. Then pair the remote again if it does not reconnect.\n\n**Charge a rechargeable remote fully.** Roku says to use the cable that came with it and charge for **at least 5 hours**. To check the level, open **Settings > Remotes & Devices > Remotes**, pick your remote and choose **About**."
+    },
+    {
+      "heading": "Why is the light on my Roku remote blinking?",
+      "body": "| When it blinks | What it usually means |\n|---|---|\n| While you hold the pairing buttons | Normal. It is in pairing mode |\n| After a restart | Normal. Wait for it to stop |\n| It keeps blinking and never connects | It cannot find the Roku |\n\n**For the last one:**\n\n1. Fit fresh batteries, or charge the remote.\n2. Unplug the Roku for 5 seconds and wait for the Home screen.\n3. Start pairing again, close to the Roku.\n4. **On a streaming stick, check the cable.** Some sticks have a wireless receiver built into the USB power cable. Roku says to use the one that came in the box. With another cable, the remote may not connect.\n\nRoku does not publish a full list of blink patterns on the pages we read, so be careful with lists on other sites."
+    },
+    {
+      "heading": "Why are volume and power not working on my Roku remote?",
+      "body": "If the arrows work but **volume and power do not**, the remote is paired. It has lost control of the TV.\n\n1. **Point it straight at the TV's front sensor** and press volume. If that works, those buttons use infrared. Keep the sensor clear. A soundbar often blocks it.\n2. **Turn on HDMI-CEC on the TV.** It lets the Roku send power and volume over the HDMI cable. [How to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) has the menu path for each brand.\n3. **Update the Roku** in **Settings > System > System Update**.\n4. **Run the TV setup again** in **Settings > Remotes & Devices > Remotes > Set up remote for TV control**.\n\n**\"Turn off the TV\" does nothing by voice?** Roku says that command needs CEC. It cannot work over infrared.\n\n**Using a soundbar?** Volume may need to go to the bar. If you have a Roku bar, see [Roku soundbar not working](/roku-soundbar-not-working/). For other bars, see [how to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/)."
+    },
+    {
+      "heading": "How do you use a Roku without the remote?",
+      "body": "**Use the free Roku app** for iPhone or Android. It has the same buttons.\n\n**What it needs:**\n\n- The Roku is on and already connected to Wi-Fi.\n- Your phone is on the **same Wi-Fi network**.\n\n**The catch:** the app cannot find a Roku that is offline. After a reset, or with a new router, you need a real remote to join Wi-Fi.\n\n**Some Rokus have a way around this.** Newer models can link to the app over **Bluetooth**. Open the app, tap **Devices**, find your Roku and tap **Connect with Bluetooth**. Then type in the six-digit code from the TV. To see if yours has it, look for a **Bluetooth MAC Address** in **Settings > System > About**.\n\n**Lost the remote?** If it has small speaker holes on the back, it can make a sound for up to **60 seconds**. In the app, go to **Devices**, tap the three dots and choose **Ping Remote**. A dead battery will stop this from working."
+    },
+    {
+      "heading": "When should you replace a Roku remote?",
+      "body": "Replace it if new batteries, a restart and a fresh pairing have all failed, and the Roku works from the app. That proves the Roku is fine.\n\n**Match the type.** A simple remote and a voice remote are not the same thing, and not every voice remote works with every Roku. Check the compatibility list on Roku's site before you buy.\n\n**Or use one remote for everything.** Our [best universal remote](/best-universal-remote-for-home-theater/) guide covers models that run a TV, a soundbar and a streaming box. A cheap one needs a code, and the [GE universal remote codes](/ge-universal-remote-codes/) page has those.\n\n**If the whole TV is slow or freezing,** the remote may not be the problem. Try the steps for your brand: [TCL TV not working](/tcl-tv-not-working/) or [Hisense TV not working](/hisense-tv-not-working/). Some steps on those pages use Google TV menus, so a Roku set will look different."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Trying to pair a simple remote",
+      "body": "It has no pairing mode. It needs batteries and a clear view of the Roku."
+    },
+    {
+      "title": "Holding Back + Home for too long",
+      "body": "5 seconds pairs. 20 seconds restarts a rechargeable remote."
+    },
+    {
+      "title": "Resetting the Roku when the remote is lost",
+      "body": "The app cannot find it once Wi-Fi is wiped. You would need a real remote."
+    },
+    {
+      "title": "Swapping the stick's power cable",
+      "body": "On some sticks the remote's receiver is inside that cable."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my Roku remote not working with new batteries?",
+      "a": "Check which way around they go, then restart the Roku by unplugging it for 5 seconds. Pair a voice remote again. Point a simple remote at the front of the Roku."
+    },
+    {
+      "q": "How do I pair a Roku remote without a pairing button?",
+      "a": "Restart the Roku. When the Home screen shows, hold Back and Home together for 5 seconds until the light flashes. This only works on voice remotes."
+    },
+    {
+      "q": "How do I reset my Roku remote?",
+      "a": "Take out both batteries, press any two buttons and put them back. On a rechargeable remote, hold the pairing button, or Back and Home, for 20 seconds."
+    },
+    {
+      "q": "Can I connect my Roku to Wi-Fi without the remote?",
+      "a": "Roku's remote guide says no. Newer models with Bluetooth can link to the Roku app directly, which may give you control. Otherwise you need a remote."
+    },
+    {
+      "q": "Why does my Roku remote work but not the volume?",
+      "a": "The volume buttons control the TV, not the Roku. Point the remote at the TV's sensor, turn on HDMI-CEC, then run Set up remote for TV control again."
+    },
+    {
+      "q": "Do Roku remotes work on any Roku?",
+      "a": "No. Match the type to your model. Roku keeps a compatibility list for its voice remotes."
+    }
+  ],
+  "related": [
+    "best-universal-remote-for-home-theater",
+    "roku-soundbar-not-working",
+    "how-to-turn-on-hdmi-cec",
+    "ge-universal-remote-codes",
+    "tcl-tv-not-working",
+    "how-to-connect-soundbar-to-tv"
+  ],
+  "bottomLine": "Find out which remote you have. A **voice remote** needs a restart and a **5-second** hold to pair. A **simple remote** needs fresh batteries and a clear view of the Roku. If only volume and power fail, turn on **HDMI-CEC** and run the TV setup again. Keep the **Roku app** on your phone as a backup. Want one remote for the whole room? See our [best universal remote](/best-universal-remote-for-home-theater/) picks.",
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "updates": [
+    {
+      "date": "2027-01-01",
+      "note": "Published. Steps read 1 Jan 2027 from Roku's support pages on fixing, pairing and identifying remotes, the simple remote, lost remotes, the remote finder and the Roku app. The fix page was last updated by Roku on 7 Dec 2026."
+    }
+  ]
+}
