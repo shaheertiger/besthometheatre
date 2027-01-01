@@ -13121,5 +13121,320 @@
         null
       ]
     ]
+  },
+  "samsung-tv-not-working": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 30 Sep - 29 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 25150,
+    "keywords": [
+      [
+        "samsung tv",
+        19582,
+        null
+      ],
+      [
+        "samsung tv remote",
+        3566,
+        null
+      ],
+      [
+        "samsung smart tv",
+        1505,
+        null
+      ],
+      [
+        "samsung tv remote not working",
+        241,
+        null
+      ],
+      [
+        "samsung remote not working",
+        124,
+        null
+      ],
+      [
+        "how to reset samsung tv",
+        95,
+        null
+      ],
+      [
+        "samsung tv won't turn on",
+        37,
+        null
+      ],
+      [
+        "samsung tv not working",
+        null,
+        null
+      ],
+      [
+        "samsung tv black screen",
+        null,
+        null
+      ],
+      [
+        "samsung tv no sound",
+        null,
+        null
+      ],
+      [
+        "samsung tv red light blinking",
+        null,
+        null
+      ],
+      [
+        "samsung tv turning on and off",
+        null,
+        null
+      ]
+    ]
+  },
+  "lg-tv-not-working": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 30 Sep - 29 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 11427,
+    "keywords": [
+      [
+        "lg tv",
+        8033,
+        null
+      ],
+      [
+        "lg tv remote",
+        1553,
+        null
+      ],
+      [
+        "lg oled",
+        1048,
+        null
+      ],
+      [
+        "lg magic remote",
+        510,
+        null
+      ],
+      [
+        "lg tv remote app",
+        251,
+        null
+      ],
+      [
+        "how to reset lg tv",
+        32,
+        null
+      ],
+      [
+        "lg tv not working",
+        null,
+        null
+      ],
+      [
+        "lg tv won't turn on",
+        null,
+        null
+      ],
+      [
+        "lg tv black screen",
+        null,
+        null
+      ],
+      [
+        "lg tv no sound",
+        null,
+        null
+      ],
+      [
+        "lg magic remote not working",
+        null,
+        null
+      ],
+      [
+        "lg tv keeps turning off",
+        null,
+        null
+      ]
+    ]
+  },
+  "roku-remote-not-working": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 30 Sep - 29 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 26375,
+    "keywords": [
+      [
+        "roku remote",
+        24681,
+        null
+      ],
+      [
+        "roku remote not working",
+        1272,
+        null
+      ],
+      [
+        "how to pair roku remote",
+        304,
+        null
+      ],
+      [
+        "how to reset roku remote",
+        118,
+        null
+      ],
+      [
+        "roku tv remote not working",
+        null,
+        null
+      ],
+      [
+        "roku remote light blinking",
+        null,
+        null
+      ],
+      [
+        "roku remote volume not working",
+        null,
+        null
+      ],
+      [
+        "how to pair roku remote without pairing button",
+        null,
+        null
+      ],
+      [
+        "roku remote not pairing",
+        null,
+        null
+      ],
+      [
+        "roku voice remote not working",
+        null,
+        null
+      ]
+    ]
+  },
+  "kef-speakers-not-working": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 30 Sep - 29 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 2096,
+    "keywords": [
+      [
+        "kef speakers",
+        1824,
+        null
+      ],
+      [
+        "kef ls50",
+        211,
+        null
+      ],
+      [
+        "kef lsx",
+        55,
+        null
+      ],
+      [
+        "kef connect",
+        6,
+        null
+      ],
+      [
+        "kef speakers not working",
+        null,
+        null
+      ],
+      [
+        "kef ls50 wireless ii no sound",
+        null,
+        null
+      ],
+      [
+        "kef connect not finding speakers",
+        null,
+        null
+      ],
+      [
+        "kef speakers no sound",
+        null,
+        null
+      ],
+      [
+        "kef ls50 wireless ii factory reset",
+        null,
+        null
+      ],
+      [
+        "kef lsx ii not connecting",
+        null,
+        null
+      ],
+      [
+        "kef secondary speaker no sound",
+        null,
+        null
+      ],
+      [
+        "kef hdmi no sound",
+        null,
+        null
+      ]
+    ]
+  },
+  "how-to-use-room-eq-wizard": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 30 Sep - 29 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 4699,
+    "keywords": [
+      [
+        "rew",
+        3888,
+        null
+      ],
+      [
+        "room eq wizard",
+        615,
+        null
+      ],
+      [
+        "umik-1",
+        196,
+        null
+      ],
+      [
+        "how to use room eq wizard",
+        null,
+        null
+      ],
+      [
+        "rew room eq wizard",
+        null,
+        null
+      ],
+      [
+        "how to use rew",
+        null,
+        null
+      ],
+      [
+        "rew subwoofer setup",
+        null,
+        null
+      ],
+      [
+        "umik-1 calibration file",
+        null,
+        null
+      ],
+      [
+        "rew check levels",
+        null,
+        null
+      ],
+      [
+        "room eq wizard tutorial",
+        null,
+        null
+      ]
+    ]
   }
 }

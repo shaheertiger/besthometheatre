@@ -1,0 +1,122 @@
+{
+  "slug": "kef-speakers-not-working",
+  "kind": "guide",
+  "title": "KEF Speakers Not Working? 8 Fixes for No Sound and Wi-Fi",
+  "metaDescription": "8 fixes for KEF speakers not working: check the light on the main speaker, press P/S for under 1 second to relink the pair, and set the TV's sound to PCM.",
+  "h1": "KEF Speakers Not Working? How to Fix Them",
+  "keyword": "kef speakers not working",
+  "keywords": [
+    "kef speakers not working",
+    "kef ls50 wireless ii no sound",
+    "kef connect not finding speakers",
+    "kef speakers no sound",
+    "kef ls50 wireless ii factory reset",
+    "kef lsx ii not connecting",
+    "kef secondary speaker no sound",
+    "kef hdmi no sound",
+    "kef speakers",
+    "kef ls50"
+  ],
+  "hub": "guides",
+  "intro": "**When KEF speakers are not working, read the lights on the main speaker first. The LS50 Wireless II manual lists 14 light patterns, and each one has its own meaning.** If only one speaker plays, tap the **P/S button** on the back of the main speaker for **less than 1 second** to link the pair again.\n\n**If the TV is silent, set its digital audio output to PCM.** KEF says many TVs send Dolby Digital by default, and the speakers cannot play it. The steps below come from KEF's LS50 Wireless II manual. Notes for the LSX II and LS60 are marked. Own passive KEFs, such as the Q or R Series? Skip to the receiver section.",
+  "quickAnswer": "**Try these in order:** (1) check the speakers are on, not muted and set to the **right source**; (2) read the **lights** on the main speaker; (3) tap **P/S** for under **1 second** if one side is silent; (4) set the TV to **PCM** and use its **ARC/eARC** port; (5) wait **30–40 seconds** for the app to find them; (6) move the router off **channel 2**; (7) unplug both for **60 seconds**; (8) hold **Reset** until its light blinks.",
+  "sections": [
+    {
+      "heading": "How do you fix KEF speakers that are not working? 8 fixes in order",
+      "body": "1. **Check the basics.** Both speakers need power. Make sure they are on, not muted and turned up.\n2. **Pick the right source** in the KEF Connect app, on the remote or on the top panel.\n3. **Read the lights** on the main speaker. Use the chart below.\n4. **Link the pair again** if one side is silent. Tap **P/S** on the back of the main speaker.\n5. **Fix the TV settings.** Choose the ARC or eARC port, turn on CEC and set the sound to **PCM**.\n6. **Get closer** if Wi-Fi setup fails. Keep the phone, speakers and router in sight of each other.\n7. **Cut the power.** Unplug both speakers. KEF gives **60 seconds** for a failed update and **30 minutes** for a system error.\n8. **Factory reset** if nothing else works.\n\n**Which one is the main speaker?** KEF calls it the **Primary**. It has the inputs and the top panel lights, and it plays the **right** channel unless you swap the sides in the app."
+    },
+    {
+      "heading": "What do the lights on KEF LS50 Wireless II speakers mean?",
+      "body": "These are the patterns in the LS50 Wireless II manual. Look at the top panel of the main speaker.\n\n| Lights | Meaning | What to do |\n|---|---|---|\n| Wi-Fi blinks white and amber | Trying to join Wi-Fi | Wait |\n| Wi-Fi is solid white | Connected | Nothing |\n| Wi-Fi blinks amber slowly | Cannot join Wi-Fi | Check the password and router |\n| Bluetooth pulses | Ready to pair | Pair your phone |\n| Mute blinks | Muted | Unmute |\n| TV blinks | No HDMI link | Check the cable and the ARC port |\n| **Volume Up blinks** | The TV is not sending PCM | Set the TV to PCM |\n| **Source and Volume Down blink** | The second speaker is lost | Tap P/S |\n| Source, Mute and Volume Down blink | Cable Mode is on, with no cable found | Connect the cable |\n| Source and Volume Down blink in turn | Updating | **Do not unplug** |\n| Source and Volume Down blink slowly | The update failed | Unplug both for 60 seconds, then update again |\n| On/off blinks | System error | Unplug both for about 30 minutes |\n| TV, optical and Mute blink | System error in the second speaker | Unplug both, then call your dealer if it returns |\n| Wi-Fi, Bluetooth and on/off blink | Too hot | Turn it down and let it cool |\n\n**Update failed?** KEF says **do not press Reset**.\n\n**LSX II and LS60** use a colored light on the speaker instead, so this chart does not apply. On the LSX II, blinking **white and blue** means the pair is not linked. On the LS60, blinking **light blue** means no HDMI link."
+    },
+    {
+      "heading": "Why is only one KEF speaker working?",
+      "body": "The two speakers are linked at the factory. When the link drops, the second one goes silent.\n\n1. **Check its power cord.** Each speaker has its own.\n2. **Tap P/S** on the back of the main speaker. KEF says not to hold it for more than **1 second**. Then wait.\n3. **Move them closer.** The wireless limit is about **8 meters (26 feet)**, and less in a busy Wi-Fi area.\n4. **Use the cable.** Connect the two with the inter-speaker cable from the box. Then turn on **Cable Mode** in the app.\n\n**Do not skip the last step.** The cable does nothing until you turn on Cable Mode in **Settings > Speaker preferences**.\n\n**The cable is the best long-term fix.** It can run up to **10 meters (33 feet)**, ends the dropouts, and lifts the limit from 96 kHz to **192 kHz/24-bit**.\n\n**LS60 owners:** the steps differ. KEF's guide has you use the P/S button on **both** speakers."
+    },
+    {
+      "heading": "Why is there no sound from my TV through KEF speakers?",
+      "body": "1. **Set the source to TV** in the KEF Connect app.\n2. **Use the right port.** The HDMI cable must go in the TV port marked **ARC** or **eARC**. Only one port has it.\n3. **Turn on CEC.** Samsung calls it Anynet+. LG calls it SIMPLINK. [How to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) lists the rest.\n4. **Set digital audio output to PCM.** Not Auto, not Bitstream and not Dolby.\n5. **Try a better cable.** KEF says poor HDMI cables failed to connect in its own checks.\n\n**Read the TV light:**\n\n| TV light | Meaning |\n|---|---|\n| Solid | Linked. If it is silent, set the TV to PCM |\n| Blinking | No HDMI link. Wrong port or a bad cable |\n| Fading in and out | CEC works, but ARC does not. Check the TV's HDMI settings |\n\n**Still nothing?** Use an **optical** cable and keep the TV on PCM. KEF suggests this as the fallback.\n\n**No Dolby Atmos here.** These speakers play two channels, so PCM loses nothing. The general steps for any system are in [soundbar no sound over HDMI ARC or eARC](/soundbar-no-sound-hdmi-arc-earc/)."
+    },
+    {
+      "heading": "Why can't the KEF Connect app find my speakers?",
+      "body": "1. **Wait 30–40 seconds.** They take that long to show in the list.\n2. **Turn off any VPN** on your phone.\n3. **Stand close.** Put the phone, speakers and router within sight of each other.\n4. **Check the router channel.** The LS50 Wireless II sets itself up on **channel 2** in the 2.4 GHz band. If your router overlaps that channel, move the router to another one.\n5. **Use a network cable** from the router to the main speaker.\n\n**On office, hotel or guest Wi-Fi?** KEF warns that these often block the speakers.\n\n**New router?** In the app, open the speaker list, tap the info icon and change the **Network**. If the old network is gone, do a factory reset.\n\n**HDMI and optical need this step too.** KEF says the speakers must join your network before you use them with a TV."
+    },
+    {
+      "heading": "Why do my KEF speakers keep cutting out?",
+      "body": "**Both speakers drop out:** the problem is Wi-Fi.\n\n- Lower the streaming quality in the app.\n- Use 5 GHz. KEF suggests a router rated at **1300 Mbps** or more for high-resolution files.\n- Run a network cable to the main speaker.\n\n**Only the second one drops out:** the link between the speakers is weak. Move them closer, or use the cable and Cable Mode.\n\n**They turn themselves off:** this is a setting. Standby starts after **20, 30 or 60 minutes** without sound. Change it in **Speaker preferences > Standby Mode**. You can choose **never**.\n\n**They do not wake up with the TV:** turn on **Auto-Switch to TV Source**. You can also set TV as the second wake-up source, but not when Standby is set to ECO.\n\n**They get quieter by themselves:** long, loud sessions can trigger heat protection, which lowers the volume."
+    },
+    {
+      "heading": "How do you factory reset KEF speakers?",
+      "body": "A reset clears the network, the EQ and your preferences. Try the power cut first.\n\n**LS50 Wireless II and LSX II:**\n\n1. Find the **Reset** button on the back of the main speaker.\n2. Hold it until the light **above the button** blinks.\n3. Let go and wait for the speakers to restart.\n4. Open KEF Connect and set them up again.\n\n**You can also reset from the app.** Open the speaker list and tap the info icon.\n\n**Do not reset after a failed update.** Unplug both for 60 seconds and run the update again.\n\n**LS60 and LSX II LT:** check the guide for your model on KEF's site. We could not read a full reset procedure for those two."
+    },
+    {
+      "heading": "Why are my passive KEF speakers silent on a receiver?",
+      "body": "The Q Series, R Series and LS50 Meta have no power, app or lights. If one is silent, the cause is almost always the wiring or the receiver.\n\n1. **Swap the left and right wires at the receiver.** If the silence moves to the other speaker, the receiver or its settings are at fault. If it stays, check that speaker and its wire.\n2. **Look for loose strands.** One stray strand that touches the other terminal can make the receiver shut down.\n3. **Check the speaker setup** in the receiver menu. A speaker set to None plays nothing.\n4. **Turn the volume down** if the receiver cuts out when it is loud. Several KEF models are 4-ohm speakers, which is harder work for a small receiver.\n\nSee our [receiver power vs speaker impedance chart](/receiver-power-speaker-impedance-chart/) for what your receiver can handle. For a full walk-through, read [surround sound speakers not working](/surround-sound-speakers-not-working/)."
+    },
+    {
+      "heading": "When should you repair or replace KEF speakers?",
+      "body": "Contact your KEF dealer if the system error light returns after 30 minutes unplugged, or if the update fails twice. To report a bug, use **Settings > Support** in the app.\n\n**One warning from the manual:** do not plug these speakers into an outlet extender. KEF says poor power connections can cause the system error.\n\nOur [is KEF good](/is-kef-good/) page covers the warranty and how the brand scores. If you are choosing again:\n\n| Speaker | Our score | Price band |\n|---|---|---|\n| [KEF R3 Meta](/gear/kef-r3-meta/), passive | **90** | $2,000–$2,600 per pair |\n| [KEF LS50 Wireless II](/gear/kef-ls50-wireless-ii/), powered | **88** | $2,300–$2,800 |\n| [KEF Q3 Meta](/gear/kef-q3-meta/), passive | **88** | $600–$800 per pair |\n\nThe [KEF speaker comparison chart](/kef-speaker-comparison-chart/) lists every current model. For other brands, see the [best wireless speakers for home theater](/best-wireless-speakers-for-home-theater/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Holding P/S too long",
+      "body": "Tap it. KEF says under 1 second."
+    },
+    {
+      "title": "Plugging in the cable and stopping there",
+      "body": "It does nothing until you turn on Cable Mode in the app."
+    },
+    {
+      "title": "Leaving the TV on Auto or Dolby",
+      "body": "These speakers need PCM. Anything else gives silence."
+    },
+    {
+      "title": "Pressing Reset after a failed update",
+      "body": "Unplug both for 60 seconds and update again instead."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is there no sound from my KEF LS50 Wireless II?",
+      "a": "Check that they are on, not muted and set to the right source. On a TV, set the digital audio output to PCM. If only one is silent, tap P/S for under 1 second."
+    },
+    {
+      "q": "How do I reset my KEF LS50 Wireless II?",
+      "a": "Hold the Reset button on the back of the main speaker until the light above it blinks. This clears the Wi-Fi, EQ and all preferences."
+    },
+    {
+      "q": "Why is my KEF secondary speaker not working?",
+      "a": "It has lost power or its link. Check its cord, then tap P/S on the main speaker. If it drops again, connect the cable and turn on Cable Mode."
+    },
+    {
+      "q": "Why won't KEF Connect find my speakers?",
+      "a": "Wait 30 to 40 seconds, turn off any VPN and stand near the speakers. On the LS50 Wireless II, move your router off 2.4 GHz channel 2."
+    },
+    {
+      "q": "Do KEF wireless speakers play Dolby from a TV?",
+      "a": "No. KEF says to set the TV to PCM, not Dolby, Bitstream or Auto. With a Dolby signal you get no sound."
+    },
+    {
+      "q": "How far apart can KEF LS50 Wireless II speakers be?",
+      "a": "About 8 meters (26 feet) by wireless, or 10 meters (33 feet) with the cable."
+    }
+  ],
+  "related": [
+    "best-wireless-speakers-for-home-theater",
+    "is-kef-good",
+    "kef-speaker-comparison-chart",
+    "klipsch-speakers-not-working",
+    "edifier-speakers-not-working",
+    "surround-sound-speakers-not-working"
+  ],
+  "bottomLine": "Let the lights tell you the fault. One silent side needs a quick tap of **P/S**, or the cable with **Cable Mode** on. A silent TV needs the **ARC port** and **PCM**. A missing speaker in the app needs 30 to 40 seconds and a clear router channel. Reset only as the last step, and never after a failed update. For what to buy next, start with [best wireless speakers for home theater](/best-wireless-speakers-for-home-theater/).",
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "updates": [
+    {
+      "date": "2027-01-01",
+      "note": "Published. Steps and light patterns read 1 Jan 2027 from KEF's LS50 Wireless II user manual. KEF's US help pages block automated reading, so the LSX II and LS60 notes and the VPN tip were read through search results only. No full reset steps were found for the LS60 or LSX II LT."
+    }
+  ]
+}

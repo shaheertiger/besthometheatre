@@ -43,7 +43,7 @@
     },
     {
       "heading": "Which filter and target curve should you choose?",
-      "body": "**Pick the filter type your license allows:**\n\n| Filter | Who sets the crossover |\n|---|---|\n| Dirac Live | You, in the receiver menu |\n| Bass Management | Dirac |\n| Bass Control | Dirac |\n| ART | No crossover. It uses its own settings |\n\n**The target curve** is the sound Dirac aims for. You can drag it. A gentle rise in the bass is a common choice for films. Leave the treble alone at first.\n\n**The curtains** are the two sliders at the edges. They limit where Dirac works. Do not pull the low one far below what your speaker can play.\n\n**Use the 3 slots to compare.** Export the default curve to slot 1 and your own to slot 2. Then switch between them from your seat with **Option > Dirac Live** on the remote.\n\n**Dirac remembers the filter for each input,** so your console and your disc player can use different ones. Check each input once, or you may be listening without it."
+      "body": "**Pick the filter type your license allows:**\n\n| Filter | Who sets the crossover |\n|---|---|\n| Dirac Live | You, in the receiver menu |\n| Bass Management | Dirac |\n| Bass Control | Dirac |\n| ART | No crossover. It uses its own settings |\n\n**The target curve** is the sound Dirac aims for. You can drag it. A gentle rise in the bass is a common choice for films. Leave the treble alone at first.\n\n**The curtains** are the two sliders at the edges. They limit where Dirac works. Do not pull the low one far below what your speaker can play.\n\n**Use the 3 slots to compare.** Export the default curve to slot 1 and your own to slot 2. Then switch between them from your seat with **Option > Dirac Live** on the remote.\n\n**Dirac remembers the filter for each input,** so your console and your disc player can use different ones. Check each input once, or you may be listening without it.\n\nWant to see what the filter did? Measure before and after with the same mic. See [how to use Room EQ Wizard](/how-to-use-room-eq-wizard/)."
     },
     {
       "heading": "Why is Dirac Live not working? Symptom and fix",
@@ -104,7 +104,8 @@
     "denon-receiver-comparison-chart",
     "marantz-receiver-comparison-chart",
     "subwoofer-placement-guide",
-    "is-onkyo-good"
+    "is-onkyo-good",
+    "how-to-use-room-eq-wizard"
   ],
   "bottomLine": "Buy the **USB mic and boom stand** along with the license, because the Audyssey mic will not work. Set the speaker layout and crossovers first, keep levels between **-15 and -30 dB**, measure every position and **save the project**. Start with Room Correction, and add Bass Control if you run two subs. Want Dirac without the extra license? The Onkyo TX-RZ50 includes it, and our [best home theater receiver](/best-home-theater-receiver/) guide shows how it compares.",
   "published": "2026-12-31",

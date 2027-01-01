@@ -1,0 +1,126 @@
+{
+  "slug": "how-to-use-room-eq-wizard",
+  "kind": "guide",
+  "title": "How to Use Room EQ Wizard (REW): 9 Steps With a UMIK-1",
+  "metaDescription": "How to use Room EQ Wizard in 9 steps: load your mic's calibration file, set 48 kHz, play to 75 dB, sweep 15 to 200 Hz, then cut the peaks and re-measure.",
+  "h1": "How to Use Room EQ Wizard (REW)",
+  "keyword": "how to use room eq wizard",
+  "keywords": [
+    "how to use room eq wizard",
+    "room eq wizard",
+    "rew room eq wizard",
+    "rew",
+    "umik-1",
+    "how to use rew",
+    "rew subwoofer setup",
+    "umik-1 calibration file",
+    "rew check levels",
+    "room eq wizard tutorial"
+  ],
+  "hub": "guides",
+  "intro": "**To use Room EQ Wizard, plug in a USB measurement mic, load its calibration file, set the volume to read 75 dB, and run one sweep from your main seat.** The graph shows how loud each note is where you sit. The whole job takes 9 steps, and the software is free.\n\n**REW measures. It does not change your sound by itself.** People often miss this. You use the graph to move the subwoofer, move the seat, or type filters into a device that has EQ. The steps below follow REW's own help pages and miniDSP's guide to its UMIK-1 mic.",
+  "quickAnswer": "**The 9 steps:** (1) install REW; (2) download your mic's **calibration file**; (3) set the sound output to **48 kHz**; (4) plug in the mic and say **Yes** to the file; (5) put the mic at **ear height** in your main seat; (6) set the volume to about **75 dB**; (7) sweep **15 to 200 Hz** for the bass; (8) move the sub and measure again; (9) let REW work out filters, with **boost set to 0**.",
+  "sections": [
+    {
+      "heading": "What do you need to use Room EQ Wizard?",
+      "body": "| Item | Why |\n|---|---|\n| **REW** | Free from roomeqwizard.com, for Windows, Mac and Linux |\n| **A USB measurement mic** | REW's own site recommends the miniDSP UMIK-1 |\n| **Its calibration file** | It corrects the small errors of your own mic |\n| **A mic stand** | Small movements change the result a lot |\n| **A cable to the receiver** | HDMI, or a 3.5 mm to RCA cable into an analog input |\n\n**Do not use a laptop or phone mic.** REW needs a calibrated mic to give you numbers you can trust.\n\n**Already own an SPL meter?** REW can use one with a line output for bass. A USB mic is simpler, because its file also sets the volume scale.\n\n**Using Dirac as well?** The same UMIK-1 works for both. See [how to set up Dirac Live](/how-to-set-up-dirac-live/)."
+    },
+    {
+      "heading": "How do you set up REW with a UMIK-1? Steps 1 to 5",
+      "body": "1. **Install REW.** Start it once. On a Mac, allow the microphone when asked. On Windows, check **Privacy & Security > Microphone** and allow desktop apps.\n2. **Get the calibration file.** Type the serial number from the mic into miniDSP's UMIK-1 page. You get two files.\n3. **Set the output to 48 kHz** in the computer's sound settings. The UMIK-1 only runs at 48 kHz, so the two must match.\n4. **Plug in the mic, then start REW.** It asks if you want to use the UMIK-1. Choose **Yes**, and **Yes** again for the file. In Preferences, pick the output that goes to your receiver.\n5. **Place the mic** at ear height in your main seat, with the chair empty.\n\n**Which file should you load?**\n\n| Mic points | File | Use it for |\n|---|---|---|\n| **Up at the ceiling** | The one with **90deg** in its name | Bass, and all surround speakers |\n| **At the speaker** | The one with only the serial number | Full range from one speaker |\n\nFor bass it barely matters which way the mic points, but the file must match. Pointing up is easier, because you never have to move it."
+    },
+    {
+      "heading": "How loud should REW measurements be? Step 6",
+      "body": "**Aim for about 75 dB.** Both REW and miniDSP use that figure.\n\n1. Turn the receiver **down**.\n2. Open the **Generator** and set the level to **-20 dB**.\n3. Press play and turn the receiver up slowly.\n4. Open the **SPL Meter** and press its red button.\n5. Stop when it reads about **75 dB**.\n6. Write down the volume number and leave it there for every sweep.\n\n**Then press Measure and choose Check Levels.** REW plays a few seconds of noise and warns you if the level is wrong.\n\n**Check the headroom too.** Red means less than **6 dB** is left and the mic may clip. Turn it down. For a USB mic, green covers 6 to 60 dB.\n\n**Protect your tweeters.** Keep the default sweep length. REW warns against long sweeps on speakers. The default is 256k samples, which lasts about **5.5 seconds** at 48 kHz."
+    },
+    {
+      "heading": "How do you run your first sweep? Step 7",
+      "body": "1. Press **Measure**.\n2. Name it, such as \"Sub, front left corner\".\n3. Set **Start Freq** and **End Freq** from the table.\n4. Pick the output channel.\n5. Keep **Repetitions at 1**. REW says not to use several sweeps with a USB mic.\n6. Press **Start** and stay quiet.\n\n| You want to check | Start | End |\n|---|---|---|\n| Subwoofer and room bass | 15 Hz | 200 Hz |\n| Sub and main speakers together | 15 Hz | 500 Hz |\n| One speaker, full range | 20 Hz | 20,000 Hz |\n\nThe first two ranges are our suggestion. miniDSP uses the third in its guide.\n\n**Measure in this order:** the sub alone, the left speaker alone, then both together. Turn off or unplug what you are not measuring. If the combined line dips near your crossover, the sub and speaker are working against each other. Change the sub's phase or distance setting and sweep again.\n\n**Measuring the LFE channel over HDMI?** Receivers add 10 dB to it. Turn on **LFE -10 dB** in the output options so the sweep is not too loud."
+    },
+    {
+      "heading": "How do you read a REW graph?",
+      "body": "Left to right is pitch, from deep to high. Up and down is loudness.\n\n| What you see | What it means | What to try |\n|---|---|---|\n| A tall, narrow peak below 200 Hz | The room is boosting that note | Move the sub or the seat, then cut it with EQ |\n| A deep, narrow dip | Sound waves are cancelling at your seat | Move the sub or the seat. **Do not boost it** |\n| A dip near 80 Hz | The sub and speakers do not line up | Phase, distance or crossover |\n| Bass falls away early | The sub has reached its limit | A bigger sub, or a spot near a wall |\n| A jagged line above 300 Hz | Normal reflections | Add smoothing |\n\n**Use light smoothing for bass.** Too much hides the peaks you are looking for. Try **1/6 octave** for the full range.\n\n**Look at the waterfall as well.** It shows how long each note rings. A ridge that runs on after the others stop is what makes bass sound boomy."
+    },
+    {
+      "heading": "Which room size causes which bass peak?",
+      "body": "You can predict the main peaks before you measure. Divide **565** by the distance between two walls in feet. That is the speed of sound, 1,130 feet per second, divided by two.\n\n| Wall to wall | First peak | Second peak |\n|---|---|---|\n| 8 ft | 71 Hz | 141 Hz |\n| 10 ft | 57 Hz | 113 Hz |\n| 12 ft | 47 Hz | 94 Hz |\n| 14 ft | 40 Hz | 81 Hz |\n| 16 ft | 35 Hz | 71 Hz |\n| 18 ft | 31 Hz | 63 Hz |\n| 20 ft | 28 Hz | 57 Hz |\n\n**Example:** a room is 14 by 18 feet with an 8-foot ceiling. Look for peaks near **31, 40, 63, 71 and 81 Hz**. If your graph has a hump at 40 Hz, the 14-foot width is the likely cause.\n\n**Why it helps:** a peak that matches a room size will not go away with a new subwoofer. It needs a new position, a second sub or EQ. Our [subwoofer placement guide](/subwoofer-placement-guide/) shows where to start."
+    },
+    {
+      "heading": "How do you fix the bass with REW? Steps 8 and 9",
+      "body": "**Step 8: move things first.** It is free, and it can fix dips that EQ cannot.\n\n1. Put the sub in three or four spots. Sweep each one from the same seat.\n2. Open **All SPL** to see the lines together.\n3. Keep the spot with the **fewest deep dips**. Peaks are easier to fix later.\n\n**Step 9: cut what is left.**\n\n1. Open the **EQ** window.\n2. Choose your **Equaliser** type, so REW uses settings your device can accept.\n3. Set **Target Type** to **Subwoofer** and the cutoff to your crossover, which is usually **80 Hz**.\n4. Adjust the **Target Level** until it runs through the middle of your line.\n5. Apply **variable** smoothing.\n6. Set the **Match Range** to stop at **200 Hz** or below. REW's help says EQ is usually best kept there.\n7. Set **Individual Max Boost** and **Overall Max Boost** to **0**.\n8. Press **Match Response to Target**.\n9. Copy the filters into your device and **sweep again**.\n\n**Why no boost?** A 10 dB boost asks the amp for **10 times** the power. In a dip, the room cancels most of it anyway."
+    },
+    {
+      "heading": "Where do you put the REW filters?",
+      "body": "REW gives you a list of filters. You need somewhere to enter them.\n\n| Device | Can it take REW filters? |\n|---|---|\n| A miniDSP 2x4 HD or similar box | Yes. It sits between the receiver and the sub |\n| A subwoofer with app EQ | Yes, by hand. The SVS app has a parametric EQ |\n| A receiver with manual parametric EQ | Sometimes. Check the manual for bass bands |\n| A receiver with only Audyssey or a similar auto setup | Usually not. Use REW to check its work |\n\nThe [SVS SB-1000 Pro](/gear/svs-sb-1000-pro/) and [PB-1000 Pro](/gear/svs-pb-1000-pro/) both have the SVS app. The [SVS subwoofer comparison chart](/svs-subwoofer-comparison-chart/) lists the rest. Most budget subs have no EQ at all.\n\n**No EQ anywhere?** REW is still worth an evening. Placement, phase, crossover and distance settings are all free.\n\n**Order matters.** Fix the sub's place and its own EQ first. Then run the receiver's room correction last, and sweep once more to see what it did."
+    },
+    {
+      "heading": "Why is REW not working? Symptom and fix",
+      "body": "| Problem | Fix |\n|---|---|\n| No mic signal | Allow microphone access in Windows or macOS, then restart REW |\n| The SPL reading looks wrong | Choose the input named **MICROPHONE**, not Default Input |\n| No sound from the speakers | Pick the right output in Preferences, and the right receiver input |\n| \"Level too low\" | Turn the receiver up. Check that the sub is on |\n| Clipping warning | Turn the receiver or the sweep level down |\n| Odd or doubled results | Use one sweep only, and match both devices at 48 kHz |\n| Only two channels over HDMI on Windows | REW needs an ASIO wrapper, such as FlexASIO or ASIO4All |\n| Each sweep looks different | Fix the mic to a stand, turn off fans, and do not touch the volume |\n\n**Sub silent in every sweep?** That is not a REW fault. Go to [subwoofer not working](/subwoofer-not-working/).\n\n**Just want to check that each speaker plays?** You do not need REW for that. See [how to test surround sound speakers](/how-to-test-surround-sound-speakers/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Boosting a deep dip",
+      "body": "The room cancels the extra sound, and the amp works harder for nothing. Move the sub."
+    },
+    {
+      "title": "Loading the wrong mic file",
+      "body": "Mic up needs the 90deg file. Mic at the speaker needs the other one."
+    },
+    {
+      "title": "Changing the volume between sweeps",
+      "body": "You can no longer compare the lines."
+    },
+    {
+      "title": "Trying to EQ the whole range flat",
+      "body": "Keep filters under about 200 Hz. Above that, you are mostly chasing reflections."
+    },
+    {
+      "title": "Running receiver setup first and EQ second",
+      "body": "The second step undoes the first. Do the sub's EQ, then run the receiver's setup."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Room EQ Wizard free?",
+      "a": "Yes. REW is free to download, and the author accepts donations. There is a paid Pro upgrade for measuring with several mics at once. You do not need it at home."
+    },
+    {
+      "q": "Do I need a UMIK-1 to use REW?",
+      "a": "You need a calibrated mic. REW's site recommends the UMIK-1 as the simple choice. An analog mic also works, but it needs an audio interface with phantom power."
+    },
+    {
+      "q": "Should I point the UMIK-1 up or at the speaker?",
+      "a": "Point it up for bass and surround setups, and load the 90deg file. Point it at the speaker for a full-range check of that speaker, with the other file."
+    },
+    {
+      "q": "How loud should a REW sweep be?",
+      "a": "About 75 dB at your seat. Set it once with the SPL Meter and keep the same volume for every sweep."
+    },
+    {
+      "q": "Can REW EQ my receiver?",
+      "a": "Not directly. REW works out the filters, and you enter them in a device with manual EQ. With most auto-setup receivers, you use REW to check the result."
+    },
+    {
+      "q": "Is REW better than Audyssey or Dirac?",
+      "a": "They do different jobs. Audyssey and Dirac correct the sound for you. REW shows you what the room is doing, before and after."
+    }
+  ],
+  "related": [
+    "best-subwoofer-for-home-theater",
+    "subwoofer-placement-guide",
+    "how-to-set-up-dirac-live",
+    "how-to-test-surround-sound-speakers",
+    "acoustic-panel-placement-guide",
+    "svs-subwoofer-comparison-chart"
+  ],
+  "bottomLine": "Load the right mic file, set **75 dB**, and take one sweep from your main seat. Use the room-size table to spot which peaks come from the walls. Move the sub first, then **cut peaks below 200 Hz and boost nothing**. Measure again after every change. If the graph shows the sub runs out of depth, our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide sorts the next step by room size.",
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "updates": [
+    {
+      "date": "2027-01-01",
+      "note": "Published. Steps read 1 Jan 2027 from REW's online help (getting started, making measurements, EQ window), its download page (version 5.31.3) and miniDSP's UMIK-1 setup guide and product page. The room-size table is arithmetic, using 1,130 feet per second for the speed of sound."
+    }
+  ]
+}

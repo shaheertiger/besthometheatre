@@ -25,7 +25,7 @@
     },
     {
       "heading": "2. How do you do the subwoofer crawl?",
-      "body": "SVS's crawl, step by step:\n\n1. **Put the subwoofer on or near your main seat.**\n2. **Loop a track with a repeating bass line** you know well.\n3. **Move around the room at knee height** (your head roughly where the sub's driver would be) and listen at each place the sub could actually go.\n4. **Put the sub where the bass sounded most even**, not just loudest, then run your receiver's room correction.\n\nThe trick works because sound travels the same path in both directions: what you hear at a spot on the floor is roughly what the sub would produce at your seat from that spot. Heavy subs like the [SVS PB-2000 Pro](/gear/svs-pb-2000-pro/) may need two people to move."
+      "body": "SVS's crawl, step by step:\n\n1. **Put the subwoofer on or near your main seat.**\n2. **Loop a track with a repeating bass line** you know well.\n3. **Move around the room at knee height** (your head roughly where the sub's driver would be) and listen at each place the sub could actually go.\n4. **Put the sub where the bass sounded most even**, not just loudest, then run your receiver's room correction.\n\nThe trick works because sound travels the same path in both directions: what you hear at a spot on the floor is roughly what the sub would produce at your seat from that spot. Heavy subs like the [SVS PB-2000 Pro](/gear/svs-pb-2000-pro/) may need two people to move.\n\nTo see the result as a graph instead of trusting your ears, learn [how to use Room EQ Wizard](/how-to-use-room-eq-wizard/) and sweep each spot."
     },
     {
       "heading": "3. Is a corner the best place for a subwoofer?",
@@ -110,7 +110,8 @@
     "dolby-atmos-speaker-layout-chart",
     "home-theater-room-design",
     "home-theater-setup-guide",
-    "subwoofer-not-working"
+    "subwoofer-not-working",
+    "how-to-use-room-eq-wizard"
   ],
   "bottomLine": "Start in a **front corner**, do the **4-step crawl**, and move the sub a foot or two at a time, listening at the seat. Set speakers to **Small**, crossover to **80 Hz**, phase to **0**, the sub's low-pass to **LFE/off**, then run room correction. Two subs smooth bass for more seats. Pick the sub itself from our [best subwoofer for home theater](/best-subwoofer-for-home-theater/) guide.",
   "published": "2026-12-08",
