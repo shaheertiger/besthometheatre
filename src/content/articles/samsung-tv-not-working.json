@@ -39,7 +39,7 @@
     },
     {
       "heading": "Why is my Samsung TV screen black?",
-      "body": "**Press Home.** What you see next tells you where the fault is.\n\n| What you see | Where the fault is |\n|---|---|\n| The menu shows in full | The source, the cable or the port |\n| Part of the menu is cut off by black | The panel. Request service |\n| No menu, but you hear sound | The TV. Do a cold boot, then request service |\n\n**If the menu shows in full:**\n\n1. Choose the right source.\n2. **Run the HDMI Cable Test** if your TV has it: **Self Diagnosis > Signal Information > HDMI Cable Test**. Stay on the HDMI source you want to check.\n3. Try another cable, then another port.\n4. Try a different device on the same cable.\n\n**The cable test has limits.** Samsung says it is made for cables **under 2 meters (about 6.5 feet)** and can be wrong on longer ones. It also does not work on soundbars, because they send no picture.\n\n**Then run Picture Test.** If its photo looks perfect, the TV is fine and a connected device is at fault. For a port that fails with everything, see [HDMI port not working](/hdmi-port-not-working/)."
+      "body": "**Press Home.** What you see next tells you where the fault is.\n\n| What you see | Where the fault is |\n|---|---|\n| The menu shows in full | The source, the cable or the port |\n| Part of the menu is cut off by black | The panel. Request service |\n| No menu, but you hear sound | The TV. Do a cold boot, then request service |\n\n**If the menu shows in full:**\n\n1. Choose the right source.\n2. **Run the HDMI Cable Test** if your TV has it: **Self Diagnosis > Signal Information > HDMI Cable Test**. Stay on the HDMI source you want to check.\n3. Try another cable, then another port.\n4. Try a different device on the same cable.\n\n**The cable test has limits.** Samsung says it is made for cables **under 2 meters (about 6.5 feet)** and can be wrong on longer ones. It also does not work on soundbars, because they send no picture.\n\n**Then run Picture Test.** If its photo looks perfect, the TV is fine and a connected device is at fault. For a port that fails with everything, see [HDMI port not working](/hdmi-port-not-working/).\n\nIf the screen is only smudged or dusty, here is [how to clean a TV screen](/how-to-clean-a-tv-screen/) without harming the coating."
     },
     {
       "heading": "Why is there no sound on my Samsung TV?",
@@ -51,7 +51,7 @@
     },
     {
       "heading": "Why won't my Samsung TV connect to Wi-Fi or open apps?",
-      "body": "1. Run **Settings > General > Network > Network Status**.\n2. Read where the **X** is:\n\n| X is between | The problem is |\n|---|---|\n| The TV and the router | The TV or your home network |\n| The router and the globe | Your internet service |\n\n3. Restart the router, then cold boot the TV.\n4. **Apps fail but Wi-Fi is fine?** Open **Self Diagnosis** and run **Start Smart Hub Connection Test**.\n5. Still failing? Choose **Reset Smart Hub** in the same menu and enter your PIN.\n\n**Resetting Smart Hub** removes your Samsung account and the app sign-ins. It leaves the picture and sound settings alone, so try it before a full reset."
+      "body": "1. Run **Settings > General > Network > Network Status**.\n2. Read where the **X** is:\n\n| X is between | The problem is |\n|---|---|\n| The TV and the router | The TV or your home network |\n| The router and the globe | Your internet service |\n\n3. Restart the router, then cold boot the TV.\n4. **Apps fail but Wi-Fi is fine?** Open **Self Diagnosis** and run **Start Smart Hub Connection Test**.\n5. Still failing? Choose **Reset Smart Hub** in the same menu and enter your PIN.\n\n**Resetting Smart Hub** removes your Samsung account and the app sign-ins. It leaves the picture and sound settings alone, so try it before a full reset.\n\nTrying to send a phone to the TV? The Smart View and AirPlay steps are in [screen mirroring to TV](/how-to-screen-mirror-to-tv/)."
     },
     {
       "heading": "How do you factory reset a Samsung TV?",
@@ -112,7 +112,9 @@
     "lg-tv-not-working",
     "samsung-soundbar-not-working",
     "sony-tv-not-working",
-    "hdmi-port-not-working"
+    "hdmi-port-not-working",
+    "how-to-screen-mirror-to-tv",
+    "how-to-clean-a-tv-screen"
   ],
   "bottomLine": "Cold boot it with **Power on the remote**, then unplug it for **30 seconds** and use a wall outlet. Read the red light: **steady is standby, blinking is a fault**. Picture Test and Sound Test tell you whether the TV or a device is to blame. Pair the remote with **Return + Play/Pause**. Reset with PIN **0000** only when those fail. If the set is beyond repair, our [best TV for home theater](/best-tv-for-home-theater/) guide has the current picks.",
   "published": "2027-01-01",

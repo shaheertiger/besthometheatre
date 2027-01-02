@@ -36,7 +36,7 @@
     },
     {
       "heading": "Will a SofaBaton work with my TV, receiver and streamer?",
-      "body": "Very likely, since the infrared library is large and it can learn from an old remote. What varies is **how** it connects:\n\n| Your device | Best link, per SofaBaton |\n|---|---|\n| Denon or Marantz receiver | Infrared; HEOS over Wi-Fi on the X2 |\n| Yamaha receiver | Infrared; MusicCast over Wi-Fi on the X2 |\n| LG TV | Infrared |\n| Samsung TV | Infrared and Bluetooth |\n| Sony Bravia TV | Infrared and Bluetooth |\n| Apple TV | Bluetooth, or infrared |\n| Fire TV, PlayStation | Bluetooth |\n| Roku | Wi-Fi on the X1S and X2 |\n| Sonos soundbar | Wi-Fi on the X1S and X2 |\n| Bose soundbar | Infrared, or volume through the TV's HDMI ARC |\n\n**What will not work:** RF remotes with encrypted or rolling codes. That can rule out motorized shades, garage doors and some projector screens. Check yours before you plan a \"lights down, screen down\" button.\n\nSofaBaton's setup page also carries a notice about a **Roku update** that affected its remotes. If Roku is your main box, read that notice first."
+      "body": "Very likely, since the infrared library is large and it can learn from an old remote. What varies is **how** it connects:\n\n| Your device | Best link, per SofaBaton |\n|---|---|\n| Denon or Marantz receiver | Infrared; HEOS over Wi-Fi on the X2 |\n| Yamaha receiver | Infrared; MusicCast over Wi-Fi on the X2 |\n| LG TV | Infrared |\n| Samsung TV | Infrared and Bluetooth |\n| Sony Bravia TV | Infrared and Bluetooth |\n| Apple TV | Bluetooth, or infrared |\n| Fire TV, PlayStation | Bluetooth |\n| Roku | Wi-Fi on the X1S and X2 |\n| Sonos soundbar | Wi-Fi on the X1S and X2 |\n| Bose soundbar | Infrared, or volume through the TV's HDMI ARC |\n\n**What will not work:** RF remotes with encrypted or rolling codes. That can rule out motorized shades, garage doors and some projector screens. Check yours before you plan a \"lights down, screen down\" button.\n\nSofaBaton's setup page also carries a notice about a **Roku update** that affected its remotes. If Roku is your main box, read that notice first.\n\nReplacing a remote that just lost its pairing? Check [Firestick remote not working](/firestick-remote-not-working/) or [Apple TV remote not working](/apple-tv-remote-not-working/) before you spend money."
     },
     {
       "heading": "Can the SofaBaton X2 learn commands from another remote?",
@@ -113,7 +113,8 @@
     "rca-universal-remote-codes",
     "how-to-set-up-a-denon-receiver",
     "home-theater-setup-guide",
-    "is-denon-good"
+    "is-denon-good",
+    "apple-tv-remote-not-working"
   ],
   "bottomLine": "A SofaBaton is worth it once your theater has three or more remotes. For most rooms the [X1S](/gear/sofabaton-x1s/) at $130-$180 is the one to buy. Step up to the [X2](/gear/sofabaton-x2/) for Matter, the touchscreen, or network control of a Denon, Marantz or Yamaha receiver. Set it up in the first week and test everything before the 30 days run out. To compare it with cheaper options, see our [best universal remote for home theater](/best-universal-remote-for-home-theater/) guide.",
   "updates": [

@@ -51,7 +51,7 @@
     },
     {
       "heading": "When should you replace a Roku remote?",
-      "body": "Replace it if new batteries, a restart and a fresh pairing have all failed, and the Roku works from the app. That proves the Roku is fine.\n\n**Match the type.** A simple remote and a voice remote are not the same thing, and not every voice remote works with every Roku. Check the compatibility list on Roku's site before you buy.\n\n**Or use one remote for everything.** Our [best universal remote](/best-universal-remote-for-home-theater/) guide covers models that run a TV, a soundbar and a streaming box. A cheap one needs a code, and the [GE universal remote codes](/ge-universal-remote-codes/) page has those.\n\n**If the whole TV is slow or freezing,** the remote may not be the problem. Try the steps for your brand: [TCL TV not working](/tcl-tv-not-working/) or [Hisense TV not working](/hisense-tv-not-working/). Some steps on those pages use Google TV menus, so a Roku set will look different."
+      "body": "Replace it if new batteries, a restart and a fresh pairing have all failed, and the Roku works from the app. That proves the Roku is fine.\n\n**Match the type.** A simple remote and a voice remote are not the same thing, and not every voice remote works with every Roku. Check the compatibility list on Roku's site before you buy.\n\n**Or use one remote for everything.** Our [best universal remote](/best-universal-remote-for-home-theater/) guide covers models that run a TV, a soundbar and a streaming box. A cheap one needs a code, and the [GE universal remote codes](/ge-universal-remote-codes/) page has those.\n\n**If the whole TV is slow or freezing,** the remote may not be the problem. Try the steps for your brand: [TCL TV not working](/tcl-tv-not-working/) or [Hisense TV not working](/hisense-tv-not-working/). Some steps on those pages use Google TV menus, so a Roku set will look different.\n\nUsing another streamer too? See [Firestick remote not working](/firestick-remote-not-working/) and [Apple TV remote not working](/apple-tv-remote-not-working/)."
     }
   ],
   "mistakes": [
@@ -104,7 +104,9 @@
     "how-to-turn-on-hdmi-cec",
     "ge-universal-remote-codes",
     "tcl-tv-not-working",
-    "how-to-connect-soundbar-to-tv"
+    "how-to-connect-soundbar-to-tv",
+    "firestick-remote-not-working",
+    "apple-tv-remote-not-working"
   ],
   "bottomLine": "Find out which remote you have. A **voice remote** needs a restart and a **5-second** hold to pair. A **simple remote** needs fresh batteries and a clear view of the Roku. If only volume and power fail, turn on **HDMI-CEC** and run the TV setup again. Keep the **Roku app** on your phone as a backup. Want one remote for the whole room? See our [best universal remote](/best-universal-remote-for-home-theater/) picks.",
   "published": "2027-01-01",
