@@ -1,0 +1,118 @@
+{
+  "slug": "how-to-screen-mirror-to-tv",
+  "kind": "guide",
+  "title": "Screen Mirroring to TV: How to Cast iPhone, Android and PC",
+  "metaDescription": "Screen mirroring to a TV takes 3 steps: join the same Wi-Fi, open Screen Mirroring on iPhone or Smart View on Samsung, and pick the TV. Fixes for no TV found.",
+  "h1": "Screen Mirroring to TV: How to Do It",
+  "keyword": "screen mirroring to tv",
+  "keywords": [
+    "screen mirroring to tv",
+    "screen mirroring",
+    "cast to tv",
+    "how to cast to tv",
+    "how to screen mirror",
+    "airplay to tv",
+    "smart view",
+    "miracast",
+    "how to mirror iphone to tv",
+    "how to connect phone to tv"
+  ],
+  "hub": "guides",
+  "intro": "**To screen mirror to a TV, put your phone and TV on the same Wi-Fi, open the mirroring button on the phone, and pick the TV.** The button has a different name on each device. It is **Screen Mirroring** on an iPhone, **Smart View** on a Samsung Galaxy, **Google Cast** on a Pixel, and **Windows key + K** on a PC.\n\n**The name matters, because the systems do not all talk to each other.** If your TV never shows up in the list, the phone and TV may speak different ones. The chart below shows which one you need. The steps come from the support pages of Apple, Samsung, Google, LG, Roku and Microsoft.",
+  "quickAnswer": "**iPhone or iPad:** swipe down from the top right, tap **Screen Mirroring**, pick the TV, and type the code if it asks. **Samsung Galaxy:** swipe down, tap **Smart View**, pick the TV, tap **Start now**. **Pixel:** go to **Settings > Connected devices > Connection preferences > Google Cast**. **Windows:** press **Windows key + K**. Use the **same Wi-Fi** for the phone and the TV. No match? Plug an Apple TV, Roku or Google TV streamer into HDMI, or use a cable.",
+  "sections": [
+    {
+      "heading": "Which screen mirroring does your phone and TV use?",
+      "body": "| Your device | What it uses | What the TV needs |\n|---|---|---|\n| **iPhone, iPad, Mac** | AirPlay | An Apple TV, or a smart TV that supports AirPlay |\n| **Samsung Galaxy** | Smart View | A Samsung smart TV. Other brands vary |\n| **Google Pixel** | Google Cast | A TV with Google Cast, a Chromecast or a Google TV Streamer |\n| **Other Android phones** | Screen Share, Cast, or the maker's own name | Depends on the phone |\n| **Windows PC** | Miracast | A TV with Miracast, or a Miracast adapter in an HDMI port |\n\n**Android names are a mess.** Roku lists nine: Smart View, Quick Connect, SmartShare, AllShare Cast, Wireless display, Display mirroring, HTC Connect, Screen casting and Cast. Swipe down twice on your phone and look for any of them.\n\n**Pixel owners, take note.** Roku says its mirroring does **not** work with Google's own phones. A Pixel needs a TV or streamer with Google Cast."
+    },
+    {
+      "heading": "How do you mirror an iPhone to a TV?",
+      "body": "1. Connect the iPhone to the **same Wi-Fi** as the TV or Apple TV.\n2. Swipe down from the **top right** corner to open Control Center. On an iPhone 8 or older, swipe up from the bottom.\n3. Tap **Screen Mirroring**, the two overlapping rectangles.\n4. Pick your TV.\n5. Type in the **code** if the TV shows one.\n\n**To stop:** open Control Center, tap **Screen Mirroring**, then **Stop Mirroring**.\n\n**Watching a video? Do not mirror.** Tap the **AirPlay** button inside the video app instead. The TV then plays the video itself, and your texts stay on the phone. Some apps do not support AirPlay, so Apple suggests looking for the same app on the Apple TV.\n\n**Does your TV have AirPlay?**\n\n- **Samsung:** its UK support page says TVs made after 2019. The setting is in **Settings > All Settings > Connection > Apple AirPlay Settings**.\n- **LG:** hold the **Input** or **Home Hub** button on the remote, pick **AirPlay**, and set it to **On**.\n- **Roku:** Roku says compatible models support it."
+    },
+    {
+      "heading": "How do you screen mirror from an Android phone?",
+      "body": "**Samsung Galaxy**\n\n1. Put the phone and TV on the same Wi-Fi.\n2. Swipe down from the **top right** of the screen.\n3. Tap **Smart View**.\n4. Pick your TV and tap **Start now**.\n5. On the TV, choose **Allow**, or type in the PIN.\n\nTo stop, tap **Smart View** again and choose **Disconnect**. The same feature is in the SmartThings app. Open your TV there, tap the three dots, and choose **Mirror screen (Smart View)**.\n\n**Google Pixel**\n\n1. Open **Settings > Connected devices > Connection preferences > Google Cast**.\n2. Choose one app or the whole screen.\n3. Tap your TV.\n\n**Any Android with a Google streamer**\n\n1. Open the **Google Home** app.\n2. Hold your finger on the TV or streamer's tile.\n3. Tap **Cast my screen**, then **Cast screen**.\n\nGoogle says this needs **Android 8.0 or later**, and the microphone permission for Google Play Services must be on.\n\n**LG TV:** swipe down, tap **Screen Share**, choose the LG TV, and press **OK** on the TV remote when it asks."
+    },
+    {
+      "heading": "What is the difference between mirroring and casting?",
+      "body": "| | Mirroring | Casting |\n|---|---|---|\n| What the TV shows | **Everything** on your phone | One video, song or photo |\n| Can you use your phone for something else? | No, it shows on the TV | **Yes** |\n| Do alerts show on the TV? | They can | No |\n| Best for | Photos, a website, an app with no TV version | Movies and shows |\n\n**Cast when you can.** Open a video in an app such as YouTube and tap the cast icon. Your phone becomes the remote.\n\n**Mirror when there is no cast button.** That covers photos, maps, a web page or a game.\n\n**For a whole movie, skip both.** The app on the TV or on a streaming box is the simplest way. It does not use your phone's battery, and nothing interrupts it."
+    },
+    {
+      "heading": "How do you mirror to a Roku or Fire TV?",
+      "body": "**Roku**\n\n1. On a Samsung phone, swipe down, tap **Smart View** and pick the Roku. On Windows 11, press **Windows key + K**.\n2. On the TV, choose **Allow** or **Always allow**.\n3. To stop, press **Home** on the Roku remote.\n\nRoku says most current models support this. The **Roku Express 3700** and **Express+ 3710** do not. Find your model in **Settings > System > About**. On iPhone, use AirPlay.\n\n**Pressed Always block by mistake?** Roku keeps a list of blocked devices, so the phone will fail silently until you remove it from that list.\n\n**Fire TV**\n\nWe did not find an Amazon help page that lists which current models can mirror a phone without an extra app, so we are not giving steps we cannot back up. Many mirroring apps in Amazon's store come from other companies. Check who made one before you install it.\n\n**Remote acting up?** See [Roku remote not working](/roku-remote-not-working/) or [Firestick remote not working](/firestick-remote-not-working/)."
+    },
+    {
+      "heading": "Why is my TV not showing up for screen mirroring?",
+      "body": "Work down this list. The first two fix most cases that are not a mismatch.\n\n1. **Check the Wi-Fi name on both.** A guest network counts as a different one.\n2. **Restart both**, then the router.\n3. **Turn AirPlay on at the TV** if you use an iPhone. LG says a TV with AirPlay off will not appear.\n4. **Look at the TV screen for a request.** Mirroring waits until you press **Allow**.\n5. **Update** the phone and the TV.\n6. **Check the router channel.** LG says AirPlay can fail if the router uses a **DFS channel, 52 to 144**.\n7. **Check that they match.** Go back to the first chart. A Pixel will not find a TV without Google Cast.\n\n| Problem | Likely cause | Fix |\n|---|---|---|\n| TV not in the list | Different Wi-Fi, or no shared system | Match the network, then check the chart |\n| Connects, then fails | Request not allowed on the TV | Try again and press Allow |\n| Picture stutters | Weak Wi-Fi | Move closer to the router and clear the path |\n| Picture but no sound | Muted phone or TV | Turn up both |\n| Picture is cut off on an Apple TV | Underscan is off | Turn on **AirPlay Display Underscan** |\n\nIf the TV itself is misbehaving, start with the page for your brand: [Samsung TV not working](/samsung-tv-not-working/) or [LG TV not working](/lg-tv-not-working/)."
+    },
+    {
+      "heading": "How do you mirror to a TV without Wi-Fi?",
+      "body": "Use a cable. It is also the best choice for games, because there is no wireless delay.\n\n- **iPhone with USB-C, and many Android phones:** a USB-C to HDMI adapter and an HDMI cable.\n- **Older iPhone:** a Lightning to HDMI adapter.\n- **Pixel 8 and later:** a USB-C to HDMI cable. Tap **Mirror display** on the phone when it asks.\n- **Samsung:** use its HDMI adapter in the USB-C port, then pick that HDMI input on the TV.\n\n**Not every USB-C phone can send video.** Check the maker's specs before you buy an adapter. Our [HDMI cable types chart](/hdmi-cable-types-chart/) covers the cable and adapter types.\n\n**Mirroring from a computer?** [How to connect a laptop to a TV](/how-to-connect-laptop-to-tv/) has the steps for Windows and Mac, with or without a cable. For a long cable run, see [wireless HDMI](/wireless-hdmi-transmitter-and-receiver/)."
+    },
+    {
+      "heading": "What if your TV is too old to mirror?",
+      "body": "Any TV with an HDMI port can do this with a small streaming box.\n\n| Your phone | Get this |\n|---|---|\n| iPhone | An Apple TV, or a Roku that supports AirPlay |\n| Pixel | A Google TV Streamer or other Google Cast device |\n| Samsung Galaxy | A Roku, or a Google Cast device with the Google Home app |\n\nSet the TV to the HDMI input the box is on. If the port is dead, try the steps in [HDMI port not working](/hdmi-port-not-working/).\n\n**Thinking about a new TV?** Every model in our [best TV for home theater](/best-tv-for-home-theater/) guide is a smart TV. The Sony, TCL and Hisense picks run Google TV, so they suit Pixel and other Android phones. Check the maker's page for AirPlay if you use an iPhone."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Mirroring when you could cast",
+      "body": "Casting frees your phone and keeps your messages off the TV."
+    },
+    {
+      "title": "Using the guest Wi-Fi",
+      "body": "Phone and TV must be on the same network. Guest networks are usually kept separate."
+    },
+    {
+      "title": "Buying a mirroring app first",
+      "body": "The tool is built in to most phones. Look for Screen Mirroring, Smart View or Cast before you pay for anything."
+    },
+    {
+      "title": "Expecting a Pixel to work with any TV",
+      "body": "It needs Google Cast. Roku says its mirroring does not support Google's phones."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I screen mirror my phone to my TV?",
+      "a": "Put both on the same Wi-Fi. Open Screen Mirroring on an iPhone, Smart View on a Samsung, or Google Cast in the settings of a Pixel. Then pick your TV."
+    },
+    {
+      "q": "How do I mirror my iPhone to my TV without Apple TV?",
+      "a": "Use a smart TV or a Roku that supports AirPlay. Open Control Center, tap Screen Mirroring and pick it. If yours has no AirPlay, use a USB-C or Lightning to HDMI adapter."
+    },
+    {
+      "q": "Is screen mirroring the same as AirPlay?",
+      "a": "AirPlay is Apple's version. It can mirror your whole screen or send one video. Samsung calls its version Smart View."
+    },
+    {
+      "q": "What is Miracast?",
+      "a": "It is a wireless display standard that Windows PCs use. The TV needs to support it too, or you need a Miracast adapter in an HDMI port."
+    },
+    {
+      "q": "Why does my screen mirroring keep lagging?",
+      "a": "Mirroring depends on your Wi-Fi. Move closer to the router, clear the space between the phone and the TV, and use a cable for games."
+    },
+    {
+      "q": "Can I screen mirror without Wi-Fi?",
+      "a": "Yes, with a cable. Use a USB-C to HDMI or Lightning to HDMI adapter, then switch the TV to that HDMI input."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "how-to-connect-laptop-to-tv",
+    "firestick-remote-not-working",
+    "samsung-tv-not-working",
+    "wireless-hdmi-transmitter-and-receiver",
+    "hdmi-cable-types-chart"
+  ],
+  "bottomLine": "Find the right button first: **Screen Mirroring** on iPhone, **Smart View** on Samsung, **Google Cast** on Pixel, **Windows key + K** on a PC. Keep both devices on the **same Wi-Fi** and press **Allow** on the TV. If the TV never appears, the two may not share a system, and a small streaming box or a cable solves that. Choosing a new set? See our [best TV for home theater](/best-tv-for-home-theater/) picks.",
+  "published": "2027-01-02",
+  "updated": "2027-01-02",
+  "updates": [
+    {
+      "date": "2027-01-02",
+      "note": "Published. Steps read 2 Jan 2027 from the support pages of Apple (AirPlay, dated 12 Nov 2026), Samsung (US and UK), Google (Cast and Pixel), LG, Roku and Microsoft. No Amazon page on Fire TV mirroring was found, and the page says so."
+    }
+  ]
+}

@@ -39,7 +39,7 @@
     },
     {
       "heading": "Why is my LG TV screen black?",
-      "body": "**Press Volume, then Settings.** This is LG's own first test.\n\n| What you see | What it means | Next step |\n|---|---|---|\n| A volume bar or menu | The screen works | Check the cable and the device |\n| \"No Signal\" | The TV is waiting for a picture | Check the input, and that the device is on |\n| Nothing, but you hear sound | The display may have failed | Hard reset, then request service |\n| The LG logo, then black | A startup fault | Unplug for 1 minute |\n\n**If the screen works:**\n\n1. Unplug the cable box or player for **10 seconds**.\n2. Unplug the HDMI cable at both ends and push it back in.\n3. Try another cable, then another port.\n\n**Black only in Netflix or YouTube?** HDMI is not the cause, because those apps run inside the TV. Unplug the TV, plug it back in and check your internet.\n\nIf one port fails with every device, see [HDMI port not working](/hdmi-port-not-working/). If you need to replace the cable, the [HDMI cable types chart](/hdmi-cable-types-chart/) shows which one to buy."
+      "body": "**Press Volume, then Settings.** This is LG's own first test.\n\n| What you see | What it means | Next step |\n|---|---|---|\n| A volume bar or menu | The screen works | Check the cable and the device |\n| \"No Signal\" | The TV is waiting for a picture | Check the input, and that the device is on |\n| Nothing, but you hear sound | The display may have failed | Hard reset, then request service |\n| The LG logo, then black | A startup fault | Unplug for 1 minute |\n\n**If the screen works:**\n\n1. Unplug the cable box or player for **10 seconds**.\n2. Unplug the HDMI cable at both ends and push it back in.\n3. Try another cable, then another port.\n\n**Black only in Netflix or YouTube?** HDMI is not the cause, because those apps run inside the TV. Unplug the TV, plug it back in and check your internet.\n\nIf one port fails with every device, see [HDMI port not working](/hdmi-port-not-working/). If you need to replace the cable, the [HDMI cable types chart](/hdmi-cable-types-chart/) shows which one to buy.\n\nMarks that show with the TV off are usually on the surface. See [how to clean a TV screen](/how-to-clean-a-tv-screen/)."
     },
     {
       "heading": "Why is there no sound on my LG TV?",
@@ -47,7 +47,7 @@
     },
     {
       "heading": "Why is my LG Magic Remote not working?",
-      "body": "**If only Power works, the remote has lost its pairing.** LG says the other buttons can stop when that happens.\n\n1. **Change the batteries.** Check that plus and minus are the right way around.\n2. **Pair it.** Turn on the TV, point at it and press the **wheel (OK)**.\n3. **Reset and pair it.** Hold **Back** and **Home** for at least **5 seconds**. When the power light flashes, press the wheel.\n4. **Clear the sensor.** It is at the bottom of the TV. A soundbar or picture frame can block it.\n5. **Turn off fluorescent lights** nearby and try again.\n\n**Home + Back does nothing?** Some remotes from 2021 on use **Home + Settings** for 5 seconds instead.\n\n**Check the remote with a phone.** Point it at an Android phone's camera and press a button. No flashing light on the phone screen means the remote may be dead.\n\n**Volume works, but the channel buttons do not?** Your cable box handles channels. Set it up in **Universal Control Settings**, under External Devices. Or replace both remotes with one from our [best universal remote](/best-universal-remote-for-home-theater/) list."
+      "body": "**If only Power works, the remote has lost its pairing.** LG says the other buttons can stop when that happens.\n\n1. **Change the batteries.** Check that plus and minus are the right way around.\n2. **Pair it.** Turn on the TV, point at it and press the **wheel (OK)**.\n3. **Reset and pair it.** Hold **Back** and **Home** for at least **5 seconds**. When the power light flashes, press the wheel.\n4. **Clear the sensor.** It is at the bottom of the TV. A soundbar or picture frame can block it.\n5. **Turn off fluorescent lights** nearby and try again.\n\n**Home + Back does nothing?** Some remotes from 2021 on use **Home + Settings** for 5 seconds instead.\n\n**Check the remote with a phone.** Point it at an Android phone's camera and press a button. No flashing light on the phone screen means the remote may be dead.\n\n**Volume works, but the channel buttons do not?** Your cable box handles channels. Set it up in **Universal Control Settings**, under External Devices. Or replace both remotes with one from our [best universal remote](/best-universal-remote-for-home-theater/) list.\n\nNeed to put your phone on the LG while you sort out the remote? See [screen mirroring to TV](/how-to-screen-mirror-to-tv/)."
     },
     {
       "heading": "How do you factory reset an LG TV?",
@@ -108,7 +108,8 @@
     "sony-tv-not-working",
     "lg-soundbar-not-working",
     "hdmi-port-not-working",
-    "how-to-turn-on-hdmi-cec"
+    "how-to-turn-on-hdmi-cec",
+    "how-to-clean-a-tv-screen"
   ],
   "bottomLine": "Start with the hard reset: cord out, then **10 seconds on the TV's own power button**. Press **Volume** to learn whether the screen works. Re-pair the remote with **Home + Back for 5 seconds**. If the TV keeps shutting off, check the 4-hour setting, the timers and your soundbar. Reset only when those fail. If the set is beyond repair, our [best TV for home theater](/best-tv-for-home-theater/) guide has the current picks.",
   "published": "2027-01-01",

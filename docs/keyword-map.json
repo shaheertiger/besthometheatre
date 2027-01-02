@@ -13436,5 +13436,290 @@
         null
       ]
     ]
+  },
+  "firestick-remote-not-working": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 2 Oct - 31 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 5580,
+    "keywords": [
+      [
+        "fire tv remote",
+        2031,
+        null
+      ],
+      [
+        "firestick remote",
+        1722,
+        null
+      ],
+      [
+        "firestick remote not working",
+        433,
+        null
+      ],
+      [
+        "fire tv remote not working",
+        338,
+        null
+      ],
+      [
+        "firestick remote app",
+        320,
+        null
+      ],
+      [
+        "fire stick remote not working",
+        303,
+        null
+      ],
+      [
+        "reset firestick remote",
+        193,
+        null
+      ],
+      [
+        "how to reset firestick remote",
+        152,
+        null
+      ],
+      [
+        "how to pair firestick remote",
+        88,
+        null
+      ],
+      [
+        "firestick remote volume not working",
+        null,
+        null
+      ]
+    ]
+  },
+  "apple-tv-remote-not-working": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 2 Oct - 31 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 1485,
+    "keywords": [
+      [
+        "apple tv remote",
+        1306,
+        null
+      ],
+      [
+        "apple tv remote not working",
+        108,
+        null
+      ],
+      [
+        "siri remote",
+        49,
+        null
+      ],
+      [
+        "how to reset apple tv remote",
+        22,
+        null
+      ],
+      [
+        "how to pair apple tv remote",
+        null,
+        null
+      ],
+      [
+        "siri remote not working",
+        null,
+        null
+      ],
+      [
+        "apple tv remote volume not working",
+        null,
+        null
+      ],
+      [
+        "apple tv remote not pairing",
+        null,
+        null
+      ],
+      [
+        "how to charge apple tv remote",
+        null,
+        null
+      ],
+      [
+        "apple tv remote app",
+        null,
+        null
+      ]
+    ]
+  },
+  "how-to-screen-mirror-to-tv": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 2 Oct - 31 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 143231,
+    "keywords": [
+      [
+        "screen mirroring",
+        69798,
+        null
+      ],
+      [
+        "cast to tv",
+        35243,
+        null
+      ],
+      [
+        "miracast",
+        17438,
+        null
+      ],
+      [
+        "screen mirroring to tv",
+        10684,
+        null
+      ],
+      [
+        "airplay to tv",
+        3741,
+        null
+      ],
+      [
+        "smart view",
+        3674,
+        null
+      ],
+      [
+        "how to cast to tv",
+        1809,
+        null
+      ],
+      [
+        "how to mirror iphone to tv",
+        468,
+        null
+      ],
+      [
+        "how to screen mirror",
+        269,
+        null
+      ],
+      [
+        "how to connect phone to tv",
+        107,
+        null
+      ]
+    ]
+  },
+  "how-to-connect-laptop-to-tv": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 2 Oct - 31 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 2493,
+    "keywords": [
+      [
+        "how to connect laptop to tv",
+        1228,
+        null
+      ],
+      [
+        "connect laptop to tv",
+        471,
+        null
+      ],
+      [
+        "how to connect computer to tv",
+        464,
+        null
+      ],
+      [
+        "how to connect pc to tv",
+        250,
+        null
+      ],
+      [
+        "how to connect laptop to tv hdmi",
+        22,
+        null
+      ],
+      [
+        "how to connect laptop to tv wirelessly",
+        21,
+        null
+      ],
+      [
+        "hdmi laptop to tv",
+        19,
+        null
+      ],
+      [
+        "connect laptop to tv wireless",
+        18,
+        null
+      ],
+      [
+        "how to connect macbook to tv",
+        null,
+        null
+      ],
+      [
+        "laptop to tv no sound",
+        null,
+        null
+      ]
+    ]
+  },
+  "how-to-clean-a-tv-screen": {
+    "kind": "guide",
+    "source": "Bing GetKeyword, 2 Oct - 31 Dec 2026 (impressions, 90 d; null = below reporting or not checked)",
+    "totalVolume": 1321,
+    "keywords": [
+      [
+        "how to clean tv screen",
+        523,
+        null
+      ],
+      [
+        "how to clean a tv screen",
+        518,
+        null
+      ],
+      [
+        "tv screen cleaner",
+        221,
+        null
+      ],
+      [
+        "how to clean flat screen tv",
+        59,
+        null
+      ],
+      [
+        "how to clean oled tv screen",
+        null,
+        null
+      ],
+      [
+        "how to clean samsung tv screen",
+        null,
+        null
+      ],
+      [
+        "how to clean lg tv screen",
+        null,
+        null
+      ],
+      [
+        "can you use windex on a tv",
+        null,
+        null
+      ],
+      [
+        "how to remove fingerprints from tv screen",
+        null,
+        null
+      ],
+      [
+        "how to clean led tv screen",
+        null,
+        null
+      ]
+    ]
   }
 }

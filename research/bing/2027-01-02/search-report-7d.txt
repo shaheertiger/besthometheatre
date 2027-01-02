@@ -1,0 +1,117 @@
+# Bing search report for https://besthometheaterreview.com/, last 7 days (since 2026-12-26)
+
+## Daily totals (last 14 days)
+2026-12-18  impressions    58  clicks 3
+2026-12-19  impressions    62  clicks 1
+2026-12-20  impressions    74  clicks 4
+2026-12-21  impressions    73  clicks 3
+2026-12-22  impressions    83  clicks 0
+2026-12-23  impressions    74  clicks 2
+2026-12-24  impressions    52  clicks 0
+2026-12-25  impressions    68  clicks 1
+2026-12-26  impressions    60  clicks 1
+2026-12-27  impressions    88  clicks 3
+2026-12-28  impressions    97  clicks 5
+2026-12-29  impressions    71  clicks 3
+2026-12-30  impressions    92  clicks 3
+2026-12-31  impressions    94  clicks 3
+Total 7 d: 502 impressions, 18 clicks (CTR 3.6%)
+
+## Top queries (100 on-topic)   impr  clk    ctr   pos
+    4    1  25.0%    18  polk monitor xt20 review
+    2    1  50.0%     1  which klipsch speakers should i buy for my home theater?
+    2    1  50.0%     4  klipsch cdt-5650-c ii tweeter aiming
+    2    1  50.0%     9  klipsch rp8203 compared to the previous rp8000fii review
+    2    1  50.0%     1  which sonos bass speaker for large room
+    2    1  50.0%     3  bowers & wilkins mt-50 vs polk signature series
+    2    1  50.0%     2  denon avr-s770h or denon avr x1800
+    1    1 100.0%     2  str-an1000 vs avr-x2800h
+    1    1 100.0%     5  sonos subwoofer gen 4 test reviews frequency response
+    1    1 100.0%     3  sonos arc where is hdmi port locsted
+    1    1 100.0%     6  klipsch - r-600f reference review
+    1    1 100.0%     3  vizio sv210y-08 reviews
+    1    1 100.0%     7  polk xt12 review
+    1    1 100.0%     2  polk xt20 say 38hz but how many db
+    1    1 100.0%     7  polk es60 vs martin logan f1
+    1    1 100.0%     3  marantz cinema 50 recertified year released
+    1    1 100.0%     1  dayton audio classic cs1200 review
+    1    1 100.0%     5  klipsch spl-120 subwoofer review
+    5    0   0.0%     9  set up sonos amp
+    5    0   0.0%     3  home theater tower speakers
+    4    0   0.0%     8  sofabaton remote specs
+    4    0   0.0%     6  how to connect sonos arc barc to tv
+    4    0   0.0%     4  polk audio xt60 review
+    3    0   0.0%     8  polk monitor xt20
+    3    0   0.0%     9  bravia9ii vs bravia8ii
+    2    0   0.0%     7  bookshelf fl/fr (5.25"–6.5") + matching horizontal center + compact wall-mount surrounds + 12" powered sub
+    2    0   0.0%     7  lg soundbar not working no sound at all with lg dvd player
+    2    0   0.0%     2  klipsch rp-50m vs polk es20
+    2    0   0.0%     6  optoma uhz67 vs benq tk710
+    2    0   0.0%     4  hisense u8qg vs hisense qm8l
+    2    0   0.0%     4  best subwoofers for 3500 cubic feet home theater
+    2    0   0.0%     8  hisense u78qg vs tcl m8l pro
+    2    0   0.0%     6  best sonos setup for living room
+    2    0   0.0%     5  dayton audio cs1200
+    2    0   0.0%     6  klipsch r 50c speakers reviews and ratings
+    2    0   0.0%     4  polk xt20 specs
+    2    0   0.0%     7  best receiver for dolby atmos klipsch 625 speakers reviews
+    2    0   0.0%     4  sonos arc hdmi output
+    2    0   0.0%     4  how much does a good soundbar cost
+    2    0   0.0%     9  best mid budget subwoofer
+    2    0   0.0%     4  inside elac debut a4.2 atmos
+    2    0   0.0%     3  atmos height channels: micca r8c or r6c in‑ceiling speakers
+    2    0   0.0%     3  budget home theater speakers
+    2    0   0.0%     6  standard tv sizes chart
+    2    0   0.0%     4  denon avr-x1800h vs yamaha rx-v6a
+    2    0   0.0%     5  dayton audio classic cs1200
+    2    0   0.0%     4  "denon 7.2 ch 8k av home theatre receiver" "score"
+    2    0   0.0%     5  hisense u8 versus tcl qm8l
+    2    0   0.0%     3  tcl qm8l vs hisense u8qg 85 inch tv
+    2    0   0.0%     2  best klipsch center speaker for home theater system
+
+## Top pages (0)                impr  clk    ctr   pos
+
+## SNIPPET REWRITES: pages with impressions and CTR under 2% (0)
+(none with 20+ impressions)
+
+## NEW-PAGE CANDIDATES: on-topic queries with no matching page (66)
+    4    0   0.0%     8  sofabaton remote specs
+    3    0   0.0%     9  bravia9ii vs bravia8ii
+    2    1  50.0%     1  which klipsch speakers should i buy for my home theater?
+    2    1  50.0%     4  klipsch cdt-5650-c ii tweeter aiming
+    2    1  50.0%     9  klipsch rp8203 compared to the previous rp8000fii review
+    2    1  50.0%     1  which sonos bass speaker for large room
+    2    1  50.0%     3  bowers & wilkins mt-50 vs polk signature series
+    2    0   0.0%     7  bookshelf fl/fr (5.25"–6.5") + matching horizontal center + compact wall-mount surrounds + 12" powered sub
+    2    0   0.0%     7  lg soundbar not working no sound at all with lg dvd player
+    2    0   0.0%     2  klipsch rp-50m vs polk es20
+    2    0   0.0%     6  optoma uhz67 vs benq tk710
+    2    0   0.0%     4  hisense u8qg vs hisense qm8l
+    2    0   0.0%     4  best subwoofers for 3500 cubic feet home theater
+    2    0   0.0%     8  hisense u78qg vs tcl m8l pro
+    2    0   0.0%     6  best sonos setup for living room
+    2    0   0.0%     6  klipsch r 50c speakers reviews and ratings
+    2    0   0.0%     4  polk xt20 specs
+    2    0   0.0%     7  best receiver for dolby atmos klipsch 625 speakers reviews
+    2    0   0.0%     4  sonos arc hdmi output
+    2    0   0.0%     9  best mid budget subwoofer
+    2    0   0.0%     4  inside elac debut a4.2 atmos
+    2    0   0.0%     3  atmos height channels: micca r8c or r6c in‑ceiling speakers
+    2    0   0.0%     4  "denon 7.2 ch 8k av home theatre receiver" "score"
+    2    0   0.0%     5  hisense u8 versus tcl qm8l
+    2    0   0.0%     3  tcl qm8l vs hisense u8qg 85 inch tv
+    2    0   0.0%     6  onkyo tx rz50 specification
+    1    1 100.0%     2  str-an1000 vs avr-x2800h
+    1    1 100.0%     5  sonos subwoofer gen 4 test reviews frequency response
+    1    1 100.0%     3  sonos arc where is hdmi port locsted
+    1    1 100.0%     6  klipsch - r-600f reference review
+    1    1 100.0%     3  vizio sv210y-08 reviews
+    1    1 100.0%     2  polk xt20 say 38hz but how many db
+    1    1 100.0%     7  polk es60 vs martin logan f1
+    1    1 100.0%     3  marantz cinema 50 recertified year released
+    1    0   0.0%     5  kef r7 meta review bass large room
+    1    0   0.0%     4  viewsonic px800hd vs hisense px3-pro
+    1    0   0.0%     6  which svs prime bookshelf speakers
+    1    0   0.0%    10  can you connect a projector to a laptop
+    1    0   0.0%     5  denon avr-x1800h yamaha rx-v6a marantz cinema 70s prix
+    1    0   0.0%     7  sonos era 100 stereo two tweeters angled woofer

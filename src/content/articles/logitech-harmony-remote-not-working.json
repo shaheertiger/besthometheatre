@@ -45,7 +45,7 @@
     },
     {
       "heading": "How do you fix one Harmony button or device that stopped working?",
-      "body": "Logitech says missing or wrong commands usually come from a **wrong model number** at setup. Check that first, on the label of the device rather than the box.\n\nIf the model is right, teach the remote the command:\n\n1. Open MyHarmony, choose your remote, then **Devices**.\n2. Pick the device and choose **Add or Fix a Command**, then **Fix a command that doesn't work**.\n3. Connect the Harmony by USB.\n4. Point the **original remote** at the Harmony's infrared sensor from about **3 inches (8 cm)**. On the 300, 350, 600, 650, 665 and 700 the sensor is at the **top**. On the Touch and Ultimate it is on the **back**.\n5. Press and hold the original button for **1 to 2 seconds** until the software confirms it.\n6. **Sync.** The new command does nothing until you do.\n\n**No original remote?** Look for a cheap replacement for that device. Any remote that works the TV can teach the Harmony.\n\n**What cannot be taught.** The 600 series is infrared only. A Fire TV Stick or a PlayStation uses Bluetooth, so no amount of learning will add it."
+      "body": "Logitech says missing or wrong commands usually come from a **wrong model number** at setup. Check that first, on the label of the device rather than the box.\n\nIf the model is right, teach the remote the command:\n\n1. Open MyHarmony, choose your remote, then **Devices**.\n2. Pick the device and choose **Add or Fix a Command**, then **Fix a command that doesn't work**.\n3. Connect the Harmony by USB.\n4. Point the **original remote** at the Harmony's infrared sensor from about **3 inches (8 cm)**. On the 300, 350, 600, 650, 665 and 700 the sensor is at the **top**. On the Touch and Ultimate it is on the **back**.\n5. Press and hold the original button for **1 to 2 seconds** until the software confirms it.\n6. **Sync.** The new command does nothing until you do.\n\n**No original remote?** Look for a cheap replacement for that device. Any remote that works the TV can teach the Harmony.\n\n**What cannot be taught.** The 600 series is infrared only. A Fire TV Stick or a PlayStation uses Bluetooth, so no amount of learning will add it.\n\nIf the streaming stick ignores its own remote as well, go to [Firestick remote not working](/firestick-remote-not-working/)."
     },
     {
       "heading": "Why does my Harmony turn devices off or switch to the wrong input?",
@@ -105,7 +105,8 @@
     "is-sofabaton-worth-it",
     "ge-universal-remote-codes",
     "rca-universal-remote-codes",
-    "how-to-turn-on-hdmi-cec"
+    "how-to-turn-on-hdmi-cec",
+    "firestick-remote-not-working"
   ],
   "bottomLine": "Reboot first: batteries out on a Harmony **200 to 700**, or **Off** for 15 seconds on a touchscreen model, with your other gear switched off. Then sync from **MyHarmony** or the phone app, and re-teach any single button that fails. If your remote needed the software Logitech closed on **28 May 2025**, keep the setup you have and never reset it. When your equipment changes, the [best universal remote for home theater](/best-universal-remote-for-home-theater/) guide has the replacements, led by the [SofaBaton X2](/gear/sofabaton-x2/) and [X1S](/gear/sofabaton-x1s/).",
   "published": "2026-12-27",

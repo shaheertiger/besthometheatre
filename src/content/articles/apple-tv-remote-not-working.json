@@ -1,0 +1,118 @@
+{
+  "slug": "apple-tv-remote-not-working",
+  "kind": "guide",
+  "title": "Apple TV Remote Not Working? 7 Fixes to Pair and Restart It",
+  "metaDescription": "7 fixes for an Apple TV remote not working: charge it for 30 minutes, hold Back + Volume Up for 5 seconds to pair, or TV + Volume Down for 5 to restart.",
+  "h1": "Apple TV Remote Not Working? How to Fix It",
+  "keyword": "apple tv remote not working",
+  "keywords": [
+    "apple tv remote not working",
+    "apple tv remote",
+    "how to reset apple tv remote",
+    "how to pair apple tv remote",
+    "siri remote not working",
+    "apple tv remote volume not working",
+    "siri remote",
+    "apple tv remote not pairing",
+    "how to charge apple tv remote",
+    "apple tv remote app"
+  ],
+  "hub": "guides",
+  "intro": "**When an Apple TV remote is not working, charge it for 30 minutes, then hold Back (or Menu) and Volume Up together for 5 seconds.** Do it about 3 inches from the Apple TV. That pairs the remote again.\n\n**If it will not pair, restart the remote.** Hold the **TV button and Volume Down** for about 5 seconds, wait 5 to 10 seconds, and press any button. The remote has no removable battery, so a flat battery looks exactly like a broken remote. These steps come from Apple's support pages and the Apple TV 4K guide for tvOS 27.",
+  "quickAnswer": "**Try these in order:** (1) **charge** it for 30 minutes; (2) **pair** it: hold **Back (or Menu) + Volume Up** for **5 seconds**, 3 inches from the box; (3) unplug the Apple TV for **6 seconds** and pair again; (4) **restart** the remote: hold **TV + Volume Down** for **5 seconds**; (5) move within **20 feet** and clear the path; (6) **update** tvOS with your iPhone as the remote; (7) if only volume fails, switch **Volume Control** to **TV via IR**.",
+  "sections": [
+    {
+      "heading": "How do you fix an Apple TV remote that is not working? 7 fixes in order",
+      "body": "1. **Charge it.** Apple says to give it **30 minutes** on a USB wall charger. Use USB-C or Lightning, whichever port is on the bottom.\n2. **Pair it again.** Point it at the Apple TV from about **3 inches** away. Hold **Back** (or **Menu**) and **Volume Up** for **5 seconds**. If the TV asks, set the remote on top of the Apple TV.\n3. **Restart the Apple TV.** Unplug it, wait **6 seconds**, and plug it in. Then pair again.\n4. **Restart the remote.** Hold **TV/Control Center** and **Volume Down** for about **5 seconds**.\n5. **Check the distance.** Stay within about **20 feet (6 m)** and move anything that sits between the remote and the front of the Apple TV.\n6. **Update the software.** Go to **Settings > General** on the Apple TV. Apple says a 4th generation Siri Remote needs **tvOS 26.6.1 or later**.\n7. **Fix volume on its own.** If the rest works, change the **Volume Control** setting.\n\n**No working remote to reach Settings?** Use your iPhone. The steps are further down."
+    },
+    {
+      "heading": "How do you pair an Apple TV remote?",
+      "body": "1. Turn on the Apple TV.\n2. Hold the remote **3 to 4 inches** from the front of the box and point it straight at it.\n3. Hold **Back** (or **Menu** on older remotes) and **Volume Up**. Apple's support page says **5 seconds** and its tvOS guide says 2, so hold for 5.\n4. If the TV asks, **place the remote on top** of the Apple TV.\n5. Wait for the message on screen.\n\n**Only one remote can be paired at a time.** Apple's guide says that pairing a second Apple TV 4K remote **unpairs the first one**. If two people in the house each have a remote, only the last one paired will work. That also explains a remote that stops for no clear reason after someone finds the spare in a drawer.\n\n**Two Apple TVs in one room?** Stand close to the one you want, so the remote does not pair with the other."
+    },
+    {
+      "heading": "How do you reset an Apple TV remote?",
+      "body": "Hold the **TV/Control Center** button and **Volume Down** at the same time for about **5 seconds**. The light on the Apple TV should go off and come back on. Let go, wait **5 to 10 seconds**, and press any button. A **Remote Connected** message means it worked.\n\n**No message?** Pair it again. Apple's tvOS guide says this same button hold **unpairs** the remote, so a second step is normal.\n\n| What you want | Buttons | Hold for |\n|---|---|---|\n| **Pair** the remote | Back (or Menu) + **Volume Up** | 5 seconds |\n| **Restart** the remote | TV/Control Center + **Volume Down** | About 5 seconds |\n\n**Easy way to remember it:** Volume **Up** links it up. Volume **Down** shuts it down.\n\nThe older aluminum and white Apple Remotes are a different product. Apple has a separate page for those, and these steps do not apply to them."
+    },
+    {
+      "heading": "How do you charge an Apple TV remote?",
+      "body": "The battery is built in. You cannot swap it.\n\n1. Look at the port on the bottom edge. It is **USB-C** on newer remotes and **Lightning** on older ones.\n2. Plug it into a USB wall charger or a computer.\n3. Give it **30 minutes** before you test it. A full charge takes about **3 hours**.\n\n**You can use it while it charges.** That makes a good test. If it works on the cable and stops off the cable, the battery is the problem.\n\n**Check the level** in **Settings > Remotes and Devices > Remote**. Apple says most people charge it a few times a year, and the TV shows a warning when it runs low."
+    },
+    {
+      "heading": "Why are the volume buttons not working on my Apple TV remote?",
+      "body": "The volume buttons control your TV or sound system, not the Apple TV. They can stop while every other button still works.\n\n1. Restart the remote with **TV + Volume Down** for 5 seconds.\n2. Open **Settings > Remotes and Devices > Volume Control**.\n3. Choose a different setting. If it says **Auto**, try **TV via IR**.\n\n**Which setting fits your setup?**\n\n| How your sound is connected | Setting to use | Why |\n|---|---|---|\n| Soundbar or receiver on **HDMI ARC/eARC** | Auto | HDMI-CEC can carry the volume command |\n| Soundbar on an **optical** cable | **TV via IR** | Apple says CEC volume does not work over optical |\n| TV speakers only | Auto, then TV via IR | Either can work, depending on the TV |\n\n**Infrared needs a clear view.** If you pick TV via IR, point the remote at the TV, and keep the soundbar from blocking the TV's sensor.\n\n**Auto does nothing?** HDMI-CEC may be off on the TV. [How to turn on HDMI-CEC](/how-to-turn-on-hdmi-cec/) has the menu for each brand. If your soundbar still uses optical, [what is HDMI ARC](/what-is-hdmi-arc/) explains what you gain by switching."
+    },
+    {
+      "heading": "How do you control an Apple TV without the remote?",
+      "body": "Use an iPhone or iPad. The remote is already in Control Center.\n\n1. Swipe down from the **top right** corner. On an iPhone 8 or older, swipe up from the bottom.\n2. Tap the **Apple TV Remote** button.\n3. Pick your Apple TV from the list.\n4. Type in the **four-digit code** if the TV shows one.\n\n**Button not there?** Open Control Center, tap **Add Controls**, then **Add a Control**, and search for **Remote**. With iOS 27 you can also download a Remote app for your Home Screen.\n\n**It cannot find the Apple TV?** Put both on the **same Wi-Fi network**, update both, and restart both.\n\n**Use this first if your remote is dead.** It gets you into Settings, so you can update tvOS and check the remote's battery level."
+    },
+    {
+      "heading": "How do you check the remote's signal?",
+      "body": "If the remote pairs but acts slow or drops out, check the signal.\n\n1. On tvOS 18 or later, open **Settings > Remotes and Devices > Remote**.\n2. Look at the **signal strength** line. It shows the Bluetooth level.\n3. If it says weak, move within **20 feet** and clear the path to the front of the Apple TV.\n\n**Is the Apple TV behind the TV or in a closed cabinet?** Bring it out in front for a test. The remote uses Bluetooth for most buttons, so it does not need a perfect line of sight, but a metal shelf, a receiver or the TV itself can weaken it.\n\n**Nothing helps, and the iPhone remote works fine?** The Apple TV is healthy and the remote needs service or replacing. Apple's support page links to a repair request."
+    },
+    {
+      "heading": "Should you replace it with a universal remote?",
+      "body": "It depends on how many boxes you run.\n\n**One TV and an Apple TV:** stay with Apple's remote. Set up volume and power once, and it does the whole job.\n\n**A receiver, a disc player and a streaming box:** one good universal remote can switch all of them together. Our [best universal remote](/best-universal-remote-for-home-theater/) guide covers the options, and [is SofaBaton worth it](/is-sofabaton-worth-it/) goes into the hub models that send infrared, Bluetooth and Wi-Fi commands.\n\nUsing more than one streamer? We have matching guides for a [Firestick remote not working](/firestick-remote-not-working/) and a [Roku remote not working](/roku-remote-not-working/)."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Assuming it is broken when it is flat",
+      "body": "There is no battery door and often no warning you noticed. Charge it for 30 minutes first."
+    },
+    {
+      "title": "Mixing up the two button pairs",
+      "body": "Volume Up pairs the remote. Volume Down restarts it."
+    },
+    {
+      "title": "Pairing from the sofa",
+      "body": "Do it 3 to 4 inches from the box. Distance matters for this step."
+    },
+    {
+      "title": "Pairing the spare remote",
+      "body": "An Apple TV 4K keeps one remote. Pairing another one cuts off the first."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is my Apple TV remote not working all of a sudden?",
+      "a": "The battery may be flat, or it may have lost its pairing. Charge it for 30 minutes. Then hold Back and Volume Up for 5 seconds, close to the Apple TV."
+    },
+    {
+      "q": "How do I reset my Apple TV remote?",
+      "a": "Hold the TV/Control Center button and Volume Down for about 5 seconds, until the Apple TV's light goes off and on. Wait 5 to 10 seconds and press any button. Pair it again if it does not reconnect."
+    },
+    {
+      "q": "How do I know if my Apple TV remote is charging?",
+      "a": "Open Settings, then Remotes and Devices, then Remote, and look at the battery level. You can use the remote while it is on the cable."
+    },
+    {
+      "q": "Can I use my iPhone as an Apple TV remote?",
+      "a": "Yes. Open Control Center and tap the Apple TV Remote button. The iPhone and the Apple TV need to be on the same Wi-Fi network."
+    },
+    {
+      "q": "Why does my Apple TV remote not change the volume?",
+      "a": "The Volume Control setting may not match your setup. Try TV via IR in Settings, under Remotes and Devices. Use that setting if your soundbar is on an optical cable."
+    },
+    {
+      "q": "Can two remotes work with one Apple TV?",
+      "a": "Not two Apple TV 4K remotes. Apple says pairing a new one unpairs the other. An iPhone can work next to the paired remote."
+    }
+  ],
+  "related": [
+    "best-universal-remote-for-home-theater",
+    "firestick-remote-not-working",
+    "roku-remote-not-working",
+    "how-to-turn-on-hdmi-cec",
+    "how-to-screen-mirror-to-tv",
+    "is-sofabaton-worth-it"
+  ],
+  "bottomLine": "Charge it for **30 minutes** before anything else. Then pair it with **Back + Volume Up** for 5 seconds, a few inches from the box. If that fails, restart it with **TV + Volume Down** and pair again. Keep the **iPhone remote** in Control Center as a backup. If only the volume is dead, the fix is a menu setting, not a new remote. Want one remote for every box? See our [best universal remote](/best-universal-remote-for-home-theater/) picks.",
+  "published": "2027-01-02",
+  "updated": "2027-01-02",
+  "updates": [
+    {
+      "date": "2027-01-02",
+      "note": "Published. Steps read 2 Jan 2027 from Apple's support pages on remotes that do not work (dated 12 Nov 2026), volume buttons and the iPhone remote, and from the Apple TV 4K user guide for tvOS 27."
+    }
+  ]
+}

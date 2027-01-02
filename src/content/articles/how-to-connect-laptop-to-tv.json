@@ -1,0 +1,118 @@
+{
+  "slug": "how-to-connect-laptop-to-tv",
+  "kind": "guide",
+  "title": "How to Connect a Laptop to a TV: HDMI, USB-C and Wireless",
+  "metaDescription": "Connect a laptop to a TV in 3 steps: plug in an HDMI cable, switch the TV to that input, press Windows + P. Steps for Mac, USB-C, wireless and no sound.",
+  "h1": "How to Connect a Laptop to a TV",
+  "keyword": "how to connect laptop to tv",
+  "keywords": [
+    "how to connect laptop to tv",
+    "connect laptop to tv",
+    "how to connect computer to tv",
+    "how to connect pc to tv",
+    "connect laptop to tv wireless",
+    "how to connect laptop to tv hdmi",
+    "how to connect laptop to tv wirelessly",
+    "hdmi laptop to tv",
+    "how to connect macbook to tv",
+    "laptop to tv no sound"
+  ],
+  "hub": "guides",
+  "intro": "**To connect a laptop to a TV, run an HDMI cable between them, switch the TV to that HDMI input, and press Windows key + P.** Choose **Duplicate** to show the same picture on both. On a Mac, plug in and follow the choices on screen.\n\n**No cable? Press Windows key + K and pick the TV.** That works if both the PC and the TV support **Miracast**. Use a cable for movies, games or a slow network. The steps below come from Microsoft, Apple and Google, and cover USB-C laptops, sound that stays on the laptop, and a TV that shows no signal.",
+  "quickAnswer": "**With a cable:** HDMI from the laptop to the TV, then pick that **HDMI input** on the TV remote. Press **Windows key + P** and choose **Duplicate**, **Extend** or **Second screen only**. **No HDMI port?** Use a **USB-C to HDMI adapter**, if the laptop's USB-C port can send video. **Wireless:** press **Windows key + K** on a PC, or click **Control Center > Screen Mirroring** on a Mac. **No sound?** Change the laptop's sound **output** to the TV.",
+  "sections": [
+    {
+      "heading": "How do you connect a laptop to a TV with HDMI?",
+      "body": "1. Plug one end of the HDMI cable into the laptop and the other into the TV.\n2. **Note the number** by the TV's port, such as HDMI 2.\n3. Press **Input** or **Source** on the TV remote and pick that number.\n4. On Windows, press **Windows key + P** and choose how it should look.\n5. Check the sound. If it still comes from the laptop, change the output. The steps are below.\n\n| Windows + P choice | What you see | Best for |\n|---|---|---|\n| PC screen only | Nothing on the TV | Turning the TV off for a moment |\n| **Duplicate** | The same picture on both | Showing photos or slides |\n| **Extend** | Two separate screens | Working on one, watching on the other |\n| **Second screen only** | Only the TV | Movies and games |\n\n**Picture looks soft in Duplicate?** Both screens have to share one setting. **Second screen only** lets the TV run at its own resolution."
+    },
+    {
+      "heading": "What cable or adapter do you need?",
+      "body": "Look at the side of the laptop.\n\n| Port on the laptop | What to use |\n|---|---|\n| **HDMI** | A normal HDMI cable |\n| **Mini or micro HDMI** | A cable with that small end and a full-size HDMI end |\n| **USB-C or Thunderbolt** | A USB-C to HDMI adapter or cable |\n| **Mini DisplayPort** | A Mini DisplayPort to HDMI adapter |\n| **VGA only** | A powered VGA to HDMI converter, plus a separate audio cable |\n\n**Not every USB-C port sends video.** Some only charge and move files. Look for a DisplayPort or lightning-bolt mark by the port, or check the specs on the maker's site.\n\n**Direction matters.** Many adapters work one way. You want the laptop as the source and HDMI as the output.\n\n**For 4K at 60 Hz,** use a Premium High Speed cable or better. For 4K at 120 Hz, use Ultra High Speed. The [HDMI cable types chart](/hdmi-cable-types-chart/) explains the labels. Long run across the room? See [wireless HDMI](/wireless-hdmi-transmitter-and-receiver/)."
+    },
+    {
+      "heading": "How do you connect a Windows laptop to a TV wirelessly?",
+      "body": "1. Turn on the TV and its wireless display or screen share feature, if it has one.\n2. On the laptop, press **Windows key + K**.\n3. Pick the TV from the list.\n4. Allow the request on the TV, or type in the code.\n5. Press **Windows key + P** to choose Duplicate or Extend.\n\n**Both ends need Miracast.** Microsoft says that if your PC does not support it, pressing Windows key + K may show a message telling you to use a cable. If the **TV** does not support it, a Miracast adapter in an HDMI port will add it.\n\n**Got a Roku?** Roku supports this from Windows 10 and 11. Choose **Allow** on the TV.\n\n**Got Google Cast on the TV?** Use the Chrome browser. Open the menu, choose **Cast, save, and share > Cast**, and pick the TV.\n\n- **Cast a tab** for one website. The sound plays on the TV.\n- **Cast screen** for everything. Google says the sound may stay on the computer."
+    },
+    {
+      "heading": "How do you connect a MacBook to a TV?",
+      "body": "**With a cable**\n\n1. Use the HDMI port if your MacBook has one. If not, use a **USB-C to HDMI adapter**.\n2. Switch the TV to that input.\n3. Choose to **share a window**, **mirror** or **extend**. Tick **Set as Default** to skip this next time.\n4. For sound, open **System Settings > Sound > Output** and pick the TV.\n\n**Without a cable**\n\n1. Put the Mac and the TV on the **same Wi-Fi**.\n2. Click **Control Center** in the menu bar, then **Screen Mirroring**.\n3. Pick your Apple TV or AirPlay smart TV.\n4. Type in the four-digit code if it asks.\n\n**Picture does not fill the TV?** Open **System Settings > Displays** and look for **Overscan**. It only shows on TVs that support it.\n\n**How sharp can it go?** It depends on the Mac. Apple lists MacBook Pros from 2021 on at **4K at 60Hz** or better over HDMI. The 2012 to 2015 models stop at **4K at 30Hz**."
+    },
+    {
+      "heading": "Why is there no sound on the TV from my laptop?",
+      "body": "HDMI carries sound, but the laptop has to be told to use it.\n\n**On Windows 11**\n\n1. Open **Settings > System > Sound**.\n2. Under **Output**, pick the TV.\n3. Play something and turn up **both** the laptop and the TV.\n\n**On a Mac**\n\nOpen **System Settings > Sound > Output** and pick the TV.\n\n**TV not in the list?** Unplug the cable, wait a few seconds, and plug it in with the TV already on.\n\n**Using a soundbar or receiver?** You have two ways to do it:\n\n- **Laptop into the TV.** The TV passes the sound to the bar through ARC or eARC. [How to connect a soundbar to a TV](/how-to-connect-soundbar-to-tv/) covers that link.\n- **Laptop into the receiver.** Use a free HDMI input on the receiver, and let it send the picture to the TV.\n\n**Watching through a VGA adapter?** VGA has no sound at all, so you need a separate audio cable."
+    },
+    {
+      "heading": "Why does my TV say no signal when I plug in my laptop?",
+      "body": "Try these in order. Most of them take a few seconds.\n\n1. **Check the input.** Match the number on the TV's port.\n2. **Press Windows key + P** and choose Duplicate. It may be set to PC screen only.\n3. **Force it to look.** Go to **Settings > System > Display > Multiple displays** and press **Detect**.\n4. **Reseat the cable** at both ends, then try another cable.\n5. **Try another HDMI port** on the TV.\n6. **Lower the resolution** to 1920 x 1080 at 60 Hz, then raise it again.\n7. **Run Windows Update** and update the graphics driver.\n8. **On USB-C,** test a different port. The one you used may not send video.\n\n| What you see | Likely cause | Fix |\n|---|---|---|\n| No signal | Wrong input or wrong display mode | Change the input, then Windows key + P |\n| Picture cuts in and out | Loose, long or slow cable | Use a shorter or better cable |\n| Edges are cut off | TV is zooming the picture | Set the TV's picture size to Just Scan, Screen Fit or similar |\n| Black screen on a streaming site only | Copy protection | Connect straight to the TV, without a splitter |\n\n**Nothing works on that port?** [HDMI port not working](/hdmi-port-not-working/) helps you tell a bad port from a bad cable."
+    },
+    {
+      "heading": "What settings should you change for movies and games?",
+      "body": "- **Turn on the TV's game or PC mode** for games and for everyday computer use. It cuts the delay between the mouse and the picture.\n- **Match the refresh rate.** In Windows, open **Settings > System > Display > Advanced display** and choose the highest rate that stays steady.\n- **Make text bigger.** From the sofa, set **Scale** to 150% or more in Display settings.\n- **Keep the laptop awake.** Plug in the charger and change the sleep setting before a long movie.\n- **Close the lid if you like.** Windows lets you choose what closing the lid does in the power options.\n\n**Sitting too far away to read it?** Check your distance in the [TV size and viewing distance chart](/tv-size-viewing-distance-chart/).\n\n**Using a projector instead?** The steps are close but not the same. See [how to connect a projector to a laptop](/how-to-connect-projector-to-laptop/)."
+    },
+    {
+      "heading": "Is HDMI or wireless better?",
+      "body": "| | HDMI cable | Wireless |\n|---|---|---|\n| Delay | Very low | Easy to notice in games |\n| Picture | Steady, up to what both ends support | Depends on the Wi-Fi |\n| Setup | One cable, one input | Needs Miracast, AirPlay or Google Cast |\n| Best for | Games, movies, long sessions | Slides, photos, a quick video |\n\n**Use the cable if you have one.** It is cheap, and it avoids most of the faults on this page.\n\n**Use wireless to show something for a minute** or when the TV is on the other side of the room. To send a phone screen instead, see [screen mirroring to a TV](/how-to-screen-mirror-to-tv/).\n\n**Buying a TV to use with a computer?** Look for low delay and HDMI 2.1 ports. Our [best TV for home theater](/best-tv-for-home-theater/) guide lists the ports on each pick."
+    }
+  ],
+  "mistakes": [
+    {
+      "title": "Buying an adapter before checking the port",
+      "body": "Some USB-C ports only charge. Look for a DisplayPort or Thunderbolt mark first."
+    },
+    {
+      "title": "Forgetting the TV input",
+      "body": "The laptop can be working fine while the TV waits on a different HDMI number."
+    },
+    {
+      "title": "Expecting sound to switch by itself",
+      "body": "Pick the TV as the output in the sound settings."
+    },
+    {
+      "title": "Gaming over a wireless link",
+      "body": "The delay is easy to notice. Use a cable."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I connect my laptop to my TV with HDMI?",
+      "a": "Plug the cable into both, pick that HDMI input with the TV remote, and press Windows key + P. Choose Duplicate to show the same picture on both screens."
+    },
+    {
+      "q": "How do I connect my laptop to my TV without HDMI?",
+      "a": "Press Windows key + K and choose the TV if both support Miracast. On a Mac, use Screen Mirroring in Control Center. You can also cast a tab from Chrome to a TV with Google Cast."
+    },
+    {
+      "q": "Can I connect a laptop to a TV with USB?",
+      "a": "Only with USB-C that can send video, and a USB-C to HDMI adapter. A plain USB cable into the TV's USB port will not show your screen."
+    },
+    {
+      "q": "Why is my laptop not showing on my TV?",
+      "a": "Check the TV input first. Then press Windows key + P and choose Duplicate. If it still shows nothing, press Detect in the Display settings and try another cable."
+    },
+    {
+      "q": "How do I get sound from my laptop to my TV?",
+      "a": "Open the sound settings and pick the TV as the output. On Windows 11 it is under Settings, System, Sound. On a Mac it is under System Settings, Sound, Output."
+    },
+    {
+      "q": "Can I close my laptop when it is connected to the TV?",
+      "a": "Yes, if you change what closing the lid does in the Windows power options. On a MacBook, connect power plus a keyboard and mouse first."
+    }
+  ],
+  "related": [
+    "best-tv-for-home-theater",
+    "how-to-screen-mirror-to-tv",
+    "hdmi-cable-types-chart",
+    "how-to-connect-projector-to-laptop",
+    "hdmi-port-not-working",
+    "how-to-connect-soundbar-to-tv"
+  ],
+  "bottomLine": "Use an **HDMI cable**, set the TV to the right **input**, and press **Windows key + P**. On a USB-C laptop, check that the port can send **video** before you buy an adapter. Press **Windows key + K** for a wireless link. If the sound stays behind, change the **output** to the TV. Want a better screen for it? See our [best TV for home theater](/best-tv-for-home-theater/) picks.",
+  "published": "2027-01-02",
+  "updated": "2027-01-02",
+  "updates": [
+    {
+      "date": "2027-01-02",
+      "note": "Published. Steps read 2 Jan 2027 from Microsoft's support pages on wireless displays, multiple displays and sound, Apple's pages on HDMI (dated 5 Nov 2026), using a TV as a display and AirPlay, Google's Chrome casting page and Roku's mirroring page."
+    }
+  ]
+}
